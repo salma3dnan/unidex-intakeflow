@@ -11,6 +11,7 @@
   <script src="/assets/i18n.js" defer></script>
   <script src="/assets/publication-desk-i18n.js" defer></script>
   <script src="/assets/publication-desk.js" defer></script>
+  <script src="/assets/staff-inbox.js" defer></script>
   <script src="/assets/app.js" defer></script>
 </head>
 <body>
@@ -31,9 +32,9 @@
       <p class="muted" data-i18n="loginLead">سجّل الدخول لمراجعة طلبات اليوم. جميع الأسماء والجهات المعروضة افتراضية.</p>
       <form id="login-form">
         <label for="username" data-i18n="username">اسم المستخدم</label>
-        <input id="username" name="username" value="demo.admin" dir="ltr" autocomplete="username" required>
+        <input id="username" name="username" dir="ltr" autocomplete="username" required>
         <label for="password" data-i18n="password">كلمة المرور</label>
-        <input id="password" name="password" type="password" dir="ltr" autocomplete="current-password" required data-i18n-placeholder="passwordPlaceholder" placeholder="كلمة مرور النسخة التجريبية">
+        <input id="password" name="password" type="password" dir="ltr" autocomplete="current-password" required data-i18n-placeholder="passwordPlaceholder" placeholder="">
         <button type="submit" class="solid-button full"><span data-i18n="login">الدخول إلى مساحة العمل</span><span aria-hidden="true">↗</span></button>
         <div id="login-error" class="error-text" role="alert"></div>
       </form>
@@ -53,6 +54,8 @@
           <button data-route="briefing" class="nav-item active" type="button"><span class="nav-number">01</span> <span data-i18n="briefingNav">ملخص اليوم</span></button>
           <button data-route="cases" class="nav-item" type="button"><span class="nav-number">02</span> <span data-i18n="casesNav">طلبات الطلاب</span></button>
           <button data-route="analytics" class="nav-item" type="button"><span class="nav-number">03</span> <span data-i18n="analyticsNav">سجل التحليلات</span></button>
+          <button data-route="enquiries" class="nav-item" type="button"><span class="nav-number">04</span> <span data-inbox-label="enqTitle">استفسارات الطلاب</span></button>
+          <button data-route="accounts" class="nav-item" type="button" data-admin-only hidden><span class="nav-number">05</span> <span data-inbox-label="accTitle">الحسابات والدعوات</span></button>
         </nav>
         
       </aside>

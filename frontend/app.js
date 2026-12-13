@@ -45,6 +45,7 @@ function signOutLocal(){
 }
 function showShell(){
   $('#login-screen').hidden=true;$('#app-shell').hidden=false;$('.skip').hidden=false;
+  $$('[data-admin-only]').forEach(el=>{el.hidden=state.user.role!=='admin';});
   $('#account-name').textContent=state.user.display_name;
 }
 async function boot(){
@@ -59,7 +60,8 @@ async function refresh(){
   }catch(e){showError(e.message);}
 }
 function navigate(route){
-  if(!['briefing','cases','analytics'].includes(route))return;
+  if(!['briefing','cases','analytics','enquiries','accounts'].includes(route))return;
+  if(route==='accounts'&&state.user?.role!=='admin')return;
   state.route=route;clearErrors();render();$('#main').focus();
 }
 function heading(kicker,title,intro,aside='',compact=false){
@@ -73,6 +75,7 @@ function render(){
     if(current)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
   });
   if(state.route==='publication'){ $('#page-content').innerHTML=PublicationDesk.render();PublicationDesk.mount();return;}
+  if(state.route==='enquiries'||state.route==='accounts'){window.StaffInbox.mount($('#page-content'),state.route,{request,user:state.user,navigate});return;}
   $('#page-content').innerHTML=state.route==='briefing'?renderBriefing():state.route==='cases'?renderCasebook():renderAnalytics();
   if(state.route==='cases'){
     $('#search-cases').addEventListener('input',filterCases);
@@ -86,7 +89,7 @@ function renderBriefing(){
   const progressing=briefing.cases.filter(c=>c.alert_count===0);
   const approaching=briefing.cases.filter(c=>c.days_to_intake!==null&&c.days_to_intake>=0).sort((a,b)=>a.days_to_intake-b.days_to_intake).slice(0,5);
   return `${heading(t('kickerBriefing',{date:L.date(briefing.date)}),t('titleBriefing'),t('introBriefing'),t('asideBriefing'),true)}
-    <div class="briefing-overview"><div class="metric"><div class="metric-label">${h(t('casesToReview'))}</div><div class="metric-number">${n(briefing.requires_attention)}</div></div><div class="metric"><div class="metric-label">${h(t('overdueTasks'))}</div><div class="metric-number">${n(briefing.overdue_followups)}</div></div><div class="metric"><div class="metric-label">${h(t('casesInView'))}</div><div class="metric-number">${n(briefing.cases.length)}</div></div></div>
+    <div class="briefing-overview"><div class="metric"><div class="metric-label">${h(t('casesToReview'))}</div><div class="metric-number">${n(briefing.requires_attention)}</div></div><div class="metric"><div class="metric-label">${h(t('overdueTasks'))}</div><div class="metric-number">${n(briefing.overdue_followups)}</div></div><div class="metric"><div class="metric-label">${h(t('casesInView'))}</div><div class="metric-number">${n(briefing.cases.length)}</div></div><button type="button" class="metric metric-link" data-route="enquiries"><div class="metric-label">${h(window.StaffInbox?window.StaffInbox.label('newEnquiries'):'')}</div><div class="metric-number">${n(briefing.new_enquiries||0)}</div></button></div>
     <div class="content-grid"><section aria-labelledby="priority-head"><div class="section-head"><div><div class="section-kicker">${h(t('priorityKicker'))}</div><h2 id="priority-head">${h(t('priorityTitle'))}</h2></div><small>${h(t('flaggedCases',{count:L.number(pending.length)}))}</small></div>
       <div class="list-stack">${pending.length?pending.slice(0,8).map((c,i)=>{
         const first=L.rule(c.alerts[0],c);
@@ -259,6 +262,6 @@ document.addEventListener('submit',async event=>{
     catch(error){if(button.isConnected)button.disabled=false;showError(error.message);}
   }
 });
-window.addEventListener('hashchange',()=>{const route=location.hash.slice(1);if(['briefing','cases','analytics'].includes(route)&&state.user)navigate(route);});
+window.addEventListener('hashchange',()=>{const route=location.hash.slice(1);if(['briefing','cases','analytics','enquiries','accounts'].includes(route)&&state.user)navigate(route);});
 PublicationDesk.configure({request,redraw:render});
 boot();

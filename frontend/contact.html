@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n-title="tContact">تواصل مع UNidex | أرسل استفسارك</title>
+<meta name="description" content="أرسل استفسارك عن الدراسة في ماليزيا، وسيتواصل معك فريق UNidex عبر البريد الإلكتروني." data-i18n-attr="content:dContact">
+<meta name="theme-color" content="#00468B">
+<meta property="og:title" content="تواصل مع UNidex | أرسل استفسارك">
+<meta property="og:description" content="أرسل استفسارك عن الدراسة في ماليزيا، وسيتواصل معك فريق UNidex عبر البريد الإلكتروني.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/brand/UNidex_official_logo_user_supplied.jpg">
+<link rel="icon" href="/assets/brand/UNidex_official_logo_user_supplied.jpg">
+<link rel="preload" href="/assets/fonts/tajawal-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/site.css">
+<script src="/assets/site/strings.js" defer></script>
+<script src="/assets/site/site.js" defer></script>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main"><span data-i18n="skip">تجاوز إلى المحتوى</span></a>
+<div class="env-banner" id="env-banner" hidden><span data-i18n="envBanner">بيئة عرض تجريبية: البيانات وهمية، فلا ترسل معلومات حقيقية.</span></div>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/" aria-label="UNidex – الصفحة الرئيسية" data-i18n-attr="aria-label:homeLabel"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex" width="828" height="478"></a>
+<nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية" data-i18n-attr="aria-label:navLabel"><ul><li><a href="/universities"><span data-i18n="navUni">الجامعات</span></a></li><li><a href="/programs"><span data-i18n="navPrograms">التخصصات</span></a></li><li><a href="/english"><span data-i18n="navEnglish">معاهد اللغة</span></a></li><li><a href="/services"><span data-i18n="navServices">خدماتنا</span></a></li><li><a href="/guide"><span data-i18n="navGuide">الدراسة في ماليزيا</span></a></li><li><a href="/faq"><span data-i18n="navFaq">الأسئلة الشائعة</span></a></li><li class="nav-contact"><a href="/contact" aria-current="page"><span data-i18n="navContact">تواصل معنا</span></a></li></ul></nav>
+<div class="head-actions"><a class="signin-link" href="/login"><span data-i18n="signIn">تسجيل الدخول</span></a><button class="lang-btn" type="button" data-lang-switch lang="en">English</button><button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav"><span class="bars" aria-hidden="true"></span><span data-i18n="menu">القائمة</span></button></div>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="page-hero"><div class="wrap"><span data-i18n="cEyebrow" class="eyebrow">تواصل معنا</span><h1 data-i18n="cTitle">أرسل استفسارك إلى UNidex</h1><p data-i18n="cLead" class="lead">أخبرنا بما تبحث عنه. سيتواصل معك الفريق عبر البريد الإلكتروني.</p></div></section>
+<section class="section"><div class="wrap form-layout"><div>
+<div class="form-panel" id="enquiry-panel"><div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden><h2 data-i18n="errSummaryT">يرجى تصحيح ما يلي:</h2><ul id="error-list"></ul></div>
+<form id="enquiry-form" novalidate>
+<div class="row-2"><div class="field" data-field="full_name"><label for="f-name"><span data-i18n="lName">الاسم الكامل</span></label><input id="f-name" name="full_name" autocomplete="name" maxlength="100" required aria-describedby="e-full_name"><span class="err" id="e-full_name" hidden></span></div>
+<div class="field" data-field="email"><label for="f-email"><span data-i18n="lEmail">البريد الإلكتروني</span></label><input id="f-email" name="email" type="email" dir="ltr" inputmode="email" autocomplete="email" maxlength="120" required aria-describedby="e-email"><span class="err" id="e-email" hidden></span></div></div>
+<div class="row-2"><div class="field" data-field="phone"><label for="f-phone"><span data-i18n="lPhone">رقم الجوال</span> <span class="opt"><span data-i18n="optional">(اختياري)</span></span></label><input id="f-phone" name="phone" type="tel" dir="ltr" inputmode="tel" autocomplete="tel" maxlength="32" aria-describedby="e-phone"><span class="err" id="e-phone" hidden></span></div>
+<div class="field" data-field="country"><label for="f-country"><span data-i18n="lCountry">بلد الإقامة</span> <span class="opt"><span data-i18n="optional2">(اختياري)</span></span></label><input id="f-country" name="country" autocomplete="country-name" maxlength="60" aria-describedby="e-country"><span class="err" id="e-country" hidden></span></div></div>
+<div class="row-2"><div class="field" data-field="service"><label for="f-service"><span data-i18n="lService">الخدمة التي تحتاجها</span></label><select id="f-service" name="service" required aria-describedby="e-service"><option data-i18n="chooseOne" value="">اختر</option><option data-i18n="opt_university" value="university">اختيار الجامعة والتخصص</option><option data-i18n="opt_english" value="english">معاهد اللغة الإنجليزية</option><option data-i18n="opt_summer" value="summer">البرامج الصيفية</option><option data-i18n="opt_application" value="application">تجهيز طلب القبول</option><option data-i18n="opt_visa" value="visa">الإرشاد في إجراءات التأشيرة</option><option data-i18n="opt_arrival" value="arrival">الاستقبال والسكن</option><option data-i18n="opt_other" value="other">أخرى</option></select><span class="err" id="e-service" hidden></span></div>
+<div class="field" data-field="study_level"><label for="f-level"><span data-i18n="lLevel">المستوى الدراسي</span> <span class="opt"><span data-i18n="optional3">(اختياري)</span></span></label><select id="f-level" name="study_level"><option data-i18n="chooseOne" value="">اختر</option><option data-i18n="lvl_bachelor" value="bachelor">البكالوريوس</option><option data-i18n="lvl_master" value="master">الماجستير</option><option data-i18n="lvl_doctorate" value="doctorate">الدكتوراه</option><option data-i18n="lvl_foundation" value="foundation">السنة التأسيسية</option><option data-i18n="lvl_diploma" value="diploma">الدبلوم</option><option data-i18n="lvl_english" value="english">دورة لغة إنجليزية</option><option data-i18n="lvl_not_sure" value="not_sure">لم أقرر بعد</option></select></div></div>
+<div class="field" data-field="institution_slug"><label for="f-inst"><span data-i18n="lInst">جامعة أو معهد محدد</span> <span class="opt"><span data-i18n="optional4">(اختياري)</span></span></label><select id="f-inst" name="institution_slug"><option data-i18n="noneYet" value="">لا يوجد بعد</option></select></div>
+<div class="field" data-field="message"><label for="f-message"><span data-i18n="lMessage">كيف يمكننا مساعدتك؟</span></label><textarea id="f-message" name="message" maxlength="2000" required aria-describedby="h-message e-message"></textarea><p data-i18n="hMessage" class="hint" id="h-message">اذكر مؤهلك الحالي والتخصص أو الدورة التي تفكر بها، وموعد البدء المتوقع. لا ترسل أرقام جوازات أو مستندات شخصية.</p><span class="err" id="e-message" hidden></span></div>
+<fieldset class="field"><legend><span data-i18n="lLang">لغة التواصل المفضلة</span></legend><div class="radio-row"><label><input type="radio" name="preferred_language" value="ar" checked><span data-i18n="langAr">العربية</span></label><label><input type="radio" name="preferred_language" value="en"><span data-i18n="langEn">الإنجليزية</span></label></div></fieldset>
+<div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+<div class="field consent" data-field="consent"><label><input type="checkbox" id="f-consent" name="consent" required aria-describedby="e-consent"><span><span data-i18n="lConsent">أوافق على أن تستخدم UNidex هذه البيانات للتواصل معي بشأن استفساري، وفق إشعار الخصوصية.</span> <a href="/privacy" target="_blank"><span data-i18n="privacyLink">إشعار الخصوصية</span></a></span></label><span class="err" id="e-consent" hidden></span></div>
+<button class="btn btn-primary" type="submit" id="enquiry-submit"><span data-i18n="send">إرسال الاستفسار</span></button>
+</form></div>
+<div class="success-panel" id="enquiry-success" role="status" tabindex="-1" hidden><h2 data-i18n="okTitle">تم استلام استفسارك</h2><p data-i18n="okRef">رقمك المرجعي:</p><p class="ref" id="enquiry-ref"></p><p data-i18n="okNext">سيتواصل معك فريق UNidex عبر البريد الإلكتروني. احتفظ بالرقم المرجعي لتذكره عند المراسلة.</p><a class="btn btn-secondary" href="/guide"><span data-i18n="okGuide">اقرأ دليل الدراسة أثناء الانتظار</span></a></div>
+</div>
+<aside><div class="note blue"><h3 data-i18n="nextT">ماذا يحدث بعد الإرسال؟</h3><ol style="margin:0;padding-inline-start:20px"><li data-i18n="next1">يصل استفسارك إلى فريق UNidex ويُراجَع.</li><li data-i18n="next2">يتواصل معك أحد أعضاء الفريق عبر البريد الإلكتروني.</li><li data-i18n="next3">إذا اتفقنا على متابعة ملفك، نرسل لك دعوة شخصية لبوابة الطالب.</li></ol></div>
+<div class="note" style="margin-top:16px"><h3 data-i18n="noDocsT">حماية بياناتك</h3><p data-i18n="noDocsD">لا يطلب هذا النموذج أي مستندات. لا ترسل صور جوازات أو شهادات عبره.</p></div></aside>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="foot-grid">
+<div class="foot-brand"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex" width="828" height="478" loading="lazy"><p data-i18n="footAbout">UNidex استشارات تعليمية للطلاب من السعودية ودول الخليج الراغبين في الدراسة في ماليزيا.</p></div>
+<div><h2><span data-i18n="footExplore">استكشف</span></h2><ul><li><a href="/universities"><span data-i18n="fUni">الجامعات</span></a></li><li><a href="/programs"><span data-i18n="fPrograms">التخصصات</span></a></li><li><a href="/english"><span data-i18n="fEnglish">معاهد اللغة الإنجليزية</span></a></li></ul></div>
+<div><h2><span data-i18n="footHelp">المساعدة</span></h2><ul><li><a href="/services"><span data-i18n="fServices">خدماتنا</span></a></li><li><a href="/guide"><span data-i18n="fGuide">دليل الدراسة في ماليزيا</span></a></li><li><a href="/faq"><span data-i18n="fFaq">الأسئلة الشائعة</span></a></li><li><a href="/contact"><span data-i18n="fContact">أرسل استفسارًا</span></a></li></ul></div>
+<div><h2><span data-i18n="footAccount">حسابك</span></h2><ul><li><a href="/login"><span data-i18n="fLogin">تسجيل الدخول</span></a></li><li><a href="/register"><span data-i18n="fRegister">إنشاء حساب بدعوة</span></a></li><li><a href="/privacy"><span data-i18n="fPrivacy">إشعار الخصوصية</span></a></li></ul></div>
+</div><div class="foot-legal"><span data-i18n="footDisclaimer">UNidex تقدم الإرشاد. قرارات القبول تتخذها المؤسسات التعليمية، وقرارات التأشيرة تتخذها الجهات الماليزية المختصة.</span><span>© <span data-year>2026</span> UNidex</span></div></div></footer>
+</body>
+</html>

@@ -1,2 +1,42 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#00468B"><title>UNidex | تسجيل الدخول</title><link rel="stylesheet" href="/assets/unidex.css"><script src="/assets/unidex.js" defer></script></head><body data-page="login"><a class="skip" href="#main">تجاوز إلى المحتوى</a><header class="uni-header"><a class="uni-logo" href="/"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex"></a><nav class="uni-head-nav"><a href="/register" data-i18n="newAccountLink">إنشاء حساب</a><button class="lang-switch" type="button" data-lang-switch>English</button></nav></header>
-<main id="main" class="auth-main"><div class="auth-aside"><span class="eyebrow" data-i18n="loginSideKicker">حساب واحد. مكان واضح للمتابعة.</span><h1 data-i18n="loginSideTitle">أهلًا بعودتك إلى UNidex.</h1><p data-i18n="loginSideDesc">سجّل الدخول للاطلاع على التحديثات المنشورة لك. ويستخدم فريق UNidex المسار نفسه للوصول إلى مساحة العمل.</p><div class="auth-aside-rule"><span aria-hidden="true">✓</span><span data-i18n="loginSideNote">الطلاب لا يرون الملاحظات الداخلية للموظفين.</span></div></div><section class="auth-form-panel" aria-labelledby="login-title"><span class="eyebrow" data-i18n="loginKicker">دخول الحساب</span><h2 id="login-title" data-i18n="loginTitle">تسجيل الدخول</h2><p class="auth-caption" data-i18n="loginHelper">استخدم بريدك الإلكتروني، أو اسم المستخدم الخاص بالفريق.</p><form id="unidex-login-form" novalidate><label for="login-identity" data-i18n="loginIdentity">البريد الإلكتروني أو اسم المستخدم</label><input id="login-identity" name="identity" dir="ltr" autocomplete="username" required maxlength="80"><label for="login-pass" data-i18n="password">كلمة المرور</label><input id="login-pass" type="password" autocomplete="current-password" required maxlength="200"><p class="form-error" id="login-error-unified" role="alert" tabindex="-1" hidden></p><button class="btn-primary full" type="submit" id="login-submit" data-i18n="loginButton">دخول</button></form><div class="under-form"><span data-i18n="noAccount">ليس لديك حساب؟</span> <a href="/register" data-i18n="createNow">أنشئ حسابك</a></div><details class="demo-credentials"><summary data-i18n="demoAccounts">بيانات الدخول التجريبية</summary><p><b data-i18n="staffAccount">فريق العمل:</b> <code>demo.admin</code> · <code><redacted-M09-demo-password></code></p><p><b data-i18n="studentAccount">طالب تجريبي:</b> <code>demo.student1</code> · <code><redacted-M09-demo-password></code></p></details></section></main><footer class="uni-footer"><span data-i18n="demoFooter">نسخة عرض ببيانات وهمية فقط · لا ترسل مستندات شخصية عبرها.</span></footer></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n-title="tLogin">UNidex | تسجيل الدخول</title>
+<meta name="description" content="تسجيل الدخول إلى بوابة طلاب UNidex أو مساحة عمل الفريق." data-i18n-attr="content:dLogin">
+<meta name="theme-color" content="#00468B">
+<meta property="og:title" content="UNidex | تسجيل الدخول">
+<meta property="og:description" content="تسجيل الدخول إلى بوابة طلاب UNidex أو مساحة عمل الفريق.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/brand/UNidex_official_logo_user_supplied.jpg">
+<link rel="icon" href="/assets/brand/UNidex_official_logo_user_supplied.jpg">
+<link rel="preload" href="/assets/fonts/tajawal-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/site.css">
+<link rel="stylesheet" href="/assets/unidex.css">
+<script src="/assets/unidex.js" defer></script>
+<script src="/assets/site/strings.js" defer></script>
+<script src="/assets/site/site.js" defer></script>
+</head>
+<body data-page="login">
+<a class="skip" href="#main"><span data-i18n="skip">تجاوز إلى المحتوى</span></a>
+<div class="env-banner" id="env-banner" hidden><span data-i18n="envBanner">بيئة عرض تجريبية: البيانات وهمية، فلا ترسل معلومات حقيقية.</span></div>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/" aria-label="UNidex – الصفحة الرئيسية" data-i18n-attr="aria-label:homeLabel"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex" width="828" height="478"></a>
+<nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية" data-i18n-attr="aria-label:navLabel"><ul><li><a href="/universities"><span data-i18n="navUni">الجامعات</span></a></li><li><a href="/programs"><span data-i18n="navPrograms">التخصصات</span></a></li><li><a href="/english"><span data-i18n="navEnglish">معاهد اللغة</span></a></li><li><a href="/services"><span data-i18n="navServices">خدماتنا</span></a></li><li><a href="/guide"><span data-i18n="navGuide">الدراسة في ماليزيا</span></a></li><li><a href="/faq"><span data-i18n="navFaq">الأسئلة الشائعة</span></a></li><li class="nav-contact"><a href="/contact"><span data-i18n="navContact">تواصل معنا</span></a></li></ul></nav>
+<div class="head-actions"><a class="signin-link" href="/login"><span data-i18n="signIn">تسجيل الدخول</span></a><button class="lang-btn" type="button" data-lang-switch lang="en">English</button><button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav"><span class="bars" aria-hidden="true"></span><span data-i18n="menu">القائمة</span></button></div>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="auth-main"><div class="auth-aside"><span class="eyebrow" data-i18n="loginSideKicker">حساب واحد. مكان واضح للمتابعة.</span><h1 data-i18n="loginSideTitle">أهلًا بعودتك إلى UNidex.</h1><p data-i18n="loginSideDesc">سجّل الدخول للاطلاع على التحديثات المنشورة لك. ويستخدم فريق UNidex المسار نفسه للوصول إلى مساحة العمل.</p><div class="auth-aside-rule"><span aria-hidden="true">✓</span><span data-i18n="loginSideNote">الطلاب لا يرون الملاحظات الداخلية للموظفين.</span></div></div>
+<section class="auth-form-panel" aria-labelledby="login-title"><span class="eyebrow" data-i18n="loginKicker">دخول الحساب</span><h2 id="login-title" data-i18n="loginTitle">تسجيل الدخول</h2><p class="auth-caption" data-i18n="loginHelper">استخدم بريدك الإلكتروني، أو اسم المستخدم الخاص بالفريق.</p>
+<form id="unidex-login-form" novalidate><label for="login-identity" data-i18n="loginIdentity">البريد الإلكتروني أو اسم المستخدم</label><input id="login-identity" name="identity" dir="ltr" autocomplete="username" required maxlength="80"><label for="login-pass" data-i18n="password">كلمة المرور</label><input id="login-pass" type="password" autocomplete="current-password" required maxlength="200"><p class="form-error" id="login-error-unified" role="alert" tabindex="-1" hidden></p><button class="btn-primary full" type="submit" id="login-submit" data-i18n="loginButton">دخول</button></form>
+<div class="under-form"><span data-i18n="noAccount">ليس لديك حساب؟</span> <a href="/contact" data-i18n="createNow">أرسل استفسارًا أولًا</a></div><p class="demo-credentials" id="demo-login-note" hidden data-i18n="demoLoginNote">بيئة عرض: كلمات مرور الحسابات التجريبية تُضبط في ملف ‎.env المحلي، أو تظهر في نافذة الخادم عند أول تشغيل.</p></section></div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="foot-grid">
+<div class="foot-brand"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex" width="828" height="478" loading="lazy"><p data-i18n="footAbout">UNidex استشارات تعليمية للطلاب من السعودية ودول الخليج الراغبين في الدراسة في ماليزيا.</p></div>
+<div><h2><span data-i18n="footExplore">استكشف</span></h2><ul><li><a href="/universities"><span data-i18n="fUni">الجامعات</span></a></li><li><a href="/programs"><span data-i18n="fPrograms">التخصصات</span></a></li><li><a href="/english"><span data-i18n="fEnglish">معاهد اللغة الإنجليزية</span></a></li></ul></div>
+<div><h2><span data-i18n="footHelp">المساعدة</span></h2><ul><li><a href="/services"><span data-i18n="fServices">خدماتنا</span></a></li><li><a href="/guide"><span data-i18n="fGuide">دليل الدراسة في ماليزيا</span></a></li><li><a href="/faq"><span data-i18n="fFaq">الأسئلة الشائعة</span></a></li><li><a href="/contact"><span data-i18n="fContact">أرسل استفسارًا</span></a></li></ul></div>
+<div><h2><span data-i18n="footAccount">حسابك</span></h2><ul><li><a href="/login"><span data-i18n="fLogin">تسجيل الدخول</span></a></li><li><a href="/register"><span data-i18n="fRegister">إنشاء حساب بدعوة</span></a></li><li><a href="/privacy"><span data-i18n="fPrivacy">إشعار الخصوصية</span></a></li></ul></div>
+</div><div class="foot-legal"><span data-i18n="footDisclaimer">UNidex تقدم الإرشاد. قرارات القبول تتخذها المؤسسات التعليمية، وقرارات التأشيرة تتخذها الجهات الماليزية المختصة.</span><span>© <span data-year>2026</span> UNidex</span></div></div></footer>
+</body>
+</html>
