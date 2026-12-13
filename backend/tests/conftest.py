@@ -1,4 +1,4 @@
-import sys
+import os, sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import pytest
@@ -8,6 +8,23 @@ from alembic import command
 from alembic.config import Config
 
 ROOT = Path(__file__).resolve().parents[2]
+
+# Test-only fixture credentials. They exist only inside disposable test databases;
+# the application itself has no default passwords or shared invitation codes.
+TEST_ENV = {
+    'APP_ENV': 'test',
+    'DEMO_PASSWORD': 'Test-Admin-Only-1A',
+    'DEMO_STAFF_PASSWORD': 'Test-Staff-Only-2B',
+    'DEMO_STUDENT_PASSWORD': 'Test-Student-Only-3C',
+    'DEMO_STUDENT2_PASSWORD': 'Test-Student-Only-4D',
+    'DEMO_STUDENT3_PASSWORD': 'Test-Student-Only-5E',
+    'DEMO_INVITATION_CODE': 'TEST-SHARED-DEMO-CODE',
+    'SESSION_SECRET': 'test-only-session-secret-with-more-than-32-characters',
+}
+for _k, _v in TEST_ENV.items():
+    os.environ[_k] = _v
+for _k in ('DATABASE_URL', 'DEMO_MODE', 'COOKIE_SECURE', 'ALLOWED_HOSTS', 'ENABLE_DEMO_REGISTRATION', 'ENABLE_INVITATION_REGISTRATION'):
+    os.environ.pop(_k, None)
 
 def migrate_test_sqlite(url: str):
     config = Config(str(ROOT / 'alembic.ini'))
@@ -26,6 +43,6 @@ def client(tmp_path):
 
 @pytest.fixture
 def signed_in(client):
-    r=client.post('/api/auth/login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    r=client.post('/api/auth/login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert r.status_code==200,r.text
     return client,r.json()['csrf']

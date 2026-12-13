@@ -6,10 +6,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from argon2 import PasswordHasher, exceptions as argon_errors
 from fastapi import FastAPI, Depends, HTTPException, Request, Response
-from fastapi.responses import FileResponse, StreamingResponse, RedirectResponse
+from fastapi.responses import FileResponse, StreamingResponse, RedirectResponse, PlainTextResponse
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 from pydantic import BaseModel, Field, field_validator
 from typing import Literal
-from sqlalchemy import select
+from sqlalchemy import select, func
 from sqlalchemy.exc import IntegrityError, OperationalError
 from sqlalchemy.orm import selectinload
 from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
@@ -21,6 +22,10 @@ from .student_seed import seed_student_demo
 from .attention import evaluate_case
 from .analytics import overview
 from .time_metrics import elapsed_stage_days
+from .settings import load_settings
+from .security import RateLimiter, install_security_middleware, configure_logging, client_ip, audit
+from .public_api import register_m10_routes, consume_invitation
+from .models import Enquiry
 from .publication import (PublicationContent, DraftSave, PublishRequest, WithdrawRequest,
     public_content, make_public_application, head_record, existing_publication,
     write_public_snapshot, history_item)
@@ -203,12 +208,14 @@ def all_visible_cases(session,user:Staff):
     return list(session.scalars(q).all())
 
 
-def create_app(database_url:str|None=None, seed_demo:bool=True):
+def create_app(database_url:str|None=None, seed_demo:bool|None=None):
+    """seed_demo=None reads DEMO_MODE (default false). Production refuses demo data and unsafe settings."""
+    configure_logging()
     db_url = database_url or os.getenv('DATABASE_URL') or f'sqlite:///{ROOT / "backend" / "intakeflow_demo.db"}'
+    settings = load_settings(db_url, seed_demo)
+    seed_demo = settings.demo_mode
     engine, Session = make_session_factory(db_url)
-    secret = os.getenv('SESSION_SECRET') or secrets.token_urlsafe(40)
-    if not os.getenv('SESSION_SECRET'):
-        print('[IntakeFlow] SESSION_SECRET missing: ephemeral development-only signing key is in use')
+    secret = settings.session_secret
 
     @asynccontextmanager
     async def lifespan(app:FastAPI):
@@ -227,34 +234,49 @@ def create_app(database_url:str|None=None, seed_demo:bool=True):
     app.state.signer=URLSafeTimedSerializer(secret,salt='intakeflow-session-v1')
     app.state.student_signer=URLSafeTimedSerializer(secret,salt='intakeflow-student-session-v1')
     app.state.db_url=db_url
-    app.state.registration_gate={}
-    app.state.registration_lock=threading.Lock()
-    app.state.demo_registration_enabled=seed_demo and os.getenv('ENABLE_DEMO_REGISTRATION','true').lower()=='true'
-
-    @app.middleware('http')
-    async def private_cache_headers(request: Request, call_next):
-        response = await call_next(request)
-        if request.url.path.startswith('/api/') or request.url.path == '/student':
-            response.headers['Cache-Control'] = 'no-store'
-        response.headers['X-Content-Type-Options'] = 'nosniff'
-        response.headers['Referrer-Policy'] = 'no-referrer'
-        return response
+    app.state.settings=settings
+    app.state.limiter=limiter=RateLimiter(secret)
+    app.state.demo_registration_enabled=settings.demo_registration_enabled
+    cookie_secure=settings.cookie_secure
+    install_security_middleware(app,settings)
+    if settings.allowed_hosts:
+        app.add_middleware(TrustedHostMiddleware,allowed_hosts=list(settings.allowed_hosts)+['localhost','127.0.0.1','testserver'])
 
     @app.get('/api/health')
-    def health(): return {'status':'ok','demo_mode':seed_demo,'database':'sqlite' if db_url.startswith('sqlite') else 'postgresql'}
+    def health():
+        if settings.is_production: return {'status':'ok'}
+        return {'status':'ok','demo_mode':seed_demo,'environment':settings.env,'database':'sqlite' if db_url.startswith('sqlite') else 'postgresql'}
+
+    @app.get('/api/ready')
+    def ready(session=Depends(get_session)):
+        from sqlalchemy import text as sql_text
+        try: session.execute(sql_text('SELECT 1'))
+        except Exception: raise HTTPException(503,'Database unavailable')
+        return {'status':'ready'}
+
+    def guarded_login(session,request,username,password,lookup):
+        """Shared credential check with database-backed throttling of failed attempts."""
+        ip=client_ip(request)
+        limiter.check(session,'login_ip',ip,'Too many sign-in attempts. Try again in 15 minutes')
+        limiter.check(session,'login_user',username,'Too many sign-in attempts. Try again in 15 minutes')
+        candidate=lookup()
+        try: valid=bool(candidate) and ph.verify(candidate.password_hash,password)
+        except (argon_errors.VerifyMismatchError,argon_errors.VerificationError,argon_errors.InvalidHashError): valid=False
+        if not valid:
+            limiter.hit(session,'login_ip',ip,commit=False); limiter.hit(session,'login_user',username)
+            audit.info('login_failed')
+            return None
+        limiter.clear(session,'login_user',username)
+        return candidate
 
     @app.post('/api/auth/login')
-    def login(creds:Credentials,response:Response,session=Depends(get_session)):
-        user=session.scalar(select(Staff).where(Staff.username==creds.username))
-        try:
-            valid=bool(user) and ph.verify(user.password_hash,creds.password)
-        except (argon_errors.VerifyMismatchError,argon_errors.VerificationError,argon_errors.InvalidHashError):
-            valid=False
-        if not valid:
+    def login(creds:Credentials,request:Request,response:Response,session=Depends(get_session)):
+        user=guarded_login(session,request,creds.username,creds.password,lambda:session.scalar(select(Staff).where(Staff.username==creds.username)))
+        if not user:
             raise HTTPException(401,'Incorrect credentials')
         csrf=secrets.token_urlsafe(24)
         token=app.state.signer.dumps({'uid':user.id,'csrf':csrf})
-        secure=os.getenv('COOKIE_SECURE','false').lower()=='true'
+        secure=cookie_secure
         response.set_cookie('intakeflow_session',token,httponly=True,samesite='strict',secure=secure,max_age=8*60*60,path='/')
         return {'user':{'id':user.id,'display_name':user.display_name,'role':user.role},'csrf':csrf}
 
@@ -318,47 +340,49 @@ def create_app(database_url:str|None=None, seed_demo:bool=True):
             return {'published':False,'application':None}
         return {'published':True,'application':make_public_application(pub.reference,public_content(pub),pub.published_at)}
 
-    def registration_throttle(request):
-        # Limited demo-only mitigation. Production requires a shared store and verified delivery.
-        ip=request.client.host if request.client else 'unknown'
-        now=time.monotonic()
-        with app.state.registration_lock:
-            hits=[t for t in app.state.registration_gate.get(ip,[]) if now-t<300]
-            if len(hits)>=8:
-                raise HTTPException(429,'Too many registration attempts. Try again later')
-            hits.append(now)
-            app.state.registration_gate[ip]=hits
+    @app.get('/api/public/registration')
+    def registration_mode():
+        return {'personal_invitation':settings.invitation_registration_enabled,'demo_code':settings.demo_registration_enabled}
 
     @app.post('/api/student/register',status_code=201)
     def register_student(body:NewStudentRegistration,request:Request,session=Depends(get_session)):
-        if not app.state.demo_registration_enabled:
+        if not (settings.invitation_registration_enabled or app.state.demo_registration_enabled):
             raise HTTPException(404,'Registration is not enabled')
-        registration_throttle(request)
-        if not secrets.compare_digest(body.invitation_code,os.getenv('DEMO_INVITATION_CODE','<redacted-M09-shared-code>')):
-            raise HTTPException(403,'Demo invitation code is not valid')
+        limiter.consume(session,'register_ip',client_ip(request),'Too many registration attempts. Try again later')
+        invitation=consume_invitation(session,settings,body.email,body.invitation_code) if settings.invitation_registration_enabled else None
+        demo_ok=(invitation is None and app.state.demo_registration_enabled and settings.demo_invitation_code is not None
+                 and secrets.compare_digest(body.invitation_code.strip(),settings.demo_invitation_code))
+        if invitation is None and not demo_ok:
+            raise HTTPException(403,'Invitation code is not valid for this email')
         if session.scalar(select(Staff.id).where(Staff.username==body.email)) or session.scalar(select(StudentAccount.id).where(StudentAccount.username==body.email)):
             raise HTTPException(409,'Unable to create this account. Check the details or sign in')
         account=StudentAccount(username=body.email,display_name=body.display_name,case_id=None,
             password_hash=ph.hash(body.password),service_interest=body.service_interest,
             registration_state='pending_review',registered_at=get_now(),contact_verified=False)
         session.add(account)
-        try: session.commit()
+        try:
+            session.flush()
+            if invitation is not None:
+                invitation.used_at=get_now(); invitation.account_id=account.id
+            session.commit()
         except IntegrityError:
             session.rollback()
             raise HTTPException(409,'Unable to create this account. Check the details or sign in')
-        return {'created':True,'state':'pending_review','contact_verified':False,
-            'message':'Demo account created; no application has been submitted and no email was sent'}
+        audit.info('student_registered invitation=%s',('personal' if invitation else 'demo'))
+        return {'created':True,'state':'pending_review','contact_verified':False,'invitation':'personal' if invitation else 'demo',
+            'message':('Account created' if invitation else 'Demo account created')+'; no application has been submitted and no email was sent'}
 
     @app.post('/api/auth/unified-login')
-    def unified_login(creds:Credentials,response:Response,session=Depends(get_session)):
-        staff=session.scalar(select(Staff).where(Staff.username==creds.username))
-        student=session.scalar(select(StudentAccount).where(StudentAccount.username==creds.username)) if staff is None else None
-        candidate=staff or student
-        try: valid=bool(candidate) and ph.verify(candidate.password_hash,creds.password)
-        except (argon_errors.VerifyMismatchError,argon_errors.VerificationError,argon_errors.InvalidHashError): valid=False
-        if not valid: raise HTTPException(401,'Incorrect credentials')
+    def unified_login(creds:Credentials,request:Request,response:Response,session=Depends(get_session)):
+        found={}
+        def lookup():
+            found['staff']=session.scalar(select(Staff).where(Staff.username==creds.username))
+            found['student']=session.scalar(select(StudentAccount).where(StudentAccount.username==creds.username)) if found['staff'] is None else None
+            return found['staff'] or found['student']
+        if not guarded_login(session,request,creds.username,creds.password,lookup): raise HTTPException(401,'Incorrect credentials')
+        staff,student=found['staff'],found['student']
         csrf=secrets.token_urlsafe(24)
-        secure=os.getenv('COOKIE_SECURE','false').lower()=='true'
+        secure=cookie_secure
         if staff:
             response.delete_cookie('intakeflow_student_session',path='/')
             response.set_cookie('intakeflow_session',app.state.signer.dumps({'uid':staff.id,'csrf':csrf}),
@@ -415,17 +439,13 @@ def create_app(database_url:str|None=None, seed_demo:bool=True):
         return {'linked':True,'case_code':case.code}
 
     @app.post('/api/student/auth/login')
-    def student_login(creds: Credentials, response: Response, session=Depends(get_session)):
-        student = session.scalar(select(StudentAccount).where(StudentAccount.username==creds.username))
-        try:
-            valid = bool(student) and ph.verify(student.password_hash, creds.password)
-        except (argon_errors.VerifyMismatchError,argon_errors.VerificationError,argon_errors.InvalidHashError):
-            valid = False
-        if not valid:
+    def student_login(creds: Credentials, request: Request, response: Response, session=Depends(get_session)):
+        student = guarded_login(session,request,creds.username,creds.password,lambda:session.scalar(select(StudentAccount).where(StudentAccount.username==creds.username)))
+        if not student:
             raise HTTPException(401,'Incorrect student credentials')
         csrf = secrets.token_urlsafe(24)
         token = app.state.student_signer.dumps({'uid':student.id,'csrf':csrf})
-        secure = os.getenv('COOKIE_SECURE','false').lower()=='true'
+        secure = cookie_secure
         response.set_cookie('intakeflow_student_session',token,httponly=True,samesite='strict',secure=secure,max_age=8*60*60,path='/')
         return {'student':{'display_name':student.display_name},'csrf':csrf}
 
@@ -574,7 +594,8 @@ def create_app(database_url:str|None=None, seed_demo:bool=True):
         return {'date':today.isoformat(),'timezone':'Asia/Kuala_Lumpur','synthetic':True,
           'user':{'display_name':user.display_name,'role':user.role},
           'cases':results, 'requires_attention':sum(bool(c['alerts']) for c in results),
-          'overdue_followups':sum(1 for c in cases for t in c.tasks if not t.completed_at and t.due_date<today)}
+          'overdue_followups':sum(1 for c in cases for t in c.tasks if not t.completed_at and t.due_date<today),
+          'new_enquiries':session.scalar(select(func.count(Enquiry.id)).where(Enquiry.status=='new')) or 0}
 
     @app.get('/api/cases/{case_id}')
     def case_details(case_id:int,user=Depends(get_user),session=Depends(get_session)):
@@ -652,6 +673,51 @@ def create_app(database_url:str|None=None, seed_demo:bool=True):
             w.writerow([e.id, code[e.case_id],e.event_type,e.happened_at.isoformat()+'Z',p.get('from_stage',''),p.get('to_stage',''),p.get('elapsed_days',''),p.get('old_status',''),p.get('new_status',''),p.get('correction_reason','')])
         return Response(buf.getvalue(),media_type='text/csv',headers={'Content-Disposition':'attachment; filename="intakeflow_synthetic_events.csv"','Cache-Control':'no-store'})
 
+    register_m10_routes(app,settings,get_session,get_user,check_csrf,limiter)
+
+    # ---------------------------------------------------------------- M10 public website (static, whitelisted)
+    FRONT=ROOT/'frontend'
+    PAGES={'/universities':'universities.html','/programs':'programs.html','/english':'english.html','/services':'services.html',
+           '/guide':'guide.html','/faq':'faq.html','/contact':'contact.html','/privacy':'privacy.html'}
+    def page_route(path,file):
+        def handler(): return FileResponse(FRONT/file,media_type='text/html')
+        app.add_api_route(path,handler,methods=['GET'],include_in_schema=False,name='page_'+file.split('.')[0])
+    for _path,_file in PAGES.items(): page_route(_path,_file)
+
+    @app.get('/universities/{slug}',include_in_schema=False)
+    def institution_page(slug:str):
+        from . import catalog as _catalog
+        if not re.fullmatch(r'[a-z0-9-]{2,80}',slug) or _catalog.get_institution(slug) is None:
+            return FileResponse(FRONT/'not-found.html',status_code=404,media_type='text/html')
+        return FileResponse(FRONT/'institution.html',media_type='text/html')
+
+    STATIC_TYPES={'.css':'text/css','.js':'text/javascript','.woff2':'font/woff2','.webp':'image/webp','.jpg':'image/jpeg','.svg':'image/svg+xml','.json':'application/json','.txt':'text/plain'}
+    def static_file(folder,name):
+        if not re.fullmatch(r'[A-Za-z0-9._-]{1,120}',name) or name.startswith('.'): raise HTTPException(404,'Not found')
+        path=(FRONT/folder/name).resolve()
+        if path.parent!=(FRONT/folder).resolve() or not path.is_file() or path.suffix not in STATIC_TYPES: raise HTTPException(404,'Not found')
+        return FileResponse(path,media_type=STATIC_TYPES[path.suffix],headers={'Cache-Control':'public, max-age=86400'})
+
+    @app.get('/assets/site/{name}',include_in_schema=False)
+    def site_asset(name:str): return static_file('site',name)
+    @app.get('/assets/fonts/{name}',include_in_schema=False)
+    def font_asset(name:str): return static_file('fonts',name)
+    @app.get('/assets/photos/{name}',include_in_schema=False)
+    def photo_asset(name:str): return static_file('photos',name)
+
+    @app.get('/robots.txt',include_in_schema=False)
+    def robots(request:Request):
+        base=settings.public_base_url or str(request.base_url).rstrip('/')
+        return PlainTextResponse(f'User-agent: *\nDisallow: /api/\nDisallow: /staff\nDisallow: /student\nDisallow: /login\nDisallow: /register\nSitemap: {base}/sitemap.xml\n')
+
+    @app.get('/sitemap.xml',include_in_schema=False)
+    def sitemap(request:Request):
+        from . import catalog as _catalog
+        base=settings.public_base_url or str(request.base_url).rstrip('/')
+        urls=['/',*PAGES.keys()]+[f"/universities/{i['slug']}" for i in _catalog.load()['institutions']]
+        body=''.join(f'<url><loc>{base}{u}</loc></url>' for u in urls if u!='/privacy')
+        return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>',media_type='application/xml')
+
     @app.get('/staff/publication-preview')
     def staff_preview_page(user=Depends(get_user)):
         return FileResponse(ROOT/'frontend'/'publication-preview.html',headers={'Cache-Control':'no-store'})
@@ -685,6 +751,9 @@ def create_app(database_url:str|None=None, seed_demo:bool=True):
 
     @app.get('/assets/unidex-staff.css')
     def staff_brand_styles(): return FileResponse(ROOT/'frontend'/'unidex-staff.css',media_type='text/css')
+
+    @app.get('/assets/staff-inbox.js')
+    def staff_inbox_js(): return FileResponse(ROOT/'frontend'/'staff-inbox.js',media_type='text/javascript')
 
     @app.get('/assets/unidex-student.css')
     def student_brand_styles(): return FileResponse(ROOT/'frontend'/'unidex-student.css',media_type='text/css')

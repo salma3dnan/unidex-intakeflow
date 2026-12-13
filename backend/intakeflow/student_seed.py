@@ -7,6 +7,7 @@ import os
 from datetime import datetime, timedelta, timezone
 from argon2 import PasswordHasher
 from sqlalchemy import select
+from .seed import demo_password
 from .models import Case, StudentAccount, StudentPublication, StudentPublicRequirement, StudentPublicMilestone, PublicationRecord
 
 
@@ -18,9 +19,9 @@ def seed_student_demo(session):
         return False
     ph = PasswordHasher()
     session.add_all([
-        StudentAccount(username='demo.student1', display_name='مايا نور',case_id=cases['IF-0001'].id, password_hash=ph.hash(os.getenv('DEMO_STUDENT_PASSWORD','<redacted-M09-demo-password>'))),
-        StudentAccount(username='demo.student2', display_name='هناء إدريس',case_id=cases['IF-0003'].id,password_hash=ph.hash(os.getenv('DEMO_STUDENT2_PASSWORD','<redacted-M09-demo-password>'))),
-        StudentAccount(username='demo.student3', display_name='دينا أيوب',case_id=cases['IF-0005'].id,password_hash=ph.hash(os.getenv('DEMO_STUDENT3_PASSWORD','<redacted-M09-demo-password>'))),
+        StudentAccount(username='demo.student1', display_name='مايا نور',case_id=cases['IF-0001'].id, password_hash=ph.hash(demo_password('DEMO_STUDENT_PASSWORD','demo.student1'))),
+        StudentAccount(username='demo.student2', display_name='هناء إدريس',case_id=cases['IF-0003'].id,password_hash=ph.hash(demo_password('DEMO_STUDENT2_PASSWORD','demo.student2'))),
+        StudentAccount(username='demo.student3', display_name='دينا أيوب',case_id=cases['IF-0005'].id,password_hash=ph.hash(demo_password('DEMO_STUDENT3_PASSWORD','demo.student3'))),
     ])
     now = datetime.now(timezone.utc).replace(tzinfo=None)
     maya = StudentPublication(case_id=cases['IF-0001'].id,reference='IF-0001', program_ar='دبلوم إدارة الأعمال',program_en='Business Diploma',

@@ -4,7 +4,7 @@ from intakeflow.models import StudentAccount
 
 VALID={'display_name':'ليلى أحمد','email':'layla.demo@example.test',
        'password':'UniqueStrong42Pass','service_interest':'english',
-       'invitation_code':'<redacted-M09-shared-code>'}
+       'invitation_code':'TEST-SHARED-DEMO-CODE'}
 
 
 def register(client,**changes):
@@ -39,11 +39,11 @@ def test_registration_creates_unlinked_pending_account_not_application(client):
 
 
 def test_existing_student_and_staff_unified_role_routing(client):
-    staff=client.post('/api/auth/unified-login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    staff=client.post('/api/auth/unified-login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert staff.status_code==200 and staff.json()['redirect']=='/staff'
     assert client.get('/api/briefing').status_code==200
     assert client.get('/api/student/overview').status_code==401
-    student=client.post('/api/auth/unified-login',json={'username':'demo.student1','password':'<redacted-M09-demo-password>'})
+    student=client.post('/api/auth/unified-login',json={'username':'demo.student1','password':'Test-Student-Only-3C'})
     assert student.status_code==200 and student.json()['redirect']=='/student'
     assert client.get('/api/briefing').status_code==401
     assert client.get('/api/student/overview').json()['published'] is True
@@ -78,10 +78,10 @@ def test_staff_linking_requires_admin_csrf_and_explicit_evidence(client):
     body={'case_code':'IF-0002','identity_confirmed':True,'evidence_note':'Synthetic in-person identity confirmation for QA'}
     url=f'/api/staff/student-accounts/{account_id}/link'
     assert client.post(url,json=body,headers={'X-CSRF-Token':student.json()['csrf']}).status_code==401
-    staff=client.post('/api/auth/unified-login',json={'username':'demo.staff','password':'<redacted-M09-demo-password>'})
+    staff=client.post('/api/auth/unified-login',json={'username':'demo.staff','password':'Test-Staff-Only-2B'})
     assert staff.status_code==200
     assert client.post(url,json=body,headers={'X-CSRF-Token':staff.json()['csrf']}).status_code==403
-    admin=client.post('/api/auth/unified-login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    admin=client.post('/api/auth/unified-login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert admin.status_code==200
     csrf={'X-CSRF-Token':admin.json()['csrf']}
     assert client.post(url,json=body).status_code==403

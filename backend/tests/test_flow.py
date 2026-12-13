@@ -61,7 +61,7 @@ def test_csrf_required_for_writes(signed_in):
 
 
 def test_staff_cannot_access_other_staff_cases(client):
-    r=client.post('/api/auth/login',json={'username':'demo.staff','password':'<redacted-M09-demo-password>'})
+    r=client.post('/api/auth/login',json={'username':'demo.staff','password':'Test-Staff-Only-2B'})
     assert r.status_code==200
     csrf=r.json()['csrf']
     assert client.get('/api/cases/1').status_code==403

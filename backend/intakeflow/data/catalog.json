@@ -1,0 +1,528 @@
+{
+ "version": "2026-12-13",
+ "notice_en": "Institution facts were checked against official websites and public directories on the date shown. Study levels and areas are examples, not a complete programme list. Fees, intakes and entry requirements are confirmed during consultation.",
+ "notice_ar": "تم التحقق من معلومات المؤسسات من مواقعها الرسمية وأدلة عامة في التاريخ المذكور. المستويات والمجالات الدراسية أمثلة وليست قائمة كاملة بالبرامج. تُؤكَّد الرسوم ومواعيد القبول وشروط الالتحاق أثناء الاستشارة.",
+ "institutions": [
+  {
+   "slug": "universiti-malaya",
+   "name_en": "Universiti Malaya (UM)",
+   "name_ar": "جامعة مالايا",
+   "type": "public",
+   "city_en": "Kuala Lumpur",
+   "city_ar": "كوالالمبور",
+   "state": "kuala-lumpur",
+   "website": "https://www.um.edu.my",
+   "levels": [
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "business",
+    "computing",
+    "engineering",
+    "medicine_health",
+    "science",
+    "social_sciences",
+    "education",
+    "law",
+    "arts_humanities"
+   ],
+   "summary_en": "Malaysia's oldest public research university, based in Kuala Lumpur.",
+   "summary_ar": "أقدم جامعة بحثية حكومية في ماليزيا، ومقرها كوالالمبور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "ukm",
+   "name_en": "Universiti Kebangsaan Malaysia (UKM)",
+   "name_ar": "الجامعة الوطنية الماليزية",
+   "type": "public",
+   "city_en": "Bangi",
+   "city_ar": "بانغي",
+   "state": "selangor",
+   "website": "https://www.ukm.my",
+   "levels": [
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "business",
+    "computing",
+    "engineering",
+    "medicine_health",
+    "science",
+    "social_sciences",
+    "education",
+    "law",
+    "islamic_studies"
+   ],
+   "summary_en": "A public research university with its main campus in Bangi, Selangor.",
+   "summary_ar": "جامعة بحثية حكومية، حرمها الرئيسي في بانغي بولاية سلانغور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "upm",
+   "name_en": "Universiti Putra Malaysia (UPM)",
+   "name_ar": "جامعة بوترا ماليزيا",
+   "type": "public",
+   "city_en": "Serdang",
+   "city_ar": "سيردانغ",
+   "state": "selangor",
+   "website": "https://www.upm.edu.my",
+   "levels": [
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "agriculture",
+    "business",
+    "computing",
+    "engineering",
+    "medicine_health",
+    "science",
+    "education",
+    "architecture_design"
+   ],
+   "summary_en": "A public research university in Serdang, Selangor, with strengths that include agriculture and science.",
+   "summary_ar": "جامعة بحثية حكومية في سيردانغ بولاية سلانغور، ومن مجالاتها الزراعة والعلوم.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "usm",
+   "name_en": "Universiti Sains Malaysia (USM)",
+   "name_ar": "جامعة العلوم الماليزية",
+   "type": "public",
+   "city_en": "George Town",
+   "city_ar": "جورج تاون",
+   "state": "penang",
+   "website": "https://www.usm.my",
+   "levels": [
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "science",
+    "engineering",
+    "medicine_health",
+    "pharmacy",
+    "computing",
+    "business",
+    "social_sciences",
+    "arts_humanities"
+   ],
+   "summary_en": "A public research university with its main campus in Penang.",
+   "summary_ar": "جامعة بحثية حكومية، حرمها الرئيسي في ولاية بينانغ.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "utm",
+   "name_en": "Universiti Teknologi Malaysia (UTM)",
+   "name_ar": "الجامعة التكنولوجية الماليزية",
+   "type": "public",
+   "city_en": "Johor Bahru",
+   "city_ar": "جوهور بهرو",
+   "state": "johor",
+   "website": "https://www.utm.my",
+   "levels": [
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "engineering",
+    "computing",
+    "science",
+    "architecture_design",
+    "business",
+    "education"
+   ],
+   "summary_en": "A public technical university with its main campus in Johor Bahru and a campus in Kuala Lumpur.",
+   "summary_ar": "جامعة تقنية حكومية، حرمها الرئيسي في جوهور بهرو ولها حرم في كوالالمبور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "iium",
+   "name_en": "International Islamic University Malaysia (IIUM)",
+   "name_ar": "الجامعة الإسلامية العالمية بماليزيا",
+   "type": "public",
+   "city_en": "Gombak",
+   "city_ar": "غومباك",
+   "state": "selangor",
+   "website": "https://www.iium.edu.my",
+   "levels": [
+    "foundation",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "islamic_studies",
+    "law",
+    "business",
+    "engineering",
+    "computing",
+    "medicine_health",
+    "architecture_design",
+    "arts_humanities"
+   ],
+   "summary_en": "A public international university whose main campus is in Gombak, Selangor; it teaches in English and Arabic.",
+   "summary_ar": "جامعة حكومية دولية حرمها الرئيسي في غومباك بولاية سلانغور، وتُدرّس بالإنجليزية والعربية.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "taylors",
+   "name_en": "Taylor's University",
+   "name_ar": "جامعة تايلور",
+   "type": "private",
+   "city_en": "Subang Jaya",
+   "city_ar": "سوبانغ جايا",
+   "state": "selangor",
+   "website": "https://university.taylors.edu.my",
+   "levels": [
+    "foundation",
+    "diploma",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "business",
+    "computing",
+    "engineering",
+    "medicine_health",
+    "hospitality",
+    "architecture_design",
+    "communication",
+    "law"
+   ],
+   "summary_en": "A private university with its Lakeside campus in Subang Jaya, Selangor.",
+   "summary_ar": "جامعة خاصة، حرمها \"ليك سايد\" في سوبانغ جايا بولاية سلانغور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "sunway",
+   "name_en": "Sunway University",
+   "name_ar": "جامعة صنواي",
+   "type": "private",
+   "city_en": "Bandar Sunway",
+   "city_ar": "بندر صنواي",
+   "state": "selangor",
+   "website": "https://sunwayuniversity.edu.my",
+   "levels": [
+    "foundation",
+    "diploma",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "business",
+    "computing",
+    "medicine_health",
+    "hospitality",
+    "communication",
+    "arts_humanities",
+    "science"
+   ],
+   "summary_en": "A private university in Bandar Sunway, Selangor.",
+   "summary_ar": "جامعة خاصة في بندر صنواي بولاية سلانغور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "apu",
+   "name_en": "Asia Pacific University of Technology & Innovation (APU)",
+   "name_ar": "جامعة آسيا والمحيط الهادئ للتكنولوجيا والابتكار",
+   "type": "private",
+   "city_en": "Kuala Lumpur",
+   "city_ar": "كوالالمبور",
+   "state": "kuala-lumpur",
+   "website": "https://www.apu.edu.my",
+   "levels": [
+    "foundation",
+    "diploma",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "business",
+    "architecture_design",
+    "communication"
+   ],
+   "summary_en": "A private university in Technology Park Malaysia, Bukit Jalil, Kuala Lumpur, focused on technology and business.",
+   "summary_ar": "جامعة خاصة في تكنولوجي بارك ماليزيا ببوكيت جليل في كوالالمبور، تركّز على التقنية والأعمال.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "mmu",
+   "name_en": "Multimedia University (MMU)",
+   "name_ar": "جامعة الوسائط المتعددة",
+   "type": "private",
+   "city_en": "Cyberjaya",
+   "city_ar": "سايبرجايا",
+   "state": "selangor",
+   "website": "https://www.mmu.edu.my",
+   "levels": [
+    "foundation",
+    "diploma",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "business",
+    "communication",
+    "architecture_design",
+    "law"
+   ],
+   "summary_en": "A private university with campuses in Cyberjaya and Melaka.",
+   "summary_ar": "جامعة خاصة لها حرمان في سايبرجايا وملاكا.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "ucsi",
+   "name_en": "UCSI University",
+   "name_ar": "جامعة UCSI",
+   "type": "private",
+   "city_en": "Kuala Lumpur",
+   "city_ar": "كوالالمبور",
+   "state": "kuala-lumpur",
+   "website": "https://www.ucsiuniversity.edu.my",
+   "levels": [
+    "foundation",
+    "diploma",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "medicine_health",
+    "pharmacy",
+    "business",
+    "engineering",
+    "computing",
+    "hospitality",
+    "arts_humanities"
+   ],
+   "summary_en": "A private university whose main campus is in Cheras, Kuala Lumpur.",
+   "summary_ar": "جامعة خاصة حرمها الرئيسي في شيراس بكوالالمبور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "monash-malaysia",
+   "name_en": "Monash University Malaysia",
+   "name_ar": "جامعة موناش ماليزيا",
+   "type": "branch",
+   "city_en": "Bandar Sunway",
+   "city_ar": "بندر صنواي",
+   "state": "selangor",
+   "website": "https://www.monash.edu.my",
+   "levels": [
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "business",
+    "engineering",
+    "computing",
+    "medicine_health",
+    "pharmacy",
+    "science",
+    "arts_humanities"
+   ],
+   "summary_en": "The Malaysian campus of Australia's Monash University, in Bandar Sunway, Selangor.",
+   "summary_ar": "الحرم الماليزي لجامعة موناش الأسترالية، في بندر صنواي بولاية سلانغور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "nottingham-malaysia",
+   "name_en": "University of Nottingham Malaysia",
+   "name_ar": "جامعة نوتنغهام ماليزيا",
+   "type": "branch",
+   "city_en": "Semenyih",
+   "city_ar": "سمنيه",
+   "state": "selangor",
+   "website": "https://www.nottingham.edu.my",
+   "levels": [
+    "foundation",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "engineering",
+    "business",
+    "science",
+    "education",
+    "social_sciences",
+    "computing",
+    "pharmacy"
+   ],
+   "summary_en": "The Malaysian campus of the UK's University of Nottingham, in Semenyih, Selangor.",
+   "summary_ar": "الحرم الماليزي لجامعة نوتنغهام البريطانية، في سمنيه بولاية سلانغور.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "heriot-watt-malaysia",
+   "name_en": "Heriot-Watt University Malaysia",
+   "name_ar": "جامعة هيريوت وات ماليزيا",
+   "type": "branch",
+   "city_en": "Putrajaya",
+   "city_ar": "بوتراجايا",
+   "state": "putrajaya",
+   "website": "https://www.hw.ac.uk/malaysia",
+   "levels": [
+    "foundation",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "engineering",
+    "business",
+    "computing",
+    "science",
+    "architecture_design"
+   ],
+   "summary_en": "The Malaysian campus of the UK's Heriot-Watt University, in Putrajaya.",
+   "summary_ar": "الحرم الماليزي لجامعة هيريوت وات البريطانية، في بوتراجايا.",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "xiamen-malaysia",
+   "name_en": "Xiamen University Malaysia (XMUM)",
+   "name_ar": "جامعة شيامن ماليزيا",
+   "type": "branch",
+   "city_en": "Sepang",
+   "city_ar": "سيبانغ",
+   "state": "selangor",
+   "website": "https://www.xmu.edu.my",
+   "levels": [
+    "foundation",
+    "bachelor",
+    "master",
+    "doctorate"
+   ],
+   "fields": [
+    "business",
+    "engineering",
+    "computing",
+    "science",
+    "communication",
+    "arts_humanities"
+   ],
+   "summary_en": "The Sepang, Selangor campus of China's Xiamen University.",
+   "summary_ar": "حرم جامعة شيامن الصينية في سيبانغ بولاية سلانغور.",
+   "last_checked": "2026-12-13"
+  }
+ ],
+ "language_centres": [
+  {
+   "slug": "els-malaysia",
+   "name_en": "ELS Language Centres Malaysia",
+   "name_ar": "مراكز ELS للغة الإنجليزية – ماليزيا",
+   "website": "https://www.els.edu.my",
+   "locations_en": [
+    "Kuala Lumpur",
+    "Petaling Jaya",
+    "Subang Jaya",
+    "Johor Bahru",
+    "Penang"
+   ],
+   "locations_ar": [
+    "كوالالمبور",
+    "بيتالينغ جايا",
+    "سوبانغ جايا",
+    "جوهور بهرو",
+    "بينانغ"
+   ],
+   "states": [
+    "kuala-lumpur",
+    "selangor",
+    "johor",
+    "penang"
+   ],
+   "course_types": [
+    "intensive",
+    "academic",
+    "exam_prep"
+   ],
+   "last_checked": "2026-12-13",
+   "summary_en": "English language centres operating in Malaysia since 1990, offering an intensive English programme aimed at students preparing for higher education.",
+   "summary_ar": "مراكز للغة الإنجليزية تعمل في ماليزيا منذ عام 1990، وتقدم برنامجًا مكثفًا للطلاب المستعدين للدراسة الجامعية.",
+   "sources": [
+    "https://www.els.edu.my",
+    "https://studymalaysia.com/edu/els/"
+   ]
+  },
+  {
+   "slug": "british-council-malaysia",
+   "name_en": "British Council Malaysia",
+   "name_ar": "المجلس الثقافي البريطاني – ماليزيا",
+   "website": "https://www.britishcouncil.my",
+   "locations_en": [
+    "Kuala Lumpur",
+    "Petaling Jaya (Damansara)",
+    "Penang"
+   ],
+   "locations_ar": [
+    "كوالالمبور",
+    "بيتالينغ جايا (دامنسارا)",
+    "بينانغ"
+   ],
+   "states": [
+    "kuala-lumpur",
+    "selangor",
+    "penang"
+   ],
+   "course_types": [
+    "general",
+    "intensive",
+    "academic",
+    "exam_prep"
+   ],
+   "last_checked": "2026-12-13",
+   "summary_en": "English courses for adults, including a full-time intensive course and English for academic purposes; also an IELTS test centre.",
+   "summary_ar": "دورات إنجليزية للبالغين، منها دورة مكثفة بدوام كامل ودورة اللغة الإنجليزية للأغراض الأكاديمية، إضافة إلى مركز لاختبار IELTS.",
+   "sources": [
+    "https://www.britishcouncil.my/english-courses/adults/smart-english",
+    "https://studymalaysia.com/edu/british/"
+   ]
+  },
+  {
+   "slug": "ems-language-centre",
+   "name_en": "EMS Language Centre",
+   "name_ar": "مركز EMS للغات",
+   "website": "https://ems.edu.my",
+   "locations_en": [
+    "Kuala Lumpur"
+   ],
+   "locations_ar": [
+    "كوالالمبور"
+   ],
+   "states": [
+    "kuala-lumpur"
+   ],
+   "course_types": [
+    "general",
+    "intensive",
+    "exam_prep",
+    "business"
+   ],
+   "last_checked": "2026-12-13",
+   "summary_en": "An English language school in Kuala Lumpur offering intensive general English, IELTS preparation and business English.",
+   "summary_ar": "مدرسة للغة الإنجليزية في كوالالمبور تقدم الإنجليزية العامة المكثفة والتحضير لاختبار IELTS والإنجليزية للأعمال.",
+   "sources": [
+    "https://ems.edu.my/"
+   ]
+  }
+ ]
+}

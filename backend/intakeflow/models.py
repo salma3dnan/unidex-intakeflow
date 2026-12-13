@@ -1,6 +1,6 @@
 from __future__ import annotations
 from datetime import date, datetime, timezone
-from sqlalchemy import Date, DateTime, ForeignKey, Integer, String, Text, UniqueConstraint, CheckConstraint, Boolean
+from sqlalchemy import Date, DateTime, ForeignKey, Integer, String, Text, UniqueConstraint, CheckConstraint, Boolean, Index
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 
@@ -198,3 +198,88 @@ class PublicationRecord(Base):
         CheckConstraint("kind IN ('legacy_import','published','corrected','withdrawn')", name='ck_publication_kind'),
         CheckConstraint('version > 0', name='ck_publication_version'),
     )
+
+
+# ---------------------------------------------------------------------------
+# M10: public enquiries, personal invitations, shared rate limiting, deletion log
+# ---------------------------------------------------------------------------
+ENQUIRY_SERVICES = ('university', 'english', 'summer', 'application', 'visa', 'arrival', 'accommodation', 'other')
+ENQUIRY_STATUSES = ('new', 'contacted', 'in_progress', 'closed')
+
+
+class Enquiry(Base):
+    """A prospective student's question. Personal data is minimal and staff-only."""
+    __tablename__ = 'enquiries'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    reference: Mapped[str] = mapped_column(String(16), unique=True, nullable=False)
+    full_name: Mapped[str] = mapped_column(String(100), nullable=False)
+    email: Mapped[str] = mapped_column(String(120), nullable=False)
+    phone: Mapped[str | None] = mapped_column(String(32))
+    country: Mapped[str | None] = mapped_column(String(60))
+    service: Mapped[str] = mapped_column(String(32), nullable=False)
+    study_level: Mapped[str | None] = mapped_column(String(32))
+    institution_slug: Mapped[str | None] = mapped_column(String(80))
+    message: Mapped[str] = mapped_column(Text, nullable=False)
+    preferred_language: Mapped[str] = mapped_column(String(2), nullable=False, default='ar')
+    consent_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    status: Mapped[str] = mapped_column(String(20), nullable=False, default='new')
+    assigned_staff_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    updated_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    assigned_staff: Mapped[Staff | None] = relationship()
+    events: Mapped[list['EnquiryEvent']] = relationship(back_populates='enquiry', cascade='all, delete-orphan', passive_deletes=True)
+    __table_args__ = (
+        CheckConstraint("service IN ('university','english','summer','application','visa','arrival','accommodation','other')", name='ck_enquiry_service'),
+        CheckConstraint("status IN ('new','contacted','in_progress','closed')", name='ck_enquiry_status'),
+        CheckConstraint("preferred_language IN ('ar','en')", name='ck_enquiry_language'),
+    )
+
+
+class EnquiryEvent(Base):
+    """Append-only staff activity on an enquiry (status, assignment, notes)."""
+    __tablename__ = 'enquiry_events'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    enquiry_id: Mapped[int] = mapped_column(ForeignKey('enquiries.id', ondelete='CASCADE'), nullable=False, index=True)
+    actor_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
+    event_type: Mapped[str] = mapped_column(String(30), nullable=False)
+    detail: Mapped[str] = mapped_column(String(500), nullable=False)
+    happened_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    enquiry: Mapped[Enquiry] = relationship(back_populates='events')
+    actor: Mapped[Staff | None] = relationship()
+
+
+class StudentInvitation(Base):
+    """Single-use, expiring, email-bound invitation. Only a hash of the code is stored."""
+    __tablename__ = 'student_invitations'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    email: Mapped[str] = mapped_column(String(120), nullable=False, index=True)
+    code_hash: Mapped[str] = mapped_column(String(64), unique=True, nullable=False)
+    created_by_id: Mapped[int] = mapped_column(ForeignKey('staff.id', ondelete='RESTRICT'), nullable=False)
+    enquiry_id: Mapped[int | None] = mapped_column(ForeignKey('enquiries.id', ondelete='SET NULL'))
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    expires_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    used_at: Mapped[datetime | None] = mapped_column(DateTime)
+    account_id: Mapped[int | None] = mapped_column(ForeignKey('student_accounts.id', ondelete='SET NULL'))
+    revoked_at: Mapped[datetime | None] = mapped_column(DateTime)
+    created_by: Mapped[Staff] = relationship()
+
+
+class RateLimitEvent(Base):
+    """Shared (database-backed) rate-limit counter usable by several app processes."""
+    __tablename__ = 'rate_limit_events'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    bucket: Mapped[str] = mapped_column(String(32), nullable=False)
+    key_hash: Mapped[str] = mapped_column(String(64), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    __table_args__ = (Index('ix_rate_limit_lookup', 'bucket', 'key_hash', 'created_at'),)
+
+
+class DeletionLog(Base):
+    """Records that personal data was erased, without retaining the personal data itself."""
+    __tablename__ = 'deletion_log'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    entity: Mapped[str] = mapped_column(String(30), nullable=False)
+    entity_reference: Mapped[str] = mapped_column(String(40), nullable=False)
+    staff_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
+    reason: Mapped[str] = mapped_column(String(200), nullable=False)
+    deleted_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)

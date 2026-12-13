@@ -7,6 +7,18 @@ from argon2 import PasswordHasher
 from sqlalchemy import select
 from .models import Staff, Partner, Stage, Case, DocumentRequirement, FollowupTask, CaseEvent
 
+def demo_password(env_name: str, username: str) -> str:
+    """Demo passwords come from the environment. If unset, a random one is generated and
+    printed once to the local console (DEMO_MODE is refused in production)."""
+    value = os.getenv(env_name)
+    if value:
+        return value
+    import secrets
+    value = secrets.token_urlsafe(12) + 'Aa1'
+    print(f'[UNidex demo] {env_name} not set; generated password for {username}: {value}', flush=True)
+    return value
+
+
 STAGE_NAMES = ['Inquiry', 'Document collection', 'Application submitted', 'Application review', 'Offer pending', 'Visa preparation', 'Arrival preparation', 'Completed']
 
 
@@ -17,8 +29,8 @@ def seed(session):
     day = datetime.now(tz).date()
     now = datetime.now(timezone.utc).replace(tzinfo=None)
     ph = PasswordHasher()
-    admin = Staff(username='demo.admin', display_name='Alex Morgan', role='admin', password_hash=ph.hash(os.getenv('DEMO_PASSWORD','<redacted-M09-demo-password>')))
-    colleague = Staff(username='demo.staff', display_name='Taylor Lee', role='staff', password_hash=ph.hash(os.getenv('DEMO_STAFF_PASSWORD','<redacted-M09-demo-password>')))
+    admin = Staff(username='demo.admin', display_name='Alex Morgan', role='admin', password_hash=ph.hash(demo_password('DEMO_PASSWORD','demo.admin')))
+    colleague = Staff(username='demo.staff', display_name='Taylor Lee', role='staff', password_hash=ph.hash(demo_password('DEMO_STAFF_PASSWORD','demo.staff')))
     session.add_all([admin,colleague])
     partners = [Partner(name='North Campus College (fictional)'), Partner(name='Bayview Institute (fictional)'), Partner(name='Riverstone Academy (fictional)')]
     stages = [Stage(name=name, sequence=i) for i,name in enumerate(STAGE_NAMES)]

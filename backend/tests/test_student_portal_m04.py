@@ -12,7 +12,7 @@ from conftest import migrate_test_sqlite
 ROOT=Path(__file__).resolve().parents[2]
 
 def student_login(c,number=1):
-    res=c.post('/api/student/auth/login',json={'username':f'demo.student{number}', 'password':f'DemoStudent{number if number>1 else ""}!2026'})
+    res=c.post('/api/student/auth/login',json={'username':f'demo.student{number}', 'password':{1:'Test-Student-Only-3C',2:'Test-Student-Only-4D',3:'Test-Student-Only-5E'}[number]})
     assert res.status_code==200,res.text
     return res.json()['csrf']
 
@@ -20,7 +20,7 @@ def student_login(c,number=1):
 def test_student_login_is_a_separate_identity_and_cookie(client):
     assert client.get('/api/student/me').status_code==401
     assert client.get('/api/student/overview').status_code==401
-    assert client.post('/api/student/auth/login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'}).status_code==401
+    assert client.post('/api/student/auth/login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'}).status_code==401
     csrf=student_login(client)
     assert len(csrf)>20
     assert client.get('/api/me').status_code==401
@@ -35,12 +35,12 @@ def test_student_login_is_a_separate_identity_and_cookie(client):
 
 
 def test_staff_cannot_act_as_student(client):
-    r=client.post('/api/auth/login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    r=client.post('/api/auth/login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert r.status_code==200
     assert client.get('/api/student/me').status_code==401
     assert client.get('/api/student/overview').status_code==401
     assert client.get('/api/student/cases/1').status_code==401
-    assert client.post('/api/student/auth/login',json={'username':'demo.staff','password':'<redacted-M09-demo-password>'}).status_code==401
+    assert client.post('/api/student/auth/login',json={'username':'demo.staff','password':'Test-Staff-Only-2B'}).status_code==401
 
 
 def test_student_login_fails_with_wrong_password(client):
@@ -103,7 +103,7 @@ def test_future_internal_updates_do_not_automatically_publish(client):
     student_login(client,1)
     initial=client.get('/api/student/overview').json()
     # Staff operates in a distinct authorization realm; student projection must not leak changes.
-    r=client.post('/api/auth/login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    r=client.post('/api/auth/login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     csrf=r.json()['csrf']
     doc=client.get('/api/cases/1').json()['documents'][0]
     r=client.post(f"/api/cases/1/documents/{doc['id']}",json={'status':'verified'},headers={'X-CSRF-Token':csrf})

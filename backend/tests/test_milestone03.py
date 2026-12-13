@@ -25,7 +25,7 @@ def test_fresh_database_requires_explicit_migrations_and_creates_no_schema(tmp_p
     migrate_test_sqlite(url)
     with TestClient(create_app(url, seed_demo=True)) as client:
         assert client.get('/api/health').json()['status'] == 'ok'
-        assert client.post('/api/auth/login', json={'username': 'demo.admin', 'password': '<redacted-M09-demo-password>'}).status_code == 200
+        assert client.post('/api/auth/login', json={'username': 'demo.admin', 'password': 'Test-Admin-Only-1A'}).status_code == 200
 
 
 def test_repeated_startup_does_not_reseed_or_change_schema(tmp_path):
@@ -87,7 +87,7 @@ def test_old_revision_refuses_app_start_and_preserves_records(tmp_path):
 
 
 def _admin_headers(client):
-    login = client.post('/api/auth/login', json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    login = client.post('/api/auth/login', json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert login.status_code == 200
     return {'X-CSRF-Token':login.json()['csrf']}
 
@@ -139,7 +139,7 @@ def test_staff_scope_reports_zero_only_for_signed_in_staff(client):
         for case in s.scalars(select(Case).where(Case.assigned_staff_id == employee.id)):
             case.assigned_staff_id = None
         s.commit()
-    login = client.post('/api/auth/login', json={'username':'demo.staff','password':'<redacted-M09-demo-password>'})
+    login = client.post('/api/auth/login', json={'username':'demo.staff','password':'Test-Staff-Only-2B'})
     assert login.status_code == 200
     workload = client.get('/api/analytics/overview').json()['workload_by_staff']
     assert workload == [{'staff_id': 2, 'staff': 'Taylor Lee', 'cases': 0}]

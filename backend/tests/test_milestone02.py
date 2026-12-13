@@ -17,7 +17,7 @@ from intakeflow.models import Staff, Case, CaseEvent, Stage, DocumentRequirement
 from intakeflow.time_metrics import elapsed_stage_days
 
 
-def _csrf(client, name='demo.admin', password='<redacted-M09-demo-password>'):
+def _csrf(client, name='demo.admin', password='Test-Admin-Only-1A'):
     response = client.post('/api/auth/login', json={'username': name, 'password': password})
     assert response.status_code == 200, response.text
     return {'X-CSRF-Token': response.json()['csrf']}
@@ -30,7 +30,7 @@ def test_id_tampering_is_blocked_for_nested_resources_and_exports(client):
     own_doc = client.get('/api/cases/3').json()['documents'][0]['id']
     own_task = client.get('/api/cases/3').json()['tasks'][0]['id']
     client.post('/api/auth/logout', headers=admin_headers)
-    headers = _csrf(client, 'demo.staff', '<redacted-M09-demo-password>')
+    headers = _csrf(client, 'demo.staff', 'Test-Staff-Only-2B')
     for endpoint, body in [
         (f'/api/cases/1/documents/{other_doc}', {'status': 'verified'}),
         (f'/api/cases/1/tasks/{other_task}', {'completed': True}),

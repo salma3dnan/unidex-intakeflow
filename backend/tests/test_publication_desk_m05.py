@@ -12,13 +12,13 @@ from alembic.config import Config
 ROOT=Path(__file__).resolve().parents[2]
 CASE=1
 
-def sign_staff(client, username='demo.admin', password='<redacted-M09-demo-password>'):
+def sign_staff(client, username='demo.admin', password='Test-Admin-Only-1A'):
     r=client.post('/api/auth/login',json={'username':username,'password':password})
     assert r.status_code==200,r.text
     return {'X-CSRF-Token':r.json()['csrf']}
 
 def sign_student(client, number=1):
-    password='<redacted-M09-demo-password>' if number==1 else f'DemoStudent{number}!2026'
+    password={1:'Test-Student-Only-3C',2:'Test-Student-Only-4D',3:'Test-Student-Only-5E'}[number]
     r=client.post('/api/student/auth/login',json={'username':f'demo.student{number}','password':password})
     assert r.status_code==200,r.text
     return {'X-CSRF-Token':r.json()['csrf']}
@@ -118,7 +118,7 @@ def test_student_and_staff_authorization_and_id_tampering(client):
     for url in endpoints: assert client.get(url).status_code==401
     assert save(client,{'X-CSRF-Token':'wrong'}).status_code==401
     assert publish(client,{'X-CSRF-Token':'wrong'}).status_code==401
-    staff=sign_staff(client, 'demo.staff','<redacted-M09-demo-password>')
+    staff=sign_staff(client, 'demo.staff','Test-Staff-Only-2B')
     for case in (1,2,4):
         assert client.get(f'/api/cases/{case}/publication').status_code==403
         assert save(client,staff,case=case).status_code==403
@@ -214,7 +214,7 @@ def test_upgrade_preserves_legacy_m04_publications_and_events(tmp_path):
         s.execute(text('''INSERT INTO student_accounts(case_id,username,display_name,password_hash)
             VALUES (:case_id,:username,:name,:password)'''),
             {'case_id':1,'username':'demo.student1','name':'مايا نور',
-             'password':PasswordHasher().hash('<redacted-M09-demo-password>')})
+             'password':PasswordHasher().hash('Test-Student-Only-3C')})
         pub=StudentPublication(case_id=1,reference='IF-0001',program_ar='برنامج تجريبي',program_en='Demo program',
             stage_ar='مراجعة',stage_en='Review',summary_ar='ملخص تم اعتماده سابقًا',summary_en='Previously published summary',
             next_step_ar=None,next_step_en=None,action_required=False,published=True,published_at=__import__('datetime').datetime(2026,11,1))

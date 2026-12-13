@@ -1,6 +1,6 @@
 """Independent SQL checks for the synthetic Power BI star-grain exports."""
 import csv
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -10,7 +10,8 @@ import pytest
 from intakeflow.bi_export import generate_exports
 from intakeflow.models import Case
 
-AS_OF = datetime(2026,11,23,12,0,tzinfo=timezone.utc)
+# M10: the snapshot instant must follow the edits each test makes "now"; a fixed past date failed after 23 Nov 2026.
+AS_OF = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(days=1)
 
 
 def table(directory, name):
@@ -60,7 +61,7 @@ def test_reproducible_synthetic_star_exports_and_sql_reconciliation(signed_in, t
     assert manifest['synthetic_only'] is True and manifest['no_customer_results'] is True
     assert table(dest,'dim_date')
     aggregate='\n'.join(file.read_text() for file in dest.glob('*.csv'))
-    for phrase in ('Maya Noor','Lucas Karim','<redacted-M09-demo-password>','hash','$argon2'):
+    for phrase in ('Maya Noor','Lucas Karim','Test-Admin-Only-1A','hash','$argon2'):
         assert phrase not in aggregate
     before={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in dest.iterdir()}
     with client.app.state.Session() as session:
@@ -98,7 +99,7 @@ def test_missing_stage_duration_in_event_export_remains_unknown(client, tmp_path
     assert rows[0]['elapsed_days_if_recorded']==''
     assert rows[0]['duration_quality']=='unknown_duration'
     assert manifest['stage_duration_quality']['unknown_duration']==1
-    login=client.post('/api/auth/login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+    login=client.post('/api/auth/login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert login.status_code == 200
     report=client.get('/api/analytics/overview').json()
     assert report['stage_throughput']==[{'stage':'Document collection','transitions_out':1}]
