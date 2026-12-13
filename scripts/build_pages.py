@@ -131,7 +131,7 @@ def build_home():
              ('jVisa', 'استعد للسفر', 'Get ready', 'نرشدك في إجراءات التأشيرة وما قبل السفر.', 'We guide you through visa steps and pre-departure.'),
              ('jArrive', 'الوصول', 'Arrive', 'استقبال في المطار ومساعدة في السكن والبداية.', 'Airport reception, accommodation and a smooth start.')]
     journey = ''.join(f'<li><span class="step ltr">0{i}</span>{t(k, a, e, "h3")}{t(k + "D", ad, ed, "p")}</li>' for i, (k, a, e, ad, ed) in enumerate(steps, 1))
-    body = f'''<section class="hero"><div class="hero-photo" data-photo="hero" aria-hidden="true"></div><div class="wrap">
+    body = f'''<section class="hero"><div class="wrap">
 <div class="hero-copy">{t("heroEyebrow", "للطلاب من السعودية ودول الخليج", "For students from Saudi Arabia and the Gulf", "span", 'class="eyebrow"')}
 {t("heroTitle", "ادرس في ماليزيا بخطة واضحة، من أول سؤال حتى وصولك.", "Study in Malaysia with a clear plan, from your first question to your arrival.", "h1")}
 {t("heroLead", "تساعدك UNidex على اختيار الجامعة أو معهد اللغة المناسب في ماليزيا، وتجهيز طلبك، والاستعداد للسفر والوصول.", "UNidex helps you choose the right university or English course in Malaysia, prepare your application, and get ready to travel and arrive.", "p", 'class="lead"')}
@@ -139,6 +139,7 @@ def build_home():
 <form class="hero-search" action="/universities" method="get" role="search"><label class="visually-hidden" for="hero-q">{t("heroSearchLabel", "ابحث عن جامعة أو مدينة", "Search for a university or city")}</label><input id="hero-q" name="q" type="search" maxlength="80" placeholder="{s("heroSearchPh", "ابحث عن جامعة أو مدينة، مثل: كوالالمبور", "Search a university or city, e.g. Kuala Lumpur")}" data-i18n-attr="placeholder:heroSearchPh"><button type="submit">{t("heroSearchBtn", "بحث", "Search")}</button></form>
 {t("heroNote", "إرسال استفسار لا يعني تقديم طلب إلى جامعة أو جهة تأشيرات.", "Sending an enquiry does not submit an application to a university or visa authority.", "p", 'class="hero-note"')}
 </div><div class="hero-mascot"><img src="{MASCOT}" alt="" width="720" height="862"></div></div></section>
+<figure class="city-band" data-photo="hero">{t("cityCaption", "كوالالمبور، ماليزيا", "Kuala Lumpur, Malaysia", "figcaption")}</figure>
 <section class="section"><div class="wrap"><div class="section-head"><div>{t("svcEyebrow", "كيف نساعدك", "How we help", "span", 'class="eyebrow"')}{t("svcTitle", "خدمات تغطي رحلتك الدراسية كاملة", "Support for every step of your study journey", "h2")}</div>{t("svcIntro", "اختر ما تحتاجه الآن؛ يمكنك البدء بخدمة واحدة والإضافة لاحقًا.", "Choose what you need now; start with one service and add more later.", "p")}</div>
 <div class="grid grid-3">{tiles}</div><p style="margin-top:22px"><a class="text-link" href="/services">{t("svcAll", "تفاصيل كل خدمة", "Details of every service")}</a></p></div></section>
 <section class="section tint"><div class="wrap"><div class="section-head"><div>{t("exEyebrow", "ابدأ البحث", "Start exploring", "span", 'class="eyebrow"')}{t("exTitle", "اعثر على خيارك المناسب", "Find the option that fits you", "h2")}</div></div>

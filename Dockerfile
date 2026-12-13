@@ -9,7 +9,7 @@ COPY --chown=unidex:unidex backend /app/backend
 COPY --chown=unidex:unidex frontend /app/frontend
 COPY --chown=unidex:unidex alembic.ini /app/alembic.ini
 COPY --chown=unidex:unidex migrations /app/migrations
-COPY --chown=unidex:unidex scripts/retention.py /app/scripts/retention.py
+COPY --chown=unidex:unidex scripts/retention.py scripts/bootstrap_admin.py /app/scripts/
 USER unidex
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \

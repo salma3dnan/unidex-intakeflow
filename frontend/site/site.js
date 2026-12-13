@@ -75,7 +75,7 @@ function loadPhotos() {
     const render = () => slots.forEach(slot => {
       const p = m.photos[slot.dataset.photo]; if (!p) return;
       let img = $('img', slot);
-      if (!img) { img = el('img', {src: '/assets/photos/' + p.file, loading: slot.closest('.hero') ? 'eager' : 'lazy', decoding: 'async', width: p.width, height: p.height}); slot.append(img); }
+      if (!img) { img = el('img', {src: '/assets/photos/' + p.file, loading: slot.classList.contains('city-band') ? 'eager' : 'lazy', decoding: 'async', width: p.width, height: p.height}); slot.prepend(img); }
       img.alt = slot.getAttribute('aria-hidden') === 'true' ? '' : (lang === 'en' ? p.alt_en : p.alt_ar);
     });
     render(); rerenders.push(render);

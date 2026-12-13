@@ -1,0 +1,128 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests, coverage and static checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: pip install -r backend/requirements-dev.txt bandit pip-audit
+      - name: Secret scan
+        run: python scripts/check_no_secrets.py
+      - name: Generated pages are up to date
+        run: |
+          python scripts/build_pages.py
+          git diff --exit-code -- frontend
+      - name: Backend tests with coverage
+        env:
+          PYTHONPATH: backend
+        run: python -m pytest backend/tests -q --cov=backend/intakeflow --cov-report=term --cov-fail-under=90
+      - name: Frontend syntax and localisation checks
+        run: |
+          for f in frontend/*.js frontend/site/*.js; do node --check "$f"; done
+          for s in locale_smoke render_locale_smoke student_locale_smoke publication_locale_smoke preview_guard_m06 student_truthfulness_m06; do node "scripts/$s.cjs"; done
+      - name: Static security analysis (bandit, medium+)
+        run: bandit -q -r backend/intakeflow -ll
+      - name: Dependency vulnerability audit
+        run: pip-audit -r backend/requirements.txt
+
+  postgres:
+    name: PostgreSQL migrations, analytics views and live HTTP
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: unidex
+          POSTGRES_PASSWORD: ci-only-password
+          POSTGRES_DB: unidex
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U unidex" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PYTHONPATH: backend
+      DATABASE_URL: postgresql+psycopg://unidex:ci-only-password@127.0.0.1:5432/unidex
+      APP_ENV: development
+      DEMO_MODE: 'true'
+      SESSION_SECRET: ci-only-session-secret-with-more-than-32-characters
+      DEMO_PASSWORD: Ci-Admin-Pass-1
+      DEMO_STAFF_PASSWORD: Ci-Staff-Pass-2
+      DEMO_STUDENT_PASSWORD: Ci-Student-Pass-3
+      DEMO_STUDENT2_PASSWORD: Ci-Student-Pass-4
+      DEMO_STUDENT3_PASSWORD: Ci-Student-Pass-5
+      INTAKEFLOW_BASE_URL: http://127.0.0.1:8008
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r backend/requirements-dev.txt
+      - name: Migrate and create analytics views
+        run: |
+          python -m alembic upgrade head
+          PGPASSWORD=ci-only-password psql -h 127.0.0.1 -U unidex -d unidex -v ON_ERROR_STOP=1 -f sql/analytics_views.postgres.sql
+      - name: Live HTTP smoke tests
+        run: |
+          python -m uvicorn intakeflow.main:app --host 127.0.0.1 --port 8008 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8008/api/ready && break; sleep 1; done
+          python scripts/publication_http_smoke.py
+          python scripts/student_http_smoke.py
+
+  browser:
+    name: Browser acceptance (Chromium, AR/EN, responsive, axe-core)
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: backend
+      DATABASE_URL: sqlite:////tmp/acceptance.db
+      APP_ENV: development
+      DEMO_MODE: 'true'
+      SESSION_SECRET: ci-only-session-secret-with-more-than-32-characters
+      DEMO_PASSWORD: Ci-Admin-Pass-1
+      DEMO_STAFF_PASSWORD: Ci-Staff-Pass-2
+      DEMO_STUDENT_PASSWORD: Ci-Student-Pass-3
+      DEMO_STUDENT2_PASSWORD: Ci-Student-Pass-4
+      DEMO_STUDENT3_PASSWORD: Ci-Student-Pass-5
+      INTAKEFLOW_BASE_URL: http://127.0.0.1:8008
+      INTAKEFLOW_DISPOSABLE_BROWSER_DB: '1'
+      INTAKEFLOW_SCREENSHOT_DIR: m10-screenshots
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          pip install -r backend/requirements-dev.txt
+          python -m playwright install --with-deps chromium
+          npm install --no-save axe-core@4
+      - name: Run acceptance
+        run: |
+          python -m alembic upgrade head
+          python -m uvicorn intakeflow.main:app --host 127.0.0.1 --port 8008 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8008/api/ready && break; sleep 1; done
+          INTAKEFLOW_AXE=node_modules/axe-core/axe.min.js python scripts/m10_browser_acceptance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acceptance-screenshots
+          path: m10-screenshots
+          retention-days: 14

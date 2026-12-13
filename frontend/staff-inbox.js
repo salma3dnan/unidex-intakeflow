@@ -11,7 +11,7 @@ const D = {
     assignedTo: 'المسؤول', unassigned: 'غير مسند', open: 'فتح', back: 'العودة إلى القائمة',
     from: 'المرسل', email: 'البريد', phone: 'الجوال', country: 'البلد', service: 'الخدمة', level: 'المستوى', institution: 'المؤسسة', language: 'لغة الرد', consent: 'الموافقة',
     message: 'الرسالة', status: 'الحالة', note: 'ملاحظة داخلية (اختيارية)', assignMe: 'إسناده لي', assignTo: 'إسناد إلى', save: 'حفظ التغييرات', saved: 'تم الحفظ.',
-    history: 'سجل النشاط', invite: 'إصدار دعوة لبوابة الطالب', inviteHint: 'تظهر الدعوة مرة واحدة فقط. أرسلها للطالب بنفسك عبر البريد الإلكتروني.',
+    history: 'سجل النشاط', openCase: 'فتح ملف متابعة', caseProgram: 'البرنامج أو الخدمة', caseBtn: 'فتح الملف', caseDone: 'تم فتح الملف {c}. يمكنك الآن إصدار دعوة ثم ربط حساب الطالب به.', caseHint: 'ينشئ ملفًا داخليًا في المرحلة الأولى ومسندًا إليك. لا يُرسل شيء للطالب.', invite: 'إصدار دعوة لبوابة الطالب', inviteHint: 'تظهر الدعوة مرة واحدة فقط. أرسلها للطالب بنفسك عبر البريد الإلكتروني.',
     del: 'حذف البيانات الشخصية', delReason: 'سبب الحذف', delConfirm: 'تأكيد الحذف النهائي', delDone: 'تم حذف الاستفسار، وسُجّل الحذف دون بيانات شخصية.',
     delWarn: 'لا يمكن التراجع عن الحذف. استخدمه لطلبات الحذف أو انتهاء مدة الاحتفاظ.',
     pending: 'حسابات بانتظار الربط', noPending: 'لا توجد حسابات بانتظار الربط.', link: 'ربط بملف', caseCode: 'رمز الملف (مثل IF-0002)',
@@ -30,7 +30,7 @@ const D = {
     assignedTo: 'Owner', unassigned: 'Unassigned', open: 'Open', back: 'Back to list',
     from: 'From', email: 'Email', phone: 'Mobile', country: 'Country', service: 'Service', level: 'Level', institution: 'Institution', language: 'Reply language', consent: 'Consent',
     message: 'Message', status: 'Status', note: 'Internal note (optional)', assignMe: 'Assign to me', assignTo: 'Assign to', save: 'Save changes', saved: 'Saved.',
-    history: 'Activity', invite: 'Issue a student-portal invitation', inviteHint: 'The code is shown only once. Send it to the student yourself by email.',
+    history: 'Activity', openCase: 'Open a follow-up case', caseProgram: 'Programme or service', caseBtn: 'Open case', caseDone: 'Case {c} opened. You can now issue an invitation and link the student account to it.', caseHint: 'Creates an internal case at the first stage, assigned to you. Nothing is sent to the student.', invite: 'Issue a student-portal invitation', inviteHint: 'The code is shown only once. Send it to the student yourself by email.',
     del: 'Delete personal data', delReason: 'Reason for deletion', delConfirm: 'Confirm permanent deletion', delDone: 'The enquiry was deleted; the deletion was logged without personal data.',
     delWarn: 'Deletion cannot be undone. Use it for erasure requests or when the retention period ends.',
     pending: 'Accounts waiting to be linked', noPending: 'No accounts are waiting to be linked.', link: 'Link to case', caseCode: 'Case code (e.g. IF-0002)',
@@ -109,6 +109,13 @@ async function renderEnquiry(root, id) {
       e.assigned_staff_id !== ctx.user.id ? el('button', {type: 'button', class: 'text-button', text: t('assignMe'), onclick: () => save({assign_to_me: true})}) : null));
   const historyList = el('ol', {class: 'enq-history'}, e.events.map(ev => el('li', {}, el('strong', {text: ev.detail}), el('span', {class: 'muted', text: ` · ${ev.actor} · ${fmt(ev.at)}`}))));
   const side = [el('h2', {text: t('history')}), historyList];
+  if (!e.events.some(ev => ev.type === 'case_created')) {
+    const prog = el('input', {id: 'case-program', maxlength: '120'});
+    side.push(el('h2', {text: t('openCase')}), el('p', {class: 'muted', text: t('caseHint')}),
+      el('form', {class: 'inline-form', onsubmit: async ev2 => { ev2.preventDefault(); if (prog.value.trim().length < 2) { prog.focus(); prog.setAttribute('aria-invalid', 'true'); return; }
+        try { const r = await call(`/api/staff/enquiries/${id}/case`, {method: 'POST', body: JSON.stringify({program: prog.value.trim()})}); view.message = t('caseDone', {c: r.case_code}); } catch { /* shown */ }
+        mount(); }}, el('label', {for: 'case-program', text: t('caseProgram')}), prog, el('button', {type: 'submit', class: 'solid-button', text: t('caseBtn')})));
+  }
   if (ctx.user.role === 'admin') {
     side.push(el('h2', {text: t('invite')}), el('p', {class: 'muted', text: t('inviteHint')}),
       el('button', {type: 'button', class: 'solid-button', text: t('createInvite'), onclick: async () => {

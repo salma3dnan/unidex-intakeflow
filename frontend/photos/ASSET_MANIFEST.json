@@ -1,0 +1,43 @@
+{
+ "license": "Pexels License (https://www.pexels.com/license/) — free use, attribution not required; no implied endorsement by people or brands shown; no resale of unaltered copies.",
+ "retrieved": "2026-12-13",
+ "processing": "Resized by Pexels CDN (w=1600 hero / w=1000 cards) and re-encoded as WebP q0.78; no other edits.",
+ "photos": {
+  "hero": {
+   "file": "unidex-hero-kuala-lumpur.webp",
+   "pexels_id": 88214,
+   "source": "https://www.pexels.com/photo/city-high-under-cloudy-sky-during-daytime-88214/",
+   "photographer": "Zukiman Mohamad",
+   "photographer_url": "https://www.pexels.com/@umaraffan499/",
+   "alt_ar": "منظر جوي لأفق كوالالمبور عند الفجر",
+   "alt_en": "Aerial view of the Kuala Lumpur skyline at dawn"
+  },
+  "campus": {
+   "file": "unidex-campus-sarawak.webp",
+   "pexels_id": 31496257,
+   "source": "https://www.pexels.com/photo/scenic-view-of-academic-buildings-in-kota-samarahan-31496257/",
+   "photographer": "Dr. John Taskinsoy",
+   "photographer_url": "https://www.pexels.com/@johntask/",
+   "alt_ar": "مبانٍ جامعية تحيط بها المساحات الخضراء وبحيرة في كوتا سامراهان، ساراواك، ماليزيا",
+   "alt_en": "University buildings with greenery and a lake in Kota Samarahan, Sarawak, Malaysia"
+  },
+  "classroom": {
+   "file": "unidex-library-study.webp",
+   "pexels_id": 159775,
+   "source": "https://www.pexels.com/photo/library-high-angle-photro-159775/",
+   "photographer": "Pixabay",
+   "photographer_url": "https://www.pexels.com/@pixabay/",
+   "alt_ar": "طلاب يدرسون في مكتبة جامعية",
+   "alt_en": "Students studying in a university library"
+  },
+  "language": {
+   "file": "unidex-english-workbooks.webp",
+   "pexels_id": 6929155,
+   "source": "https://www.pexels.com/photo/top-view-of-a-person-holding-a-diary-on-a-wooden-table-6929155/",
+   "photographer": "Polina Tankilevitch",
+   "photographer_url": "https://www.pexels.com/@polina-tankilevitch/",
+   "alt_ar": "كتب تمارين باللغة الإنجليزية ومفكرة على مكتب خشبي",
+   "alt_en": "English workbooks and a planner on a wooden desk"
+  }
+ }
+}

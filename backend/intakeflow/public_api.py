@@ -15,8 +15,10 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import selectinload
 
 from . import catalog
-from .models import (DeletionLog, Enquiry, EnquiryEvent, Staff, StudentAccount, StudentInvitation, ENQUIRY_STATUSES,
-                     utc_now)
+import json
+
+from .models import (Case, CaseEvent, DeletionLog, Enquiry, EnquiryEvent, Stage, Staff, StudentAccount, StudentInvitation,
+                     ENQUIRY_STATUSES, utc_now)
 from .security import audit, client_ip
 
 EMAIL_RE = re.compile(r'[a-z0-9][a-z0-9._+\-]{0,63}@[a-z0-9-]+(?:\.[a-z0-9-]+)+', re.I)
@@ -124,6 +126,19 @@ class DeleteRequest(BaseModel):
         v = clean_text(v)
         if len(v) < 5:
             raise ValueError('Give a reason of at least 5 characters')
+        return v
+
+
+class CaseFromEnquiry(BaseModel):
+    program: str = Field(min_length=2, max_length=120)
+    assigned_staff_id: int | None = None
+
+    @field_validator('program')
+    @classmethod
+    def _program(cls, v):
+        v = clean_text(v)
+        if len(v) < 2:
+            raise ValueError('Describe the programme or service')
         return v
 
 
@@ -294,6 +309,45 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
         session.commit()
         session.expire_all()
         return {'changed': True, 'enquiry': enquiry_detail(load_enquiry(session, enquiry_id))}
+
+    @app.post('/api/staff/enquiries/{enquiry_id}/case', status_code=201)
+    def case_from_enquiry(enquiry_id: int, body: CaseFromEnquiry, user=Depends(check_csrf), session=Depends(get_session)):
+        """Open an internal follow-up case for a real enquiry (M09 only had seeded cases)."""
+        if session.get_bind().dialect.name == 'sqlite':
+            session.connection().exec_driver_sql('BEGIN IMMEDIATE')
+        e = load_enquiry(session, enquiry_id)
+        if any(ev.event_type == 'case_created' for ev in e.events):
+            raise HTTPException(409, 'A case was already opened for this enquiry')
+        first_stage = session.scalar(select(Stage).order_by(Stage.sequence).limit(1))
+        if first_stage is None:
+            raise HTTPException(409, 'No case stages are configured; run scripts/bootstrap_admin.py')
+        owner = user
+        if body.assigned_staff_id is not None and body.assigned_staff_id != user.id:
+            if user.role != 'admin':
+                raise HTTPException(403, 'Only an administrator can assign a case to a colleague')
+            owner = session.get(Staff, body.assigned_staff_id)
+            if not owner:
+                raise HTTPException(422, 'Unknown staff member')
+        now = utc_now()
+        number = (session.scalar(select(func.max(Case.id))) or 0) + 1
+        code = f'UN-{number:05d}'
+        while session.scalar(select(Case.id).where(Case.code == code)):
+            number += 1
+            code = f'UN-{number:05d}'
+        case = Case(code=code, student_alias=e.full_name, program=body.program, stage=first_stage, assigned_staff_id=owner.id,
+                    intake_date=None, stage_started_at=now, created_at=now)
+        session.add(case)
+        session.flush()
+        session.add(CaseEvent(case_id=case.id, actor_id=user.id, event_type='case_created', message='Case opened from a website enquiry',
+                              payload_json=json.dumps({'source': 'enquiry', 'enquiry_reference': e.reference, 'stage': first_stage.name}),
+                              happened_at=now))
+        session.add(EnquiryEvent(enquiry_id=e.id, actor_id=user.id, event_type='case_created', detail=f'Case {code} opened', happened_at=now))
+        if e.status in ('new', 'contacted'):
+            e.status = 'in_progress'
+        e.updated_at = now
+        session.commit()
+        audit.info('case_created_from_enquiry case=%s by=%s', code, user.id)
+        return {'created': True, 'case_id': case.id, 'case_code': code}
 
     @app.delete('/api/staff/enquiries/{enquiry_id}')
     def delete_enquiry(enquiry_id: int, body: DeleteRequest, user=Depends(check_csrf), session=Depends(get_session)):
