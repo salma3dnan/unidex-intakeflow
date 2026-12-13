@@ -114,11 +114,11 @@ async function renderEnquiry(root, id) {
     side.push(el('h2', {text: t('openCase')}), el('p', {class: 'muted', text: t('caseHint')}),
       el('form', {class: 'inline-form', onsubmit: async ev2 => { ev2.preventDefault(); if (prog.value.trim().length < 2) { prog.focus(); prog.setAttribute('aria-invalid', 'true'); return; }
         try { const r = await call(`/api/staff/enquiries/${id}/case`, {method: 'POST', body: JSON.stringify({program: prog.value.trim()})}); view.message = t('caseDone', {c: r.case_code}); } catch { /* shown */ }
-        mount(); }}, el('label', {for: 'case-program', text: t('caseProgram')}), prog, el('button', {type: 'submit', class: 'solid-button', text: t('caseBtn')})));
+        mount(); }}, el('label', {for: 'case-program', text: t('caseProgram')}), prog, el('button', {type: 'submit', id: 'open-case', class: 'solid-button', text: t('caseBtn')})));
   }
   if (ctx.user.role === 'admin') {
     side.push(el('h2', {text: t('invite')}), el('p', {class: 'muted', text: t('inviteHint')}),
-      el('button', {type: 'button', class: 'solid-button', text: t('createInvite'), onclick: async () => {
+      el('button', {type: 'button', id: 'issue-invite', class: 'solid-button', text: t('createInvite'), onclick: async () => {
         try { view.invite = await call('/api/staff/invitations', {method: 'POST', body: JSON.stringify({email: e.email, enquiry_id: e.id})}); view.route = 'accounts'; view.detail = null; ctx.navigate('accounts'); } catch { mount(); }
       }}));
     const reason = el('input', {id: 'del-reason', maxlength: '200'});

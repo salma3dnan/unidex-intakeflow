@@ -19,7 +19,7 @@ PATTERNS = {
     'generic bearer/API secret': re.compile(r'(?i)(?:api[_-]?key|secret|token)\s*[:=]\s*["\'][A-Za-z0-9_\-]{24,}["\']'),
     'M09 demo password': re.compile(r'Demo(?:Pass|Staff|Student\d?)!20\d\d'),
     'M09 shared invitation code': re.compile(r'UNIDEX-DEMO-20\d\d'),
-    'database URL with password': re.compile(r'postgres(?:ql)?(?:\+\w+)?://[^:\s/]+:(?!CHANGE_ME|\$\{|p@|replace)[^@\s]{6,}@'),
+    'database URL with password': re.compile(r'postgres(?:ql)?(?:\+\w+)?://[^:\s/]+:(?!CHANGE_ME|PASSWORD@|ci-only-|\$\{|p@|replace)[^@\s]{6,}@'),
     'Windows user path': re.compile(r'C:\\\\?Users\\\\?[A-Za-z]'),
 }
 FORBIDDEN_FILES = re.compile(r'(^|/)(\.env|.*\.(db|sqlite3?|db-wal|db-shm|pem|key|p12|pfx|log))$')

@@ -10,7 +10,10 @@
    "photographer": "Zukiman Mohamad",
    "photographer_url": "https://www.pexels.com/@umaraffan499/",
    "alt_ar": "منظر جوي لأفق كوالالمبور عند الفجر",
-   "alt_en": "Aerial view of the Kuala Lumpur skyline at dawn"
+   "alt_en": "Aerial view of the Kuala Lumpur skyline at dawn",
+   "width": 1600,
+   "height": 1067,
+   "bytes": 174062
   },
   "campus": {
    "file": "unidex-campus-sarawak.webp",
@@ -19,7 +22,10 @@
    "photographer": "Dr. John Taskinsoy",
    "photographer_url": "https://www.pexels.com/@johntask/",
    "alt_ar": "مبانٍ جامعية تحيط بها المساحات الخضراء وبحيرة في كوتا سامراهان، ساراواك، ماليزيا",
-   "alt_en": "University buildings with greenery and a lake in Kota Samarahan, Sarawak, Malaysia"
+   "alt_en": "University buildings with greenery and a lake in Kota Samarahan, Sarawak, Malaysia",
+   "width": 1000,
+   "height": 667,
+   "bytes": 55834
   },
   "classroom": {
    "file": "unidex-library-study.webp",
@@ -28,7 +34,10 @@
    "photographer": "Pixabay",
    "photographer_url": "https://www.pexels.com/@pixabay/",
    "alt_ar": "طلاب يدرسون في مكتبة جامعية",
-   "alt_en": "Students studying in a university library"
+   "alt_en": "Students studying in a university library",
+   "width": 1000,
+   "height": 667,
+   "bytes": 140296
   },
   "language": {
    "file": "unidex-english-workbooks.webp",
@@ -37,7 +46,10 @@
    "photographer": "Polina Tankilevitch",
    "photographer_url": "https://www.pexels.com/@polina-tankilevitch/",
    "alt_ar": "كتب تمارين باللغة الإنجليزية ومفكرة على مكتب خشبي",
-   "alt_en": "English workbooks and a planner on a wooden desk"
+   "alt_en": "English workbooks and a planner on a wooden desk",
+   "width": 1000,
+   "height": 667,
+   "bytes": 64624
   }
  }
 }

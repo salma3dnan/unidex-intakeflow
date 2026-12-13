@@ -34,6 +34,14 @@ only staff-approved updates; and a staff workspace for enquiries, cases, publica
 - **Student accounts**: pending accounts, identity-checked linking to a case (admin only), invitation list with revoke.
 - Case management, Publication Desk (private draft → exact preview → explicit confirmation → audited release/correction/withdrawal) and analytics, all carried over from M09.
 
+## Screenshots
+
+Captured by the automated browser acceptance run on a demonstration server (fictional data).
+
+| Student portal (Arabic) | Staff enquiry → case → invitation | Enquiry form, mobile |
+|---|---|---|
+| ![Student portal](docs/screenshots/student-portal-ar.png) | ![Staff workspace](docs/screenshots/staff-enquiry-invitation.png) | ![Contact form on a phone](docs/screenshots/contact-mobile-ar.png) |
+
 ## Technology
 
 Python 3.13 · FastAPI · Pydantic · SQLAlchemy 2 · Alembic · PostgreSQL (SQLite for local demos) · vanilla JavaScript ·
@@ -97,7 +105,7 @@ Migrations are additive. The app never creates or upgrades a schema on start-up;
 ## Testing
 
 ```bash
-PYTHONPATH=backend python -m pytest backend/tests -q --cov=backend/intakeflow       # 106 tests
+PYTHONPATH=backend python -m pytest backend/tests -q --cov=backend/intakeflow       # 108 tests
 for s in locale_smoke render_locale_smoke student_locale_smoke publication_locale_smoke preview_guard_m06 student_truthfulness_m06; do node scripts/$s.cjs; done
 python scripts/check_no_secrets.py
 # Browser acceptance — ONLY against a fresh disposable demo database:

@@ -160,12 +160,15 @@ def main():
             page.select_option('#enq-status', 'contacted'); page.fill('#enq-note', 'Emailed options.')
             page.locator('.enq-actions button[type=submit]').click()
             expect(page.locator('.inbox-flash')).to_be_visible()
-            page.locator('.enq-side .solid-button').click()
+            page.fill('#case-program', 'Bachelor of Engineering (to confirm)')
+            page.click('#open-case')
+            expect(page.locator('.inbox-flash')).to_contain_text('UN-')
+            page.click('#issue-invite')
             state['code'] = page.locator('.invite-code').text_content().strip()
             assert state['code'].startswith('UNX-')
             page.screenshot(path=str(OUT / 'staff-invitation.png'), full_page=True)
             state['staff_ctx'] = ctx; state['staff_page'] = page
-            return 'enquiry visible, status saved with note, personal invitation issued'
+            return 'enquiry visible, status saved with note, follow-up case opened, personal invitation issued'
         check('Staff enquiry triage and personal invitation', staff)
 
         # ------------------------------------------------------------ F. invitation registration and pending portal

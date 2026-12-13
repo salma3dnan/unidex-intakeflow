@@ -6,6 +6,27 @@
    "alt_en": "Aerial view of the Kuala Lumpur skyline at dawn",
    "width": 1600,
    "height": 1067
+  },
+  "campus": {
+   "file": "unidex-campus-sarawak.webp",
+   "alt_ar": "مبانٍ جامعية تحيط بها المساحات الخضراء وبحيرة في كوتا سامراهان، ساراواك، ماليزيا",
+   "alt_en": "University buildings with greenery and a lake in Kota Samarahan, Sarawak, Malaysia",
+   "width": 1000,
+   "height": 667
+  },
+  "classroom": {
+   "file": "unidex-library-study.webp",
+   "alt_ar": "طلاب يدرسون في مكتبة جامعية",
+   "alt_en": "Students studying in a university library",
+   "width": 1000,
+   "height": 667
+  },
+  "language": {
+   "file": "unidex-english-workbooks.webp",
+   "alt_ar": "كتب تمارين باللغة الإنجليزية ومفكرة على مكتب خشبي",
+   "alt_en": "English workbooks and a planner on a wooden desk",
+   "width": 1000,
+   "height": 667
   }
  }
 }
