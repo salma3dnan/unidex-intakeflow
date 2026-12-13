@@ -1,0 +1,5 @@
+priority_order,case_code,severity,rule,signal,supporting_evidence,proposed_action,as_of_utc
+1,IF-0004,urgent,INTAKE_DEPENDENCY,Intake approaching with open requirements,"{'type': 'case', 'id': 4, 'intake_date': '2026-12-02', 'unverified_documents': ['Funding evidence']}",Review unresolved requirements and confirm realistic options with relevant parties.,2026-11-20T14:00:00Z
+2,IF-0002,urgent,DOCUMENT_CORRECTION,Document needs correction,"{'type': 'document_requirement', 'id': 3, 'status': 'correction', 'correction_reason': 'mismatch'}",Request a corrected version and update its verification status.,2026-11-20T14:00:00Z
+3,IF-0001,urgent,OVERDUE_FOLLOWUP,Follow-up is overdue,"{'type': 'followup_task', 'id': 1, 'due_date': '2026-11-17'}",Complete the follow-up or agree a new due date.,2026-11-20T14:00:00Z
+4,IF-0005,info,UNKNOWN_INTAKE,Intended intake is unknown,"{'type': 'case', 'id': 5, 'intake_date': None}",Confirm the intended intake date.,2026-11-20T14:00:00Z

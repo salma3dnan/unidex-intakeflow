@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F3EC">
+  <meta name="description" content="IntakeFlow — تجربة تجريبية آمنة لمتابعة طلبك الدراسي">
+  <title>UNidex · متابعة طلبي</title>
+  <link rel="stylesheet" href="/assets/student.css">
+  <link rel="stylesheet" href="/assets/unidex-student.css">
+  <script src="/assets/i18n.js" defer></script>
+  <script src="/assets/student-i18n.js" defer></script>
+  <script src="/assets/student-view.js" defer></script>
+  <script src="/assets/student.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#student-main" data-student-i18n="skip">تجاوز إلى المحتوى</a>
+<div class="site">
+  <header class="student-header">
+    <a href="/" class="brand" aria-label="UNidex"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex"></a>
+    <div class="header-actions">
+      <span class="demo-note" data-student-i18n="demoTag">نسخة تجريبية</span>
+      <button id="language-button" type="button" class="outline-button" lang="en" aria-label="Switch to English">English</button>
+      <button id="student-logout" type="button" class="link-button" data-student-i18n="signOut" hidden>تسجيل الخروج</button>
+    </div>
+  </header>
+  <main id="student-main" tabindex="-1">
+    <div id="student-login" class="login-area">
+      <div class="intro">
+        <p class="kicker" data-student-i18n="introKicker">رحلتك الدراسية، خطوة بخطوة</p>
+        <h1 data-student-i18n="introTitle">تابع طلبك بوضوح واطمئنان.</h1>
+        <p class="lead" data-student-i18n="introLead">اعرف أين وصل طلبك، وما المطلوب منك، والخطوة القادمة. تظهر لك المعلومات المعتمدة للنشر فقط.</p>
+        <p class="scope-note" data-student-i18n="scope">بوابة طلاب تجريبية ببيانات وهمية. لا تُقدّم طلبات جامعية أو تأشيرات من هنا.</p>
+      </div>
+      <section class="login-panel" aria-labelledby="signin-heading">
+        <p class="kicker" data-student-i18n="accountKicker">مساحتك الخاصة</p>
+        <h2 id="signin-heading" data-student-i18n="signInTitle">تسجيل دخول الطالب</h2>
+        <p class="minor" data-student-i18n="signinHint">استخدم حساب التجربة المخصص لك.</p>
+        <form id="student-login-form">
+          <label for="student-username" data-student-i18n="username">اسم المستخدم</label>
+          <input id="student-username" name="username" dir="ltr" autocomplete="username" required maxlength="80" value="demo.student1">
+          <label for="student-password" data-student-i18n="password">كلمة المرور</label>
+          <input id="student-password" type="password" name="password" dir="ltr" autocomplete="current-password" required maxlength="200">
+          <button class="primary-button" id="student-login-button" type="submit" data-student-i18n="signIn">عرض طلبي</button>
+          <p class="error" id="student-login-error" role="alert"></p>
+        </form>
+      </section>
+    </div>
+    <div id="student-portal" hidden>
+      <div class="portal-head">
+        <p class="kicker" data-student-i18n="portalKicker">متابعة الطلب</p>
+        <h1 id="student-greeting"></h1>
+        <p class="minor" data-student-i18n="portalLead">هذا ملخص المعلومات التي نُشرت لك عن طلبك.</p>
+      </div>
+      <div id="student-feedback" role="status" aria-live="polite"></div>
+      <div id="student-content" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="footer" data-student-i18n="footer">معلومات تجريبية غير معتمدة من أي مؤسسة تعليمية. للحصول على تحديث رسمي، تواصل مع فريق المتابعة.</footer>
+</div>
+</body>
+</html>

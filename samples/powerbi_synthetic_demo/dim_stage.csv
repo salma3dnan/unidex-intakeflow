@@ -1,0 +1,9 @@
+stage_id,stage_name,sequence
+1,Inquiry,0
+2,Document collection,1
+3,Application submitted,2
+4,Application review,3
+5,Offer pending,4
+6,Visa preparation,5
+7,Arrival preparation,6
+8,Completed,7

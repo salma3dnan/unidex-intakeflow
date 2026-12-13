@@ -1,0 +1,200 @@
+from __future__ import annotations
+from datetime import date, datetime, timezone
+from sqlalchemy import Date, DateTime, ForeignKey, Integer, String, Text, UniqueConstraint, CheckConstraint, Boolean
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
+
+
+def utc_now():
+    return datetime.now(timezone.utc).replace(tzinfo=None)
+
+
+class Base(DeclarativeBase):
+    pass
+
+
+class Staff(Base):
+    __tablename__ = 'staff'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    username: Mapped[str] = mapped_column(String(80), unique=True, nullable=False)
+    display_name: Mapped[str] = mapped_column(String(100), nullable=False)
+    password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
+    role: Mapped[str] = mapped_column(String(20), nullable=False, default='staff')
+    __table_args__ = (CheckConstraint("role IN ('admin', 'staff')", name='ck_staff_role'),)
+
+
+class Partner(Base):
+    __tablename__ = 'partners'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    name: Mapped[str] = mapped_column(String(120), unique=True, nullable=False)
+
+
+class Stage(Base):
+    __tablename__ = 'stages'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    name: Mapped[str] = mapped_column(String(80), unique=True, nullable=False)
+    sequence: Mapped[int] = mapped_column(Integer, unique=True, nullable=False)
+
+
+class Case(Base):
+    __tablename__ = 'cases'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    code: Mapped[str] = mapped_column(String(16), unique=True, nullable=False)
+    student_alias: Mapped[str] = mapped_column(String(100), nullable=False)
+    program: Mapped[str] = mapped_column(String(120), nullable=False)
+    intake_date: Mapped[date | None] = mapped_column(Date, nullable=True)
+    assigned_staff_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id'), nullable=True)
+    partner_id: Mapped[int | None] = mapped_column(ForeignKey('partners.id'), nullable=True)
+    stage_id: Mapped[int] = mapped_column(ForeignKey('stages.id'), nullable=False)
+    stage_started_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    assigned_staff: Mapped[Staff | None] = relationship()
+    partner: Mapped[Partner | None] = relationship()
+    stage: Mapped[Stage] = relationship()
+    documents: Mapped[list[DocumentRequirement]] = relationship(back_populates='case', cascade='all, delete-orphan')
+    tasks: Mapped[list[FollowupTask]] = relationship(back_populates='case', cascade='all, delete-orphan')
+    events: Mapped[list[CaseEvent]] = relationship(back_populates='case')
+
+
+class DocumentRequirement(Base):
+    __tablename__ = 'document_requirements'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id', ondelete='CASCADE'), nullable=False)
+    label: Mapped[str] = mapped_column(String(120), nullable=False)
+    status: Mapped[str] = mapped_column(String(20), nullable=False, default='missing')
+    correction_reason: Mapped[str | None] = mapped_column(String(40))
+    updated_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    case: Mapped[Case] = relationship(back_populates='documents')
+    __table_args__ = (
+        CheckConstraint("status IN ('missing', 'received', 'correction', 'verified')", name='ck_doc_status'),
+        CheckConstraint("(status = 'correction' AND correction_reason IS NOT NULL AND correction_reason IN ('unreadable', 'expired', 'missing_page', 'mismatch', 'other')) OR (status <> 'correction' AND correction_reason IS NULL)", name='ck_doc_reason_consistency'),
+        UniqueConstraint('case_id','label',name='uq_case_document'))
+
+
+class FollowupTask(Base):
+    __tablename__ = 'followup_tasks'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id', ondelete='CASCADE'), nullable=False)
+    title: Mapped[str] = mapped_column(String(180), nullable=False)
+    due_date: Mapped[date] = mapped_column(Date, nullable=False)
+    completed_at: Mapped[datetime | None] = mapped_column(DateTime)
+    case: Mapped[Case] = relationship(back_populates='tasks')
+
+
+class CaseEvent(Base):
+    __tablename__ = 'case_events'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id', ondelete='RESTRICT'), nullable=False)
+    actor_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id'))
+    event_type: Mapped[str] = mapped_column(String(45), nullable=False)
+    message: Mapped[str] = mapped_column(String(300), nullable=False)
+    payload_json: Mapped[str] = mapped_column(Text, nullable=False, default='{}')
+    happened_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    case: Mapped[Case] = relationship(back_populates='events')
+    actor: Mapped[Staff | None] = relationship()
+
+
+class StudentAccount(Base):
+    """Separate identity realm; never use staff credentials for student routes."""
+    __tablename__ = 'student_accounts'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    username: Mapped[str] = mapped_column(String(80), unique=True, nullable=False)
+    display_name: Mapped[str] = mapped_column(String(100), nullable=False)
+    password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
+    case_id: Mapped[int | None] = mapped_column(ForeignKey('cases.id', ondelete='RESTRICT'), unique=True, nullable=True)
+    service_interest: Mapped[str | None] = mapped_column(String(32))
+    registration_state: Mapped[str] = mapped_column(String(30), nullable=False, default='linked')
+    registered_at: Mapped[datetime | None] = mapped_column(DateTime)
+    contact_verified: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    case: Mapped[Case | None] = relationship()
+    __table_args__ = (
+        CheckConstraint("registration_state IN ('pending_review','linked')",name='ck_student_registration_state'),
+        CheckConstraint("service_interest IN ('university','english','other') OR service_interest IS NULL",name='ck_student_service_interest'),
+    )
+
+
+class StudentAccountLink(Base):
+    """Append-only record of explicitly verified staff account-to-case association."""
+    __tablename__ = 'student_account_links'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    account_id: Mapped[int] = mapped_column(ForeignKey('student_accounts.id',ondelete='RESTRICT'),nullable=False,unique=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id',ondelete='RESTRICT'),nullable=False,unique=True)
+    staff_id: Mapped[int] = mapped_column(ForeignKey('staff.id',ondelete='RESTRICT'),nullable=False)
+    evidence_note: Mapped[str] = mapped_column(String(300),nullable=False)
+    linked_at: Mapped[datetime] = mapped_column(DateTime,nullable=False,default=utc_now)
+
+
+class StudentPublication(Base):
+    """An explicitly approved *snapshot*, not the current internal case state."""
+    __tablename__ = 'student_publications'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id', ondelete='RESTRICT'), unique=True, nullable=False)
+    reference: Mapped[str] = mapped_column(String(25), nullable=False)
+    program_ar: Mapped[str] = mapped_column(String(160), nullable=False)
+    program_en: Mapped[str] = mapped_column(String(160), nullable=False)
+    stage_ar: Mapped[str | None] = mapped_column(String(160))
+    stage_en: Mapped[str | None] = mapped_column(String(160))
+    summary_ar: Mapped[str] = mapped_column(String(500), nullable=False)
+    summary_en: Mapped[str] = mapped_column(String(500), nullable=False)
+    next_step_ar: Mapped[str | None] = mapped_column(String(500))
+    next_step_en: Mapped[str | None] = mapped_column(String(500))
+    action_required: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    published: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    published_at: Mapped[datetime | None] = mapped_column(DateTime)
+    requirements: Mapped[list[StudentPublicRequirement]] = relationship(back_populates='publication', cascade='all, delete-orphan')
+    milestones: Mapped[list[StudentPublicMilestone]] = relationship(back_populates='publication', cascade='all, delete-orphan')
+
+
+class StudentPublicRequirement(Base):
+    __tablename__ = 'student_public_requirements'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    publication_id: Mapped[int] = mapped_column(ForeignKey('student_publications.id', ondelete='CASCADE'), nullable=False)
+    label_ar: Mapped[str] = mapped_column(String(160), nullable=False)
+    label_en: Mapped[str] = mapped_column(String(160), nullable=False)
+    status: Mapped[str] = mapped_column(String(20), nullable=False)
+    instruction_ar: Mapped[str | None] = mapped_column(String(350))
+    instruction_en: Mapped[str | None] = mapped_column(String(350))
+    publication: Mapped[StudentPublication] = relationship(back_populates='requirements')
+    __table_args__ = (CheckConstraint("status IN ('needed','received','confirmed','unknown')", name='ck_student_public_req_status'),)
+
+
+class StudentPublicMilestone(Base):
+    __tablename__ = 'student_public_milestones'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    publication_id: Mapped[int] = mapped_column(ForeignKey('student_publications.id', ondelete='CASCADE'), nullable=False)
+    title_ar: Mapped[str] = mapped_column(String(160), nullable=False)
+    title_en: Mapped[str] = mapped_column(String(160), nullable=False)
+    occurred_on: Mapped[date | None] = mapped_column(Date)
+    description_ar: Mapped[str | None] = mapped_column(String(350))
+    description_en: Mapped[str | None] = mapped_column(String(350))
+    publication: Mapped[StudentPublication] = relationship(back_populates='milestones')
+
+class PublicationDraft(Base):
+    """Private editable candidate; never served from a student endpoint."""
+    __tablename__ = 'publication_drafts'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id', ondelete='RESTRICT'), unique=True, nullable=False)
+    revision: Mapped[int] = mapped_column(Integer, nullable=False, default=1)
+    base_head_version: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    content_json: Mapped[str] = mapped_column(Text, nullable=False)
+    updated_by_id: Mapped[int] = mapped_column(ForeignKey('staff.id', ondelete='RESTRICT'), nullable=False)
+    updated_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (CheckConstraint('revision > 0', name='ck_pub_draft_revision'),
+        CheckConstraint('base_head_version >= 0', name='ck_pub_draft_base'))
+
+
+class PublicationRecord(Base):
+    """Append-only audit and immutable payload of each release or withdrawal."""
+    __tablename__ = 'publication_records'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    case_id: Mapped[int] = mapped_column(ForeignKey('cases.id', ondelete='RESTRICT'), nullable=False)
+    version: Mapped[int] = mapped_column(Integer, nullable=False)
+    kind: Mapped[str] = mapped_column(String(24), nullable=False)
+    actor_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='RESTRICT'))
+    occurred_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    content_json: Mapped[str | None] = mapped_column(Text)
+    reason: Mapped[str | None] = mapped_column(String(300))
+    __table_args__ = (
+        UniqueConstraint('case_id', 'version', name='uq_publication_case_version'),
+        CheckConstraint("kind IN ('legacy_import','published','corrected','withdrawn')", name='ck_publication_kind'),
+        CheckConstraint('version > 0', name='ck_publication_version'),
+    )

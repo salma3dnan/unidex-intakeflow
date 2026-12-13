@@ -1,0 +1,14 @@
+requirement_id,case_id,document_type,current_status,correction_reason,last_recorded_at_utc,snapshot_as_of_utc
+1,1,Academic transcript,verified,,2026-11-20T13:47:12Z,2026-11-20T14:00:00Z
+2,1,Passport copy,verified,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+3,2,Passport copy,correction,mismatch,2026-11-20T13:47:12Z,2026-11-20T14:00:00Z
+4,2,Academic transcript,verified,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+5,3,Academic transcript,missing,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+6,3,Passport copy,received,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+7,4,Funding evidence,missing,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+8,4,Offer letter,verified,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+9,5,Programme preference,missing,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+10,6,Passport copy,verified,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+11,6,Academic transcript,received,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+12,7,Offer letter,verified,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z
+13,7,Arrival checklist,verified,,2026-11-18T13:40:17Z,2026-11-20T14:00:00Z

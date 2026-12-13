@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F3EC">
+  <meta name="description" content="IntakeFlow — مساحة داخلية تجريبية لمتابعة طلبات الطلاب وتحليل الإجراءات">
+  <title>UNidex · مساحة العمل</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/unidex-staff.css">
+  <script src="/assets/i18n.js" defer></script>
+  <script src="/assets/publication-desk-i18n.js" defer></script>
+  <script src="/assets/publication-desk.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" hidden data-i18n="skip">تجاوز إلى المحتوى الرئيسي</a>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <section id="login-screen" class="login-screen">
+    <div class="login-brand">
+      <div class="eyebrow" data-i18n="brandEyebrow">مساحة هادئة لإدارة ما يستحق الاهتمام</div>
+      <div class="login-logo"><span class="logo-symbol" aria-hidden="true"><i></i><i></i><i></i></span> <bdi dir="ltr">IntakeFlow<span class="logo-dot">.</span></bdi></div>
+      <h1 data-i18n-title="hero">من الاستفسار الأول إلى موعد الوصول.</h1>
+      <p data-i18n="heroLead">ليست مجرد قائمة طلاب؛ بل صورة يومية لما يحتاج إلى متابعة، وما تغيّر، وما الخطوة التالية.</p>
+      <div class="brand-caption" data-i18n="brandCaption">مكتب متابعة الطلبات / نموذج أولي ٠١</div>
+    </div>
+    <div class="login-box">
+      <div class="top-stripe"><span data-i18n="privateWorkspace">مساحة عمل داخلية للموظفين</span><span class="demo-pill" data-i18n="syntheticDemo">بيانات تجريبية</span></div>
+      <div class="login-language"><button type="button" class="language-toggle" data-language-toggle lang="en">English</button></div>
+      <h2 data-i18n="welcome">أهلًا بك في مساحة العمل</h2>
+      <p class="muted" data-i18n="loginLead">سجّل الدخول لمراجعة طلبات اليوم. جميع الأسماء والجهات المعروضة افتراضية.</p>
+      <form id="login-form">
+        <label for="username" data-i18n="username">اسم المستخدم</label>
+        <input id="username" name="username" value="demo.admin" dir="ltr" autocomplete="username" required>
+        <label for="password" data-i18n="password">كلمة المرور</label>
+        <input id="password" name="password" type="password" dir="ltr" autocomplete="current-password" required data-i18n-placeholder="passwordPlaceholder" placeholder="كلمة مرور النسخة التجريبية">
+        <button type="submit" class="solid-button full"><span data-i18n="login">الدخول إلى مساحة العمل</span><span aria-hidden="true">↗</span></button>
+        <div id="login-error" class="error-text" role="alert"></div>
+      </form>
+      <div class="login-foot" data-i18n="localOnly">نسخة محلية تجريبية · لا تحتوي على بيانات طلاب حقيقية</div>
+    </div>
+  </section>
+  <div id="app-shell" class="shell" hidden>
+    <header class="masthead">
+      <a href="#briefing" class="wordmark" id="home-logo" data-i18n-aria="home" aria-label="العودة إلى ملخص اليوم"><img src="/assets/brand/UNidex_official_logo_user_supplied.jpg" alt="UNidex"></a>
+      <span class="mast-subtitle" data-i18n="operations">فريق UNidex · متابعة الطلبات</span>
+      <div class="mast-actions"><span class="demo-pill" data-i18n="syntheticDemo">بيانات تجريبية</span><span id="account-name" class="account-name" dir="auto"></span><button type="button" class="language-toggle" data-language-toggle lang="en">English</button><button id="sign-out" class="text-button" type="button" data-i18n="signout">تسجيل الخروج</button></div>
+    </header>
+    <div class="workbench">
+      <aside class="left-rail" data-i18n-aria="workspace" aria-label="مساحة العمل">
+        <span class="rail-heading" data-i18n="workspace">مساحة العمل</span>
+        <nav data-i18n-aria="workspace" aria-label="مساحة العمل">
+          <button data-route="briefing" class="nav-item active" type="button"><span class="nav-number">01</span> <span data-i18n="briefingNav">ملخص اليوم</span></button>
+          <button data-route="cases" class="nav-item" type="button"><span class="nav-number">02</span> <span data-i18n="casesNav">طلبات الطلاب</span></button>
+          <button data-route="analytics" class="nav-item" type="button"><span class="nav-number">03</span> <span data-i18n="analyticsNav">سجل التحليلات</span></button>
+        </nav>
+        
+      </aside>
+      <main id="main" tabindex="-1">
+        <div id="page-error" class="error-banner" role="alert" hidden></div>
+        <div id="page-content" aria-live="off"><p class="muted" data-i18n="loading">جارٍ تحميل البيانات…</p></div>
+      </main>
+    </div>
+  </div>
+  <div id="dialog-backdrop" class="dialog-backdrop" hidden>
+    <section id="case-dialog" class="case-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1">
+      <div class="dialog-head"><span class="eyebrow" data-i18n="storyKicker">تفاصيل الطلب / سجل قابل للمراجعة</span><button id="close-dialog" class="icon-button" data-i18n-aria="closeDialog" aria-label="إغلاق تفاصيل الطلب" type="button">×</button></div>
+      <div id="dialog-content"></div>
+    </section>
+  </div>
+</body>
+</html>

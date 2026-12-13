@@ -1,0 +1,25 @@
+{
+  "synthetic_only": true,
+  "as_of_utc": "2026-11-20T14:00:00Z",
+  "source": "IntakeFlow migrated local synthetic demonstration database",
+  "file_row_counts": {
+    "dim_case": 7,
+    "dim_stage": 8,
+    "dim_staff": 2,
+    "dim_date": 115,
+    "fact_stage_transition": 2,
+    "fact_followup_snapshot": 7,
+    "fact_document_snapshot": 13,
+    "fact_document_correction": 1,
+    "decision_action_queue": 4
+  },
+  "privacy": "Student aliases, direct contact fields, credentials, document bodies, event messages, and free text notes omitted.",
+  "grain_note": "Case, follow-up and document tables are current-state snapshots. Stage transitions and corrections are event-level facts.",
+  "history_limit": "Stage entry timestamps are unknown for legacy stage-change events without an explicit entry timestamp. Current document state cannot reconstruct historical requirements.",
+  "stage_duration_quality": {
+    "exact_elapsed": 2,
+    "legacy_elapsed": 0,
+    "unknown_duration": 0
+  },
+  "no_customer_results": true
+}

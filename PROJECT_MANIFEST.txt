@@ -1,0 +1,40 @@
+IntakeFlow | Milestone 01 | 2026-11-20
+Synthetic prototype. Client not yet consulted; no deployment claim.
+
+.env.example                                                                 0e2aaf214f477a98e41a46281e0c5815a81f56fa53333ceeaa18dbf9f340d2be
+.gitignore                                                                   6540b90405812df5424715b09d27630d90d90767a68792a3ca52367c20f508a0
+Dockerfile                                                                   1a5c229619f38660ddf49ed24f3d021709b015ca5d098b75cd205f441264bfd8
+README.md                                                                    9f4c11dad288dc4e18f36a594dbaf2383a081b01c84c025a2cb057b40075835f
+alembic.ini                                                                  e429b8d08a5a8dd951dbcefb963aaab38e48e5a6f3836a093252d5de27e1013a
+backend/intakeflow/__init__.py                                               42b0927362b4a52389c8ab3b7b41c9120f17831f728412962d08de88b82d0104
+backend/intakeflow/analytics.py                                              aea8efe9b263f61e4e886a91d5675e8bfbce1ee75f38830e4d5206325c4baba2
+backend/intakeflow/attention.py                                              4bcf8134d2bbc8fbdc229bc685a3d5c01e9ccf5829d7e1cba2e0af8f51ffc182
+backend/intakeflow/db.py                                                     d6307c9c7f023ef33501cd310591f141b11712c5f6098aca4627a9738017caa7
+backend/intakeflow/main.py                                                   e4e847cb71b0fd7fdcacfd56ccbbde477b07ed65acab8a39ac0f2bc9a2558533
+backend/intakeflow/models.py                                                 49eb18b536671504fcb60ad3c11c36c11a87ded4f9b08ce447b6b0acf62594dd
+backend/intakeflow/seed.py                                                   88dc53f46a718005dfcd51ce9142ab84044025984f21d050044eb28f71f02b8d
+backend/requirements-dev.txt                                                 b2bbedefc881b2c01d032578d51431716c59c5bb7a37dd907876386ad40dfe67
+backend/requirements.txt                                                     37a2349e661c9fb4915129b9477772704bc2f4c490913fe1ccff05c6bf46f58f
+backend/tests/conftest.py                                                    15375864639186732295ea2880bf37ec691ccef51ab4518b05ca84b1bfcc1c5f
+backend/tests/test_flow.py                                                   abe35246071cb0c4cbb58b10d3a0b1b652abac0ebaa1c92c98bd0f7c4fdcc428
+docker-compose.yml                                                           a30cd3a675ebd2ac1c5204bc9d1fd083fc1db86da50d9fc96cac5fc85da6dcb4
+docs/ANALYTICS_DICTIONARY.md                                                 a7651461bf103e1ad5649d5040a14b9eb10e7c6b4ec0c407f7467d5449c0e94e
+docs/ARCHITECTURE.md                                                         48c0a601320fbc931a771d84a852e1ce6658ac571aca4e73605fe16b7ebd6981
+docs/CUSTOMER_ACCEPTANCE.md                                                  7d485175ad8eb039bc3d250330042c73cea45264d4d20d613966475c8bb2f54a
+docs/DISCOVERY.md                                                            7cb0f8aa4328e78f7a4656fe3d115cd7ddb7d6328ac035f08eafbd8842f2d94e
+docs/MVP_ACCEPTANCE.md                                                       b3b3bd22296d32cc91d115a8f3d4163dcf6c6970f384209ccb1f0a1d551b2115
+docs/PRIVACY_SECURITY.md                                                     4393953df058b823d7da9ea2c2ecbd07bfaf8a6779dc4f4c5e6468bc97b95e95
+docs/PRODUCT.md                                                              93d35586f7498a9bcbb22396fbf817880c8302f0d82e72c2ebfec3b69d3ec6b6
+docs/QA_EVIDENCE.md                                                          078f41a3eeee2a203f5f4c6620ee0e7ce841e86ef29dda3fc6f395e8f45d9d7b
+docs/REQUIREMENTS.md                                                         fa5d50e881ddc5336875e2327cca30f5b6f445502f5553f744b0e65cb1340ad2
+docs/UX_RESEARCH.md                                                          15e7397d25e5ea972b83682f5c2a3766731a7e0377a77f25836e9bf995742082
+frontend/app.js                                                              1015beb600500e8e872b54c63a300ac981faa2266b411c6efa81591f897cb864
+frontend/index.html                                                          b48dc12671c1f4776a1c9117de56ec6f29a9eedd8f7399998632bbc4e66bed24
+frontend/styles.css                                                          16a17e1955c3e809928aa42629c075fdced77e8a74c232afc288441daa5a051e
+migrations/env.py                                                            bb6e8b70df9e01fe88e4e53f3b59e3460e020aad5f3f1a8f4f15a086709782e0
+migrations/script.py.mako                                                    738f520224ab075d073f7db6ba62d661267f2b032d1274efb64769c66b8d15fc
+migrations/versions/594880aa8db5_initial_relational_schema.py                768ef0c8f97448e46b54fd84b4f31f8c3572150508a21b2f0ca77851e6fb65f2
+screenshots/README.md                                                        fb7384098c3cc1e6ff355f3ef47d7408df9f56af9e8d241c893d11b2035b1ad3
+scripts/browser_smoke.py                                                     596dfcc4031421d6bf00abc90c4cb5a7150bb6687e3578f7be74d2f597167bd9
+scripts/start-local.ps1                                                      5001290e0ab7a9eafe368173fcb35eabf3ccc7bd5892dbe4be027a2d238b6079
+sql/analytics_views.postgres.sql                                             43ba140cf6f7ebd8141f0f04a7e11fcc2482b349115e0f6043ac7c05b9be1a19
