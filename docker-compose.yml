@@ -1,30 +1,39 @@
+# Local production-like stack: PostgreSQL + app on http://127.0.0.1:8008.
+# Uses APP_ENV=development because it is plain HTTP on localhost; a real deployment sets APP_ENV=production
+# behind HTTPS (see docs/DEPLOYMENT.md). Values come from .env; nothing secret is written here.
 services:
   db:
     image: postgres:16-alpine
     restart: unless-stopped
     environment:
-      POSTGRES_DB: intakeflow
-      POSTGRES_USER: intakeflow
+      POSTGRES_DB: unidex
+      POSTGRES_USER: unidex
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
     volumes:
-      - intakeflow_pgdata:/var/lib/postgresql/data
+      - unidex_pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U intakeflow -d intakeflow"]
+      test: ["CMD-SHELL", "pg_isready -U unidex -d unidex"]
       interval: 5s
       timeout: 3s
       retries: 10
   api:
     build: .
     environment:
-      DATABASE_URL: postgresql+psycopg://intakeflow:${POSTGRES_PASSWORD}@db:5432/intakeflow
+      APP_ENV: ${APP_ENV:-development}
+      DATABASE_URL: postgresql+psycopg://unidex:${POSTGRES_PASSWORD}@db:5432/unidex
       SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in .env}
-      DEMO_PASSWORD: ${DEMO_PASSWORD:?Set DEMO_PASSWORD in .env}
-      DEMO_STAFF_PASSWORD: ${DEMO_STAFF_PASSWORD:?Set DEMO_STAFF_PASSWORD in .env}
-      COOKIE_SECURE: 'false'
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-}
+      DEMO_MODE: ${DEMO_MODE:-false}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}
+      DEMO_STAFF_PASSWORD: ${DEMO_STAFF_PASSWORD:-}
+      DEMO_STUDENT_PASSWORD: ${DEMO_STUDENT_PASSWORD:-}
+      DEMO_INVITATION_CODE: ${DEMO_INVITATION_CODE:-}
     ports:
       - "127.0.0.1:8008:8000"
     depends_on:
       db:
         condition: service_healthy
 volumes:
-  intakeflow_pgdata:
+  unidex_pgdata:

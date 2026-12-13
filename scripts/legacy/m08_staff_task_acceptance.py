@@ -3,7 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 import os,time,json
 BASE=os.environ['INTAKEFLOW_BASE_URL']
-CHROME=os.getenv('INTAKEFLOW_CHROMIUM',r'C:\Program Files\Google\Chrome\Application\chrome.exe')
+CHROME=os.getenv('INTAKEFLOW_CHROMIUM')
 OUT=Path('m08_task_results.json');results=[]
 with sync_playwright() as p:
     b=p.chromium.launch(headless=True,executable_path=CHROME)

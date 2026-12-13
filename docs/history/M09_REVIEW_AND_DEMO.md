@@ -6,9 +6,9 @@
 
 0:40–1:40 — Create a brand-new fictional student account in `/register`. Use a fresh `.test` email, a compliant password, and the visible local demo code. Log in. The student sees **حسابك قيد مراجعة الفريق**, not an invented university application. No email was sent.
 
-1:40–2:20 — Sign out. Sign in as `demo.student1` with `<redacted-M09-demo-password>`. Show the explicitly published case status, academic transcript action, next step and chronology; switch English and back.
+1:40–2:20 — Sign out. Sign in as `demo.student1` with `<demo password from your local .env>`. Show the explicitly published case status, academic transcript action, next step and chronology; switch English and back.
 
-2:20–4:20 — Sign out and sign in as `demo.admin` with `<redacted-M09-demo-password>`. Review today's exceptions and case 1 (Maya). Open Publication Desk, save a bilingual draft, preview the exact student UI, confirm and publish. Do not send emails or messages. Student can log in and see only the released update.
+2:20–4:20 — Sign out and sign in as `demo.admin` with `<demo password from your local .env>`. Review today's exceptions and case 1 (Maya). Open Publication Desk, save a bilingual draft, preview the exact student UI, confirm and publish. Do not send emails or messages. Student can log in and see only the released update.
 
 4:20–5:00 — Display operational analytics, clarify that values come from seven synthetic cases and cannot establish real performance, and ask the partners to validate stages, terminology and authorization.
 

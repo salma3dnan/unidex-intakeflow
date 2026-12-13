@@ -11,7 +11,7 @@
 
 ## Explicit limitations — NOT production ready
 
-- Only local demo mode permits new registration (seed_demo and `ENABLE_DEMO_REGISTRATION`); a demonstration invitation code (`<redacted-M09-shared-code>`) is shown on the form. This is **not secure identity verification**, is not suitable for live use, and is intentionally disabled for non-demo instances.
+- Only local demo mode permits new registration (seed_demo and `ENABLE_DEMO_REGISTRATION`); a demonstration invitation code (`<shared demo code — removed in M10>`) is shown on the form. This is **not secure identity verification**, is not suitable for live use, and is intentionally disabled for non-demo instances.
 - Email ownership is not verified; no verification email is sent, and no messaging integrations exist. Contact field is unverified.
 - Rate limiting is process-local (eight requests per five minutes per IP), **not** distributed; reverse-proxy, server-side abuse monitoring, persistent rate limits, deliverability, CAPTCHA policy, identity verification and credential recovery must be designed before public deployment.
 - `SESSION_SECRET` defaults to an ephemeral development-only value; real deployment requires secret management, HTTPS, secure cookies and audited session strategy.

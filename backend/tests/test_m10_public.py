@@ -190,3 +190,28 @@ def test_robots_and_sitemap(client):
     assert 'Disallow: /api/' in robots and 'Disallow: /staff' in robots and 'Sitemap:' in robots
     sitemap = client.get('/sitemap.xml').text
     assert '/universities/utm</loc>' in sitemap and '/staff' not in sitemap and '/student' not in sitemap
+
+
+# ---------------------------------------------------------------- retention job
+def test_retention_job_dry_run_then_apply(client, tmp_path):
+    import importlib.util, sys
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location('retention', Path(__file__).resolve().parents[2] / 'scripts' / 'retention.py')
+    retention = importlib.util.module_from_spec(spec); spec.loader.exec_module(retention)
+    client.post('/api/public/enquiries', json=ENQ)
+    client.post('/api/public/enquiries', json={**ENQ, 'email': 'keep@example.test'})
+    with client.app.state.Session() as s:
+        old, keep = s.scalars(select(Enquiry).order_by(Enquiry.id)).all()
+        old.status = 'closed'; old.updated_at = utc_now() - timedelta(days=400)
+        keep.status = 'closed'; keep.updated_at = utc_now() - timedelta(days=10)
+        ref = old.reference; s.commit()
+    url = client.app.state.db_url
+    assert retention.run(url, 365, 180, apply=False)['closed_enquiries'] == 1
+    with client.app.state.Session() as s:
+        assert s.scalar(select(Enquiry).where(Enquiry.reference == ref)) is not None  # dry run deletes nothing
+    report = retention.run(url, 365, 180, apply=True)
+    assert report['closed_enquiries'] == 1 and report['applied']
+    with client.app.state.Session() as s:
+        assert s.scalar(select(Enquiry).where(Enquiry.reference == ref)) is None
+        assert len(s.scalars(select(Enquiry)).all()) == 1
+        assert s.scalar(select(DeletionLog).where(DeletionLog.entity_reference == ref)).staff_id is None

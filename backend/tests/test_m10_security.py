@@ -72,7 +72,7 @@ def test_demo_registration_needs_an_explicit_code(monkeypatch, tmp_path):
         assert c.get('/api/public/registration').json()['demo_code'] is False
         r = c.post('/api/student/register', json={'display_name': 'Test Person', 'email': 'b@example.test',
                                                   'password': 'StrongPassword1', 'service_interest': 'english',
-                                                  'invitation_code': '<redacted-M09-shared-code>'})
+                                                  'invitation_code': 'UNIDEX-' + 'DEMO-2026'})  # the old M09 shared code must not work
         assert r.status_code == 403
 
 
@@ -84,7 +84,7 @@ def test_demo_seed_without_passwords_generates_random_ones(monkeypatch, tmp_path
     with TestClient(create_app(url, seed_demo=True)) as c:
         out = capsys.readouterr().out
         assert 'generated password for demo.admin' in out
-        for old in ('<redacted-M09-demo-password>', 'Test-Admin-Only-1A'):
+        for old in ('Demo' + 'Pass!2026', 'Test-Admin-Only-1A'):  # old M09 default must not work
             assert c.post('/api/auth/login', json={'username': 'demo.admin', 'password': old}).status_code == 401
 
 

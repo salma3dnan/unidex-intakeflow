@@ -2,11 +2,11 @@ import os  # demo credentials come from the same environment as the server (.env
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 BASE='http://127.0.0.1:8010'
-OUT=Path(r'<portfolio folder>\05-IntakeFlow-M08-UX\IntakeFlow\screenshots\m08-accessibility')
+OUT=Path(os.getenv('INTAKEFLOW_SCREENSHOT_DIR','m08-accessibility'))
 OUT.mkdir(parents=True,exist_ok=True)
 errors=[]
 with sync_playwright() as p:
-    browser=p.chromium.launch(headless=True,executable_path=r'C:\Program Files\Google\Chrome\Application\chrome.exe')
+    browser=p.chromium.launch(headless=True,executable_path=os.getenv('INTAKEFLOW_CHROME'))
     desktop=browser.new_context(viewport={'width':1366,'height':850})
     page=desktop.new_page()
     page.on('pageerror',lambda e: errors.append('staff: '+str(e)))

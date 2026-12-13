@@ -1,26 +1,45 @@
+# secrets and local configuration
 .env
 .env.*
 !.env.example
-__pycache__/
-*.pyc
-.pytest_cache/
-.venv/
-venv/
-node_modules/
-dist/
+*.pem
+*.key
+secrets/
+private/
+# local databases and backups
 *.db
 *.db-journal
 *.db-shm
 *.db-wal
 *.sqlite*
-.coverage
-playwright-report/
-test-results/
-private/
-uploads/
-secrets/
-.DS_Store
 *.bak
 *.bak.*
 .backups/
+backups/
+*.dump
+# uploads (none are supported; never store private documents in the repository)
+uploads/
+# Python / Node / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+node_modules/
+dist/
+build/
+# test and browser artifacts
+playwright-report/
+test-results/
+m10-screenshots/
+# logs
+*.log
 uvicorn*.log
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

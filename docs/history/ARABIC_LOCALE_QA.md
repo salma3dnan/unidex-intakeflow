@@ -62,7 +62,7 @@ Use a fresh separate synthetic M03 Arabic folder and database. The new archive s
 
 1. Open new local server (`scripts/start-local.ps1`) and browse to `http://127.0.0.1:8008`.
 2. In a clean browser profile: verify `html lang=ar dir=rtl`, sign-in heading, right-to-left layout and the **English** switch on first load.
-3. Invalid password: the error must appear in Arabic without erasing username. Valid admin sign-in: `demo.admin`/`<redacted-M09-demo-password>` (synthetic only).
+3. Invalid password: the error must appear in Arabic without erasing username. Valid admin sign-in: `demo.admin`/`<demo password from your local .env>` (synthetic only).
 4. Verify Arabic briefing, casebook search/filter, case dialog, document correction form validation, save event, stage change, analytical metrics and CSV export.
 5. Switch to **English**: verify LTR navigation, form labels, rule explanations, status messages and analytics, without signing out or changing stored case state.
 6. Switch back to العربية, refresh: verify the language preference persists; repeat in an independent browser profile to verify first visit defaults to Arabic.

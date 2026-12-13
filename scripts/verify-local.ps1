@@ -19,7 +19,7 @@ if (Get-Command node -ErrorAction SilentlyContinue) {
     & node (Join-Path $root "scripts\$script")
     if ($LASTEXITCODE -ne 0) { throw "M06 behavioral regression failed: $script" }
   }
-  foreach ($script in @('app.js','student.js','student-view.js','publication-desk.js','publication-preview.js')) {
+  foreach ($script in @('app.js','student.js','student-view.js','publication-desk.js','publication-preview.js','staff-inbox.js','unidex.js','site\site.js')) {
     & node --check (Join-Path $root "frontend\$script")
     if ($LASTEXITCODE -ne 0) { throw "JavaScript syntax failed: $script" }
   }
@@ -27,8 +27,9 @@ if (Get-Command node -ErrorAction SilentlyContinue) {
 if ($env:INTAKEFLOW_DISPOSABLE_BROWSER_DB -eq '1') {
   Write-Warning 'Explicit opt-in: browser verification will MODIFY CASE 1 in the RUNNING SYNTHETIC DATABASE.'
   & $py -m playwright install chromium
+  if (-not $env:DEMO_PASSWORD -or -not $env:DEMO_STUDENT_PASSWORD) { throw 'Set DEMO_PASSWORD and DEMO_STUDENT_PASSWORD to the values used by the running demo server.' }
   if ($LASTEXITCODE -ne 0) { throw 'Chromium installation failed.' }
-  & $py scripts\publication_browser_smoke.py
+  & $py scripts\m10_browser_acceptance.py
   if ($LASTEXITCODE -ne 0) { throw 'Real browser acceptance FAILED or was blocked. Do not claim screenshots.' }
 } else {
   Write-Warning 'Browser test NOT RUN. On a fresh disposable demo DB only, set INTAKEFLOW_DISPOSABLE_BROWSER_DB=1 and repeat.'

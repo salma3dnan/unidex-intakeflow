@@ -78,8 +78,9 @@ def labels(kind: str, keys):
 def load() -> dict:
     data = json.loads(DATA.read_text(encoding='utf-8'))
     for item in data['institutions']:
-        assert item['type'] in LABELS['type'] and item['state'] in LABELS['state'], item['slug']
-        assert set(item['levels']) <= set(LABELS['level']) and set(item['fields']) <= set(LABELS['field']), item['slug']
+        if item['type'] not in LABELS['type'] or item['state'] not in LABELS['state'] \
+                or not set(item['levels']) <= set(LABELS['level']) or not set(item['fields']) <= set(LABELS['field']):
+            raise ValueError(f"catalog.json: unknown label in {item['slug']}")
     return data
 
 
