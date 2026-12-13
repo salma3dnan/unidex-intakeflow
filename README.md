@@ -68,15 +68,15 @@ cp .env.example .env                                  # then edit: set SESSION_S
 export PYTHONPATH=backend APP_ENV=development DEMO_MODE=true \
        DATABASE_URL=sqlite:///./backend/unidex_demo.db SESSION_SECRET=$(python -c "import secrets;print(secrets.token_urlsafe(48))")
 python -m alembic upgrade head
-python -m uvicorn intakeflow.main:app --host 127.0.0.1 --port 8008
+python -m uvicorn intakeflow.main:app --host 127.0.0.1 --port 8040
 ```
 
-Open <http://127.0.0.1:8008>. Demo accounts are `demo.admin`, `demo.staff`, `demo.student1`–`demo.student3`.
+Open <http://127.0.0.1:8040>. Demo accounts are `demo.admin`, `demo.staff`, `demo.student1`–`demo.student3`.
 Their passwords come from `DEMO_*_PASSWORD` in your `.env`; if unset, random passwords are printed once in the server console.
 **There are no default passwords in the code.**
 
 Windows (PowerShell): `powershell -ExecutionPolicy RemoteSigned -File .\scripts\start-local.ps1` — it reads `.env`, creates `.venv`,
-migrates a separate demo database and starts the server on port 8008.
+migrates a separate demo database and starts the server on port 8040 (older UNidex projects use 8008).
 
 Docker (PostgreSQL + app): `cp .env.example .env`, set `POSTGRES_PASSWORD` and `SESSION_SECRET`, then `docker compose up --build`.
 
@@ -109,7 +109,7 @@ PYTHONPATH=backend python -m pytest backend/tests -q --cov=backend/intakeflow   
 for s in locale_smoke render_locale_smoke student_locale_smoke publication_locale_smoke preview_guard_m06 student_truthfulness_m06; do node scripts/$s.cjs; done
 python scripts/check_no_secrets.py
 # Browser acceptance — ONLY against a fresh disposable demo database:
-INTAKEFLOW_BASE_URL=http://127.0.0.1:8008 INTAKEFLOW_DISPOSABLE_BROWSER_DB=1 DEMO_PASSWORD=... DEMO_STUDENT_PASSWORD=... \
+INTAKEFLOW_BASE_URL=http://127.0.0.1:8040 INTAKEFLOW_DISPOSABLE_BROWSER_DB=1 DEMO_PASSWORD=... DEMO_STUDENT_PASSWORD=... \
 INTAKEFLOW_AXE=node_modules/axe-core/axe.min.js python scripts/m10_browser_acceptance.py
 ```
 

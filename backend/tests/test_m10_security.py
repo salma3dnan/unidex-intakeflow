@@ -158,3 +158,18 @@ def test_production_health_hides_internal_details(monkeypatch, tmp_path):
     with TestClient(app) as c:
         assert c.get('/api/health').json() == {'status': 'ok'}
         assert c.get('/api/ready').json() == {'status': 'ready'}
+
+
+def test_registration_mode_reports_closed_state_without_opening_anything(monkeypatch, tmp_path):
+    """The register page hides the form only when both routes are off; nothing here enables open sign-up."""
+    monkeypatch.setenv('ENABLE_INVITATION_REGISTRATION', 'false')
+    monkeypatch.delenv('DEMO_INVITATION_CODE', raising=False)
+    url = f'sqlite:///{tmp_path/"closed.db"}'
+    migrate_test_sqlite(url)
+    with TestClient(create_app(url, seed_demo=True)) as c:
+        assert c.get('/api/public/registration').json() == {'personal_invitation': False, 'demo_code': False}
+        r = c.post('/api/student/register', json={'display_name': 'Closed Test', 'email': 'closed@example.test', 'password': 'StrongPassword1',
+                                                  'service_interest': 'english', 'invitation_code': 'UNX-AAAA-BBBB-CCCC-DDDD'})
+        assert r.status_code == 404
+        page = c.get('/register').text
+        assert 'id="registration-closed"' in page and 'href="/contact"' in page

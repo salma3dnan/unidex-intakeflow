@@ -21,7 +21,7 @@ if (-not $env:SESSION_SECRET) {
   $env:SESSION_SECRET = [Convert]::ToBase64String($bytes)
   Write-Warning 'SESSION_SECRET not set: a temporary one was generated; sessions and invitation codes end when this window closes.'
 }
-$port = if ($env:PORT) { $env:PORT } else { '8008' }
+$port = if ($env:PORT) { $env:PORT } else { '8040' }
 
 if (-not (Test-Path '.venv\Scripts\python.exe')) {
   python -m venv .venv
