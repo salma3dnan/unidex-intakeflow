@@ -6,7 +6,7 @@ import os, shutil
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 
-BASE=os.getenv('INTAKEFLOW_BASE_URL','http://127.0.0.1:8008')
+BASE=os.environ['INTAKEFLOW_BASE_URL']
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'screenshots'/'m06-real-browser'
 
@@ -24,7 +24,7 @@ def run():
             OUT.mkdir(parents=True,exist_ok=True)
             page.screenshot(path=str(OUT/'00-staff-login-ar.png'),full_page=True)
             assert page.locator('html').get_attribute('dir')=='rtl'
-            page.locator('#password').fill('<redacted-M09-demo-password>')
+            page.locator('#password').fill(os.environ['DEMO_PASSWORD'])
             page.locator('#login-form button[type=submit]').click()
             page.locator('button[data-route=cases]').first.wait_for(state='visible')
             page.screenshot(path=str(OUT/'01-briefing-ar.png'),full_page=True)
@@ -67,7 +67,7 @@ def run():
             s.goto(BASE+'/student',wait_until='networkidle')
             s.screenshot(path=str(OUT/'03-student-login-ar.png'),full_page=True)
             assert s.locator('html').get_attribute('dir')=='rtl'
-            s.locator('#student-password').fill('<redacted-M09-demo-password>')
+            s.locator('#student-password').fill(os.environ['DEMO_STUDENT_PASSWORD'])
             s.locator('#student-login-button').click()
             s.get_by_text('الطلب قيد المتابعة. يرجى تقديم نسخة أوضح من السجل الأكاديمي.').wait_for()
             assert s.get_by_role('heading',name='ما الخطوة التالية؟').is_visible()
@@ -82,7 +82,7 @@ def run():
             mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
             m=mobile.new_page();m.on('pageerror',lambda e:errors.append('mobile: '+str(e)))
             m.goto(BASE+'/student',wait_until='networkidle')
-            m.locator('#student-password').fill('<redacted-M09-demo-password>');m.locator('#student-login-button').click()
+            m.locator('#student-password').fill(os.environ['DEMO_STUDENT_PASSWORD']);m.locator('#student-login-button').click()
             m.locator('.main-status').wait_for(state='visible')
             assert m.locator('html').get_attribute('dir')=='rtl'
             assert not m.evaluate('document.documentElement.scrollWidth > innerWidth + 2')

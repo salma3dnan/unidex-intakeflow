@@ -1,10 +1,10 @@
 """Run against a DISPOSABLE synthetic IntakeFlow server; edits its demo case 1.
 Set INTAKEFLOW_BASE_URL (default http://127.0.0.1:8008). Uses no real data.
 """
-import os
+import os  # demo credentials come from the same environment as the server (.env); none are hard-coded
 import httpx
 
-BASE=os.getenv('INTAKEFLOW_BASE_URL','http://127.0.0.1:8008')
+BASE=os.environ['INTAKEFLOW_BASE_URL']
 
 def ok(response, expected=200):
     assert response.status_code==expected,(response.status_code,response.text[:400])
@@ -13,9 +13,9 @@ def ok(response, expected=200):
 def run():
     with httpx.Client(base_url=BASE,timeout=20) as staff, httpx.Client(base_url=BASE,timeout=20) as student:
         ok(staff.get('/api/health'))
-        login=ok(staff.post('/api/auth/login',json={'username':'demo.admin','password':'<redacted-M09-demo-password>'}))
+        login=ok(staff.post('/api/auth/login',json={'username':'demo.admin','password':os.environ['DEMO_PASSWORD']}))
         headers={'X-CSRF-Token':login['csrf']}
-        ok(student.post('/api/student/auth/login',json={'username':'demo.student1','password':'<redacted-M09-demo-password>'}))
+        ok(student.post('/api/student/auth/login',json={'username':'demo.student1','password':os.environ['DEMO_STUDENT_PASSWORD']}))
         original=ok(student.get('/api/student/overview'))
         c=ok(staff.get('/api/cases/1'))
         doc=next(d for d in c['documents'] if d['status']=='correction')

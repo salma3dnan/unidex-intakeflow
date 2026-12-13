@@ -1,3 +1,4 @@
+import os  # demo credentials come from the same environment as the server (.env); none are hard-coded
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 BASE='http://127.0.0.1:8010'
@@ -17,7 +18,7 @@ with sync_playwright() as p:
     assert page.locator('#username').input_value()=='demo.admin'
     assert page.locator('#password').input_value()=='incorrect-example'
     page.screenshot(path=str(OUT/'01-invalid-staff-login-ar.png'),full_page=True)
-    page.locator('#password').fill('<redacted-M09-demo-password>')
+    page.locator('#password').fill(os.environ['DEMO_PASSWORD'])
     page.locator('#login-form button[type=submit]').click()
     expect(page.locator('#app-shell')).to_be_visible(timeout=15000)
     page.locator('button[data-route=cases]').first.click()
@@ -48,7 +49,7 @@ with sync_playwright() as p:
     student.locator('#student-login-button').click()
     expect(student.locator('#student-login-error')).not_to_be_empty(timeout=10000)
     student.screenshot(path=str(OUT/'03-invalid-student-login-ar.png'),full_page=True)
-    student.locator('#student-password').fill('<redacted-M09-demo-password>')
+    student.locator('#student-password').fill(os.environ['DEMO_STUDENT_PASSWORD'])
     student.locator('#student-login-button').click()
     expect(student.locator('main')).to_contain_text('آخر تحديث',timeout=15000)
     assert student.locator('html').get_attribute('dir')=='rtl'

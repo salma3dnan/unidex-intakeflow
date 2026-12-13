@@ -2,6 +2,7 @@
 
 Not a browser test. Example: python scripts/http_live_smoke.py --base http://127.0.0.1:8009
 """
+import os  # demo credentials come from the same environment as the server (.env); none are hard-coded
 import argparse
 import csv
 import io
@@ -13,7 +14,7 @@ def run(base):
     with httpx.Client(base_url=base, timeout=10.0, follow_redirects=False) as client:
         health = client.get('/api/health')
         assert health.status_code == 200 and health.json()['status'] == 'ok', health.text
-        login = client.post('/api/auth/login', json={'username':'demo.admin','password':'<redacted-M09-demo-password>'})
+        login = client.post('/api/auth/login', json={'username':'demo.admin','password':os.environ['DEMO_PASSWORD']})
         assert login.status_code == 200, login.text
         csrf = {'X-CSRF-Token': login.json()['csrf']}
         before = client.get('/api/cases/1')

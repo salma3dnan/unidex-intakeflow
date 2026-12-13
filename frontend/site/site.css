@@ -1,7 +1,7 @@
 @import url('/assets/site/fonts.css');
 /* UNidex public site — M10. Brand tokens from docs/M09_DESIGN_RESEARCH_AND_DECISIONS.md. */
 :root{
- --blue:#00468B;--blue-deep:#00396F;--blue-ink:#0B2F55;--gold:#EBB000;--gold-soft:#FFF6D9;--ink:#263238;--muted:#566578;
+ --blue:#00468B;--blue-deep:#00396F;--blue-ink:#0B2F55;--gold:#EBB000;--gold-soft:#FFF6D9;--gold-text:#7A5A00;--ink:#263238;--muted:#566578;
  --bg:#F5F8FC;--line:#DCE4EE;--white:#fff;--ok:#1E6B43;--ok-bg:#E8F5EE;--danger:#8D2D22;--danger-bg:#FFF1EE;
  --font:'Tajawal',system-ui,'Segoe UI',Arial,sans-serif;--head:'Alexandria','Tajawal',system-ui,sans-serif;
  --wrap:1180px;--gut:clamp(18px,4vw,40px);--r:8px
@@ -22,6 +22,7 @@ p{margin:0 0 1em}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 [hidden]{display:none!important}
+[tabindex="-1"],input,select,textarea,:target{scroll-margin-top:110px}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;top:-60px;inset-inline-start:16px;background:var(--white);color:var(--blue);padding:8px 14px;z-index:60;border:2px solid var(--blue);border-radius:var(--r);font-weight:700}
 .skip:focus{top:10px}
@@ -107,7 +108,7 @@ html[lang=en] .eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:.
 .service-tile:hover{border-top-color:var(--gold);box-shadow:0 6px 18px rgba(0,70,139,.07)}
 .service-tile h3{margin:0;color:var(--blue)}
 .service-tile p{margin:0;color:var(--muted);font-size:.95rem}
-.service-tile .num{font:700 .8rem var(--head);color:var(--gold);letter-spacing:.06em}
+.service-tile .num{font:700 .8rem var(--head);color:var(--gold-text);letter-spacing:.06em}
 .entry-card{display:grid;grid-template-rows:auto 1fr auto;background:var(--white);border:1px solid var(--line);text-decoration:none;color:var(--ink);overflow:hidden}
 .entry-card .photo-slot{aspect-ratio:16/9;background:linear-gradient(0deg,var(--bg),var(--bg));border-bottom:1px solid var(--line);position:relative}
 .entry-card .photo-slot:before{content:'';position:absolute;inset:auto 0 0 0;height:4px;background:var(--gold)}
@@ -125,7 +126,7 @@ html[lang=en] .eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:.
 .journey li{padding:18px 16px 0 0;position:relative}
 html[lang=ar] .journey li{padding:18px 0 0 16px}
 .journey li:before{content:'';position:absolute;top:-8px;inset-inline-start:0;width:14px;height:14px;border-radius:50%;background:var(--white);border:3px solid var(--blue)}
-.journey .step{font:700 .78rem var(--head);color:var(--gold);display:block;margin-bottom:2px}
+.journey .step{font:700 .78rem var(--head);color:var(--gold-text);display:block;margin-bottom:2px}
 .journey h3{font-size:1.02rem;margin-bottom:4px}
 .journey p{font-size:.92rem;color:var(--muted);margin:0}
 
@@ -208,7 +209,7 @@ dl.facts dt{font-weight:800;color:var(--muted);font-size:.92rem}
 .guide-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .guide-stage{padding:28px 0;border-top:1px solid var(--line);scroll-margin-top:96px}
 .guide-stage:first-child{border-top:0;padding-top:0}
-.stage-num{font:700 .8rem var(--head);color:var(--gold)}
+.stage-num{font:700 .8rem var(--head);color:var(--gold-text)}
 .who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
 .who div{background:var(--bg);padding:12px 14px;font-size:.93rem}
 .who strong{display:block;color:var(--blue-ink);font-size:.82rem}

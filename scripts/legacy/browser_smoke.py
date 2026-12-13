@@ -3,14 +3,14 @@
 Captures REAL screenshots only after Chromium successfully renders the application.
 Requires fresh demo data because it updates IF-0001. Uses both language modes and mobile.
 """
-import os
+import os  # demo credentials come from the same environment as the server (.env); none are hard-coded
 import re
 import shutil
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE=os.getenv('INTAKEFLOW_BASE_URL','http://127.0.0.1:8008')
+BASE=os.environ['INTAKEFLOW_BASE_URL']
 
 
 def run():
@@ -39,7 +39,7 @@ def run():
         page.get_by_role('button',name='الدخول إلى مساحة العمل').click()
         assert page.get_by_text('اسم المستخدم أو كلمة المرور غير صحيحة.').is_visible()
         assert page.locator('#username').input_value()=='demo.admin'
-        page.locator('#password').fill('<redacted-M09-demo-password>')
+        page.locator('#password').fill(os.environ['DEMO_PASSWORD'])
         page.get_by_role('button',name='الدخول إلى مساحة العمل').click()
         page.get_by_role('heading',name=re.compile('ما يحتاج إلى')).wait_for(timeout=10000)
         assert page.get_by_role('heading',name='الأولوية الآن').is_visible()
@@ -102,7 +102,7 @@ def run():
         phone.goto(BASE,wait_until='networkidle')
         assert phone.locator('html').get_attribute('dir')=='rtl'
         assert not phone.evaluate('document.documentElement.scrollWidth > innerWidth + 2'), 'mobile login horizontal overflow'
-        phone.locator('#password').fill('<redacted-M09-demo-password>')
+        phone.locator('#password').fill(os.environ['DEMO_PASSWORD'])
         phone.get_by_role('button',name='الدخول إلى مساحة العمل').click()
         phone.get_by_role('heading',name=re.compile('ما يحتاج إلى')).wait_for(timeout=10000)
         assert not phone.evaluate('document.documentElement.scrollWidth > innerWidth + 2'), 'mobile briefing horizontal overflow'

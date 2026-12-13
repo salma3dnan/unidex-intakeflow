@@ -77,6 +77,6 @@ $('language-button').addEventListener('click',()=>{
   i18n.switchLanguage();render();$('student-login-button').textContent=i18n.t('signIn');
   if($('student-login-error').textContent)$('student-login-error').textContent=i18n.t('invalidCredentials');
 });
-async function start(){i18n.apply();$('student-login').hidden=true;try{const me=await api('/me');csrf=me.csrf;student=me.student;showPortal();await loadOverview()}catch{window.location.replace('/login')}}
+async function start(){i18n.apply();fetch('/api/health',{credentials:'same-origin'}).then(r=>r.ok?r.json():null).then(h=>{if(!h||!h.demo_mode){const f=document.querySelector('.footer');if(f)f.hidden=true}}).catch(()=>{});$('student-login').hidden=true;try{const me=await api('/me');csrf=me.csrf;student=me.student;showPortal();await loadOverview()}catch{window.location.replace('/login')}}
 start();
 })();

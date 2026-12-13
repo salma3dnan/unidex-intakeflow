@@ -2,7 +2,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 import os,time,json
-BASE=os.getenv('INTAKEFLOW_BASE_URL','http://127.0.0.1:8010')
+BASE=os.environ['INTAKEFLOW_BASE_URL']
 CHROME=os.getenv('INTAKEFLOW_CHROMIUM',r'C:\Program Files\Google\Chrome\Application\chrome.exe')
 OUT=Path('m08_task_results.json');results=[]
 with sync_playwright() as p:
@@ -11,7 +11,7 @@ with sync_playwright() as p:
     errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     page.on('dialog',lambda d:d.accept())
     page.goto(BASE,wait_until='networkidle')
-    page.locator('#password').fill('<redacted-M09-demo-password>')
+    page.locator('#password').fill(os.environ['DEMO_PASSWORD'])
     page.locator('#login-form button[type=submit]').click()
     expect(page.locator('button[data-route=cases]').first).to_be_visible(timeout=10000)
     def result(label,n,start,detail):
