@@ -2,7 +2,20 @@ from sqlalchemy import create_engine, event
 from sqlalchemy.orm import sessionmaker
 
 
+def normalize_database_url(url: str) -> str:
+    """Use the installed psycopg 3 driver for plain PostgreSQL URLs.
+
+    Hosting providers such as Render hand out ``postgres://`` or ``postgresql://``
+    connection strings, which SQLAlchemy would map to the psycopg2 driver (not installed).
+    """
+    for prefix in ('postgres://', 'postgresql://'):
+        if url.startswith(prefix):
+            return 'postgresql+psycopg://' + url[len(prefix):]
+    return url
+
+
 def make_session_factory(url: str):
+    url = normalize_database_url(url)
     kw = {'connect_args': {'check_same_thread': False}} if url.startswith('sqlite') else {}
     engine = create_engine(url, pool_pre_ping=True, **kw)
     if url.startswith('sqlite'):

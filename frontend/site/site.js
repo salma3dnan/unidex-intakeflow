@@ -61,7 +61,7 @@ function initShell() {
   }
   $$('[data-year]').forEach(n => { n.textContent = String(new Date().getFullYear()); });
   fetch('/api/health', {credentials: 'same-origin'}).then(r => r.ok ? r.json() : null).then(h => {
-    if (h && h.demo_mode) { const b = $('#env-banner'); if (b) b.hidden = false; }
+    if (h && (h.demo_mode || h.staging_notice)) { const b = $('#env-banner'); if (b) b.hidden = false; }
   }).catch(() => {});
   loadPhotos();
 }

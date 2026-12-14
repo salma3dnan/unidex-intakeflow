@@ -244,8 +244,9 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
 
     @app.get('/api/health')
     def health():
-        if settings.is_production: return {'status':'ok'}
-        return {'status':'ok','demo_mode':seed_demo,'environment':settings.env,'database':'sqlite' if db_url.startswith('sqlite') else 'postgresql'}
+        notice={'staging_notice':True} if settings.staging_notice else {}
+        if settings.is_production: return {'status':'ok',**notice}
+        return {'status':'ok',**notice,'demo_mode':seed_demo,'environment':settings.env,'database':'sqlite' if db_url.startswith('sqlite') else 'postgresql'}
 
     @app.get('/api/ready')
     def ready(session=Depends(get_session)):

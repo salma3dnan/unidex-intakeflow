@@ -43,6 +43,7 @@ class Settings:
     demo_invitation_code: str | None
     invitation_registration_enabled: bool
     public_base_url: str | None
+    staging_notice: bool = False
     problems: tuple[str, ...] = field(default_factory=tuple)
 
     @property
@@ -62,7 +63,9 @@ def load_settings(database_url: str, seed_demo: bool | None = None) -> Settings:
     secret = raw_secret or secrets.token_urlsafe(48)
 
     cookie_secure = _flag('COOKIE_SECURE', env == 'production')
-    hosts = tuple(h.strip() for h in (os.getenv('ALLOWED_HOSTS') or '').split(',') if h.strip())
+    # ALLOWED_HOSTS wins; on Render the platform-set service hostname is the fallback.
+    raw_hosts = os.getenv('ALLOWED_HOSTS') or os.getenv('RENDER_EXTERNAL_HOSTNAME') or ''
+    hosts = tuple(h.strip() for h in raw_hosts.split(',') if h.strip())
 
     demo_code = (os.getenv('DEMO_INVITATION_CODE') or '').strip() or None
     demo_registration = demo_mode and _flag('ENABLE_DEMO_REGISTRATION', True) and demo_code is not None
@@ -93,5 +96,6 @@ def load_settings(database_url: str, seed_demo: bool | None = None) -> Settings:
                     session_secret_ephemeral=ephemeral, cookie_secure=cookie_secure, allowed_hosts=hosts,
                     demo_registration_enabled=demo_registration, demo_invitation_code=demo_code if demo_mode else None,
                     invitation_registration_enabled=invitation_registration,
-                    public_base_url=(os.getenv('PUBLIC_BASE_URL') or '').rstrip('/') or None,
+                    staging_notice=_flag('STAGING_NOTICE', False),
+                    public_base_url=(os.getenv('PUBLIC_BASE_URL') or os.getenv('RENDER_EXTERNAL_URL') or '').rstrip('/') or None,
                     problems=tuple(problems))

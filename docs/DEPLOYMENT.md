@@ -47,6 +47,28 @@ The app refuses to start if any production rule is broken and prints which one.
 6. **Verify** on staging: `/api/ready` returns 200; response headers include CSP and HSTS; sign-in throttling returns 429 after repeated failures; the enquiry form works; then run `scripts/m10_browser_acceptance.py` against a **separate disposable demo** instance, never against staging or production data.
 7. **Production:** repeat with a new database and new secrets after UNidex sign-off.
 
+## Free staging on Render + Neon (demo / synthetic data only)
+
+`render.yaml` describes a **free** staging deployment: one Docker web service on Render's Free instance
+type (Singapore) and an external **Neon Free** PostgreSQL project (Singapore, PostgreSQL 16). It is meant for
+demonstrations with synthetic test data, not for real student records.
+
+1. Neon: create a Free project in `aws-ap-southeast-1`, PostgreSQL 16; copy the **direct** (non-pooled)
+   connection string with `sslmode=require`.
+2. Render: **New → Blueprint**, select this repository, confirm the single Free web service, and paste the Neon
+   connection string as `DATABASE_URL`. Render generates `SESSION_SECRET`; plain `postgresql://` URLs are mapped
+   to the psycopg 3 driver automatically, and `ALLOWED_HOSTS`/`PUBLIC_BASE_URL` default to the service's
+   `*.onrender.com` host name.
+3. Deploy manually. The container applies migrations, then starts; `/api/ready` is the health check.
+4. Free instances have no Shell: create the first administrator from a trusted computer with the same
+   `DATABASE_URL`: `python scripts/bootstrap_admin.py`.
+5. `STAGING_NOTICE=true` shows a banner on public pages, sign-in, registration and the student portal asking
+   visitors not to submit real information. Registration stays invitation-only.
+6. Never set `DEMO_MODE`, `DEMO_INVITATION_CODE` or `DEMO_*_PASSWORD`: production mode refuses to start with them.
+7. Limits (free tiers): the web service sleeps after 15 idle minutes (first request then takes about a minute);
+   Neon Free has 1 GB storage, 100 CU-hours/month and a 6-hour restore window. Take a `pg_dump` before changes.
+   For real student data, move to paid, backed-up hosting first.
+
 ## Upgrading an existing M09 database
 
 1. Back up the database (`pg_dump` / copy the SQLite file) and keep the backup offline.
