@@ -1,0 +1,710 @@
+{
+  "category": "public_university",
+  "reference_list": "mohe_public_universities",
+  "institutions": [
+    {
+      "id": "my-ua-uiam",
+      "name": "Universiti Islam Antarabangsa Malaysia",
+      "abbr": "UIAM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-ukm",
+      "name": "Universiti Kebangsaan Malaysia",
+      "abbr": "UKM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-um",
+      "name": "Universiti Malaya",
+      "abbr": "UM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-umk",
+      "name": "Universiti Malaysia Kelantan",
+      "abbr": "UMK",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-umpsa",
+      "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+      "abbr": "UMPSA",
+      "names_alt": [
+        "Universiti Malaysia Pahang (UMP)"
+      ],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status",
+        "names_alt"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status",
+            "names_alt"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-unimap",
+      "name": "Universiti Malaysia Perlis",
+      "abbr": "UniMAP",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-ums",
+      "name": "Universiti Malaysia Sabah",
+      "abbr": "UMS",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-unimas",
+      "name": "Universiti Malaysia Sarawak",
+      "abbr": "UNIMAS",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-umt",
+      "name": "Universiti Malaysia Terengganu",
+      "abbr": "UMT",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-upsi",
+      "name": "Universiti Pendidikan Sultan Idris",
+      "abbr": "UPSI",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-upnm",
+      "name": "Universiti Pertahanan Nasional Malaysia",
+      "abbr": "UPNM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-upm",
+      "name": "Universiti Putra Malaysia",
+      "abbr": "UPM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-usim",
+      "name": "Universiti Sains Islam Malaysia",
+      "abbr": "USIM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-usm",
+      "name": "Universiti Sains Malaysia",
+      "abbr": "USM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-unisza",
+      "name": "Universiti Sultan Zainal Abidin",
+      "abbr": "UniSZA",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-utem",
+      "name": "Universiti Teknikal Malaysia Melaka",
+      "abbr": "UTeM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-utm",
+      "name": "Universiti Teknologi Malaysia",
+      "abbr": "UTM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-uitm",
+      "name": "Universiti Teknologi MARA",
+      "abbr": "UiTM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-uthm",
+      "name": "Universiti Tun Hussein Onn Malaysia",
+      "abbr": "UTHM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-ua-uum",
+      "name": "Universiti Utara Malaysia",
+      "abbr": "UUM",
+      "names_alt": [],
+      "category": "public_university",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(UA).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (UA) - 20 public universities",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "list_id": "mohe_private_hei_register",
+  "title": "Senarai Daftar IPTS (registered private higher education institutions)",
+  "publisher": "Jabatan Pendidikan Tinggi (JPT), MOHE",
+  "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+  "latest_edition_seen": "Senarai Daftar IPTS 31 Julai 2026.pdf (Google Drive folder linked from the JPT page)",
+  "retrieved": null,
+  "expected_count": null,
+  "entries": [],
+  "status": "blocked",
+  "blocker": "The PDF is hosted on Google Drive, whose robots.txt disallows automated fetching. Not bypassed. Owner action: download the latest 'Senarai Daftar IPTS' and 'Senarai Daftar IPTS Kelulusan KDN' PDFs from the JPT page and add them to research_inputs/ (or attach them in the chat) so they can be transcribed."
+}

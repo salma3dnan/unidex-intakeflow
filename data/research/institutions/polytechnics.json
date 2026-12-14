@@ -1,0 +1,1266 @@
+{
+  "category": "polytechnic",
+  "reference_list": "mohe_polytechnics",
+  "institutions": [
+    {
+      "id": "my-poly-pbd",
+      "name": "Politeknik Bagan Datuk",
+      "abbr": "PBD",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pbu",
+      "name": "Politeknik Balik Pulau",
+      "abbr": "PBU",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pbs",
+      "name": "Politeknik Banting",
+      "abbr": "PBS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pbt",
+      "name": "Politeknik Besut",
+      "abbr": "PBT",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pht",
+      "name": "Politeknik Hulu Terengganu",
+      "abbr": "PHT",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pis",
+      "name": "Politeknik Ibrahim Sultan",
+      "abbr": "PIS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pjk",
+      "name": "Politeknik Jeli",
+      "abbr": "PJK",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pkb",
+      "name": "Politeknik Kota Bharu",
+      "abbr": "PKB",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pkk",
+      "name": "Politeknik Kota Kinabalu",
+      "abbr": "PKK",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pkt",
+      "name": "Politeknik Kuala Terengganu",
+      "abbr": "PKT",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pks",
+      "name": "Politeknik Kuching Sarawak",
+      "abbr": "PKS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmk",
+      "name": "Politeknik Melaka",
+      "abbr": "PMK",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmm",
+      "name": "Politeknik Merlimau",
+      "abbr": "PMM",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmj",
+      "name": "Politeknik Mersing",
+      "abbr": "PMJ",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmbs",
+      "name": "Politeknik METrO Betong",
+      "abbr": "PMBS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmjb",
+      "name": "Politeknik METrO Johor Bahru",
+      "abbr": "PMJB",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmkl",
+      "name": "Politeknik METrO Kuala Lumpur",
+      "abbr": "PMKL",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmku",
+      "name": "Politeknik METrO Kuantan",
+      "abbr": "PMKU",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmtg",
+      "name": "Politeknik METrO Tasek Gelugor",
+      "abbr": "PMTG",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pms",
+      "name": "Politeknik Muadzam Shah",
+      "abbr": "PMS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pmu",
+      "name": "Politeknik Mukah Sarawak",
+      "abbr": "PMU",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pns",
+      "name": "Politeknik Nilai",
+      "abbr": "PNS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-ppd",
+      "name": "Politeknik Port Dickson",
+      "abbr": "PPD",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pss",
+      "name": "Politeknik Sandakan",
+      "abbr": "PSS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-psp",
+      "name": "Politeknik Seberang Perai",
+      "abbr": "PSP",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-polimas",
+      "name": "Politeknik Sultan Abdul Halim Mu'adzam Shah",
+      "abbr": "POLIMAS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-psas",
+      "name": "Politeknik Sultan Azlan Shah",
+      "abbr": "PSAS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-polisas",
+      "name": "Politeknik Sultan Haji Ahmad Shah",
+      "abbr": "POLISAS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-psis",
+      "name": "Politeknik Sultan Idris Shah",
+      "abbr": "PSIS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-psmza",
+      "name": "Politeknik Sultan Mizan Zainal Abidin",
+      "abbr": "PSMZA",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-psa",
+      "name": "Politeknik Sultan Salahuddin Abdul Aziz Shah",
+      "abbr": "PSA",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-pts",
+      "name": "Politeknik Tawau",
+      "abbr": "PTS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-ptsb",
+      "name": "Politeknik Tuanku Sultanah Bahiyah",
+      "abbr": "PTSB",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-ptss",
+      "name": "Politeknik Tuanku Syed Sirajuddin",
+      "abbr": "PTSS",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-ptsn",
+      "name": "Politeknik Tun Syed Nasir Syed Ismail",
+      "abbr": "PTSN",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-poly-puo",
+      "name": "Politeknik Ungku Omar",
+      "abbr": "PUO",
+      "names_alt": [],
+      "category": "polytechnic",
+      "status": "active",
+      "state": null,
+      "city": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "abbr",
+        "category",
+        "status"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "ref",
+          "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+          "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "abbr",
+            "category",
+            "status"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    }
+  ]
+}

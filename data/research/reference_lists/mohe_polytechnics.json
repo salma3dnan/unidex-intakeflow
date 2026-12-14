@@ -1,0 +1,200 @@
+{
+  "list_id": "mohe_polytechnics",
+  "title": "Senarai Institusi Pengajian Tinggi Awam (Politeknik) - 36 polytechnics",
+  "publisher": "Kementerian Pendidikan Tinggi (MOHE), Bahagian Biasiswa",
+  "url": "https://biasiswa.mohe.gov.my/sukan/doc/SENARAI%20INSTITUSI%20PENGAJIAN%20TINGGI%20AWAM(POLITEKNIK).pdf",
+  "corroborated_by": [
+    {
+      "url": "https://upu.mohe.gov.my/FAQ%20PERMOHONAN%20UPUONLINE%202026.pdf",
+      "note": "36 Politeknik"
+    },
+    {
+      "url": "https://www.jdn.gov.my/wp-content/uploads/2026/04/LAMPIRAN-B-C-SENARAI-UNIVERSITI-AWAM-POLITEKNIK-TERPILIH.pdf",
+      "note": "Lampiran C, source JPPKK: 36 polytechnics"
+    }
+  ],
+  "retrieved": "2026-12-15",
+  "expected_count": 36,
+  "entries": [
+    {
+      "id": "my-poly-pbd",
+      "name": "Politeknik Bagan Datuk",
+      "abbr": "PBD"
+    },
+    {
+      "id": "my-poly-pbu",
+      "name": "Politeknik Balik Pulau",
+      "abbr": "PBU"
+    },
+    {
+      "id": "my-poly-pbs",
+      "name": "Politeknik Banting",
+      "abbr": "PBS"
+    },
+    {
+      "id": "my-poly-pbt",
+      "name": "Politeknik Besut",
+      "abbr": "PBT"
+    },
+    {
+      "id": "my-poly-pht",
+      "name": "Politeknik Hulu Terengganu",
+      "abbr": "PHT"
+    },
+    {
+      "id": "my-poly-pis",
+      "name": "Politeknik Ibrahim Sultan",
+      "abbr": "PIS"
+    },
+    {
+      "id": "my-poly-pjk",
+      "name": "Politeknik Jeli",
+      "abbr": "PJK"
+    },
+    {
+      "id": "my-poly-pkb",
+      "name": "Politeknik Kota Bharu",
+      "abbr": "PKB"
+    },
+    {
+      "id": "my-poly-pkk",
+      "name": "Politeknik Kota Kinabalu",
+      "abbr": "PKK"
+    },
+    {
+      "id": "my-poly-pkt",
+      "name": "Politeknik Kuala Terengganu",
+      "abbr": "PKT"
+    },
+    {
+      "id": "my-poly-pks",
+      "name": "Politeknik Kuching Sarawak",
+      "abbr": "PKS"
+    },
+    {
+      "id": "my-poly-pmk",
+      "name": "Politeknik Melaka",
+      "abbr": "PMK"
+    },
+    {
+      "id": "my-poly-pmm",
+      "name": "Politeknik Merlimau",
+      "abbr": "PMM"
+    },
+    {
+      "id": "my-poly-pmj",
+      "name": "Politeknik Mersing",
+      "abbr": "PMJ"
+    },
+    {
+      "id": "my-poly-pmbs",
+      "name": "Politeknik METrO Betong",
+      "abbr": "PMBS"
+    },
+    {
+      "id": "my-poly-pmjb",
+      "name": "Politeknik METrO Johor Bahru",
+      "abbr": "PMJB"
+    },
+    {
+      "id": "my-poly-pmkl",
+      "name": "Politeknik METrO Kuala Lumpur",
+      "abbr": "PMKL"
+    },
+    {
+      "id": "my-poly-pmku",
+      "name": "Politeknik METrO Kuantan",
+      "abbr": "PMKU"
+    },
+    {
+      "id": "my-poly-pmtg",
+      "name": "Politeknik METrO Tasek Gelugor",
+      "abbr": "PMTG"
+    },
+    {
+      "id": "my-poly-pms",
+      "name": "Politeknik Muadzam Shah",
+      "abbr": "PMS"
+    },
+    {
+      "id": "my-poly-pmu",
+      "name": "Politeknik Mukah Sarawak",
+      "abbr": "PMU"
+    },
+    {
+      "id": "my-poly-pns",
+      "name": "Politeknik Nilai",
+      "abbr": "PNS"
+    },
+    {
+      "id": "my-poly-ppd",
+      "name": "Politeknik Port Dickson",
+      "abbr": "PPD"
+    },
+    {
+      "id": "my-poly-pss",
+      "name": "Politeknik Sandakan",
+      "abbr": "PSS"
+    },
+    {
+      "id": "my-poly-psp",
+      "name": "Politeknik Seberang Perai",
+      "abbr": "PSP"
+    },
+    {
+      "id": "my-poly-polimas",
+      "name": "Politeknik Sultan Abdul Halim Mu'adzam Shah",
+      "abbr": "POLIMAS"
+    },
+    {
+      "id": "my-poly-psas",
+      "name": "Politeknik Sultan Azlan Shah",
+      "abbr": "PSAS"
+    },
+    {
+      "id": "my-poly-polisas",
+      "name": "Politeknik Sultan Haji Ahmad Shah",
+      "abbr": "POLISAS"
+    },
+    {
+      "id": "my-poly-psis",
+      "name": "Politeknik Sultan Idris Shah",
+      "abbr": "PSIS"
+    },
+    {
+      "id": "my-poly-psmza",
+      "name": "Politeknik Sultan Mizan Zainal Abidin",
+      "abbr": "PSMZA"
+    },
+    {
+      "id": "my-poly-psa",
+      "name": "Politeknik Sultan Salahuddin Abdul Aziz Shah",
+      "abbr": "PSA"
+    },
+    {
+      "id": "my-poly-pts",
+      "name": "Politeknik Tawau",
+      "abbr": "PTS"
+    },
+    {
+      "id": "my-poly-ptsb",
+      "name": "Politeknik Tuanku Sultanah Bahiyah",
+      "abbr": "PTSB"
+    },
+    {
+      "id": "my-poly-ptss",
+      "name": "Politeknik Tuanku Syed Sirajuddin",
+      "abbr": "PTSS"
+    },
+    {
+      "id": "my-poly-ptsn",
+      "name": "Politeknik Tun Syed Nasir Syed Ismail",
+      "abbr": "PTSN"
+    },
+    {
+      "id": "my-poly-puo",
+      "name": "Politeknik Ungku Omar",
+      "abbr": "PUO"
+    }
+  ]
+}
