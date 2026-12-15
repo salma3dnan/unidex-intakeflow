@@ -16,7 +16,7 @@ const D = {
     r_academic_met: 'المؤهل مقبول', r_qualification_not_listed: 'المؤهل غير مدرج', r_academic_requirements_not_verified: 'شروط القبول الأكاديمية غير مؤكدة بعد',
     r_english_met: 'تحقق شرط اللغة', r_english_below_minimum: 'درجة اللغة أقل من المطلوب (قد تحتاج برنامج لغة)', r_english_score_missing_or_test_not_listed: 'درجة اللغة غير متوفرة أو الاختبار غير مدرج',
     r_english_requirements_not_verified: 'شرط اللغة غير مؤكد بعد', r_within_budget: 'ضمن ميزانيتك', r_over_budget: 'أعلى من ميزانيتك', r_fee_unknown: 'الرسوم غير مؤكدة',
-    r_profile_missing_qualification: 'أضف مؤهلك', r_level_not_usual_next_step: 'المستوى ليس الخطوة المعتادة'},
+    r_profile_missing_qualification: 'أضف مؤهلك', already: 'لديك طلب لهذا البرنامج بالفعل', b_per_year: 'سنويًا', b_per_semester: 'لكل فصل', b_total_programme: 'إجمالي البرنامج', b_per_credit: 'لكل ساعة', r_level_not_usual_next_step: 'المستوى ليس الخطوة المعتادة'},
   en: {title: 'My study plan', profile: 'My academic profile', qual: 'Latest qualification', test: 'English test', score: 'Score', budget: 'Yearly tuition budget (RM)',
     field: 'Preferred field', level: 'Level wanted', stype: 'Student type', intl: 'International', local: 'Malaysian', any: 'Any', none: 'None', save: 'Save profile', saved: 'Saved.',
     recs: 'Programmes that fit your profile', confirmed: 'Confirmed eligibility (meets published minimums)', possible: 'Possible eligibility', insufficient_information: 'Not enough information to check',
@@ -30,7 +30,7 @@ const D = {
     r_academic_met: 'qualification accepted', r_qualification_not_listed: 'qualification not listed', r_academic_requirements_not_verified: 'academic entry requirements not verified yet',
     r_english_met: 'English requirement met', r_english_below_minimum: 'English score below the minimum (a language programme may be needed)', r_english_score_missing_or_test_not_listed: 'English score missing or test not listed',
     r_english_requirements_not_verified: 'English requirement not verified yet', r_within_budget: 'within your budget', r_over_budget: 'over your budget', r_fee_unknown: 'fee not verified',
-    r_profile_missing_qualification: 'add your qualification', r_level_not_usual_next_step: 'level is not the usual next step'},
+    r_profile_missing_qualification: 'add your qualification', already: 'You already have a request for this programme', b_per_year: 'per year', b_per_semester: 'per semester', b_total_programme: 'whole programme', b_per_credit: 'per credit', r_level_not_usual_next_step: 'level is not the usual next step'},
 };
 const lang = () => (document.documentElement.lang === 'en' ? 'en' : 'ar');
 const t = k => D[lang()][k] ?? D.ar[k] ?? k;
@@ -48,9 +48,10 @@ function field(label, input) { return el('label', {class: 'sj-field'}, el('span'
 function card(p, onApply) {
   const a = p.annual_fee && p.annual_fee[p._st || 'international'];
   const c = el('article', {class: 'sj-card'}, el('h4', {text: p.title}), el('p', {class: 'minor', text: (p.institution && p.institution.name || '') + ' · ' + ((p.level_label && p.level_label[lang()]) || p.level)}),
-    el('p', {text: a ? (a.currency === 'MYR' ? 'RM ' : a.currency + ' ') + fmt(a.amount) + ' ' + t('yearly') : t('feeNone')}));
+    el('p', {text: a ? (a.currency === 'MYR' ? 'RM ' : a.currency + ' ') + fmt(a.amount) + ' ' + t('yearly')
+      : (p.fees && p.fees.length ? p.fees.map(f => (f.currency === 'MYR' ? 'RM ' : f.currency + ' ') + fmt(f.amount) + ' ' + t('b_' + f.basis)).join(' · ') : t('feeNone'))}));
   if (p.assessment) c.append(el('details', {}, el('summary', {text: t('reasons')}), el('ul', {}, p.assessment.reasons.map(r => el('li', {text: t('r_' + r)})))));
-  if (onApply) { const b = el('button', {type: 'button', class: 'secondary-button', text: t('apply')}); b.addEventListener('click', async () => { b.disabled = true; try { await onApply(p.id); b.textContent = t('applied'); } catch (e) { b.disabled = false; b.textContent = t('error') + e.message; } }); c.append(b); }
+  if (onApply) { const b = el('button', {type: 'button', class: 'secondary-button', text: t('apply')}); b.addEventListener('click', async () => { b.disabled = true; try { await onApply(p.id); b.textContent = t('applied'); } catch (e) { b.disabled = false; b.textContent = /already/i.test(e.message) ? t('already') : t('error') + e.message; } }); c.append(b); }
   return c;
 }
 async function render() {
@@ -95,7 +96,7 @@ async function render() {
   async function drawApps() {
     const d = await api('/api/student/applications');
     appBox.replaceChildren(el('h3', {text: t('apps')}), el('p', {class: 'minor', text: t('note')}),
-      d.items.length ? d.items.map(a => {
+      ...(d.items.length ? d.items.map(a => {
         const box = el('article', {class: 'sj-app'}, el('h4', {text: `${a.reference} · ${a.programme_title}`}), el('p', {class: 'minor', text: a.institution_name || ''}),
           el('p', {}, el('span', {class: 'sj-chip', text: t('s_' + a.status)}), ' ', el('span', {class: 'sj-chip', text: t('e_' + a.eligibility)})),
           el('ul', {class: 'sj-msgs'}, a.messages.map(m => el('li', {class: 'from-' + m.from}, el('strong', {text: t('from_' + m.from) + ': '}), m.body))));
@@ -106,7 +107,7 @@ async function render() {
           box.append(el('p', {class: 'minor', text: t('noDocs')}), ta, el('div', {class: 'sj-actions'}, send, wd));
         }
         return box;
-      }) : el('p', {class: 'minor', text: t('noApps')}));
+      }) : [el('p', {class: 'minor', text: t('noApps')})]));
   }
   root.replaceChildren(el('h2', {text: t('title')}), el('section', {class: 'sj-profile'}, el('h3', {text: t('profile')}), form, status), recBox, savedBox, appBox);
   await Promise.all([drawRecs(), drawSaved(), drawApps()]).catch(() => {});
