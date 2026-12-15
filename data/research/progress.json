@@ -21,10 +21,11 @@
       "status": "in_progress",
       "next": [
         "confirm state of UM, USM, UPM, UTM, UiTM, UMS, UNIMAS, UTeM from official contact pages",
-        "polytechnic websites (mypolycc.edu.my directory)"
+        "confirm websites of Politeknik Jeli, Nilai, Banting, Mersing"
       ],
       "done": [
-        "public universities: 20/20 official websites verified; 12/20 states verified from homepage addresses"
+        "public universities: 20/20 official websites verified; 12/20 states verified from homepage addresses",
+        "polytechnics: 36/36 state, city and phone verified from the JPPKK directory; 32/36 websites listed there (Jeli, Nilai, Banting, Mersing missing or inconsistent)"
       ]
     },
     {

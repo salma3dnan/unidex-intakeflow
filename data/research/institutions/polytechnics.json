@@ -9,14 +9,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "perak",
+      "city": "Hutan Melintang",
+      "website": "https://pbd.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -32,10 +37,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "05-6413416",
+      "email": "webmaster@pbd.edu.my"
     },
     {
       "id": "my-poly-pbu",
@@ -44,14 +66,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "penang",
+      "city": "Balik Pulau",
+      "website": "https://pbu.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -67,10 +94,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "04-8689000",
+      "email": "polibalikpulau@pbu.edu.my"
     },
     {
       "id": "my-poly-pbs",
@@ -79,14 +123,17 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
+      "state": "selangor",
+      "city": "Banting",
       "website": null,
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -102,10 +149,26 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Directory lists no website or email."
+      ],
+      "phone": "03-3120 1625"
     },
     {
       "id": "my-poly-pbt",
@@ -114,14 +177,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "terengganu",
+      "city": "Besut",
+      "website": "https://polibesut.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -137,10 +204,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Listed as \"Politeknik Besut Terengganu\"."
+      ],
+      "phone": "09-6922999"
     },
     {
       "id": "my-poly-pht",
@@ -149,14 +233,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "terengganu",
+      "city": "Kuala Berang",
+      "website": "https://pht.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -172,10 +261,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-6825555",
+      "email": "webmaster@pht.edu.my"
     },
     {
       "id": "my-poly-pis",
@@ -184,14 +290,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "johor",
+      "city": "Pasir Gudang",
+      "website": "https://www.pis.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -207,10 +318,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/senarai-politeknik/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "07-261 2488",
+      "email": "webmaster_pis@pis.edu.my"
     },
     {
       "id": "my-poly-pjk",
@@ -219,14 +347,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
+      "state": "kelantan",
+      "city": "Jeli",
       "website": null,
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -242,10 +374,28 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Directory lists no website."
+      ],
+      "phone": "09-9443600",
+      "email": "info@pjk.edu.my"
     },
     {
       "id": "my-poly-pkb",
@@ -254,14 +404,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kelantan",
+      "city": "Ketereh",
+      "website": "https://pkb.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -277,10 +431,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-7889126"
     },
     {
       "id": "my-poly-pkk",
@@ -289,14 +458,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sabah",
+      "city": "Kota Kinabalu",
+      "website": "https://polikk.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -312,10 +486,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "088-401800",
+      "email": "webmaster@polikk.edu.my"
     },
     {
       "id": "my-poly-pkt",
@@ -324,14 +515,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "terengganu",
+      "city": "Kuala Terengganu",
+      "website": "https://pkt.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -347,10 +542,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-6204100"
     },
     {
       "id": "my-poly-pks",
@@ -359,14 +569,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sarawak",
+      "city": "Kuching",
+      "website": "https://www.poliku.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -382,10 +597,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "082-845596",
+      "email": "poliku.info@poliku.edu.my"
     },
     {
       "id": "my-poly-pmk",
@@ -394,14 +626,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "melaka",
+      "city": "Melaka",
+      "website": "https://polimelaka.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -417,10 +653,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "06-3376000"
     },
     {
       "id": "my-poly-pmm",
@@ -429,14 +680,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "melaka",
+      "city": "Merlimau",
+      "website": "https://pmm.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -452,10 +708,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "06-263 6687",
+      "email": "webmaster@pmm.edu.my"
     },
     {
       "id": "my-poly-pmj",
@@ -464,14 +737,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
+      "state": "johor",
+      "city": "Mersing",
       "website": null,
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -487,10 +764,28 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Directory lists \"pjk.edu.my\" as the website, which matches Politeknik Jeli's email domain; not recorded until confirmed."
+      ],
+      "phone": "07-798 0001",
+      "email": "admin@pmj.edu.my"
     },
     {
       "id": "my-poly-pmbs",
@@ -499,14 +794,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sarawak",
+      "city": "Betong",
+      "website": "https://www.pmbs.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -522,10 +822,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-metro/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "083-472676",
+      "email": "pmbs.info@pmbs.edu.my"
     },
     {
       "id": "my-poly-pmjb",
@@ -534,14 +851,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "johor",
+      "city": "Johor Bahru",
+      "website": "https://www.pmjb.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -557,10 +878,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-metro/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "07-3358851"
     },
     {
       "id": "my-poly-pmkl",
@@ -569,14 +905,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kuala-lumpur",
+      "city": "Kuala Lumpur",
+      "website": "https://pmkl.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -592,10 +932,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-metro/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "03-4251 8000"
     },
     {
       "id": "my-poly-pmku",
@@ -604,14 +959,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "pahang",
+      "city": "Kuantan",
+      "website": "https://pmku.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -627,10 +986,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-metro/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-565 9000"
     },
     {
       "id": "my-poly-pmtg",
@@ -639,14 +1013,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "penang",
+      "city": "Tasek Gelugor",
+      "website": "https://pmtg.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -662,10 +1041,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-metro/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "04-573 2789",
+      "email": "webmaster@pmtg.edu.my"
     },
     {
       "id": "my-poly-pms",
@@ -674,14 +1070,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "pahang",
+      "city": "Muadzam Shah",
+      "website": "https://pms.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -697,10 +1098,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-450 2005",
+      "email": "webmasterpms@pms.edu.my"
     },
     {
       "id": "my-poly-pmu",
@@ -709,14 +1127,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sarawak",
+      "city": "Mukah",
+      "website": "https://pmu.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -732,10 +1154,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Directory lists the phone as \"084-87001\" (appears truncated); verify."
+      ],
+      "phone": "084-87001"
     },
     {
       "id": "my-poly-pns",
@@ -744,14 +1183,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
+      "state": "negeri-sembilan",
+      "city": "Bandar Enstek",
       "website": null,
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -767,10 +1210,28 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Directory lists no website."
+      ],
+      "phone": "06-850 5800",
+      "email": "webmaster@polinilai.edu.my"
     },
     {
       "id": "my-poly-ppd",
@@ -779,14 +1240,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "negeri-sembilan",
+      "city": "Si Rusa, Port Dickson",
+      "website": "https://www.polipd.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -802,10 +1267,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "06-662 2000"
     },
     {
       "id": "my-poly-pss",
@@ -814,14 +1294,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sabah",
+      "city": "Sandakan",
+      "website": "https://www.pss.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -837,10 +1321,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "089-228 351"
     },
     {
       "id": "my-poly-psp",
@@ -849,14 +1348,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "penang",
+      "city": "Permatang Pauh",
+      "website": "https://www.psp.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -872,10 +1376,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "04-5383322",
+      "email": "webmaster@psp.edu.my"
     },
     {
       "id": "my-poly-polimas",
@@ -884,14 +1405,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kedah",
+      "city": "Jitra",
+      "website": "https://polimas.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -907,10 +1433,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "04-9146100",
+      "email": "info@polimas.edu.my"
     },
     {
       "id": "my-poly-psas",
@@ -919,14 +1462,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "perak",
+      "city": "Behrang",
+      "website": "https://psas.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -942,10 +1490,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "05-4544431",
+      "email": "pro.psas@psas.edu.my"
     },
     {
       "id": "my-poly-polisas",
@@ -954,14 +1519,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "pahang",
+      "city": "Kuantan",
+      "website": "https://www.polisas.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -977,10 +1547,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-5655300",
+      "email": "pro@polisas.edu.my"
     },
     {
       "id": "my-poly-psis",
@@ -989,14 +1576,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "selangor",
+      "city": "Sungai Air Tawar",
+      "website": "https://psis.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1012,10 +1604,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "03-32806200",
+      "email": "ukk@psis.edu.my"
     },
     {
       "id": "my-poly-psmza",
@@ -1024,14 +1633,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "terengganu",
+      "city": "Dungun",
+      "website": "https://psmza.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1047,10 +1661,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "09-8400800",
+      "email": "webmaster@psmza.edu.my"
     },
     {
       "id": "my-poly-psa",
@@ -1059,14 +1690,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "selangor",
+      "city": "Shah Alam",
+      "website": "https://psa.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1082,10 +1718,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/senarai-politeknik/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "03-5163 4000",
+      "email": "webmasterpsa@psa.edu.my"
     },
     {
       "id": "my-poly-pts",
@@ -1094,14 +1747,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sabah",
+      "city": "Tawau",
+      "website": "https://politawau.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1117,10 +1775,29 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Listed as \"Politeknik Tawau Sabah\"."
+      ],
+      "phone": "089-950500",
+      "email": "admin@politawau.edu.my"
     },
     {
       "id": "my-poly-ptsb",
@@ -1129,14 +1806,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kedah",
+      "city": "Kulim",
+      "website": "https://ptsb.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1152,10 +1833,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "04-4033333"
     },
     {
       "id": "my-poly-ptss",
@@ -1164,14 +1860,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "perlis",
+      "city": "Arau",
+      "website": "https://ptss.mypolycc.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1187,10 +1888,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "04-988 6200",
+      "email": "info@ptss.edu.my"
     },
     {
       "id": "my-poly-ptsn",
@@ -1199,14 +1917,19 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "johor",
+      "city": "Pagoh",
+      "website": "https://www.ptsn.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website",
+        "email"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1222,10 +1945,27 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/politeknik-konvensional/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website",
+            "email"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "06-974 2211",
+      "email": "ptsn@ptsn.edu.my"
     },
     {
       "id": "my-poly-puo",
@@ -1234,14 +1974,18 @@
       "names_alt": [],
       "category": "polytechnic",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "perak",
+      "city": "Ipoh",
+      "website": "https://www.puo.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "state",
+        "city",
+        "phone",
+        "website"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1257,10 +2001,25 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/senarai-politeknik/",
+          "title": "JPPKK official polytechnic directory (mypolycc.edu.my)",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "phone",
+            "website"
+          ],
+          "evidence": "Directory entry (page last updated 19 Jan 2026); website listed without scheme, recorded as https."
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "phone": "05-5457622"
     }
   ]
 }
