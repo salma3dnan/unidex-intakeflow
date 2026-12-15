@@ -1,0 +1,171 @@
+{
+ "purpose": "Scholarships and bursaries from official institution pages. Only verified fields are published.",
+ "items": [
+  {
+   "id": "monash-bursary-actuarial-analytics",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "name": "Bachelor in Actuarial Analytics Bursary",
+   "provider": "Monash University Malaysia",
+   "type": "bursary",
+   "course": "Bachelor in Actuarial Analytics",
+   "eligible_nationality": "malaysian_or_international",
+   "benefit": null,
+   "level": "bachelor",
+   "official_url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+   "verified_fields": [
+    "name",
+    "provider",
+    "course",
+    "eligible_nationality",
+    "official_url"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+     "title": "Monash University Malaysia - Bursaries",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "name",
+      "provider",
+      "course",
+      "eligible_nationality",
+      "official_url"
+     ],
+     "evidence": "Page text: \"open to Malaysian citizens OR international students\" and \"for entry into\" the named course"
+    }
+   ],
+   "notes": [
+    "Benefit amount and conditions are on the official page; not transcribed here."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "monash-bursary-biomedical-engineering",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "name": "Bachelor of Biomedical Engineering (Honours) Bursary",
+   "provider": "Monash University Malaysia",
+   "type": "bursary",
+   "course": "Bachelor of Biomedical Engineering (Honours)",
+   "eligible_nationality": "malaysian_or_international",
+   "benefit": null,
+   "level": "bachelor",
+   "official_url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+   "verified_fields": [
+    "name",
+    "provider",
+    "course",
+    "eligible_nationality",
+    "official_url",
+    "validity",
+    "validity"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+     "title": "Monash University Malaysia - Bursaries",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "name",
+      "provider",
+      "course",
+      "eligible_nationality",
+      "official_url",
+      "validity",
+      "validity"
+     ],
+     "evidence": "Page text: \"open to Malaysian citizens OR international students\" and \"for entry into\" the named course"
+    }
+   ],
+   "notes": [
+    "Benefit amount and conditions are on the official page; not transcribed here."
+   ],
+   "last_verified": "2026-12-15",
+   "validity": "New students, Semester 1 2026 to Semester 2 2027 intakes"
+  },
+  {
+   "id": "monash-bursary-cs-ai",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "name": "Bachelor of Computer Science in Artificial Intelligence Bursary",
+   "provider": "Monash University Malaysia",
+   "type": "bursary",
+   "course": "Bachelor of Computer Science in Artificial Intelligence",
+   "eligible_nationality": "malaysian_or_international",
+   "benefit": null,
+   "level": "bachelor",
+   "official_url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+   "verified_fields": [
+    "name",
+    "provider",
+    "course",
+    "eligible_nationality",
+    "official_url"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+     "title": "Monash University Malaysia - Bursaries",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "name",
+      "provider",
+      "course",
+      "eligible_nationality",
+      "official_url"
+     ],
+     "evidence": "Page text: \"open to Malaysian citizens OR international students\" and \"for entry into\" the named course"
+    }
+   ],
+   "notes": [
+    "Benefit amount and conditions are on the official page; not transcribed here."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "monash-bursary-digital-business",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "name": "Bachelor of Digital Business Bursary",
+   "provider": "Monash University Malaysia",
+   "type": "bursary",
+   "course": "Bachelor of Digital Business",
+   "eligible_nationality": "malaysian_or_international",
+   "benefit": null,
+   "level": "bachelor",
+   "official_url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+   "verified_fields": [
+    "name",
+    "provider",
+    "course",
+    "eligible_nationality",
+    "official_url",
+    "validity",
+    "validity"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/bursaries",
+     "title": "Monash University Malaysia - Bursaries",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "name",
+      "provider",
+      "course",
+      "eligible_nationality",
+      "official_url",
+      "validity",
+      "validity"
+     ],
+     "evidence": "Page text: \"open to Malaysian citizens OR international students\" and \"for entry into\" the named course"
+    }
+   ],
+   "notes": [
+    "Benefit amount and conditions are on the official page; not transcribed here."
+   ],
+   "last_verified": "2026-12-15",
+   "validity": "New students, Semester 1 2025 to Semester 2 2026 intakes"
+  }
+ ]
+}

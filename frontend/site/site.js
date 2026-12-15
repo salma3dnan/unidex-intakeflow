@@ -162,6 +162,64 @@ function discovery({form, endpoint, render, onResults}) {
 }
 
 /* ---------------- pages ---------------- */
+/* ---- M11: saved items and comparison (kept in this browser only) ---- */
+const store = {
+  get(k) { try { const v = JSON.parse(localStorage.getItem('unidex.' + k) || 'null'); if (v && Array.isArray(v.programmes) && Array.isArray(v.institutions)) return v; } catch {} return {programmes: [], institutions: []}; },
+  set(k, v) { try { localStorage.setItem('unidex.' + k, JSON.stringify(v)); } catch {} },
+  has(k, kind, id) { return this.get(k)[kind].includes(id); },
+  toggle(k, kind, id, max) {
+    const v = this.get(k), list = v[kind], i = list.indexOf(id);
+    if (i >= 0) list.splice(i, 1); else { if (max && list.length >= max) list.shift(); list.push(id); }
+    this.set(k, v); return i < 0;
+  },
+};
+const fmtNum = n => Number(n).toLocaleString('en-US', {maximumFractionDigits: 2});
+const durationText = d => d ? d.value + ' ' + t('u_' + d.unit) : '—';
+const annualText = a => a ? 'RM ' + fmtNum(a.amount) + (a.derived ? ' *' : '') : t('feeNone');
+function feeList(fees) {
+  if (!fees || !fees.length) return t('feeNone');
+  return el('ul', {class: 'fee-list'}, fees.map(f => el('li', {}, el('span', {class: 'ltr', text: f.currency + ' ' + fmtNum(f.amount)}), ' ' + t('basis_' + f.basis) + ' · ' + t('st_' + f.student_type) + (f.academic_year ? ' · ' + f.academic_year : ''))));
+}
+function sourceList(srcs) {
+  return el('ul', {class: 'src-list'}, (srcs || []).map(s => el('li', {}, el('a', {href: s.url, rel: 'noopener', target: '_blank', text: s.title || s.url}), ' ', el('span', {class: 'ltr', text: '(' + s.retrieved + ')'}))));
+}
+function trayUpdate() {
+  const tray = $('#cmp-tray'); if (!tray) return;
+  const n = store.get('compare').programmes.length; tray.hidden = n === 0; $('#cmp-status').textContent = t('cmpCount', {n});
+}
+function toggleBtn(k, kind, id, onText, offText, max) {
+  const b = el('button', {type: 'button', class: 'btn btn-secondary btn-small', 'aria-pressed': String(store.has(k, kind, id))});
+  const sync = () => { const on = store.has(k, kind, id); b.textContent = on ? onText() : offText(); b.setAttribute('aria-pressed', String(on)); };
+  b.addEventListener('click', () => { store.toggle(k, kind, id, max); sync(); trayUpdate(); }); sync(); return b;
+}
+function instActions(i) {
+  return el('div', {class: 'card-actions'}, toggleBtn('saved', 'institutions', i.id, () => t('saved'), () => t('saveInst')),
+    toggleBtn('compare', 'institutions', i.id, () => t('inCompare'), () => t('addCompare'), 4));
+}
+function programmeCard(p, st) {
+  const box = el('article', {class: 'inst-card dir-card prog-card'}, el('h3', {text: p.title}),
+    el('p', {class: 'meta'}, el('span', {class: 'badge', text: L(p.level_label)}), el('span', {text: p.institution.name})));
+  const dl = el('dl', {class: 'dir-facts'});
+  const add = (k, v) => { if (v) dl.append(el('dt', {text: k}), el('dd', {}, v)); };
+  add(t('faculty'), p.faculty); add(t('duration'), p.duration ? durationText(p.duration) : '');
+  add(t('fees'), feeList(p.fees)); add(t('yearly') + ' (' + t('st_' + st) + ')', annualText(p.annual_fee && p.annual_fee[st]));
+  if (p.application_fee) add(t('appFee'), 'RM ' + fmtNum(p.application_fee.amount));
+  if (p.field_label) add(t('pgField'), L(p.field_label) + ' (' + t('fieldNote') + ')');
+  add(t('dirVerified'), p.last_verified);
+  box.append(dl, el('details', {class: 'dir-sources'}, el('summary', {text: t('dirSources')}), sourceList(p.sources)));
+  box.append(el('div', {class: 'card-actions'}, toggleBtn('saved', 'programmes', p.id, () => t('saved'), () => t('save')),
+    toggleBtn('compare', 'programmes', p.id, () => t('inCompare'), () => t('addCompare'), 4),
+    el('a', {class: 'btn btn-primary btn-small', href: '/contact?service=university&institution=' + encodeURIComponent(p.institution_id), text: t('ask')})));
+  return box;
+}
+function compareTable(items, rows, head) {
+  const tbl = el('table', {class: 'compare-table'});
+  tbl.append(el('thead', {}, el('tr', {}, el('th', {scope: 'col', text: ''}), items.map(i => el('th', {scope: 'col', text: head(i)})))));
+  tbl.append(el('tbody', {}, rows.map(([label, fn]) => el('tr', {}, el('th', {scope: 'row', text: label}), items.map(i => { const v = fn(i); return el('td', {}, v == null ? '—' : v); })))));
+  return tbl;
+}
+const programmeFacets = f => ({...f, institutions: (f.institutions || []).map(i => ({key: i.id, ar: i.name, en: i.name}))});
+
 const pages = {
   home() {
     getJSON('/api/public/catalog/facets').then(f => {
@@ -214,7 +272,7 @@ const pages = {
       const actions = el('div', {class: 'card-actions'});
       if (i.website) actions.append(el('a', {class: 'btn btn-secondary btn-small', href: i.website, rel: 'noopener', target: '_blank', text: t('officialSite')}));
       actions.append(el('a', {class: 'btn btn-primary btn-small', href: '/contact?service=university&institution=' + encodeURIComponent(i.id), text: t('ask')}));
-      box.append(actions);
+      box.append(actions, instActions(i));
       return box;
     }
     function draw() {
@@ -251,6 +309,156 @@ const pages = {
       const note = $('#catalog-note'); if (note) { const n = () => { note.textContent = lang === 'en' ? f.notice_en : f.notice_ar; }; n(); rerenders.push(n); }
       load(true);
     }).catch(() => load(true));
+  },
+
+  programmes() {
+    const form = $('#filters'); restoreForm(form);
+    const results = $('#results'), count = $('#result-count'), more = $('#pg-more');
+    let items = [], total = 0, seq = 0, timer = null;
+    function draw() {
+      count.textContent = total ? t('pgShowing', {a: items.length, n: total}) : countText(0);
+      if (!total) {
+        results.replaceChildren($('#empty-tpl').content.cloneNode(true)); applyLanguage();
+        $('[data-reset]', results)?.addEventListener('click', () => { form.reset(); load(true); });
+      } else results.replaceChildren(el('div', {class: 'cards'}, items.map(p => programmeCard(p, form.student_type.value))));
+      more.hidden = items.length >= total; trayUpdate();
+    }
+    async function load(reset) {
+      const params = formParams(form);
+      if (reset) history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : ''));
+      params.set('limit', '30'); params.set('offset', reset ? '0' : String(items.length));
+      const mine = ++seq; results.setAttribute('aria-busy', 'true');
+      try {
+        const data = await getJSON('/api/public/programmes?' + params);
+        if (mine !== seq) return;
+        total = data.count; items = reset ? data.items : items.concat(data.items); draw();
+      } catch {
+        if (mine !== seq) return;
+        results.replaceChildren($('#error-tpl').content.cloneNode(true)); applyLanguage();
+        $('[data-retry]', results)?.addEventListener('click', () => load(true));
+      } finally { if (mine === seq) results.setAttribute('aria-busy', 'false'); }
+    }
+    form.addEventListener('input', e => { clearTimeout(timer); timer = setTimeout(() => load(true), e.target.type === 'search' || e.target.type === 'number' ? 350 : 0); });
+    form.addEventListener('change', () => { clearTimeout(timer); load(true); });
+    form.addEventListener('submit', e => { e.preventDefault(); load(true); });
+    form.addEventListener('reset', () => setTimeout(() => load(true), 0));
+    more.addEventListener('click', () => load(false));
+    rerenders.push(() => { if (items.length || total === 0) draw(); });
+    getJSON('/api/public/programmes/facets').then(f => {
+      fillSelects(form, programmeFacets(f));
+      const note = $('#catalog-note'); if (note) { const n = () => { note.textContent = lang === 'en' ? f.notice_en : f.notice_ar; }; n(); rerenders.push(n); }
+      load(true);
+    }).catch(() => load(true));
+  },
+
+  async compare() {
+    const pBox = $('#cmp-programmes'), iBox = $('#cmp-institutions');
+    async function render() {
+      const c = store.get('compare');
+      if (!c.programmes.length && !c.institutions.length) { pBox.replaceChildren(el('p', {class: 'meta', text: t('cmpEmpty')})); iBox.replaceChildren(); return; }
+      const data = await getJSON('/api/public/compare?programme_ids=' + encodeURIComponent(c.programmes.join(',')) + '&institution_ids=' + encodeURIComponent(c.institutions.join(',')));
+      const draw = () => {
+        pBox.replaceChildren(data.programmes.length ? compareTable(data.programmes, [
+          [t('institution'), p => p.institution.name], [t('level'), p => L(p.level_label)], [t('faculty'), p => p.faculty || '—'],
+          [t('duration'), p => durationText(p.duration)], [t('fees'), p => feeList(p.fees)],
+          [t('yearly') + ' (' + t('st_international') + ')', p => annualText(p.annual_fee.international)],
+          [t('yearly') + ' (' + t('st_local') + ')', p => annualText(p.annual_fee.local)], [t('dirVerified'), p => p.last_verified || '—'],
+          [t('dirSources'), p => sourceList(p.sources)], ['', p => el('button', {type: 'button', class: 'btn btn-secondary btn-small', text: t('remove'), 'data-rm-p': p.id})]], p => p.title) : el('p', {class: 'meta', text: t('cmpEmpty')}));
+        iBox.replaceChildren(data.institutions.length ? compareTable(data.institutions, [
+          [t('dCategory'), i => L(i.category_label)], [t('state'), i => L(i.state_label) || '—'],
+          [t('dIntl'), i => i.international_label ? L(i.international_label) : '—'],
+          [t('website'), i => i.website ? el('a', {href: i.website, target: '_blank', rel: 'noopener', class: 'ltr', text: i.website}) : '—'],
+          [t('programmesN'), i => String(i.programme_summary.programmes)],
+          [t('feeRange'), i => i.programme_summary.international_annual_min ? 'RM ' + fmtNum(i.programme_summary.international_annual_min) + ' – ' + fmtNum(i.programme_summary.international_annual_max) : t('feeNone')],
+          [t('dirSources'), i => sourceList(i.sources)], ['', i => el('button', {type: 'button', class: 'btn btn-secondary btn-small', text: t('remove'), 'data-rm-i': i.id})]], i => i.name) : el('p', {class: 'meta', text: ''}));
+        $$('[data-rm-p]').forEach(b => b.addEventListener('click', () => { store.toggle('compare', 'programmes', b.dataset.rmP); render(); }));
+        $$('[data-rm-i]').forEach(b => b.addEventListener('click', () => { store.toggle('compare', 'institutions', b.dataset.rmI); render(); }));
+      };
+      draw(); rerenders.push(draw);
+    }
+    $('#cmp-clear').addEventListener('click', () => { store.set('compare', {programmes: [], institutions: []}); render(); });
+    render().catch(() => pBox.replaceChildren(el('p', {class: 'error-state', text: t('loadError')})));
+  },
+
+  fees() {
+    const form = $('#fee-filters'), out = $('#fee-chart');
+    async function load() {
+      const params = formParams(form); params.set('has_fee', 'true'); params.set('sort', 'fee_asc'); params.set('limit', '60');
+      const data = await getJSON('/api/public/programmes?' + params);
+      const st = form.student_type.value;
+      const draw = () => {
+        if (!data.items.length) { out.replaceChildren(el('p', {class: 'meta', text: t('noFeeData')})); return; }
+        const max = Math.max(...data.items.map(p => p.annual_fee[st].amount));
+        out.replaceChildren(el('ol', {class: 'fee-bars'}, data.items.map(p => {
+          const a = p.annual_fee[st];
+          return el('li', {}, el('span', {class: 'fee-label'}, el('strong', {text: p.title}), el('span', {class: 'meta', text: ' · ' + p.institution.name})),
+            el('span', {class: 'fee-bar', style: 'inline-size:' + Math.max(4, Math.round(a.amount / max * 100)) + '%'}),
+            el('span', {class: 'fee-val ltr', text: 'RM ' + fmtNum(a.amount) + (a.derived ? ' *' : '')}));
+        })), el('p', {class: 'meta', text: '* ' + t('derivedFee') + ' · ' + t('pgShowing', {a: data.items.length, n: data.count})}));
+      };
+      draw(); rerenders.push(draw);
+    }
+    form.addEventListener('change', () => load().catch(() => {}));
+    getJSON('/api/public/programmes/facets').then(f => { fillSelects(form, programmeFacets(f)); load(); }).catch(() => load());
+  },
+
+  async intakes() {
+    const box = $('#intake-list');
+    try {
+      const data = await getJSON('/api/public/intakes');
+      if (!data.count) { box.replaceChildren($('#intake-empty').content.cloneNode(true)); applyLanguage(); return; }
+      box.replaceChildren(el('ul', {class: 'dir-list'}, data.items.map(r => el('li', {}, el('strong', {text: r.title}), ' · ' + r.institution + ' · ', el('span', {class: 'ltr', text: JSON.stringify(r.intake)})))));
+    } catch { box.replaceChildren(el('p', {class: 'error-state', text: t('loadError')})); }
+  },
+
+  async scholarships() {
+    const box = $('#sch-list');
+    try {
+      const data = await getJSON('/api/public/scholarships');
+      const draw = () => box.replaceChildren(el('div', {class: 'cards'}, data.items.map(s => {
+        const dl = el('dl', {class: 'dir-facts'});
+        const add = (k, v) => { if (v) dl.append(el('dt', {text: k}), el('dd', {}, v)); };
+        add(t('institution'), s.institution_name); add(t('schWho'), t('nat_' + s.eligible_nationality)); add(t('level'), s.course);
+        add(t('schValidity'), s.validity); add(t('dirVerified'), s.last_verified);
+        return el('article', {class: 'inst-card dir-card'}, el('h3', {text: s.name}), dl,
+          el('div', {class: 'card-actions'}, el('a', {class: 'btn btn-secondary btn-small', href: s.official_url, target: '_blank', rel: 'noopener', text: t('schOfficial')})));
+      })));
+      draw(); rerenders.push(draw);
+    } catch { box.replaceChildren(el('p', {class: 'error-state', text: t('loadError')})); }
+  },
+
+  eligibility() {
+    const form = $('#elig-form'), eo = $('#elig-out'), ro = $('#rec-out');
+    getJSON('/api/public/programmes/facets').then(f => fillSelects(form, programmeFacets(f))).catch(() => {});
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const p = formParams(form), st = form.student_type.value;
+      try {
+        const [el1, rec] = await Promise.all([getJSON('/api/public/eligibility?' + p), getJSON('/api/public/recommendations?' + new URLSearchParams({field: p.get('field') || '', student_type: st, ...(p.get('budget') ? {budget: p.get('budget')} : {})}))]);
+        const draw = () => {
+          eo.replaceChildren(el('div', {class: 'note blue'}, el('h2', {text: t('eLevels')}), el('ul', {class: 'chips'}, el1.levels.map(l => el('li', {text: L(l)}))),
+            el('p', {text: lang === 'en' ? el1.note_en : el1.note_ar}), el('p', {class: 'meta', text: t('eMatches', {n: el1.count})})),
+            el('div', {class: 'cards'}, el1.items.slice(0, 12).map(x => programmeCard(x, st))));
+          ro.replaceChildren(el('h2', {text: t('recTitle')}), el('p', {class: 'meta', text: lang === 'en' ? rec.method_en : rec.method_ar}),
+            el('div', {class: 'cards'}, rec.items.map(x => { const c = programmeCard(x, st); c.append(el('p', {class: 'meta', text: t('why') + ' ' + x.reasons.map(r => t('r_' + r)).join(SEP())})); return c; })));
+        };
+        draw(); rerenders.push(draw);
+      } catch { eo.replaceChildren(el('p', {class: 'error-state', text: t('loadError')})); }
+    });
+  },
+
+  async saved() {
+    const box = $('#saved-list');
+    async function render() {
+      const sv = store.get('saved');
+      if (!sv.programmes.length && !sv.institutions.length) { box.replaceChildren(el('p', {class: 'meta', text: t('savedEmpty')})); return; }
+      const data = await getJSON('/api/public/compare?programme_ids=' + encodeURIComponent(sv.programmes.slice(0, 4).join(',')) + '&institution_ids=' + encodeURIComponent(sv.institutions.slice(0, 4).join(',')));
+      const draw = () => box.replaceChildren(el('div', {class: 'cards'}, data.programmes.map(p => programmeCard(p, 'international')),
+        data.institutions.map(i => el('article', {class: 'inst-card dir-card'}, el('h3', {text: i.name}), el('p', {class: 'meta', text: L(i.category_label) + (i.state_label ? SEP() + L(i.state_label) : '')}), instActions(i)))));
+      draw(); rerenders.push(draw);
+    }
+    $('#saved-clear').addEventListener('click', () => { store.set('saved', {programmes: [], institutions: []}); render(); });
+    render().catch(() => box.replaceChildren(el('p', {class: 'error-state', text: t('loadError')})));
   },
 
   universities() {

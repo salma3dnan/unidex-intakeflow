@@ -342,3 +342,22 @@ fieldset{border:0;padding:0;margin:0 0 16px}
 .ask-answer{margin-top:14px;background:#fff;border:1px solid var(--line,#DCE4EE);border-radius:12px;padding:12px 14px}
 .ask-text{white-space:pre-line;margin:0 0 8px;overflow-wrap:anywhere}
 .ask-answer a{overflow-wrap:anywhere}
+/* M11: study tools */
+.tools-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tools-strip a{border:1px solid var(--line,#DCE4EE);border-radius:999px;padding:6px 12px;background:#fff;font-weight:600;font-size:.9rem;text-decoration:none}
+.tools-strip a:hover,.tools-strip a:focus-visible{border-color:#00468B}
+.fee-list{list-style:none;margin:0;padding:0}
+.fee-list li{margin:2px 0}
+.src-list{margin:4px 0;padding-inline-start:18px;font-size:.88rem}
+.src-list a{overflow-wrap:anywhere}
+.fee-bars{list-style:none;margin:0;padding:0}
+.fee-bars li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line,#DCE4EE)}
+.fee-label{overflow-wrap:anywhere}
+.fee-bar{display:block;block-size:14px;border-radius:7px;background:#00468B;min-inline-size:6px}
+.fee-val{font-weight:700;white-space:nowrap}
+@media (max-width:560px){.fee-bars li{grid-template-columns:1fr auto}.fee-bar{grid-column:1/-1;order:3}}
+.compare-table-wrap{overflow-x:auto;margin-bottom:24px}
+.compare-table{border-collapse:collapse;min-width:560px;width:100%;font-size:.92rem}
+.compare-table th,.compare-table td{border:1px solid var(--line,#DCE4EE);padding:8px 10px;text-align:start;vertical-align:top}
+.compare-table thead th{background:#F5F8FC}
+.card-actions+.card-actions{margin-top:6px}

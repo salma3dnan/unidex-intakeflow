@@ -38,7 +38,8 @@ def s(key: str, ar: str, en: str) -> str:
 
 NAV = [
     ('/universities', 'navUni', 'الجامعات', 'Universities'),
-    ('/programs', 'navPrograms', 'التخصصات', 'Study options'),
+    ('/programmes', 'navPrograms', 'البرامج والرسوم', 'Programmes & fees'),
+    ('/eligibility', 'navElig', 'ماذا يناسبني؟', 'What fits me?'),
     ('/english', 'navEnglish', 'معاهد اللغة', 'English courses'),
     ('/services', 'navServices', 'خدماتنا', 'Services'),
     ('/guide', 'navGuide', 'الدراسة في ماليزيا', 'Study in Malaysia'),
@@ -84,7 +85,7 @@ def footer() -> str:
     col = lambda key, ar, en, links: f'<div><h2>{t(key, ar, en)}</h2><ul>' + ''.join(f'<li><a href="{h}">{t(k, a, e)}</a></li>' for h, k, a, e in links) + '</ul></div>'
     return f'''<footer class="site-footer"><div class="wrap"><div class="foot-grid">
 <div class="foot-brand"><img src="{LOGO}" alt="UNidex" width="828" height="478" loading="lazy">{t("footAbout", "UNidex استشارات تعليمية للطلاب من السعودية ودول الخليج الراغبين في الدراسة في ماليزيا.", "UNidex is an education consultancy for students from Saudi Arabia and the Gulf who want to study in Malaysia.", "p")}</div>
-{col("footExplore", "استكشف", "Explore", [("/directory", "fDirectory", "دليل المؤسسات", "Institution directory"), ("/universities", "fUni", "الجامعات", "Universities"), ("/programs", "fPrograms", "التخصصات", "Study options"), ("/english", "fEnglish", "معاهد اللغة الإنجليزية", "English courses")])}
+{col("footExplore", "استكشف", "Explore", [("/directory", "fDirectory", "دليل المؤسسات", "Institution directory"), ("/universities", "fUni", "الجامعات", "Universities"), ("/programmes", "fPrograms", "البرامج والرسوم", "Programmes & fees"), ("/compare", "fCompare", "المقارنة", "Compare"), ("/fees", "fFees", "مقارنة الرسوم", "Tuition comparison"), ("/intakes", "fIntakes", "مواعيد القبول", "Intake calendar"), ("/scholarships", "fSchol", "المنح", "Scholarships"), ("/saved", "fSaved", "المحفوظات", "Saved"), ("/english", "fEnglish", "معاهد اللغة الإنجليزية", "English courses")])}
 {col("footHelp", "المساعدة", "Help", [("/services", "fServices", "خدماتنا", "Our services"), ("/guide", "fGuide", "دليل الدراسة في ماليزيا", "Study in Malaysia guide"), ("/faq", "fFaq", "الأسئلة الشائعة", "FAQ"), ("/contact", "fContact", "أرسل استفسارًا", "Send an enquiry")])}
 <div><h2>{t("footContact", "تواصل معنا", "Contact us")}</h2>{contact_list()}</div>
 {col("footAccount", "حسابك", "Your account", [("/login", "fLogin", "تسجيل الدخول", "Sign in"), ("/register", "fRegister", "إنشاء حساب بدعوة", "Create an account (by invitation)"), ("/privacy", "fPrivacy", "إشعار الخصوصية", "Privacy notice")])}
@@ -238,6 +239,128 @@ def build_directory():
          'دليل رسمي للجامعات والكليات والبوليتكنك وكليات المجتمع في ماليزيا، مع مصدر وتاريخ تحقق لكل مؤسسة.',
          'Official directory of Malaysian universities, colleges, polytechnics and community colleges, with a source and verification date for each.',
          body, '/directory', ' data-page="directory"')
+
+
+def tools_strip() -> str:
+    links = [("/programmes", "tsProg", "البحث في البرامج", "Programme search"), ("/compare", "tsCmp", "المقارنة", "Compare"),
+             ("/fees", "tsFees", "مقارنة الرسوم", "Tuition comparison"), ("/intakes", "tsInt", "مواعيد القبول", "Intake calendar"),
+             ("/scholarships", "tsSch", "المنح", "Scholarships"), ("/eligibility", "tsElig", "ماذا يناسبني؟", "What fits me?"),
+             ("/saved", "tsSaved", "المحفوظات", "Saved")]
+    return '<nav class="tools-strip" aria-label="' + s("tsLabel", "أدوات الدراسة", "Study tools") + '" data-i18n-attr="aria-label:tsLabel">' + ''.join(
+        f'<a href="{h}">{t(k, a, e)}</a>' for h, k, a, e in links) + '</nav>'
+
+
+def hero(eyebrow, title, lead, keys):
+    keys = ['hx_' + k for k in keys]
+    return ('<section class="page-hero"><div class="wrap">' + t(keys[0], eyebrow[0], eyebrow[1], "span", 'class="eyebrow"')
+            + t(keys[1], title[0], title[1], "h1") + t(keys[2], lead[0], lead[1], "p", 'class="lead"') + tools_strip() + '</div></section>')
+
+
+def st_select(idk):
+    return (f'<div><label for="{idk}">' + t("pgSt", "أنا طالب", "I am a") + f'</label><select id="{idk}" name="student_type"><option value="international">'
+            + s("stIntl", "دولي", "International student") + '</option><option value="local">' + s("stLocal", "ماليزي", "Malaysian student") + '</option></select></div>')
+
+
+def facet_select(idk, name, key, ar, en):
+    return f'<div><label for="{idk}">' + t(key, ar, en) + f'</label><select id="{idk}" name="{name}" data-facet="{name}s">' + t("fAny", "الكل", "Any", "option", 'value=""') + '</select></div>'
+
+
+def build_programmes():
+    body = hero(("البرامج", "Programmes"), ("البرامج الدراسية والرسوم", "Programmes and tuition fees"),
+                ("ابحث في البرامج المنقولة من صفحات ووثائق المؤسسات الرسمية. كل رسم يظهر بأساسه (سنوي، فصلي، إجمالي) ونوع الطالب، مع المصدر وتاريخ التحقق.",
+                 "Search programmes taken from official institution pages and documents. Every fee shows its basis (annual, per semester, total) and student type, with the source and verification date."),
+                ("pgEy", "pgTitle", "pgLead"))
+    body += ('<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="filters" role="search" aria-label="' + s("fLabel", "تصفية النتائج", "Filter results")
+             + '" data-i18n-attr="aria-label:fLabel"><div class="search"><label for="p-q">' + t("fSearch", "بحث", "Search")
+             + '</label><input id="p-q" name="q" type="search" maxlength="80" autocomplete="off" placeholder="' + s("pgPh", "اسم البرنامج أو الجامعة", "Programme or university name") + '" data-i18n-attr="placeholder:pgPh"></div>'
+             + facet_select("p-level", "level", "pgLevel", "المستوى", "Level") + facet_select("p-field", "field", "pgField", "المجال", "Field")
+             + '<div><label for="p-inst">' + t("pgInst", "المؤسسة", "Institution") + '</label><select id="p-inst" name="institution" data-facet="institutions">' + t("fAny", "الكل", "Any", "option", 'value=""') + '</select></div>'
+             + st_select("p-st")
+             + '<div><label for="p-max">' + t("pgMax", "أقصى رسوم سنوية (رنغيت)", "Max yearly fee (RM)") + '</label><input id="p-max" name="max_fee" type="number" min="0" step="1000" inputmode="numeric"></div>'
+             + '<div><label for="p-sort">' + t("pgSort", "الترتيب", "Sort") + '</label><select id="p-sort" name="sort"><option value="title">' + s("sortTitle", "الاسم", "Name") + '</option><option value="fee_asc">'
+             + s("sortFeeAsc", "الأقل رسومًا", "Lowest fee") + '</option><option value="fee_desc">' + s("sortFeeDesc", "الأعلى رسومًا", "Highest fee") + '</option></select></div>'
+             + '<div><button type="reset" class="btn btn-secondary btn-small reset">' + t("fReset", "مسح الفلاتر", "Clear filters") + '</button></div></form>'
+             + results_shell("pgEmpty", "لا توجد برامج تطابق هذه الفلاتر.", "No programmes match these filters.")
+             + '<p class="dir-more"><button type="button" class="btn btn-secondary" id="pg-more" hidden>' + t("dirMore2", "عرض المزيد", "Show more") + '</button></p></div></section>'
+             + '<div class="compare-tray" id="cmp-tray" hidden><div class="wrap"><span id="cmp-status" role="status" aria-live="polite"></span><a class="btn btn-gold btn-small" href="/compare">'
+             + t("cmpOpen", "اعرض المقارنة", "Show comparison") + '</a></div></div>' + ask_cta())
+    page('/programmes', 'programmes.html', 'tPg', 'البرامج الدراسية والرسوم في ماليزيا | UNidex', 'Programmes and tuition fees in Malaysia | UNidex', 'dPg',
+         'ابحث في برامج الجامعات الماليزية ورسومها من المصادر الرسمية، وقارن واحفظ ما يناسبك.',
+         'Search Malaysian university programmes and fees from official sources, then compare and save what suits you.',
+         body, '/programmes', ' data-page="programmes"')
+
+
+def build_compare():
+    body = hero(("مقارنة", "Compare"), ("مقارنة جنبًا إلى جنب", "Side-by-side comparison"),
+                ("اختر حتى أربعة برامج أو أربع مؤسسات من صفحات البحث أو من المحفوظات، ثم قارن بينها هنا.",
+                 "Pick up to four programmes or four institutions from the search pages or your saved list, then compare them here."), ("cEy", "cTitle", "cLead"))
+    body += ('<section class="section" style="padding-top:0"><div class="wrap"><h2>' + t("cProgH", "البرامج", "Programmes") + '</h2><div class="compare-table-wrap" id="cmp-programmes" aria-live="polite"></div><h2>'
+             + t("cInstH", "المؤسسات", "Institutions") + '</h2><div class="compare-table-wrap" id="cmp-institutions" aria-live="polite"></div><p><button type="button" class="btn btn-secondary btn-small" id="cmp-clear">'
+             + t("cmpClear", "إلغاء الاختيار", "Clear selection") + '</button></p></div></section>')
+    page('/compare', 'compare.html', 'tCmp', 'مقارنة البرامج والجامعات | UNidex', 'Compare programmes and universities | UNidex', 'dCmp',
+         'قارن البرامج والجامعات الماليزية جنبًا إلى جنب: المستوى والمدة والرسوم والمصادر.', 'Compare Malaysian programmes and universities side by side: level, duration, fees and sources.',
+         body, '/programmes', ' data-page="compare"')
+
+
+def build_fees():
+    body = hero(("الرسوم", "Fees"), ("مقارنة الرسوم الدراسية", "Tuition fee comparison"),
+                ("رسوم سنوية تقديرية للمقارنة فقط، محسوبة من الرسم الرسمي المنشور: السنوي كما هو، والفصلي × 2، والإجمالي ÷ مدة البرنامج إن كانت معروفة.",
+                 "Indicative yearly fees for comparison only, derived from the official published fee: annual as is, per semester × 2, total ÷ programme length when known."), ("fEy", "fTitle", "fLead"))
+    body += ('<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="fee-filters">' + facet_select("f-level", "level", "pgLevel", "المستوى", "Level")
+             + facet_select("f-field", "field", "pgField", "المجال", "Field") + st_select("f-st") + '</form><div id="fee-chart" class="fee-chart" aria-live="polite"></div></div></section>')
+    page('/fees', 'fees.html', 'tFees', 'مقارنة الرسوم الدراسية في ماليزيا | UNidex', 'Tuition fee comparison in Malaysia | UNidex', 'dFees',
+         'قارن الرسوم السنوية التقديرية للبرامج من المصادر الرسمية.', 'Compare indicative yearly programme fees from official sources.', body, '/programmes', ' data-page="fees"')
+
+
+def build_intakes():
+    body = hero(("التقويم", "Calendar"), ("تقويم مواعيد القبول", "Intake calendar"),
+                ("مواعيد بدء الدراسة والتقديم كما تنشرها المؤسسات. لا نعرض موعدًا لم نتحقق منه.", "Study start and application dates as published by institutions. We do not show a date we have not verified."),
+                ("iEy", "iTitle", "iLead"))
+    body += ('<section class="section" style="padding-top:0"><div class="wrap"><div id="intake-list" aria-live="polite"></div><template id="intake-empty"><div class="empty-state">'
+             + t("iEmpty", "لم نتحقق بعد من مواعيد قبول منشورة للبرامج الموجودة في قاعدة البيانات. تواصل معنا لنؤكد لك موعد البرنامج الذي يهمك.", "We have not yet verified published intake dates for the programmes in our database. Contact us and we will confirm the intake for the programme you want.", "p")
+             + '<a class="btn btn-primary btn-small" href="/contact">' + t("instAskBtn", "أرسل استفسارًا", "Send an enquiry") + '</a></div></template></div></section>')
+    page('/intakes', 'intakes.html', 'tInt', 'مواعيد القبول في الجامعات الماليزية | UNidex', 'Malaysian university intake calendar | UNidex', 'dInt',
+         'مواعيد بدء الدراسة والتقديم المؤكدة من المؤسسات.', 'Verified study start and application dates from institutions.', body, '/programmes', ' data-page="intakes"')
+
+
+def build_scholarships():
+    body = hero(("المنح", "Scholarships"), ("دليل المنح والإعانات", "Scholarships and bursaries"),
+                ("منح وإعانات منشورة على صفحات المؤسسات الرسمية. التفاصيل والشروط الكاملة في الرابط الرسمي لكل منحة.", "Scholarships and bursaries published on official institution pages. Full details and conditions are at each official link."),
+                ("sEy", "sTitle", "sLead")) + '<section class="section" style="padding-top:0"><div class="wrap"><div id="sch-list" class="dir-list" aria-live="polite"></div></div></section>'
+    page('/scholarships', 'scholarships.html', 'tSch', 'المنح الدراسية في ماليزيا | UNidex', 'Scholarships in Malaysia | UNidex', 'dSch',
+         'منح وإعانات من صفحات الجامعات الماليزية الرسمية.', 'Scholarships and bursaries from official Malaysian university pages.', body, '/programmes', ' data-page="scholarships"')
+
+
+QUALS = [("secondary_gcc", "q_secondary_gcc", "ثانوية عامة خليجية", "GCC secondary certificate"), ("spm", "q_spm", "SPM (ماليزيا)", "SPM (Malaysia)"),
+         ("igcse_olevel", "q_igcse", "IGCSE / O-Level", "IGCSE / O-Level"), ("stpm", "q_stpm", "STPM", "STPM"), ("a_level", "q_alevel", "A-Level", "A-Level"),
+         ("ib", "q_ib", "البكالوريا الدولية IB", "International Baccalaureate"), ("foundation", "q_found", "فاونديشن", "Foundation"), ("diploma", "q_dip", "دبلوم", "Diploma"),
+         ("bachelor", "q_bach", "بكالوريوس", "Bachelor's degree"), ("master", "q_master", "ماجستير", "Master's degree")]
+
+
+def build_eligibility():
+    body = hero(("ماذا يناسبني؟", "What fits me?"), ("مسارك الدراسي وتوصيات مخصصة", "Your study pathway and personal suggestions"),
+                ("أدخل مؤهلك وميزانيتك ومجال اهتمامك. نعرض لك المستويات المعتادة لمؤهلك والبرامج المناسبة من بياناتنا المؤكدة، مع سبب كل اقتراح. هذا ليس قرار قبول.",
+                 "Enter your qualification, budget and interest. We show the usual levels for your qualification and matching programmes from our verified data, with the reason for each suggestion. This is not an admission decision."),
+                ("eEy", "eTitle", "eLead"))
+    opts = ''.join(f'<option value="{v}">' + s(k, a, e) + '</option>' for v, k, a, e in QUALS)
+    body += ('<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="elig-form"><div><label for="e-q">' + t("eQual", "آخر مؤهل لديك", "Your latest qualification")
+             + '</label><select id="e-q" name="qualification" required>' + opts + '</select></div>' + st_select("e-st") + facet_select("e-field", "field", "pgField", "المجال", "Field")
+             + '<div><label for="e-budget">' + t("eBudget", "ميزانيتك السنوية للرسوم (رنغيت)", "Yearly tuition budget (RM)") + '</label><input id="e-budget" name="budget" type="number" min="0" step="1000" inputmode="numeric"></div>'
+             + '<div><button type="submit" class="btn btn-primary btn-small">' + t("eGo", "اعرض ما يناسبني", "Show what fits me") + '</button></div></form>'
+             + '<div id="elig-out" aria-live="polite"></div><div id="rec-out" aria-live="polite"></div></div></section>' + ask_cta())
+    page('/eligibility', 'eligibility.html', 'tElig', 'ماذا يناسبني؟ المسار الدراسي والتوصيات | UNidex', 'What fits me? Pathways and suggestions | UNidex', 'dElig',
+         'اعرف المستويات الدراسية المناسبة لمؤهلك وبرامج تناسب ميزانيتك واهتمامك.', 'See study levels that suit your qualification and programmes that fit your budget and interest.',
+         body, '/eligibility', ' data-page="eligibility"')
+
+
+def build_saved():
+    body = hero(("محفوظاتك", "Your list"), ("الجامعات والبرامج المحفوظة", "Saved universities and programmes"),
+                ("تُحفظ القائمة في هذا المتصفح فقط ولا تُرسل إلينا. يمكنك مقارنتها أو إرسالها لنا في استفسار.", "Your list is kept in this browser only and is not sent to us. You can compare it or include it in an enquiry."),
+                ("svEy", "svTitle", "svLead"))
+    body += ('<section class="section" style="padding-top:0"><div class="wrap"><div id="saved-list" aria-live="polite"></div><p><a class="btn btn-gold btn-small" href="/compare">'
+             + t("cmpOpen", "اعرض المقارنة", "Show comparison") + '</a> <button type="button" class="btn btn-secondary btn-small" id="saved-clear">' + t("svClear", "مسح القائمة", "Clear list") + '</button></p></div></section>' + ask_cta())
+    page('/saved', 'saved.html', 'tSaved', 'المحفوظات | UNidex', 'Saved | UNidex', 'dSaved', 'قائمتك المحفوظة من الجامعات والبرامج.', 'Your saved universities and programmes.',
+         body, '/programmes', ' data-page="saved"')
 
 
 def build_institution():
@@ -490,6 +613,25 @@ DYNAMIC = {  # strings used only by site.js when rendering results
     'dirRegistration': ('فترة التسجيل لدى وزارة التعليم العالي', 'MOHE registration period'), 'dirPhone': ('الهاتف', 'Phone'),
     'dirEmail': ('البريد', 'Email'), 'dirAddress': ('العنوان', 'Address'), 'dirReview': ('بعض البيانات قيد المراجعة', 'Some details are under review'),
     'dirExpired': ('انتهت فترة التسجيل في سجل يوليو 2026', 'Registration period ended in the July 2026 register'),
+    'pgShowing': ('عرض {a} من {n} برنامج', 'Showing {a} of {n} programmes'),
+    'basis_per_year': ('سنويًا', 'per year'), 'basis_per_semester': ('لكل فصل', 'per semester'), 'basis_total_programme': ('إجمالي البرنامج', 'whole programme'), 'basis_per_credit': ('لكل ساعة معتمدة', 'per credit'),
+    'st_international': ('دولي', 'international'), 'st_local': ('ماليزي', 'Malaysian'), 'feeNone': ('الرسوم غير مؤكدة بعد', 'Fee not yet verified'),
+    'derivedFee': ('محسوب من الرسم المنشور', 'derived from the published fee'), 'save': ('احفظ', 'Save'), 'saved': ('محفوظ', 'Saved'),
+    'addCompare': ('أضف للمقارنة', 'Add to compare'), 'inCompare': ('في المقارنة', 'In comparison'), 'cmpCount': ('{n} في المقارنة (حتى 4)', '{n} selected to compare (up to 4)'),
+    'cmpEmpty': ('لم تختر شيئًا للمقارنة بعد.', 'Nothing selected to compare yet.'), 'duration': ('المدة', 'Duration'), 'level': ('المستوى', 'Level'),
+    'faculty': ('الكلية', 'Faculty'), 'fees': ('الرسوم', 'Fees'), 'yearly': ('سنوي تقريبي', 'Yearly (indicative)'), 'institution': ('المؤسسة', 'Institution'),
+    'state': ('الولاية', 'State'), 'website': ('الموقع الرسمي', 'Official website'), 'programmesN': ('البرامج في قاعدتنا', 'Programmes in our data'),
+    'feeRange': ('نطاق الرسوم السنوية للدوليين', 'International yearly fee range'), 'u_years': ('سنوات', 'years'), 'u_semesters': ('فصول', 'semesters'), 'u_weeks': ('أسابيع', 'weeks'), 'u_months': ('أشهر', 'months'),
+    'appFee': ('رسوم التقديم', 'Application fee'), 'fieldNote': ('تصنيف المجال من UNidex', 'Field grouping by UNidex'), 'remove': ('إزالة', 'Remove'),
+    'savedEmpty': ('لا توجد عناصر محفوظة بعد. احفظ برامج أو جامعات من صفحات البحث.', 'Nothing saved yet. Save programmes or universities from the search pages.'),
+    'eLevels': ('المستويات المعتادة لمؤهلك', 'Usual levels for your qualification'), 'eMatches': ('{n} برنامج مناسب في بياناتنا', '{n} matching programmes in our data'),
+    'recTitle': ('اقتراحات مرتبة لك', 'Suggestions ranked for you'), 'why': ('لماذا؟', 'Why?'),
+    'r_field': ('المجال يطابق اهتمامك', 'matches your field'), 'r_level': ('المستوى مناسب', 'suitable level'), 'r_within_budget': ('ضمن ميزانيتك', 'within your budget'),
+    'r_fee_unknown': ('الرسوم غير مؤكدة', 'fee not verified'), 'r_state': ('في الولاية المفضلة', 'in your preferred state'),
+    'r_institution_international': ('المؤسسة مسموح لها بالطلاب الدوليين', 'institution approved for international students'), 'r_verified_fee': ('رسوم منشورة مؤكدة', 'verified published fee'),
+    'schWho': ('مؤهل', 'Open to'), 'nat_malaysian_or_international': ('الماليزيين والدوليين', 'Malaysian and international students'),
+    'schValidity': ('الصلاحية', 'Validity'), 'schOfficial': ('التفاصيل الرسمية', 'Official details'), 'noFeeData': ('لا توجد رسوم مؤكدة لهذه الفلاتر.', 'No verified fees for these filters.'),
+    'saveInst': ('احفظ الجامعة', 'Save university'),
     'askSources': ('المصادر', 'Sources'), 'askError': ('تعذّر الحصول على إجابة الآن. حاول لاحقًا أو تواصل معنا.', 'Could not get an answer right now. Try later or contact us.'),
     'askBusy': ('جارٍ البحث…', 'Searching…'),
     'dirShowing': ('عرض {a} من {n}', 'Showing {a} of {n}'), 'dirMore': ('عرض المزيد', 'Show more'),
@@ -536,7 +678,7 @@ def build_auth():
 
 
 if __name__ == '__main__':
-    build_home(); build_universities(); build_directory(); build_institution(); build_programs(); build_english(); build_services()
+    build_home(); build_universities(); build_directory(); build_programmes(); build_compare(); build_fees(); build_intakes(); build_scholarships(); build_eligibility(); build_saved(); build_institution(); build_programs(); build_english(); build_services()
     build_guide(); build_faq(); build_contact(); build_privacy(); build_not_found(); build_auth(); write_strings()
     missing = [k for k in AR if k not in EN]
     assert not missing, missing

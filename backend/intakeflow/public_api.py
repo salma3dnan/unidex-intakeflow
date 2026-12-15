@@ -14,7 +14,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 from sqlalchemy import func, select
 from sqlalchemy.orm import selectinload
 
-from . import assistant, catalog, directory, research_admin
+from . import assistant, catalog, directory, programmes, research_admin
 import json
 
 from .models import (Case, CaseEvent, DeletionLog, Enquiry, EnquiryEvent, Stage, Staff, StudentAccount, StudentInvitation,
@@ -253,6 +253,55 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
         if not item:
             raise HTTPException(404, 'Institution not found')
         return item
+
+    # ------------------------------------------------------------------ programmes, comparison, eligibility (M11 Phase 3)
+    def _bad(fn, *a, **k):
+        try:
+            return fn(*a, **k)
+        except ValueError as exc:
+            raise HTTPException(400, str(exc))
+
+    @app.get('/api/public/programmes/facets')
+    def programme_facets():
+        return programmes.facets()
+
+    @app.get('/api/public/programmes')
+    def programme_search(q: str = Query('', max_length=80), level: str = Query('', max_length=30), field: str = Query('', max_length=30),
+                         institution: str = Query('', max_length=100), category: str = Query('', max_length=40), state: str = Query('', max_length=30),
+                         student_type: str = Query('international', max_length=20), max_fee: int | None = Query(None, ge=0, le=5_000_000),
+                         has_fee: bool = False, sort: str = Query('title', max_length=10),
+                         limit: int = Query(30, ge=1, le=programmes.MAX_LIMIT), offset: int = Query(0, ge=0, le=100000)):
+        return _bad(programmes.search, q, level, field, institution, category, state, student_type, max_fee, has_fee, sort, limit, offset)
+
+    @app.get('/api/public/programmes/{pid}')
+    def programme_item(pid: str):
+        p = programmes.get(pid) if re.fullmatch(r'my-[a-z0-9-]{1,90}--[a-z0-9-]{1,80}', pid) else None
+        if not p:
+            raise HTTPException(404, 'Programme not found')
+        return p
+
+    @app.get('/api/public/compare')
+    def compare(programme_ids: str = Query('', max_length=800), institution_ids: str = Query('', max_length=500)):
+        return {'programmes': programmes.compare_programmes([x for x in programme_ids.split(',') if x]),
+                'institutions': programmes.compare_institutions([x for x in institution_ids.split(',') if x])}
+
+    @app.get('/api/public/eligibility')
+    def eligibility_check(qualification: str = Query(..., max_length=30), student_type: str = Query('international', max_length=20),
+                          field: str = Query('', max_length=30), budget: int | None = Query(None, ge=0, le=5_000_000)):
+        return _bad(programmes.eligibility, qualification, student_type, field, budget)
+
+    @app.get('/api/public/recommendations')
+    def recommendations(field: str = Query('', max_length=30), level: str = Query('', max_length=30), student_type: str = Query('international', max_length=20),
+                        budget: int | None = Query(None, ge=0, le=5_000_000), state: str = Query('', max_length=30), limit: int = Query(10, ge=1, le=20)):
+        return _bad(programmes.recommend, field, level, student_type, budget, state, limit)
+
+    @app.get('/api/public/intakes')
+    def intake_calendar():
+        return programmes.intakes()
+
+    @app.get('/api/public/scholarships')
+    def scholarships():
+        return programmes.scholarships()
 
     # ------------------------------------------------------------------ public assistant (grounded retrieval, no model)
     @app.post('/api/public/assistant')
