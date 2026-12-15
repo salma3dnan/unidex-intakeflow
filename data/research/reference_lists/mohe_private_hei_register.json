@@ -5,8 +5,20 @@
   "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
   "latest_edition_seen": "Senarai Daftar IPTS 31 Julai 2026.pdf (Google Drive folder linked from the JPT page)",
   "retrieved": null,
-  "expected_count": null,
+  "expected_count": 371,
   "entries": [],
   "status": "blocked",
-  "blocker": "The PDF is hosted on Google Drive, whose robots.txt disallows automated fetching. Not bypassed. Owner action: download the latest 'Senarai Daftar IPTS' and 'Senarai Daftar IPTS Kelulusan KDN' PDFs from the JPT page and add them to research_inputs/ (or attach them in the chat) so they can be transcribed."
+  "blocker": "The PDF is hosted on Google Drive, whose robots.txt disallows automated fetching. Not bypassed. Owner action: download the latest 'Senarai Daftar IPTS' and 'Senarai Daftar IPTS Kelulusan KDN' PDFs from the JPT page and add them to research_inputs/ (or attach them in the chat) so they can be transcribed.",
+  "expected_by_status_2025": {
+    "private_university": 65,
+    "foreign_branch_campus": 11,
+    "private_university_college": 38,
+    "private_college": 257
+  },
+  "expected_source": {
+    "url": "https://mohe.gov.my/en/download/statistics/2025-1-1/1849-bab-3-ipts-2025-pdf/file",
+    "title": "Statistik Pendidikan Tinggi 2025, Bab 3 IPTS, Jadual 3.1",
+    "retrieved": "2026-12-15",
+    "note": "MOHE groups branch campuses within university-status HEIs; 65 university-status HEIs reported separately from the 11 branch campuses in Table 3.1."
+  }
 }
