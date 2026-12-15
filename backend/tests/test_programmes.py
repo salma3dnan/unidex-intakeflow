@@ -16,7 +16,8 @@ def test_export_contains_only_verified_values():
                 if field in out:
                     assert field in p['verified_fields'], (p['id'], field)
     # UM rows whose fee was not cross-checked must not publish a fee
-    assert 'fees' not in pub['my-ua-um--bachelor-of-civil-engineering']
+    assert 'fees' not in pub['my-ua-um--bachelor-of-music']  # two official UM tables disagree
+    assert pub['my-ua-um--bachelor-of-civil-engineering']['fees'][0]['amount'] == 132100  # manually cross-verified
     assert pub['my-ua-um--bachelor-of-medicine-bachelor-of-surgery']['fees'][0]['amount'] == 673200
 
 

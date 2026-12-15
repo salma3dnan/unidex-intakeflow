@@ -37,12 +37,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -70,12 +70,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -114,12 +126,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -147,12 +159,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -191,12 +215,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -224,12 +248,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -268,12 +304,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -301,12 +337,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -345,12 +393,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -378,12 +426,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -422,12 +482,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -455,12 +515,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -499,12 +571,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -532,12 +604,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -576,12 +660,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -609,12 +693,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -653,12 +749,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -686,12 +782,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -730,12 +838,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -763,12 +871,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -807,12 +927,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -840,12 +960,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -884,12 +1016,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study",
-    "fees",
-    "international_eligible"
+    "fees"
    ],
    "sources": [
     {
@@ -917,12 +1049,21 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
+     "supports": [
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
      "supports": []
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Two official UM fee documents disagree (RM 84,700 in the Oct 2025 schedule vs RM 82,400 in the Bursary table ref. 22.11.2024); not published until UM confirms."
    ],
    "last_verified": "2026-12-15"
   },
@@ -961,12 +1102,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -994,12 +1135,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1038,12 +1191,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1071,12 +1224,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1115,12 +1280,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1148,12 +1313,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1192,12 +1369,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1225,12 +1402,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1269,12 +1458,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1302,12 +1491,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1346,12 +1547,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1379,12 +1580,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1423,12 +1636,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1456,12 +1669,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1500,12 +1725,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1533,12 +1758,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1577,12 +1814,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1610,12 +1847,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1654,12 +1903,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1687,12 +1936,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1731,12 +1992,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1764,12 +2025,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1808,12 +2081,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1841,12 +2114,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1885,12 +2170,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1918,12 +2203,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -1962,12 +2259,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -1995,12 +2292,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2039,12 +2348,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -2072,12 +2381,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2153,10 +2474,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2232,10 +2563,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2311,10 +2652,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2390,10 +2741,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2469,10 +2830,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2548,10 +2919,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2627,10 +3008,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2669,12 +3060,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -2702,12 +3093,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2746,12 +3149,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -2779,12 +3182,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2823,12 +3238,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -2856,12 +3271,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -2900,12 +3327,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -2933,12 +3360,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3014,10 +3453,20 @@
       "fees",
       "international_eligible"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
-    "field_of_study is a UNidex classification of the title, not an official value."
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3056,12 +3505,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3089,12 +3538,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3133,12 +3594,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3166,12 +3627,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3210,12 +3683,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3243,12 +3716,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3287,12 +3772,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3320,12 +3805,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3364,12 +3861,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3397,12 +3894,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3419,20 +3928,31 @@
    "language_of_instruction": null,
    "accreditation_status": null,
    "mqa_ref": null,
-   "fees": [],
+   "fees": [
+    {
+     "amount": 160100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
    "application_fee": null,
    "intakes": [],
    "application_deadlines": [],
    "entry_requirements": null,
    "english_requirements": null,
-   "international_eligible": null,
+   "international_eligible": true,
    "scholarships": [],
    "application_url": "https://study.um.edu.my/programmes",
    "verified_fields": [
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "fees",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study"
@@ -3457,11 +3977,21 @@
      "supports": [
       "application_url"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule."
+    "Fee from the UM Bursary table (ref. 22.11.2024), where programme and fee share one line; not found in the Oct 2025 schedule."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3500,12 +4030,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3533,12 +4063,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3577,12 +4119,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3610,12 +4152,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3654,12 +4208,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3687,12 +4241,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3731,12 +4297,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3764,12 +4330,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3808,12 +4386,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3841,12 +4419,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3885,12 +4475,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3918,12 +4508,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -3962,12 +4564,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -3995,12 +4597,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4039,12 +4653,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4072,12 +4686,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4116,12 +4742,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4149,12 +4775,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4193,12 +4831,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4226,12 +4864,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4270,12 +4920,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4303,12 +4953,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4367,7 +5029,7 @@
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule."
+    "Listed in the 2026 brochure; no international fee row found in either UM international fee table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4406,12 +5068,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4439,12 +5101,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4483,12 +5157,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4516,12 +5190,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4560,12 +5246,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4593,12 +5279,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4637,12 +5335,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4670,12 +5368,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4714,12 +5424,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4747,12 +5457,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4791,12 +5513,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4824,12 +5546,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4868,12 +5602,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4901,12 +5635,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -4945,12 +5691,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -4978,12 +5724,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5022,12 +5780,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study",
-    "fees",
-    "international_eligible"
+    "fees"
    ],
    "sources": [
     {
@@ -5055,12 +5813,21 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
+     "supports": [
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
      "supports": []
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Two official UM fee documents disagree (RM 68,100 in the Oct 2025 schedule vs RM 66,600 in the Bursary table ref. 22.11.2024); not published until UM confirms."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5099,12 +5866,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study",
-    "fees",
-    "international_eligible"
+    "fees"
    ],
    "sources": [
     {
@@ -5132,12 +5899,21 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
+     "supports": [
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
      "supports": []
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Two official UM fee documents disagree (RM 60,900 in the Oct 2025 schedule vs RM 59,400 in the Bursary table ref. 22.11.2024); not published until UM confirms."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5176,12 +5952,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study",
-    "fees",
-    "international_eligible"
+    "fees"
    ],
    "sources": [
     {
@@ -5209,12 +5985,21 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
+     "supports": [
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
      "supports": []
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Two official UM fee documents disagree (RM 61,000 in the Oct 2025 schedule vs RM 60,900 in the Bursary table ref. 22.11.2024); not published until UM confirms."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5253,12 +6038,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5286,12 +6071,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5330,12 +6127,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study",
-    "fees",
-    "international_eligible"
+    "fees"
    ],
    "sources": [
     {
@@ -5363,12 +6160,21 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
+     "supports": [
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
      "supports": []
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Two official UM fee documents disagree (RM 64,500 in the Oct 2025 schedule vs RM 62,500 in the Bursary table ref. 22.11.2024); not published until UM confirms."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5407,12 +6213,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5440,12 +6246,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5484,12 +6302,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5517,12 +6335,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5561,12 +6391,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5594,12 +6424,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5638,12 +6480,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5671,12 +6513,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5715,12 +6569,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5748,12 +6602,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5792,12 +6658,12 @@
     "title",
     "level",
     "faculty",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study",
+    "application_url",
     "fees",
     "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
    ],
    "sources": [
     {
@@ -5825,12 +6691,24 @@
      "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
      "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
      "retrieved": "2026-12-15",
-     "supports": []
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+    "Manually verified: the same amount appears on the programme's own line in the UM Bursary table."
    ],
    "last_verified": "2026-12-15"
   },
@@ -5847,20 +6725,31 @@
    "language_of_instruction": null,
    "accreditation_status": null,
    "mqa_ref": null,
-   "fees": [],
+   "fees": [
+    {
+     "amount": 98300,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
    "application_fee": null,
    "intakes": [],
    "application_deadlines": [],
    "entry_requirements": null,
    "english_requirements": null,
-   "international_eligible": null,
+   "international_eligible": true,
    "scholarships": [],
    "application_url": "https://study.um.edu.my/programmes",
    "verified_fields": [
     "title",
     "level",
     "faculty",
-    "application_url"
+    "application_url",
+    "fees",
+    "international_eligible"
    ],
    "unverified_fields": [
     "field_of_study"
@@ -5885,11 +6774,21 @@
      "supports": [
       "application_url"
      ]
+    },
+    {
+     "id": "um-fee-ug-intl-bursary",
+     "url": "https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf",
+     "title": "Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
     }
    ],
    "notes": [
     "field_of_study is a UNidex classification of the title, not an official value.",
-    "Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule."
+    "Fee from the UM Bursary table (ref. 22.11.2024), where programme and fee share one line; not found in the Oct 2025 schedule."
    ],
    "last_verified": "2026-12-15"
   }

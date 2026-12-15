@@ -96,6 +96,37 @@ Faculty of Education|Bachelor of Education Teaching English as a Second Language
 Faculty of Education|Bachelor of Early Childhood Education|69600
 Faculty of Law|Bachelor of Laws|"""
 
+# Second official UM fee table (Student Financial Centre, Bursary, ref. 22.11.2024, session 2025/2026) whose programme and
+# fee are on the same line. Used to manually verify the irregular October 2025 schedule row by row (2026-12-15).
+UM_BW_SRC = {'id': 'um-fee-ug-intl-bursary', 'url': 'https://study.um.edu.my/doc/tution-fee/tf-ug-prog-international/UG_BW.20252026%20(2)_.pdf',
+             'title': 'Universiti Malaya Bursary - Tuition fees for undergraduate programme (international), session 2025/2026 (ref. 22.11.2024)', 'retrieved': D}
+UM_BW = {'malay studies': 76300, 'professional malay language': 76300, 'malay linguistics': 76300, 'malay literature': 76300,
+ 'arabic language and linguistics': 65100, 'japanese language and linguistics': 70000, 'chinese language and linguistics': 65100,
+ 'tamil language and linguistics': 65100, 'english language and linguistics': 70100, 'french language and linguistics': 65000,
+ 'german language and linguistics': 65000, 'spanish language and linguistics': 65000, 'italian language and linguistics': 65000,
+ 'laws': 98300, 'science in architecture': 103900, 'building surveying': 85000, 'quantity surveying': 92900, 'real estate': 90100,
+ 'urban and regional planning': 96100, 'pharmacy with honours': 280100, 'sports management': 75100, 'exercise science': 82400,
+ 'civil engineering': 132100, 'biomedical engineering': 132100, 'electrical engineering': 132100, 'mechanical engineering': 132100,
+ 'chemical engineering': 132100, 'medicine & bachelor of surgery': 673200, 'biomedical science': 149200, 'nursing science': 149200,
+ 'economics': 77100, 'in accounting': 99100, 'business administration': 77100, 'finance': 84100, 'muamalat management': 69600,
+ 'shariah': 60900, 'usuluddin': 60900, 'al-quran and al-hadith': 60900, 'shariah and law': 82500, 'counselling': 69600,
+ 'education teaching english as a second language': 75100, 'early childhood education': 69600, 'arts anthropology and sociology': 60900,
+ 'geography': 68100, 'arts english': 60900, 'environmental studies': 75900, 'arts international & strategic studies': 65100,
+ 'arts southeast asian studies': 60900, 'east asian studies': 59400, 'arts indian studies': 60900, 'media studies': 66600,
+ 'arts chinese studies': 68000, 'social administration': 60900, 'arts history': 60900, 'music': 62500, 'drama': 62100, 'dance': 62500,
+ 'performing arts': 62500, 'computer science (computer system and network)': 89200, 'computer science (artificial intelligence)': 89200,
+ 'computer science (information systems)': 89200, 'computer science (software engineering)': 89200, 'computer science (multimedia computing)': 89200,
+ 'computer science (data science)': 160100, 'science in chemistry': 78500, 'science in ecology and biodiversity': 70600, 'science in physics': 70600,
+ 'science in environmental management': 70600, 'science in applied geology': 78400, 'science in biochemistry': 70600, 'science in mathematics': 78400,
+ 'science in biotechnology': 70600, 'actuarial science': 78400, 'science in microbiology and molecular genetics': 70600, 'science in statistics': 70600,
+ 'dental surgery': 655000}
+
+
+def um_bw(title):
+    k = title.lower().removeprefix('bachelor of ').removeprefix('bachelor ').strip()
+    return UM_BW.get(k)
+
+
 FIELD = [('Engineering', 'engineering'), ('Computer', 'computing'), ('Medicine', 'medicine_health'), ('Nursing', 'medicine_health'),
          ('Biomedical Science', 'medicine_health'), ('Dental', 'medicine_health'), ('Pharmacy', 'medicine_health'),
          ('Accounting', 'business'), ('Business', 'business'), ('Finance', 'business'), ('Economics', 'business'), ('Actuarial', 'business'),
@@ -122,19 +153,28 @@ def um():
              'sources': [{**UM_BRO, 'supports': ['title', 'level', 'faculty']},
                          {'id': 'um-programmes', 'url': 'https://study.um.edu.my/programmes', 'title': 'UM programmes and how to apply', 'retrieved': D, 'supports': ['application_url']}],
              'notes': ['field_of_study is a UNidex classification of the title, not an official value.'], 'last_verified': D}
-        if fee:
-            p['fees'] = [{'amount': int(fee), 'currency': 'MYR', 'basis': 'total_programme', 'student_type': 'international',
-                          'academic_year': '2025/2026', 'note': 'Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change.'}]
+        bw = um_bw(title)
+        note = 'Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change.'
+        if fee and bw == int(fee):
+            p['fees'] = [{'amount': int(fee), 'currency': 'MYR', 'basis': 'total_programme', 'student_type': 'international', 'academic_year': '2025/2026', 'note': note}]
             p['international_eligible'] = True
-            if title in UM_CROSS:
-                p['verified_fields'] += ['fees', 'international_eligible']
-                p['sources'].append({**UM_FEE, 'supports': ['fees', 'international_eligible']})
-            else:
-                p['unverified_fields'] += ['fees', 'international_eligible']
-                p['sources'].append({**UM_FEE, 'supports': []})
-                p['notes'].append('Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it.')
+            p['verified_fields'] += ['fees', 'international_eligible']
+            p['sources'] += [{**UM_FEE, 'supports': ['fees', 'international_eligible']}, {**UM_BW_SRC, 'supports': ['fees']}]
+            p['notes'].append('Manually verified: the same amount appears on the programme\'s own line in the UM Bursary table.')
+        elif fee and bw:
+            p['fees'] = [{'amount': int(fee), 'currency': 'MYR', 'basis': 'total_programme', 'student_type': 'international', 'academic_year': '2025/2026', 'note': note}]
+            p['international_eligible'] = True
+            p['unverified_fields'] += ['fees']; p['verified_fields'] += ['international_eligible']
+            p['sources'] += [{**UM_FEE, 'supports': ['international_eligible']}, {**UM_BW_SRC, 'supports': []}]
+            p['notes'].append(f'Two official UM fee documents disagree (RM {int(fee):,} in the Oct 2025 schedule vs RM {bw:,} in the Bursary table ref. 22.11.2024); not published until UM confirms.')
+        elif bw:
+            p['fees'] = [{'amount': bw, 'currency': 'MYR', 'basis': 'total_programme', 'student_type': 'international', 'academic_year': '2025/2026', 'note': note}]
+            p['international_eligible'] = True
+            p['verified_fields'] += ['fees', 'international_eligible']
+            p['sources'].append({**UM_BW_SRC, 'supports': ['fees', 'international_eligible']})
+            p['notes'].append('Fee from the UM Bursary table (ref. 22.11.2024), where programme and fee share one line; not found in the Oct 2025 schedule.')
         else:
-            p['notes'].append('Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule.')
+            p['notes'].append('Listed in the 2026 brochure; no international fee row found in either UM international fee table.')
         progs.append(p)
     return progs
 
