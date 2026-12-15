@@ -361,3 +361,6 @@ fieldset{border:0;padding:0;margin:0 0 16px}
 .compare-table th,.compare-table td{border:1px solid var(--line,#DCE4EE);padding:8px 10px;text-align:start;vertical-align:top}
 .compare-table thead th{background:#F5F8FC}
 .card-actions+.card-actions{margin-top:6px}
+
+/* WS2: facts not yet verified */
+.needs-confirm{color:#8a5a00;font-style:italic}

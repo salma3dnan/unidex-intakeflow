@@ -630,7 +630,7 @@ DYNAMIC = {  # strings used only by site.js when rendering results
     'r_fee_unknown': ('الرسوم غير مؤكدة', 'fee not verified'), 'r_state': ('في الولاية المفضلة', 'in your preferred state'),
     'r_institution_international': ('المؤسسة مسموح لها بالطلاب الدوليين', 'institution approved for international students'), 'r_verified_fee': ('رسوم منشورة مؤكدة', 'verified published fee'),
     'schWho': ('مؤهل', 'Open to'), 'nat_malaysian_or_international': ('الماليزيين والدوليين', 'Malaysian and international students'),
-    'schValidity': ('الصلاحية', 'Validity'), 'schOfficial': ('التفاصيل الرسمية', 'Official details'), 'noFeeData': ('لا توجد رسوم مؤكدة لهذه الفلاتر.', 'No verified fees for these filters.'),
+    'schValidity': ('الصلاحية', 'Validity'), 'schOfficial': ('التفاصيل الرسمية', 'Official details'), 'needsConfirm': ('يحتاج إلى تأكيد من المؤسسة', 'Confirmation required from the institution'), 'noFeeData': ('لا توجد رسوم مؤكدة لهذه الفلاتر.', 'No verified fees for these filters.'),
     'saveInst': ('احفظ الجامعة', 'Save university'), 'appWindow': ('فترة التقديم', 'Application window'),
     'm_january': ('يناير', 'January'), 'm_february': ('فبراير', 'February'), 'm_march': ('مارس', 'March'), 'm_april': ('أبريل', 'April'), 'm_may': ('مايو', 'May'), 'm_june': ('يونيو', 'June'),
     'm_july': ('يوليو', 'July'), 'm_august': ('أغسطس', 'August'), 'm_september': ('سبتمبر', 'September'), 'm_october': ('أكتوبر', 'October'), 'm_november': ('نوفمبر', 'November'), 'm_december': ('ديسمبر', 'December'), 'm_—': ('غير محدد', 'Not specified'), 'applyVia': ('اطلب مساعدة UNidex في التقديم', 'Ask UNidex to help you apply'),

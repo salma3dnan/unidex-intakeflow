@@ -201,8 +201,10 @@ function programmeCard(p, st) {
     el('p', {class: 'meta'}, el('span', {class: 'badge', text: L(p.level_label)}), el('span', {text: p.institution.name})));
   const dl = el('dl', {class: 'dir-facts'});
   const add = (k, v) => { if (v) dl.append(el('dt', {text: k}), el('dd', {}, v)); };
-  add(t('faculty'), p.faculty); add(t('duration'), p.duration ? durationText(p.duration) : '');
-  add(t('fees'), feeList(p.fees)); add(t('yearly') + ' (' + t('st_' + st) + ')', annualText(p.annual_fee && p.annual_fee[st]));
+  // WS2: a missing fact is shown as "confirmation required", never left out silently or guessed
+  const need = () => el('span', {class: 'needs-confirm', text: t('needsConfirm')});
+  add(t('faculty'), p.faculty); add(t('duration'), p.duration ? durationText(p.duration) : need());
+  add(t('fees'), (p.fees && p.fees.length) ? feeList(p.fees) : need()); add(t('yearly') + ' (' + t('st_' + st) + ')', annualText(p.annual_fee && p.annual_fee[st]));
   if (p.application_fee) add(t('appFee'), 'RM ' + fmtNum(p.application_fee.amount));
   if (p.field_label) add(t('pgField'), L(p.field_label) + ' (' + t('fieldNote') + ')');
   add(t('dirVerified'), p.last_verified);
@@ -216,7 +218,7 @@ function programmeCard(p, st) {
 function compareTable(items, rows, head) {
   const tbl = el('table', {class: 'compare-table'});
   tbl.append(el('thead', {}, el('tr', {}, el('th', {scope: 'col', text: ''}), items.map(i => el('th', {scope: 'col', text: head(i)})))));
-  tbl.append(el('tbody', {}, rows.map(([label, fn]) => el('tr', {}, el('th', {scope: 'row', text: label}), items.map(i => { const v = fn(i); return el('td', {}, v == null ? '—' : v); })))));
+  tbl.append(el('tbody', {}, rows.map(([label, fn]) => el('tr', {}, el('th', {scope: 'row', text: label}), items.map(i => { const v = fn(i); return el('td', {}, v == null || v === '' ? el('span', {class: 'needs-confirm', text: t('needsConfirm')}) : v); })))));
   return tbl;
 }
 const programmeFacets = f => ({...f, institutions: (f.institutions || []).map(i => ({key: i.id, ar: i.name, en: i.name}))});
