@@ -240,6 +240,7 @@ const pages = {
         const box = el('div', {class: 'ask-answer'}, el('p', {class: 'ask-text', text: a.answer}));
         if (a.sources && a.sources.length) box.append(el('details', {}, el('summary', {text: t('askSources') + ' (' + a.sources.length + ')'}),
           el('ul', {}, a.sources.map(s => el('li', {}, el('a', {href: s.url, target: '_blank', rel: 'noopener', text: s.title || s.url}), el('span', {class: 'ltr', text: ' — ' + s.retrieved}))))));
+        if (a.citations && a.citations.length) box.append(el('ol', {class: 'src-list'}, a.citations.map(c => el('li', {value: String(c.n)}, el('a', {href: c.url, target: '_blank', rel: 'noopener', class: 'ltr', text: c.url}), ' ', el('span', {class: 'ltr', text: '(' + (c.verified || '') + ')'})))));
         if (a.disclaimer) box.append(el('p', {class: 'meta', text: a.disclaimer}));
         askOut.replaceChildren(box);
       } catch { askOut.replaceChildren(el('p', {class: 'meta', role: 'alert', text: t('askError')})); }
