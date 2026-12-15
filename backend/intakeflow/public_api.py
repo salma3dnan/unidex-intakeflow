@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import func, select
 from sqlalchemy.orm import selectinload
 
-from . import catalog
+from . import catalog, directory
 import json
 
 from .models import (Case, CaseEvent, DeletionLog, Enquiry, EnquiryEvent, Stage, Staff, StudentAccount, StudentInvitation,
@@ -223,6 +223,29 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
                               q: str = Query('', max_length=80)):
         items = catalog.language_centres(state, course_type, q)
         return {'count': len(items), 'items': items}
+
+    # ------------------------------------------------------------------ institution directory (research dataset)
+    @app.get('/api/public/directory/facets')
+    def directory_facets():
+        return directory.facets()
+
+    @app.get('/api/public/directory')
+    def directory_search(q: str = Query('', max_length=80), category: str = Query('', max_length=40),
+                         state: str = Query('', max_length=30), international: str = Query('', max_length=30),
+                         limit: int = Query(30, ge=1, le=directory.MAX_LIMIT), offset: int = Query(0, ge=0, le=100000)):
+        try:
+            return directory.search(q, category, state, international, limit, offset)
+        except ValueError as exc:
+            raise HTTPException(400, str(exc))
+
+    @app.get('/api/public/directory/{item_id}')
+    def directory_item(item_id: str):
+        if not re.fullmatch(r'my-[a-z0-9-]{1,90}', item_id):
+            raise HTTPException(404, 'Institution not found')
+        item = directory.get(item_id)
+        if not item:
+            raise HTTPException(404, 'Institution not found')
+        return item
 
     # ------------------------------------------------------------------ public enquiries
     @app.post('/api/public/enquiries', status_code=201)

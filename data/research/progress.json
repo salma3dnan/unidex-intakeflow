@@ -69,5 +69,72 @@
       "detail": "95 rows in reference_lists/kdn_international_approval_2026_07.json have no confident match (page breaks, campus names); international status for those is not set."
     }
   ],
-  "task_queue": []
+  "task_queue": [
+    {
+      "id": "T1",
+      "phase": "1",
+      "task": "Confirm UPM state from an official upm.edu.my page",
+      "status": "open"
+    },
+    {
+      "id": "T2",
+      "phase": "1",
+      "task": "Review 24 private-HEI names flagged as possibly merged with address text (register page numbers in notes)",
+      "status": "open"
+    },
+    {
+      "id": "T3",
+      "phase": "1",
+      "task": "Manually review 95 unmatched KDN approval rows (reference_lists/kdn_international_approval_2026_07.json)",
+      "status": "open"
+    },
+    {
+      "id": "T4",
+      "phase": "2",
+      "task": "Programmes: MQR bulk extraction needs owner decision (MQA robots.txt disallows /MQR/); alternatives: per-institution official programme pages, or ask MQA for a data export",
+      "status": "blocked"
+    },
+    {
+      "id": "T5",
+      "phase": "2",
+      "task": "Programme schema + validator (data/research/programmes/<id>.json)",
+      "status": "open"
+    },
+    {
+      "id": "T6",
+      "phase": "3",
+      "task": "Public institution directory (/directory) from verified research data",
+      "status": "done"
+    },
+    {
+      "id": "T7",
+      "phase": "3",
+      "task": "Programme search, tuition comparison, intake calendar (needs programme data)",
+      "status": "waiting_on_T5"
+    },
+    {
+      "id": "T8",
+      "phase": "3",
+      "task": "Official UNidex contact details (email, phone, WhatsApp) in footer, contact page, portal, floating button",
+      "status": "open"
+    },
+    {
+      "id": "T9",
+      "phase": "4",
+      "task": "Staff research dashboard: coverage, unverified/missing fields, sources, duplicates, approval queue, CSV/XLSX import/export, history",
+      "status": "open"
+    },
+    {
+      "id": "T10",
+      "phase": "5",
+      "task": "AI assistant: provider abstraction, retrieval from directory with sources, non-AI fallback, rate limits; key from owner later",
+      "status": "open"
+    },
+    {
+      "id": "T11",
+      "phase": "6",
+      "task": "Private document storage architecture, audit logs, backup requirements (synthetic data only)",
+      "status": "open"
+    }
+  ]
 }

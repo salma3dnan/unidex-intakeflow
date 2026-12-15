@@ -309,3 +309,16 @@ fieldset{border:0;padding:0;margin:0 0 16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.site-header,.site-footer,.compare-tray,.env-banner{display:none}}
+
+/* directory */
+.dir-card .alt-name{color:var(--muted,#566578);font-size:.9rem;margin:-.25rem 0 .4rem}
+.dir-card .intl{font-size:.9rem;font-weight:600;margin:.35rem 0}
+.dir-card .intl.ok{color:#1d6b3a}
+.dir-card .intl.warn{color:#8a4b00}
+.dir-facts{font-size:.9rem;margin:.5rem 0}
+.dir-facts dt{color:var(--muted,#566578);font-size:.8rem;margin-top:.45rem}
+.dir-facts dd{margin:0;overflow-wrap:anywhere}
+.dir-sources{font-size:.85rem;margin:.4rem 0}
+.dir-sources ul{margin:.3rem 0 0;padding-inline-start:1.1rem}
+.dir-sources a{overflow-wrap:anywhere}
+.dir-more{text-align:center;margin-top:1rem}

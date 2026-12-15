@@ -678,7 +678,7 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
 
     # ---------------------------------------------------------------- M10 public website (static, whitelisted)
     FRONT=ROOT/'frontend'
-    PAGES={'/universities':'universities.html','/programs':'programs.html','/english':'english.html','/services':'services.html',
+    PAGES={'/universities':'universities.html','/directory':'directory.html','/programs':'programs.html','/english':'english.html','/services':'services.html',
            '/guide':'guide.html','/faq':'faq.html','/contact':'contact.html','/privacy':'privacy.html'}
     def page_route(path,file):
         def handler(): return FileResponse(FRONT/file,media_type='text/html')

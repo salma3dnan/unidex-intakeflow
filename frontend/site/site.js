@@ -167,6 +167,74 @@ const pages = {
     }).catch(() => {});
   },
 
+  directory() {
+    const form = $('#filters'); restoreForm(form);
+    const results = $('#results'), count = $('#result-count'), more = $('#dir-more');
+    let items = [], total = 0, seq = 0, timer = null;
+    const fmtDate = d => d ? el('span', {class: 'ltr', text: d}) : '';
+    function card(i) {
+      const meta = el('p', {class: 'meta'}, el('span', {class: 'badge', text: L(i.category_label)}));
+      if (i.state_label) meta.append(el('span', {text: [i.city, L(i.state_label)].filter(Boolean).join(SEP())}));
+      const box = el('article', {class: 'inst-card dir-card'}, el('h3', {text: i.name}));
+      if (i.names_alt && i.names_alt.length) box.append(el('p', {class: 'alt-name ltr', text: i.names_alt.join(' · ')}));
+      box.append(meta);
+      if (i.international_label) box.append(el('p', {class: 'intl ' + (i.international === 'approved' ? 'ok' : 'warn'), text: L(i.international_label)}));
+      if (i.registration && i.registration.end && i.status === 'registration_expired') box.append(el('p', {class: 'intl warn', text: t('dirExpired')}));
+      const dl = el('dl', {class: 'dir-facts'});
+      const add = (label, value) => { if (value) dl.append(el('dt', {text: label}), el('dd', {}, value)); };
+      add(t('dirAddress'), i.address);
+      add(t('dirPhone'), i.phone ? el('a', {href: 'tel:' + i.phone.replace(/[^0-9+]/g, '').slice(0, 15), class: 'ltr', text: i.phone}) : '');
+      add(t('dirEmail'), i.email ? el('a', {href: 'mailto:' + i.email, class: 'ltr', text: i.email}) : '');
+      if (i.registration && i.registration.start) add(t('dirRegistration'), el('span', {class: 'ltr', text: i.registration.start + ' → ' + (i.registration.end || '')}));
+      if (i.international_approval && i.international_approval.approval_end) add(t('dirIntlPeriod'), el('span', {class: 'ltr', text: (i.international_approval.approval_start || '') + ' → ' + i.international_approval.approval_end}));
+      add(t('dirVerified'), fmtDate(i.last_verified));
+      if (dl.children.length) box.append(dl);
+      if (i.has_unverified || i.name_needs_review) box.append(el('p', {class: 'catalog-note', text: t('dirReview')}));
+      const src = el('details', {class: 'dir-sources'}, el('summary', {text: t('dirSources')}),
+        el('ul', {}, i.sources.map(s => el('li', {}, el('a', {href: s.url, rel: 'noopener', target: '_blank', text: s.title || s.url}), ' ', el('span', {class: 'ltr', text: '(' + s.retrieved + ')'})))));
+      box.append(src);
+      const actions = el('div', {class: 'card-actions'});
+      if (i.website) actions.append(el('a', {class: 'btn btn-secondary btn-small', href: i.website, rel: 'noopener', target: '_blank', text: t('officialSite')}));
+      actions.append(el('a', {class: 'btn btn-primary btn-small', href: '/contact?service=university&institution=' + encodeURIComponent(i.id), text: t('ask')}));
+      box.append(actions);
+      return box;
+    }
+    function draw() {
+      count.textContent = total ? t('dirShowing', {a: items.length, n: total}) : countText(0);
+      if (!total) {
+        results.replaceChildren($('#empty-tpl').content.cloneNode(true)); applyLanguage();
+        $('[data-reset]', results)?.addEventListener('click', () => { form.reset(); load(true); });
+      } else results.replaceChildren(el('div', {class: 'cards'}, items.map(card)));
+      more.hidden = items.length >= total;
+    }
+    async function load(reset) {
+      const params = formParams(form);
+      if (reset) history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : ''));
+      params.set('limit', '30'); params.set('offset', reset ? '0' : String(items.length));
+      const mine = ++seq; results.setAttribute('aria-busy', 'true');
+      try {
+        const data = await getJSON('/api/public/directory?' + params);
+        if (mine !== seq) return;
+        total = data.count; items = reset ? data.items : items.concat(data.items); draw();
+      } catch {
+        if (mine !== seq) return;
+        results.replaceChildren($('#error-tpl').content.cloneNode(true)); applyLanguage();
+        $('[data-retry]', results)?.addEventListener('click', () => load(true));
+      } finally { if (mine === seq) results.setAttribute('aria-busy', 'false'); }
+    }
+    form.addEventListener('input', e => { clearTimeout(timer); timer = setTimeout(() => load(true), e.target.type === 'search' ? 300 : 0); });
+    form.addEventListener('change', () => { clearTimeout(timer); load(true); });
+    form.addEventListener('submit', e => { e.preventDefault(); load(true); });
+    form.addEventListener('reset', () => setTimeout(() => load(true), 0));
+    more.addEventListener('click', () => load(false));
+    rerenders.push(() => { if (items.length || total === 0) draw(); });
+    getJSON('/api/public/directory/facets').then(f => {
+      fillSelects(form, f);
+      const note = $('#catalog-note'); if (note) { const n = () => { note.textContent = lang === 'en' ? f.notice_en : f.notice_ar; }; n(); rerenders.push(n); }
+      load(true);
+    }).catch(() => load(true));
+  },
+
   universities() {
     const form = $('#filters'); restoreForm(form);
     const selected = new Map();

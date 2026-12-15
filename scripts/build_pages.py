@@ -62,7 +62,7 @@ def footer() -> str:
     col = lambda key, ar, en, links: f'<div><h2>{t(key, ar, en)}</h2><ul>' + ''.join(f'<li><a href="{h}">{t(k, a, e)}</a></li>' for h, k, a, e in links) + '</ul></div>'
     return f'''<footer class="site-footer"><div class="wrap"><div class="foot-grid">
 <div class="foot-brand"><img src="{LOGO}" alt="UNidex" width="828" height="478" loading="lazy">{t("footAbout", "UNidex استشارات تعليمية للطلاب من السعودية ودول الخليج الراغبين في الدراسة في ماليزيا.", "UNidex is an education consultancy for students from Saudi Arabia and the Gulf who want to study in Malaysia.", "p")}</div>
-{col("footExplore", "استكشف", "Explore", [("/universities", "fUni", "الجامعات", "Universities"), ("/programs", "fPrograms", "التخصصات", "Study options"), ("/english", "fEnglish", "معاهد اللغة الإنجليزية", "English courses")])}
+{col("footExplore", "استكشف", "Explore", [("/directory", "fDirectory", "دليل المؤسسات", "Institution directory"), ("/universities", "fUni", "الجامعات", "Universities"), ("/programs", "fPrograms", "التخصصات", "Study options"), ("/english", "fEnglish", "معاهد اللغة الإنجليزية", "English courses")])}
 {col("footHelp", "المساعدة", "Help", [("/services", "fServices", "خدماتنا", "Our services"), ("/guide", "fGuide", "دليل الدراسة في ماليزيا", "Study in Malaysia guide"), ("/faq", "fFaq", "الأسئلة الشائعة", "FAQ"), ("/contact", "fContact", "أرسل استفسارًا", "Send an enquiry")])}
 {col("footAccount", "حسابك", "Your account", [("/login", "fLogin", "تسجيل الدخول", "Sign in"), ("/register", "fRegister", "إنشاء حساب بدعوة", "Create an account (by invitation)"), ("/privacy", "fPrivacy", "إشعار الخصوصية", "Privacy notice")])}
 </div><div class="foot-legal">{t("footDisclaimer", "UNidex تقدم الإرشاد. قرارات القبول تتخذها المؤسسات التعليمية، وقرارات التأشيرة تتخذها الجهات الماليزية المختصة.", "UNidex provides guidance. Admission decisions are made by institutions; visa decisions are made by the Malaysian authorities.")}<span>© <span data-year>2026</span> UNidex</span></div></div></footer>'''
@@ -182,7 +182,7 @@ def results_shell(empty_key, empty_ar, empty_en):
 
 
 def build_universities():
-    body = f'''<section class="page-hero"><div class="wrap">{t("uEyebrow", "اكتشف", "Discover", "span", 'class="eyebrow"')}{t("uTitle", "الجامعات في ماليزيا", "Universities in Malaysia", "h1")}{t("uLead", "قارن بين الجامعات الحكومية والخاصة وفروع الجامعات الدولية حسب المدينة والمستوى ومجال الدراسة.", "Compare public, private and international branch campuses by city, level and study area.", "p", 'class="lead"')}</div></section>
+    body = f'''<section class="page-hero"><div class="wrap">{t("uEyebrow", "اكتشف", "Discover", "span", 'class="eyebrow"')}{t("uTitle", "الجامعات في ماليزيا", "Universities in Malaysia", "h1")}{t("uLead", "قارن بين الجامعات الحكومية والخاصة وفروع الجامعات الدولية حسب المدينة والمستوى ومجال الدراسة.", "Compare public, private and international branch campuses by city, level and study area.", "p", 'class="lead"')}<p><a class="btn btn-secondary btn-small" href="/directory">{t("uDirLink", "الدليل الكامل لجميع المؤسسات المسجلة", "Full directory of all registered institutions")}</a></p></div></section>
 <section class="section" style="padding-top:0"><div class="wrap">{filter_bar("u")}{results_shell("uEmpty", "لا توجد جامعات تطابق هذه الفلاتر.", "No universities match these filters.")}
 <section id="compare-section" hidden aria-labelledby="compare-title"><h2 id="compare-title" tabindex="-1">{t("cmpTitle", "مقارنة الجامعات", "University comparison")}</h2><div class="compare-table-wrap" id="compare-table"></div></section>
 </div></section>
@@ -192,6 +192,24 @@ def build_universities():
          'ابحث وقارن بين جامعات ماليزيا الحكومية والخاصة وفروع الجامعات الدولية حسب المدينة والمستوى والتخصص.',
          'Search and compare Malaysian public and private universities and international branch campuses by city, level and study area.',
          body, '/universities', ' data-page="universities"')
+
+
+def build_directory():
+    body = f'''<section class="page-hero"><div class="wrap">{t("dEyebrow", "دليل رسمي", "Official directory", "span", 'class="eyebrow"')}{t("dTitle", "دليل مؤسسات التعليم العالي في ماليزيا", "Directory of Malaysian higher-education institutions", "h1")}{t("dLead", "الجامعات الحكومية والخاصة وفروع الجامعات الأجنبية والكليات والبوليتكنك وكليات المجتمع، من القوائم الرسمية مع مصدر وتاريخ تحقق لكل مؤسسة.", "Public and private universities, foreign branch campuses, colleges, polytechnics and community colleges, taken from official lists with a source and verification date for every institution.", "p", 'class="lead"')}</div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="filters" role="search" aria-label="{s("fLabel", "تصفية النتائج", "Filter results")}" data-i18n-attr="aria-label:fLabel">
+<div class="search"><label for="d-q">{t("fSearch", "بحث", "Search")}</label><input id="d-q" name="q" type="search" maxlength="80" autocomplete="off" placeholder="{s("dSearchPh", "اسم المؤسسة أو المدينة", "Institution or city name")}" data-i18n-attr="placeholder:dSearchPh"></div>
+<div><label for="d-category">{t("dCategory", "نوع المؤسسة", "Institution type")}</label><select id="d-category" name="category" data-facet="categories">{t("fAny", "الكل", "Any", "option", 'value=""')}</select></div>
+<div><label for="d-state">{t("dState", "الولاية", "State")}</label><select id="d-state" name="state" data-facet="states">{t("fAny", "الكل", "Any", "option", 'value=""')}</select></div>
+<div><label for="d-intl">{t("dIntl", "قبول الطلاب الدوليين", "International students")}</label><select id="d-intl" name="international" data-facet="international">{t("fAny", "الكل", "Any", "option", 'value=""')}</select></div>
+<div><button type="reset" class="btn btn-secondary btn-small reset">{t("fReset", "مسح الفلاتر", "Clear filters")}</button></div></form>
+{results_shell("dEmpty", "لا توجد مؤسسات تطابق هذه الفلاتر.", "No institutions match these filters.")}
+<p class="dir-more"><button type="button" class="btn btn-secondary" id="dir-more" hidden>{t("dirMore2", "عرض المزيد", "Show more")}</button></p>
+</div></section>
+{ask_cta()}'''
+    page('/directory', 'directory.html', 'tDir', 'دليل مؤسسات التعليم العالي في ماليزيا | UNidex', 'Malaysian higher-education directory | UNidex', 'dDir',
+         'دليل رسمي للجامعات والكليات والبوليتكنك وكليات المجتمع في ماليزيا، مع مصدر وتاريخ تحقق لكل مؤسسة.',
+         'Official directory of Malaysian universities, colleges, polytechnics and community colleges, with a source and verification date for each.',
+         body, '/directory', ' data-page="directory"')
 
 
 def build_institution():
@@ -440,6 +458,12 @@ def build_not_found():
 
 DYNAMIC = {  # strings used only by site.js when rendering results
     'resultsN': ('{n} نتيجة', '{n} results'), 'results1': ('نتيجة واحدة', '1 result'), 'results0': ('لا توجد نتائج', 'No results'),
+    'dirSources': ('المصادر الرسمية', 'Official sources'), 'dirVerified': ('آخر تحقق', 'Last verified'),
+    'dirRegistration': ('فترة التسجيل لدى وزارة التعليم العالي', 'MOHE registration period'), 'dirPhone': ('الهاتف', 'Phone'),
+    'dirEmail': ('البريد', 'Email'), 'dirAddress': ('العنوان', 'Address'), 'dirReview': ('بعض البيانات قيد المراجعة', 'Some details are under review'),
+    'dirExpired': ('انتهت فترة التسجيل في سجل يوليو 2026', 'Registration period ended in the July 2026 register'),
+    'dirShowing': ('عرض {a} من {n}', 'Showing {a} of {n}'), 'dirMore': ('عرض المزيد', 'Show more'),
+    'dirIntlPeriod': ('فترة الموافقة', 'Approval period'),
     'viewProfile': ('عرض الملف', 'View profile'), 'ask': ('اسأل UNidex', 'Ask UNidex'), 'compare': ('قارن', 'Compare'),
     'levelsLabel': ('المستويات', 'Study levels'), 'areasLabel': ('أمثلة على مجالات الدراسة', 'Example study areas'),
     'moreN': ('+{n} أخرى', '+{n} more'), 'officialSite': ('الموقع الرسمي', 'Official website'),
@@ -481,7 +505,7 @@ def build_auth():
 
 
 if __name__ == '__main__':
-    build_home(); build_universities(); build_institution(); build_programs(); build_english(); build_services()
+    build_home(); build_universities(); build_directory(); build_institution(); build_programs(); build_english(); build_services()
     build_guide(); build_faq(); build_contact(); build_privacy(); build_not_found(); build_auth(); write_strings()
     missing = [k for k in AR if k not in EN]
     assert not missing, missing
