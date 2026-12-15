@@ -17,6 +17,7 @@ from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 from .db import make_session_factory
 from .models import Staff, Case, Stage, DocumentRequirement, FollowupTask, CaseEvent, StudentAccount, StudentAccountLink, StudentPublication, StudentPublicRequirement, StudentPublicMilestone, PublicationDraft, PublicationRecord, utc_now
 from .startup_policy import assert_migrated
+from . import audit_log
 from .seed import seed
 from .student_seed import seed_student_demo
 from .attention import evaluate_case
@@ -266,8 +267,10 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
         if not valid:
             limiter.hit(session,'login_ip',ip,commit=False); limiter.hit(session,'login_user',username)
             audit.info('login_failed')
+            audit_log.record(session,'public',None,'login_failed',outcome='denied')
             return None
         limiter.clear(session,'login_user',username)
+        audit_log.record(session,'staff' if isinstance(candidate,Staff) else 'student',candidate.id,'login_success')
         return candidate
 
     @app.post('/api/auth/login')

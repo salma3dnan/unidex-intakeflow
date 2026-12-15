@@ -10,11 +10,12 @@ from datetime import timedelta
 from typing import Literal
 
 from fastapi import Depends, HTTPException, Query, Request
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 from sqlalchemy import func, select
 from sqlalchemy.orm import selectinload
 
-from . import assistant, catalog, directory, programmes, research_admin
+from . import assistant, audit_log, catalog, directory, programmes, research_admin, research_workflow
 import json
 
 from .models import (Case, CaseEvent, DeletionLog, Enquiry, EnquiryEvent, Stage, Staff, StudentAccount, StudentInvitation,
@@ -40,6 +41,22 @@ def normalise_email(value: str) -> str:
     if len(value) > 120 or not EMAIL_RE.fullmatch(value):
         raise ValueError('A valid email address is required')
     return value
+
+
+class ProposalIn(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    record_kind: Literal['institution', 'programme']
+    record_id: str = Field(min_length=3, max_length=180)
+    field: str = Field(min_length=2, max_length=40)
+    new_value: str | int | float | bool | list | dict
+    source_url: str = Field(min_length=10, max_length=500)
+    source_title: str | None = Field(None, max_length=200)
+    note: str | None = Field(None, max_length=500)
+
+class ReviewIn(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    decision: Literal['approve', 'reject']
+    review_note: str | None = Field(None, max_length=300)
 
 
 class AssistantIn(BaseModel):
@@ -468,11 +485,83 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
             raise HTTPException(400, str(exc))
 
     @app.get('/api/staff/research/export.csv')
-    def research_export(user=Depends(get_user)):
+    def research_export(user=Depends(get_user), session=Depends(get_session)):
         from fastapi.responses import Response
         audit.info('research_export staff_id=%s', user.id)
+        audit_log.record(session, 'staff', user.id, 'research_export_csv', 'research', None)
         return Response(research_admin.export_csv(), media_type='text/csv; charset=utf-8',
                         headers={'Content-Disposition': 'attachment; filename="unidex_research_institutions.csv"', 'Cache-Control': 'no-store'})
+
+    # ------------------------------------------------------------------ staff: research proposals, approvals, Excel (M11 Phase 4)
+    @app.get('/api/staff/research/changes')
+    def research_changes(status: str = Query('', pattern='^(|pending|approved|rejected|applied)$'), user=Depends(get_user), session=Depends(get_session)):
+        return {'items': research_workflow.history(session, status)}
+
+    @app.post('/api/staff/research/changes', status_code=201)
+    def research_propose(body: ProposalIn, user=Depends(check_csrf), session=Depends(get_session)):
+        errs = research_workflow.validate_proposal(body.record_kind, body.record_id, body.field, body.new_value, body.source_url)
+        if errs:
+            raise HTTPException(400, '; '.join(errs))
+        rc = research_workflow.propose(session, user, body.record_kind, body.record_id, body.field, body.new_value, body.source_url, body.source_title, body.note)
+        session.flush()
+        audit_log.record(session, 'staff', user.id, 'research_change_proposed', 'research_change', str(rc.id), commit=False)
+        session.commit()
+        return {'id': rc.id, 'status': rc.status}
+
+    @app.post('/api/staff/research/changes/{change_id}/review')
+    def research_review(change_id: int, body: ReviewIn, user=Depends(check_csrf), session=Depends(get_session)):
+        from .models import ResearchChange
+        rc = session.get(ResearchChange, change_id)
+        if not rc:
+            raise HTTPException(404, 'Change not found')
+        try:
+            research_workflow.review(session, user, rc, body.decision, body.review_note)
+        except PermissionError as exc:
+            audit_log.record(session, 'staff', user.id, 'research_change_review', 'research_change', str(change_id), outcome='denied')
+            raise HTTPException(403, str(exc))
+        except ValueError as exc:
+            raise HTTPException(409, str(exc))
+        audit_log.record(session, 'staff', user.id, 'research_change_' + ('approved' if body.decision == 'approve' else 'rejected'), 'research_change', str(change_id), commit=False)
+        session.commit()
+        return {'id': rc.id, 'status': rc.status}
+
+    @app.get('/api/staff/research/changes/approved.json')
+    def research_approved_export(user=Depends(get_user), session=Depends(get_session)):
+        if user.role != 'admin':
+            raise HTTPException(403, 'Administrator permission required')
+        from fastapi.responses import Response
+        audit_log.record(session, 'staff', user.id, 'research_approved_export', 'research_change', None)
+        return Response(json.dumps(research_workflow.approved_export(session), ensure_ascii=False, indent=1), media_type='application/json',
+                        headers={'Content-Disposition': 'attachment; filename="unidex_approved_research_changes.json"', 'Cache-Control': 'no-store'})
+
+    @app.get('/api/staff/research/export.xlsx')
+    def research_export_xlsx(user=Depends(get_user), session=Depends(get_session)):
+        from fastapi.responses import Response
+        audit_log.record(session, 'staff', user.id, 'research_export_xlsx', 'research', None)
+        return Response(research_workflow.export_xlsx(), media_type='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+                        headers={'Content-Disposition': 'attachment; filename="unidex_research.xlsx"', 'Cache-Control': 'no-store'})
+
+    @app.post('/api/staff/research/import.xlsx')
+    async def research_import_xlsx(request: Request, user=Depends(check_csrf), session=Depends(get_session)):
+        data = await request.body()
+        rows, errs = research_workflow.parse_import(data[:research_workflow.MAX_IMPORT_BYTES + 1])
+        if errs:
+            audit_log.record(session, 'staff', user.id, 'research_import_xlsx', 'research', None, outcome='error', detail=f'{len(errs)} errors')
+            return JSONResponse({'created': 0, 'errors': errs[:50]}, status_code=200)
+        for r in rows:
+            research_workflow.propose(session, user, r['kind'], r['record_id'], r['field'], r['new_value'], r['source_url'], r['source_title'], r['note'], origin='excel')
+        audit_log.record(session, 'staff', user.id, 'research_import_xlsx', 'research', None, detail=f'{len(rows)} proposals', commit=False)
+        session.commit()
+        return {'created': len(rows), 'errors': []}
+
+    @app.get('/api/staff/audit')
+    def audit_events(user=Depends(get_user), session=Depends(get_session), limit: int = Query(100, ge=1, le=500)):
+        if user.role != 'admin':
+            raise HTTPException(403, 'Administrator permission required')
+        from .models import AuditEvent
+        rows = session.scalars(select(AuditEvent).order_by(AuditEvent.id.desc()).limit(limit))
+        return {'items': [{'id': a.id, 'actor_type': a.actor_type, 'actor_id': a.actor_id, 'action': a.action, 'entity': a.entity,
+                           'entity_ref': a.entity_ref, 'outcome': a.outcome, 'detail': a.detail, 'created_at': a.created_at.isoformat()} for a in rows]}
 
     # ------------------------------------------------------------------ admin: personal invitations
     @app.post('/api/staff/invitations', status_code=201)

@@ -26,6 +26,10 @@ const D = {
     resCoverage: 'التغطية مقابل القوائم الرسمية', resList: 'القائمة', resExpected: 'المتوقع', resInData: 'في البيانات', resBlockers: 'عوائق مفتوحة', resQueue: 'قائمة المهام',
     resFilter: 'عرض', f_all: 'الكل', f_unverified: 'حقول غير مؤكدة', f_review_name: 'أسماء للمراجعة', f_missing_website: 'بلا موقع مؤكد', f_missing_state: 'بلا ولاية مؤكدة',
     f_missing_address: 'بلا عنوان مؤكد', f_expired: 'انتهى تسجيلها', f_intl_approved: 'موافقة دولية', f_duplicates: 'احتمال تكرار',
+    wfTitle: 'التعديلات والموافقات', wfIntro: 'اقترح تصحيحًا مع رابط المصدر الرسمي. يعتمد التعديل مسؤول آخر غير مقترحه، ثم يُطبَّق على ملفات البحث ويُحفظ في GitHub.',
+    wfKind: 'النوع', wfId: 'معرّف السجل', wfField: 'الحقل', wfValue: 'القيمة الجديدة (نص أو JSON)', wfUrl: 'رابط المصدر (https)', wfNote: 'ملاحظة', wfSubmit: 'إرسال الاقتراح', wfSent: 'أُرسل الاقتراح للمراجعة.',
+    wfPending: 'بانتظار الموافقة', wfHistory: 'سجل التحديثات', wfApprove: 'اعتماد', wfReject: 'رفض', wfNone: 'لا توجد اقتراحات.', wfBy: 'اقترحه', wfReviewed: 'راجعه',
+    wfXlsx: 'تصدير Excel', wfImport: 'استيراد اقتراحات من Excel', wfImported: 'أُنشئ {n} اقتراحًا.', wfApprovedJson: 'تصدير المعتمد (JSON)', st_pending: 'بانتظار', st_approved: 'معتمد', st_rejected: 'مرفوض', st_applied: 'مطبّق',
     resSearch: 'بحث بالاسم', resExport: 'تصدير CSV', resMissing: 'ناقص', resUnv: 'غير مؤكد', resSources: 'المصادر', resChecked: 'آخر تحقق', resCount: '{n} سجل', resMore: 'عرض المزيد',
   },
   en: {
@@ -51,6 +55,10 @@ const D = {
     resCoverage: 'Coverage against official lists', resList: 'List', resExpected: 'Expected', resInData: 'In dataset', resBlockers: 'Open blockers', resQueue: 'Task queue',
     resFilter: 'Show', f_all: 'All', f_unverified: 'Unverified fields', f_review_name: 'Names to review', f_missing_website: 'No verified website', f_missing_state: 'No verified state',
     f_missing_address: 'No verified address', f_expired: 'Registration expired', f_intl_approved: 'International approval', f_duplicates: 'Possible duplicates',
+    wfTitle: 'Changes and approvals', wfIntro: 'Propose a correction with the official source link. Another administrator approves it; it is then applied to the research files and saved in GitHub.',
+    wfKind: 'Kind', wfId: 'Record id', wfField: 'Field', wfValue: 'New value (text or JSON)', wfUrl: 'Source URL (https)', wfNote: 'Note', wfSubmit: 'Submit proposal', wfSent: 'Proposal sent for review.',
+    wfPending: 'Awaiting approval', wfHistory: 'Update history', wfApprove: 'Approve', wfReject: 'Reject', wfNone: 'No proposals.', wfBy: 'Proposed by', wfReviewed: 'Reviewed by',
+    wfXlsx: 'Export Excel', wfImport: 'Import proposals from Excel', wfImported: '{n} proposals created.', wfApprovedJson: 'Export approved (JSON)', st_pending: 'Pending', st_approved: 'Approved', st_rejected: 'Rejected', st_applied: 'Applied',
     resSearch: 'Search by name', resExport: 'Export CSV', resMissing: 'Missing', resUnv: 'Unverified', resSources: 'Sources', resChecked: 'Last verified', resCount: '{n} records', resMore: 'Show more',
   },
 };
@@ -235,6 +243,64 @@ async function renderResearch(root) {
     el('section', {class: 'res-section'}, el('div', {class: 'res-tools'}, el('label', {for: 'res-filter', text: t('resFilter')}), sel, q,
       el('a', {class: 'btn-secondary', href: '/api/staff/research/export.csv', text: t('resExport')})), count, list, more));
   await load(true);
+  root.append(await workflowSection());
+}
+
+async function workflowSection() {
+  const sec = el('section', {class: 'res-section', id: 'res-workflow'}, el('h2', {text: t('wfTitle')}), el('p', {class: 'res-meta', text: t('wfIntro')}));
+  const f = el('form', {class: 'res-form'});
+  const field = (id, label, input) => el('label', {for: id}, el('span', {text: label}), input);
+  const kind = el('select', {id: 'wf-kind', name: 'record_kind'}, el('option', {value: 'institution', text: 'institution'}), el('option', {value: 'programme', text: 'programme'}));
+  const rid = el('input', {id: 'wf-id', name: 'record_id', required: true, maxlength: '180', dir: 'ltr'});
+  const fld = el('input', {id: 'wf-field', name: 'field', required: true, maxlength: '40', dir: 'ltr', placeholder: 'website'});
+  const val = el('textarea', {id: 'wf-value', name: 'new_value', required: true, rows: '2', dir: 'ltr'});
+  const url = el('input', {id: 'wf-url', name: 'source_url', type: 'url', required: true, maxlength: '500', dir: 'ltr', placeholder: 'https://'});
+  const note = el('input', {id: 'wf-note', name: 'note', maxlength: '500'});
+  f.append(field('wf-kind', t('wfKind'), kind), field('wf-id', t('wfId'), rid), field('wf-field', t('wfField'), fld), field('wf-value', t('wfValue'), val),
+    field('wf-url', t('wfUrl'), url), field('wf-note', t('wfNote'), note), el('button', {type: 'submit', class: 'btn-secondary', text: t('wfSubmit')}));
+  const msg = el('p', {class: 'res-count', role: 'status'});
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    let v = val.value.trim(); try { v = JSON.parse(v); } catch {}
+    try {
+      await ctx.request('/api/staff/research/changes', {method: 'POST', body: JSON.stringify({record_kind: kind.value, record_id: rid.value.trim(), field: fld.value.trim(), new_value: v, source_url: url.value.trim(), note: note.value.trim() || null})});
+      msg.textContent = t('wfSent'); f.reset(); await drawLists();
+    } catch (err) { msg.textContent = err.message; }
+  });
+  const file = el('input', {type: 'file', id: 'wf-file', accept: '.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+  file.addEventListener('change', async () => {
+    if (!file.files[0]) return;
+    try {
+      const r = await ctx.request('/api/staff/research/import.xlsx', {method: 'POST', body: await file.files[0].arrayBuffer(), headers: {'Content-Type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}});
+      msg.textContent = r.errors.length ? r.errors.join(' | ') : t('wfImported', {n: r.created}); await drawLists();
+    } catch (err) { msg.textContent = err.message; } finally { file.value = ''; }
+  });
+  const tools = el('div', {class: 'res-tools'}, el('a', {class: 'btn-secondary', href: '/api/staff/research/export.xlsx', text: t('wfXlsx')}),
+    el('label', {for: 'wf-file', class: 'btn-secondary', text: t('wfImport')}), file,
+    ctx.user && ctx.user.role === 'admin' ? el('a', {class: 'btn-secondary', href: '/api/staff/research/changes/approved.json', text: t('wfApprovedJson')}) : null);
+  const pend = el('div', {id: 'wf-pending'}), hist = el('div', {id: 'wf-history'});
+  async function drawLists() {
+    const all = (await ctx.request('/api/staff/research/changes')).items;
+    const row = c => el('article', {class: 'res-rec'}, el('h3', {class: 'ltr', text: `${c.record_id} · ${c.field}`}),
+      el('p', {class: 'res-meta ltr', text: JSON.stringify(c.new_value).slice(0, 300)}),
+      el('p', {class: 'res-meta'}, el('span', {class: 'res-chip ' + (c.status === 'approved' || c.status === 'applied' ? 'ok' : c.status === 'rejected' ? 'bad' : 'warn'), text: t('st_' + c.status)}),
+        ` ${t('wfBy')}: ${c.proposed_by || '—'} · ${(c.proposed_at || '').slice(0, 16)}` + (c.reviewed_by ? ` · ${t('wfReviewed')}: ${c.reviewed_by}` : '')),
+      el('p', {class: 'res-meta'}, el('a', {href: c.source_url, target: '_blank', rel: 'noopener', class: 'ltr', text: c.source_url})),
+      c.status === 'pending' && ctx.user && ctx.user.role === 'admin' ? el('div', {class: 'res-tools'},
+        el('button', {type: 'button', class: 'btn-secondary', text: t('wfApprove'), onclick: () => decide(c.id, 'approve')}),
+        el('button', {type: 'button', class: 'btn-secondary', text: t('wfReject'), onclick: () => decide(c.id, 'reject')})) : null);
+    const p = all.filter(c => c.status === 'pending');
+    pend.replaceChildren(el('h3', {text: t('wfPending') + ` (${p.length})`}), ...(p.length ? p.map(row) : [el('p', {class: 'res-meta', text: t('wfNone')})]));
+    const h = all.filter(c => c.status !== 'pending');
+    hist.replaceChildren(el('h3', {text: t('wfHistory')}), ...(h.length ? h.map(row) : [el('p', {class: 'res-meta', text: t('wfNone')})]));
+  }
+  async function decide(id, decision) {
+    try { await ctx.request(`/api/staff/research/changes/${id}/review`, {method: 'POST', body: JSON.stringify({decision})}); await drawLists(); }
+    catch (err) { msg.textContent = err.message; }
+  }
+  sec.append(tools, f, msg, pend, hist);
+  await drawLists();
+  return sec;
 }
 
 async function mount() {

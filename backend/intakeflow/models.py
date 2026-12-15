@@ -283,3 +283,73 @@ class DeletionLog(Base):
     staff_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
     reason: Mapped[str] = mapped_column(String(200), nullable=False)
     deleted_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+
+
+class ResearchChange(Base):
+    """M11: a proposed correction to the research dataset. Staff propose; a different administrator approves.
+    Approved changes are exported and applied to data/research by scripts/research/apply_research_changes.py."""
+    __tablename__ = 'research_changes'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    record_kind: Mapped[str] = mapped_column(String(20), nullable=False)
+    record_id: Mapped[str] = mapped_column(String(180), nullable=False)
+    field: Mapped[str] = mapped_column(String(40), nullable=False)
+    new_value: Mapped[str] = mapped_column(Text, nullable=False)  # JSON
+    source_url: Mapped[str] = mapped_column(String(500), nullable=False)
+    source_title: Mapped[str | None] = mapped_column(String(200))
+    note: Mapped[str | None] = mapped_column(String(500))
+    status: Mapped[str] = mapped_column(String(12), nullable=False, default='pending')
+    origin: Mapped[str] = mapped_column(String(20), nullable=False, default='form')
+    proposed_by: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
+    proposed_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    reviewed_by: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime)
+    review_note: Mapped[str | None] = mapped_column(String(300))
+    __table_args__ = (
+        CheckConstraint("record_kind IN ('institution','programme')", name='ck_research_change_kind'),
+        CheckConstraint("status IN ('pending','approved','rejected','applied')", name='ck_research_change_status'),
+        Index('ix_research_changes_status', 'status', 'proposed_at'),
+    )
+
+
+class AuditEvent(Base):
+    """M11: persistent security/audit trail. Never stores personal data, document contents or secrets."""
+    __tablename__ = 'audit_events'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    actor_type: Mapped[str] = mapped_column(String(10), nullable=False)
+    actor_id: Mapped[int | None] = mapped_column(Integer)
+    action: Mapped[str] = mapped_column(String(60), nullable=False)
+    entity: Mapped[str | None] = mapped_column(String(40))
+    entity_ref: Mapped[str | None] = mapped_column(String(180))
+    outcome: Mapped[str] = mapped_column(String(10), nullable=False, default='ok')
+    detail: Mapped[str | None] = mapped_column(String(300))
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (
+        CheckConstraint("actor_type IN ('staff','student','system','public')", name='ck_audit_actor'),
+        CheckConstraint("outcome IN ('ok','denied','error')", name='ck_audit_outcome'),
+        Index('ix_audit_created', 'created_at'), Index('ix_audit_entity', 'entity', 'entity_ref'),
+    )
+
+
+class StudentDocument(Base):
+    """M11: metadata of a private student document. The bytes live encrypted in private storage under a random key,
+    never in the database, the web root or the repository. Uploads are disabled unless DOCUMENT_UPLOADS_ENABLED."""
+    __tablename__ = 'student_documents'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    student_account_id: Mapped[int] = mapped_column(ForeignKey('student_accounts.id', ondelete='CASCADE'), nullable=False)
+    doc_type: Mapped[str] = mapped_column(String(30), nullable=False)
+    storage_key: Mapped[str] = mapped_column(String(64), nullable=False, unique=True)
+    content_type: Mapped[str] = mapped_column(String(40), nullable=False)
+    size_bytes: Mapped[int] = mapped_column(Integer, nullable=False)
+    sha256: Mapped[str] = mapped_column(String(64), nullable=False)
+    status: Mapped[str] = mapped_column(String(10), nullable=False, default='stored')
+    uploaded_by_kind: Mapped[str] = mapped_column(String(10), nullable=False)
+    uploaded_by_id: Mapped[int] = mapped_column(Integer, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    retention_until: Mapped[date | None] = mapped_column(Date)
+    deleted_at: Mapped[datetime | None] = mapped_column(DateTime)
+    __table_args__ = (
+        CheckConstraint("doc_type IN ('passport','transcript','certificate','english_test','photo','offer_letter','other')", name='ck_document_type'),
+        CheckConstraint("status IN ('stored','deleted')", name='ck_document_status'),
+        CheckConstraint("uploaded_by_kind IN ('staff','student')", name='ck_document_uploader'),
+        Index('ix_student_documents_owner', 'student_account_id', 'status'),
+    )

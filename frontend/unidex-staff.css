@@ -68,3 +68,8 @@ html[dir=rtl] .inbox-table tr.is-new td:first-child{box-shadow:inset -4px 0 0 #E
 .res-chip.warn{background:#FFF6E0;border-color:#F0D58A;color:#6B4B00}
 .res-chip.ok{background:#E8F5EE;border-color:#B9DEC8;color:#1E6B43}
 .res-rec details a{overflow-wrap:anywhere}
+.res-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;align-items:end;margin:10px 0}
+.res-form label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.88rem}
+.res-form input,.res-form select,.res-form textarea{min-height:40px;padding:6px 10px;border:1px solid #DCE4EE;border-radius:8px;font:inherit}
+#wf-file{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.res-tools label.btn-secondary{cursor:pointer}
