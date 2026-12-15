@@ -59,14 +59,6 @@
     {
       "what": "Direct website checks from the build machine",
       "detail": "Outbound access to .edu.my sites is blocked here; websites are verified with the web-reading tool, one page at a time."
-    },
-    {
-      "what": "Private HEI name review",
-      "detail": "24 names in the register PDF share a line with address text; marked unverified with the register page to check."
-    },
-    {
-      "what": "Unmatched KDN approval rows",
-      "detail": "95 rows in reference_lists/kdn_international_approval_2026_07.json have no confident match (page breaks, campus names); international status for those is not set."
     }
   ],
   "task_queue": [
@@ -81,13 +73,15 @@
       "id": "T2",
       "phase": "1",
       "task": "Review 24 private-HEI names flagged as possibly merged with address text (register page numbers in notes)",
-      "status": "open"
+      "status": "done",
+      "note": "27 register rows reviewed line by line (data/research/review/register_name_review.json); 0 institution names left unverified."
     },
     {
       "id": "T3",
       "phase": "1",
       "task": "Manually review 95 unmatched KDN approval rows (reference_lists/kdn_international_approval_2026_07.json)",
-      "status": "open"
+      "status": "done",
+      "note": "KDN lists re-parsed from ruled table cells (parse_kdn.py); 268/278 rows match automatically (exact full name first, else >=0.92), 10 by documented manual review (review/kdn_manual_matches.json). 278/278 placed; 203 institutions approved."
     },
     {
       "id": "T4",
@@ -140,6 +134,12 @@
       "task": "Private document storage architecture, audit logs, backup requirements (synthetic data only)",
       "status": "done",
       "note": "docs/M11_SECURITY_AND_DATA_PROTECTION.md: implemented controls with tests vs designed-not-built private document storage; audit gaps; backup facts for Neon Free (6-hour restore window, 1 manual snapshot) and requirements before real data. Guards: no upload routes, research files not web-served, no file inputs on public pages; research export audited."
+    },
+    {
+      "id": "T12",
+      "task": "Confirm the remaining private-HEI websites (118 candidates from register email domains; many sites show bot-protection pages that are not bypassed) and polytechnic/community-college gaps",
+      "status": "open",
+      "note": "28 private websites confirmed by visiting homepages on 2026-12-15; see review/website_checks.json"
     }
   ]
 }

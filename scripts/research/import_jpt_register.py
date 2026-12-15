@@ -47,8 +47,12 @@ def blocks(lines):
             name.append(l); i += 1
             continue
         break
+    return (' '.join(name),) + rest(lines[i:])
+
+
+def rest(lines):
     addr, label, extra = [], None, {}
-    for l in lines[i:]:
+    for l in lines:
         m = LABEL.match(l)
         if m:
             label = re.sub(r'\s+', ' ', m.group(1)).lower(); extra.setdefault(label, []).append([l[m.end():].lstrip(' :')]); continue
@@ -56,7 +60,7 @@ def blocks(lines):
             addr.append(l)
         else:
             extra[label][-1].append(l)
-    return ' '.join(name), ', '.join(a.rstrip(',') for a in addr), extra
+    return ', '.join(a.rstrip(',') for a in addr), extra
 
 
 def contacts(c2):
@@ -92,15 +96,34 @@ def kdn_name(lines):
     return ' '.join(out).strip()
 
 
+REVIEW = ROOT / 'data/research/review/register_name_review.json'
+
+
+def reviewed(e):
+    if not REVIEW.exists():
+        return None
+    for row in json.loads(REVIEW.read_text(encoding='utf-8'))['rows']:
+        if row['page'] == e['page'] and e['c1'] and e['c1'][0] == row['first_line']:
+            return row
+    return None
+
+
 def main():
     reg = json.loads((IN / 'register.json').read_text(encoding='utf-8'))
     recs, ids, report = [], set(), Counter()
     for e in reg:
         cat, pre = CAT[e['section']]
         name, addr, extra = blocks(e['c1'])
+        rv = reviewed(e)
+        if rv:  # manual line-layout review of this register row
+            n = rv['name_lines']
+            name = ' '.join(e['c1'][:n])
+            addr, extra = rest(e['c1'][n:])
         eng = re.search(r'\(([^()]*[a-z][^()]*)\)\s*$', name)
         abbr = re.search(r'\(([A-Z][A-Za-z0-9&\-\. ]{1,14})\)', name)
         main_name = re.sub(r'\s+,', ',', re.sub(r'\s*\([^()]*\)\s*', ' ', name)).strip().rstrip(',')
+        if rv and rv.get('name'):
+            main_name = rv['name']
         phone, email, web = contacts(e['c2'])
         dates = re.findall(r'\d{1,2}/\d{1,2}/\d{4}', ' '.join(e['c4']))
         iso = ['-'.join(reversed(d.split('/'))).replace('-', '-') for d in dates]
@@ -126,6 +149,11 @@ def main():
              'old_names': [' '.join(x).strip() for x in extra.get('nama lama', []) if ' '.join(x).strip()],
              'campuses_listed': [' '.join(x).strip()[:200] for x in extra.get('kampus cawangan', []) if ' '.join(x).strip()],
              'verified_fields': [], 'unverified_fields': [], 'sources': [], 'last_verified': D, 'notes': []}
+        if rv:
+            r['name'] = rv.get('name', r['name'])
+            if 'abbr' in rv: r['abbr'] = rv['abbr']
+            if 'names_alt' in rv: r['names_alt'] = rv['names_alt']
+            if rv.get('campus_note'): r['notes'].append(rv['campus_note'])
         if r['abbr']: sup.append('abbr')
         if r['names_alt']: sup.append('names_alt')
         if r['state']: sup.append('state')
@@ -136,7 +164,11 @@ def main():
             r['notes'].append(f'Listed under the {e["state"]} section of the register, but the address is in {addr_state}.')
         if status == 'registration_expired':
             r['notes'].append(f'Registration period in the {REG_DATE} register ended on {iso[1]}; check the next register edition.')
-        if re.search(r'\d|,\s|,$|\b(Jalan|Lot|Blok|Block|Complex|Tingkat|Laman|Centre|Kampus\s+\w+,)\b', main_name) or len(main_name) > 75:
+        if rv:
+            r['sources'].append({'id': 'name-review', 'url': REG_SRC['url'], 'title': 'Manual review of the register row layout',
+                                 'retrieved': D, 'supports': ['name'] + (['names_alt'] if r['names_alt'] else []),
+                                 'evidence': f'Register page {e["page"]}: first {rv["name_lines"]} line(s) of column 1 form the name; data/research/review/register_name_review.json'})
+        elif re.search(r'\d|,\s|,$|\b(Jalan|Lot|Blok|Block|Complex|Tingkat|Laman|Centre|Kampus\s+\w+,)\b', main_name) or len(main_name) > 75:
             sup.remove('name')
             if 'abbr' in sup: sup.remove('abbr'); r['unverified_fields'].append('abbr')
             r['unverified_fields'].append('name')
@@ -145,20 +177,46 @@ def main():
         r['sources'].append({**REG_SRC, 'supports': list(sup), 'evidence': f'Register page {e["page"]}, section {r["registration"]["register_section"]}, Bil. {e["bil"]}'})
         recs.append(r); report[cat] += 1
 
+    # Official-website checks (data/research/review/website_checks.json)
+    wp = ROOT / 'data/research/review/website_checks.json'
+    if wp.exists():
+        by = {r['id']: r for r in recs}
+        for w in json.loads(wp.read_text(encoding='utf-8'))['rows']:
+            r = by.get(w['id'])
+            if not r or 'website' in r['verified_fields']:
+                continue
+            r['website'] = w['url']
+            if w['status'] == 'verified':
+                r['verified_fields'].append('website')
+                r['sources'].append({'id': 'homepage', 'url': w['url'], 'title': 'Official website (homepage)', 'retrieved': w['checked'],
+                                     'supports': ['website'], 'evidence': w['evidence']})
+            else:
+                r['unverified_fields'].append('website')
+                r['notes'].append('Website is a candidate from the register email domain; not yet confirmed.')
+
     # KDN international-student approval
     index = []
     for r in recs:
         for n in [r['name']] + r['names_alt']:
             index.append((norm(n), r))
     kdn_rows = []
+    manual = {}
+    mp = ROOT / 'data/research/review/kdn_manual_matches.json'
+    if mp.exists():
+        manual = {(x['list'], x['page'], x['bil']): x for x in json.loads(mp.read_text(encoding='utf-8'))['rows']}
+    by_id = {r['id']: r for r in recs}
     for fname, active in (('kdn_active.json', True), ('kdn_inactive.json', False)):
         for row in json.loads((IN / fname).read_text(encoding='utf-8')):
             nm = re.sub(r'^NAMA INSTITUSI\s*', '', kdn_name(row['name_lines']))
             nn = norm(nm.split('(')[0])
-            campus = bool(re.search(r'\b(kampus|campus|cawangan)\b', nn))
+            nfull = norm(re.sub(r'\([^()]*\)', ' ', re.sub(r'\([^()]*\([^()]*\)[^()]*\)', ' ', nm)))
+            campus = bool(re.search(r'\b(kampus|campus|cawangan)\b', nfull))
             base = re.split(r'\s(kampus|campus|cawangan)\s?', nn)[0].strip()
             best, score = None, 0
-            for key, r in index:
+            exact = [r for key, r in index if key and key == nfull]
+            if exact:
+                best, score, campus = exact[0], 1.0, False
+            for key, r in ([] if exact else index):
                 s = 1.0 if key and (key == base or key == nn) else difflib.SequenceMatcher(None, base if campus else nn, key).ratio()
                 if s > score:
                     best, score = r, s
@@ -169,6 +227,10 @@ def main():
                      'rating': row['rating'] or None, 'page': row['page'],
                      'matched_id': best['id'] if best and score >= 0.92 else None, 'match_score': round(score, 3)}
             entry['campus_row'] = campus
+            mm = manual.get((entry['list'], row['page'], row['bil']))
+            if mm and not entry['matched_id']:
+                best = by_id[mm['id']]; campus = mm['campus']
+                entry.update(matched_id=best['id'], campus_row=campus, manual_review=mm['reason'])
             kdn_rows.append(entry)
             if entry['matched_id'] and campus:
                 best.setdefault('international_campus_approvals', []).append(

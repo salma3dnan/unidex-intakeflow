@@ -1,0 +1,86 @@
+{
+  "purpose": "Manual review (2026-12-15) of KDN/JPT international-approval rows that the automatic name match (>=0.92) could not place. campus=true attaches the approval to the parent institution as a campus approval.",
+  "reviewed": "2026-12-15",
+  "rows": [
+    {
+      "list": "active",
+      "page": 1,
+      "bil": 5,
+      "id": "my-pu-universiti-multimedia-kampus-cyberjaya",
+      "campus": true,
+      "reason": "Register page 8 lists 'Universiti Multimedia Kampus Melaka' as a branch campus of this record"
+    },
+    {
+      "list": "active",
+      "page": 1,
+      "bil": 6,
+      "id": "my-pu-universiti-geomatika-malaysia",
+      "campus": true,
+      "reason": "Register page 20 lists 'Universiti Geomatika Malaysia Melaka' as a branch campus of this record"
+    },
+    {
+      "list": "active",
+      "page": 3,
+      "bil": 27,
+      "id": "my-pu-universiti-selangor-kampus-bestari-jaya",
+      "campus": false,
+      "reason": "Same name and campus as the register entry"
+    },
+    {
+      "list": "active",
+      "page": 3,
+      "bil": 28,
+      "id": "my-pu-universiti-selangor-kampus-bestari-jaya",
+      "campus": true,
+      "reason": "UNISEL Shah Alam campus; parent UNISEL record in the register"
+    },
+    {
+      "list": "active",
+      "page": 10,
+      "bil": 78,
+      "id": "my-pu-universiti-tenaga-nasional-kampus-putrajaya",
+      "campus": true,
+      "reason": "UNITEN Kampus Sultan Haji Ahmad Shah; parent UNITEN record in the register"
+    },
+    {
+      "list": "active",
+      "page": 12,
+      "bil": 5,
+      "id": "my-uc-kolej-universiti-manipal-malaysia",
+      "campus": false,
+      "reason": "Same name and abbreviation (MUCM) as the register entry"
+    },
+    {
+      "list": "active",
+      "page": 15,
+      "bil": 2,
+      "id": "my-pc-institut-sains-and-teknologi",
+      "campus": false,
+      "reason": "Same abbreviation (INSTEDT) as register page 52 'Institut Sains & Teknologi (INSTEDT)'"
+    },
+    {
+      "list": "active",
+      "page": 16,
+      "bil": 8,
+      "id": "my-pc-kolej-antarabangsa-sains-dan-teknologi-melaka",
+      "campus": false,
+      "reason": "Same name and abbreviation (MICOST) as the register entry"
+    },
+    {
+      "list": "active",
+      "page": 17,
+      "bil": 22,
+      "id": "my-pc-kolej-antarabangsa-seni-kreatif-teknologi",
+      "campus": false,
+      "reason": "Same name and abbreviation (CAT) as the register entry"
+    },
+    {
+      "list": "active",
+      "page": 22,
+      "bil": 68,
+      "id": "my-pc-kolej-methodist-kuala-lumpur",
+      "campus": true,
+      "reason": "MCKL Penang branch campus of Kolej Methodist Kuala Lumpur (Methodist College Kuala Lumpur)"
+    }
+  ]
+}

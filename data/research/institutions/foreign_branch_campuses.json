@@ -12,7 +12,7 @@
       "state": "johor",
       "city": null,
       "address": "1, Jalan Sarjana 1, Kota Ilmu, Educity@Iskandar, 79200 Iskandar, Puteri, Johor",
-      "website": null,
+      "website": "https://newcastle.edu.my",
       "phone": "07-5553800",
       "email": "provost.office@newcastle.edu.my",
       "registration": {
@@ -33,7 +33,9 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "website",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -55,21 +57,49 @@
             "email"
           ],
           "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 1"
+        },
+        {
+          "id": "homepage",
+          "url": "https://newcastle.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Newcastle University Medicine Malaysia | Newcastle University (redirects to www.ncl.ac.uk)\""
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 10, Bil. 1: \"Newcastle University Medicine Malaysia (NUMed)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-07-12",
+        "approval_end": "2027-07-11",
+        "rating": "SETARA 4 / Berdaya Saing"
+      }
     },
     {
-      "id": "my-bc-university-of-reading-malaysia-ptd-154972-persiaran-graduan",
-      "name": "University of Reading Malaysia PTD 154972, Persiaran Graduan",
+      "id": "my-bc-university-of-reading-malaysia",
+      "name": "University of Reading Malaysia",
       "abbr": null,
       "names_alt": [],
       "category": "foreign_branch_campus",
       "status": "registered",
       "state": "johor",
       "city": null,
-      "address": "Kota Ilmu, 79200 Iskandar Puteri, Johor",
+      "address": "PTD 154972, Persiaran Graduan, Kota Ilmu, 79200 Iskandar Puteri, Johor",
       "website": null,
       "phone": "07-23456789",
       "email": null,
@@ -84,17 +114,27 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 31: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -103,6 +143,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -111,12 +152,28 @@
             "phone"
           ],
           "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 10, Bil. 2: \"University of Reading Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 31."
-      ]
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-02-27",
+        "approval_end": "2028-02-26",
+        "rating": "SETARA 2 / Berdaya Saing"
+      }
     },
     {
       "id": "my-bc-university-of-southampton-malaysia",
@@ -151,7 +208,8 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -173,10 +231,28 @@
             "email"
           ],
           "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 10, Bil. 3: \"University of Southampton Malaysia (UoSM)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-06",
+        "approval_end": "2027-06-05",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-bc-monash-university-malaysia",
@@ -188,7 +264,7 @@
       "state": "selangor",
       "city": null,
       "address": "Jalan Lagoon Selatan, Bandar, Sunway, 47500 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.monash.edu.my",
       "phone": "03-55146000",
       "email": null,
       "registration": {
@@ -209,6 +285,7 @@
         "registration",
         "state",
         "phone",
+        "website",
         "international_students"
       ],
       "unverified_fields": [],
@@ -232,6 +309,16 @@
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 4"
         },
         {
+          "id": "homepage",
+          "url": "https://www.monash.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Monash University Malaysia | Top University in Malaysia\""
+        },
+        {
           "id": "kdn_approval",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
           "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
@@ -250,7 +337,7 @@
       "international_approval": {
         "approval_start": "2026-01-28",
         "approval_end": "2028-01-27",
-        "rating": "SETARA 6 Berdaya Saing"
+        "rating": "SETARA 6 / Berdaya Saing"
       }
     },
     {
@@ -337,7 +424,7 @@
       "international_approval": {
         "approval_start": "2024-12-11",
         "approval_end": "2026-12-10",
-        "rating": "SETARA 5 Berdaya Saing"
+        "rating": "SETARA 5 / Berdaya Saing"
       }
     },
     {
@@ -352,7 +439,7 @@
       "state": "selangor",
       "city": null,
       "address": "Jalan Sunsuria, Bandar Sunsuria, 43900 Sepang, Selangor",
-      "website": null,
+      "website": "https://xmu.edu.my",
       "phone": "03-8800 6800",
       "email": null,
       "registration": {
@@ -376,6 +463,7 @@
         "names_alt",
         "state",
         "phone",
+        "website",
         "international_students"
       ],
       "unverified_fields": [],
@@ -400,6 +488,16 @@
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 6"
         },
         {
+          "id": "homepage",
+          "url": "https://xmu.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Xiamen University Malaysia | XMUM | Xiamen University Malaysia\""
+        },
+        {
           "id": "kdn_approval",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
           "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
@@ -418,7 +516,7 @@
       "international_approval": {
         "approval_start": "2025-06-16",
         "approval_end": "2027-06-15",
-        "rating": "Menyertai Berdaya Saing"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -445,17 +543,27 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 32: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -464,6 +572,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -472,12 +581,28 @@
             "phone"
           ],
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 7"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 11, Bil. 7: \"University of Tsukuba, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 32."
-      ]
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-08-22",
+        "approval_end": "2027-08-21",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-bc-heriot-watt-university-malaysia",
@@ -509,7 +634,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -530,10 +656,28 @@
             "phone"
           ],
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 8"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 11, Bil. 8: \"Heriot-Watt University Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-12",
+        "approval_end": "2028-03-11",
+        "rating": "SETARA 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-bc-royal-college-of-surgeons-in-ireland-and-university-college-",
@@ -545,7 +689,7 @@
       "state": null,
       "city": null,
       "address": "Tingkat 2B, Tingkat 8 dan Tingkat, 11B, No.54, Jalan Sultan Ahmad, Shah, 10050 Georgetown, Pulau, Pinang",
-      "website": null,
+      "website": "https://www.rumc.edu.my",
       "phone": "04-2171999",
       "email": "enquiry@rumc.edu.my",
       "registration": {
@@ -561,17 +705,28 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "phone",
-        "email"
+        "email",
+        "website",
+        "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 33: first 3 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -580,6 +735,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -588,12 +744,38 @@
             "email"
           ],
           "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 9"
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.rumc.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Home - RUMC\""
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 11, Bil. 9: \"Royal College of Surgeons In Ireland and University College Dublin Malaysia Campus\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 33."
-      ]
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-05-07",
+        "approval_end": "2028-05-06",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-bc-swinburne-university-of-technology-sarawak-campus",
@@ -626,7 +808,8 @@
         "registration",
         "state",
         "website",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -648,19 +831,28 @@
             "phone"
           ],
           "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 10"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 11, Bil. 10: \"Swinburne University of Technology Sarawak Campus\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [],
-      "international_campus_approvals": [
-        {
-          "name": "Swinburne University of Technology Sarawak Campus",
-          "list": "active",
-          "approval_start": "2026-11-19",
-          "approval_end": "2028-11-18",
-          "rating": "SETARA 5 Berdaya Saing"
-        }
-      ]
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-11-19",
+        "approval_end": "2028-11-18",
+        "rating": "SETARA 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-bc-curtin-university-malaysia",
@@ -672,7 +864,7 @@
       "state": "sarawak",
       "city": null,
       "address": "CDT 250, 98009 Miri Sarawak",
-      "website": null,
+      "website": "https://curtin.edu.my",
       "phone": "085-630100",
       "email": "enquiries@curtin.edu.my",
       "registration": {
@@ -688,6 +880,7 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -695,12 +888,21 @@
         "state",
         "phone",
         "email",
+        "website",
         "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 33: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -709,6 +911,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -718,6 +921,16 @@
             "email"
           ],
           "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 11"
+        },
+        {
+          "id": "homepage",
+          "url": "https://curtin.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Curtin University Malaysia | Make tomorrow better\""
         },
         {
           "id": "kdn_approval",
@@ -733,14 +946,12 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 33."
-      ],
+      "notes": [],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2024-12-01",
         "approval_end": "2026-11-30",
-        "rating": "SETARA 5 Berdaya Saing"
+        "rating": "SETARA 5 / Berdaya Saing"
       }
     }
   ]

@@ -1,0 +1,1027 @@
+{
+ "purpose": "Official-website checks for private HEIs (applied by import_jpt_register.py). verified = homepage visited in a browser and its title names the institution; candidate = not confirmed, kept as an unverified value for staff follow-up.",
+ "rows": [
+  {
+   "id": "my-pu-universiti-metropolitan-asia",
+   "status": "candidate",
+   "url": "https://www.amu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-islam-melaka",
+   "status": "verified",
+   "url": "https://unimel.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Universiti Islam Melaka (UNIMEL)\""
+  },
+  {
+   "id": "my-pu-universiti-nilai",
+   "status": "verified",
+   "url": "https://nilai.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Home - Nilai University\""
+  },
+  {
+   "id": "my-pu-universiti-kpj-healthcare",
+   "status": "verified",
+   "url": "https://kpju.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Home - KPJ Healthcare University\""
+  },
+  {
+   "id": "my-pu-enforcement-leadership-and-management-university",
+   "status": "verified",
+   "url": "https://elmu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"ELMU\""
+  },
+  {
+   "id": "my-pu-asia-e-university",
+   "status": "verified",
+   "url": "https://aeu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Affordable Online Degrees | Asia e University (AeU)\""
+  },
+  {
+   "id": "my-pu-city-university",
+   "status": "verified",
+   "url": "https://city.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"City University Malaysia: Leading Private University in Malaysia\""
+  },
+  {
+   "id": "my-pu-malaysia-university-of-science-and-technology",
+   "status": "candidate",
+   "url": "https://www.must.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-management-and-science-university",
+   "status": "verified",
+   "url": "https://www.msu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"MSU Malaysia | Top 88 in the world | 100% Employability\""
+  },
+  {
+   "id": "my-pu-universiti-sains-dan-teknologi-kuala-lumpur",
+   "status": "candidate",
+   "url": "https://www.klust.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-islam-malaysia",
+   "status": "candidate",
+   "url": "https://www.uim.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-multimedia-kampus-cyberjaya",
+   "status": "verified",
+   "url": "https://www.mmu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Discover Excellence at Malaysia’s Leading Private University | MMU\""
+  },
+  {
+   "id": "my-pu-universiti-taylor-s",
+   "status": "candidate",
+   "url": "https://www.taylors.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-teknologi-kreatif-limkokwing",
+   "status": "verified",
+   "url": "https://limkokwing.net",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Limkokwing University of Creative Technology\""
+  },
+  {
+   "id": "my-pu-university-malaysia-of-computer-science-and-engineering",
+   "status": "verified",
+   "url": "https://www.unimy.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Malaysia's AI-Native Technology University | UNIMY\""
+  },
+  {
+   "id": "my-pu-universiti-cyberjaya",
+   "status": "verified",
+   "url": "https://www.cyberjaya.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"University of Cyberjaya | Undergraduate and Postgraduate Programmes\""
+  },
+  {
+   "id": "my-pu-university-of-wollongong-malaysia",
+   "status": "verified",
+   "url": "https://www.uow.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"UOW Malaysia | Guiding You Towards Academic Excellence\""
+  },
+  {
+   "id": "my-pu-universiti-help",
+   "status": "verified",
+   "url": "https://help.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Home - HELP Tertiary\""
+  },
+  {
+   "id": "my-pu-al-madinah-international-university",
+   "status": "verified",
+   "url": "https://www.mediu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Al-Madinah International University – Your Gateway To Borderless Learning\""
+  },
+  {
+   "id": "my-pu-asia-school-of-business",
+   "status": "verified",
+   "url": "https://asb.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Asia School of Business in collaboration with MIT Sloan\""
+  },
+  {
+   "id": "my-pu-inceif-university",
+   "status": "candidate",
+   "url": "https://www.inceif.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-imu-university",
+   "status": "verified",
+   "url": "https://imu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"IMU University: Shaping Sustainable Futures through One Health\""
+  },
+  {
+   "id": "my-pu-universiti-malaya-wales",
+   "status": "candidate",
+   "url": "https://www.umwales.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-ucsi",
+   "status": "verified",
+   "url": "https://www.ucsiuniversity.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"UCSI University | Top 282 in the world | One of Asia’s Best\""
+  },
+  {
+   "id": "my-pu-tunku-abdul-rahman-university-of-management-and-technology",
+   "status": "verified",
+   "url": "https://tarc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"TAR UMT\""
+  },
+  {
+   "id": "my-pu-globalnxt-university",
+   "status": "verified",
+   "url": "https://globalnxt.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"GlobalNxt University Empowers Future-Ready Global Learners\""
+  },
+  {
+   "id": "my-pu-universiti-antarabangsa-maiwp",
+   "status": "candidate",
+   "url": "https://www.ucmi.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-antarabangsa-albukhary",
+   "status": "verified",
+   "url": "https://aiu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Home - Albukhary International University\""
+  },
+  {
+   "id": "my-pu-universiti-sultan-azlan-shah",
+   "status": "verified",
+   "url": "https://www.usas.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"USAS | Universiti Sultan Azlan Shah\""
+  },
+  {
+   "id": "my-pu-universiti-teknologi-petronas",
+   "status": "verified",
+   "url": "https://www.utp.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Universiti Teknologi PETRONAS\""
+  },
+  {
+   "id": "my-pu-quest-international-university",
+   "status": "candidate",
+   "url": "https://www.qiu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-al-quran-al-sultan-abdullah-ahmad-shah-pahang",
+   "status": "candidate",
+   "url": "https://www.unipsas.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pu-universiti-ucyp",
+   "status": "candidate",
+   "url": "https://www.kyp.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-bc-newcastle-university-medicine-malaysia",
+   "status": "verified",
+   "url": "https://newcastle.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Newcastle University Medicine Malaysia | Newcastle University (redirects to www.ncl.ac.uk)\""
+  },
+  {
+   "id": "my-bc-monash-university-malaysia",
+   "status": "verified",
+   "url": "https://www.monash.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Monash University Malaysia | Top University in Malaysia\""
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia",
+   "status": "verified",
+   "url": "https://xmu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Xiamen University Malaysia | XMUM | Xiamen University Malaysia\""
+  },
+  {
+   "id": "my-bc-royal-college-of-surgeons-in-ireland-and-university-college-",
+   "status": "verified",
+   "url": "https://www.rumc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Home - RUMC\""
+  },
+  {
+   "id": "my-bc-curtin-university-malaysia",
+   "status": "verified",
+   "url": "https://curtin.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Curtin University Malaysia | Make tomorrow better\""
+  },
+  {
+   "id": "my-uc-netherlands-maritime-university-college",
+   "status": "verified",
+   "url": "https://nmuc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Homepage title \"Netherlands Maritime University College (NMUC) | Johor Bahru\""
+  },
+  {
+   "id": "my-uc-kolej-universiti-islam-johor-sultan-ibrahim",
+   "status": "candidate",
+   "url": "https://www.kuijsi.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-yayasan-pelajaran-johor",
+   "status": "candidate",
+   "url": "https://www.kypj.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-manipal-malaysia",
+   "status": "candidate",
+   "url": "https://www.manipal.edu.myy",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-agrosains-malaysia",
+   "status": "candidate",
+   "url": "https://www.ucam.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-putra-international-university-college",
+   "status": "candidate",
+   "url": "https://www.iputra.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-linton",
+   "status": "candidate",
+   "url": "https://www.ktg.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-first-city-university-college",
+   "status": "candidate",
+   "url": "https://www.firstcity.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-lincoln",
+   "status": "candidate",
+   "url": "https://www.lincoln.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-alfa-university-college",
+   "status": "candidate",
+   "url": "https://www.alfa.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-penerbangan-dan-inovasi-malaysia",
+   "status": "candidate",
+   "url": "https://www.aviation.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-inovatif",
+   "status": "candidate",
+   "url": "https://www.innovative.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-antarabangsa-spektrum",
+   "status": "candidate",
+   "url": "https://www.spectrum.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-antarabangsa-pengurusan-dan-sukan",
+   "status": "candidate",
+   "url": "https://www.icms.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-vision",
+   "status": "candidate",
+   "url": "https://www.vision.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-veritas",
+   "status": "candidate",
+   "url": "https://www.veritas.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-uow-malaysia-kdu-penang-university-college",
+   "status": "candidate",
+   "url": "https://www.uowmkdu.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-widad",
+   "status": "candidate",
+   "url": "https://www.widad.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-bestari",
+   "status": "candidate",
+   "url": "https://www.ucbestari.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-borneo-utara",
+   "status": "candidate",
+   "url": "https://www.nbuc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-jesselton",
+   "status": "candidate",
+   "url": "https://www.jesselton.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-uc-kolej-universiti-i-cats",
+   "status": "candidate",
+   "url": "https://www.icats.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-omega",
+   "status": "candidate",
+   "url": "https://www.omega.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-institut-sains-and-teknologi",
+   "status": "candidate",
+   "url": "https://www.instedt.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-metropolitan",
+   "status": "candidate",
+   "url": "https://www.metropoint.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-educity",
+   "status": "candidate",
+   "url": "https://www.educity.com.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-yayasan-melaka",
+   "status": "candidate",
+   "url": "https://www.kym.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-kejururawatan-dan-sains-kesihatan-oriental-nilam",
+   "status": "candidate",
+   "url": "https://www.orientalnilam.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-institut-pengajian-global",
+   "status": "candidate",
+   "url": "https://www.gis.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-unifield",
+   "status": "candidate",
+   "url": "https://www.uic.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-tafe-seremban",
+   "status": "candidate",
+   "url": "https://www.tafeseremban.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-uniti",
+   "status": "candidate",
+   "url": "https://www.uniti.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-profesional-dan-pengurusan-klia",
+   "status": "candidate",
+   "url": "https://www.kliacollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-akademi-pertama-rekabentuk-komunikasi",
+   "status": "candidate",
+   "url": "https://www.toa.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-german-malaysian-institute",
+   "status": "candidate",
+   "url": "https://www.gmi.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-institut-eu",
+   "status": "candidate",
+   "url": "https://www.euinstitute.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-imperia",
+   "status": "candidate",
+   "url": "https://www.imperia.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-restu",
+   "status": "candidate",
+   "url": "https://www.restucollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-pengajian-keselamatan-dan-penyiasatan-malaysia",
+   "status": "candidate",
+   "url": "https://www.mycsi.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-consist",
+   "status": "candidate",
+   "url": "https://www.consist.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-despark",
+   "status": "candidate",
+   "url": "https://www.desparkcollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-doma",
+   "status": "candidate",
+   "url": "https://www.doma.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-seni-kreatif-teknologi",
+   "status": "candidate",
+   "url": "https://www.epitome.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-iact",
+   "status": "candidate",
+   "url": "https://www.iact.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-uow-malaysia-kdu-college",
+   "status": "candidate",
+   "url": "https://www.uow.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-uow-malaysia-college",
+   "status": "candidate",
+   "url": "https://www.uow.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-college-mcs",
+   "status": "candidate",
+   "url": "https://www.mcs.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-msu-shah-alam",
+   "status": "candidate",
+   "url": "https://www.msucollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-mutiara",
+   "status": "candidate",
+   "url": "https://www.kolejmutiara.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-otomotif-toc",
+   "status": "candidate",
+   "url": "https://www.toc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-perdana",
+   "status": "candidate",
+   "url": "https://www.kolejperdana.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-raudhah",
+   "status": "candidate",
+   "url": "https://www.raudhahcollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-perniagaan-bersepadu-malaysia",
+   "status": "candidate",
+   "url": "https://www.mib.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-sekolah-pengurusan-inovatif",
+   "status": "candidate",
+   "url": "https://www.seed.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-point",
+   "status": "candidate",
+   "url": "https://www.point.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-portman",
+   "status": "candidate",
+   "url": "https://www.portman.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-origin",
+   "status": "candidate",
+   "url": "https://www.origin-int-college.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-sunway",
+   "status": "candidate",
+   "url": "https://www.sunway.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-taj",
+   "status": "candidate",
+   "url": "https://www.taj.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-teknologi-asia",
+   "status": "candidate",
+   "url": "https://www.act.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-unitar",
+   "status": "candidate",
+   "url": "https://www.unitar.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-limkokwing-executive-leadership-college",
+   "status": "candidate",
+   "url": "https://www.limkwing.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-les-copaque-animation-academy",
+   "status": "candidate",
+   "url": "https://www.lcaa.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-taylor-s",
+   "status": "candidate",
+   "url": "https://www.taylors.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-nippon-designers-school-malaysia",
+   "status": "candidate",
+   "url": "https://www.nds.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-teknologi-terain",
+   "status": "candidate",
+   "url": "https://www.ttc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-travex",
+   "status": "candidate",
+   "url": "https://www.travexcollege.com",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-ypc",
+   "status": "candidate",
+   "url": "https://www.ypccollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-ican",
+   "status": "candidate",
+   "url": "https://www.ican.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-advance-tertiary-college",
+   "status": "candidate",
+   "url": "https://www.atc2u.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-queens",
+   "status": "candidate",
+   "url": "https://www.queens.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-segi-kuala-lumpur",
+   "status": "candidate",
+   "url": "https://www.segi.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-newton",
+   "status": "candidate",
+   "url": "https://www.newton.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-teknologi-antarabangsa-cybernetics",
+   "status": "candidate",
+   "url": "https://www.cybernetics.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-tmc",
+   "status": "candidate",
+   "url": "https://www.tmc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-abricks",
+   "status": "candidate",
+   "url": "https://www.sdckl.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-meritus",
+   "status": "candidate",
+   "url": "https://www.merituscollege.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-taj",
+   "status": "candidate",
+   "url": "https://www.taj.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-keris",
+   "status": "candidate",
+   "url": "https://www.keris.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-pia",
+   "status": "candidate",
+   "url": "https://www.pia.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-sunway-ipoh",
+   "status": "candidate",
+   "url": "https://www.sunway.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-institut-pengajian-tinggi-islam-perlis",
+   "status": "candidate",
+   "url": "https://www.iptip.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-metaverse-universal",
+   "status": "candidate",
+   "url": "https://www.mvuc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-equator",
+   "status": "candidate",
+   "url": "https://www.equator.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-islam-teknologi-antarabangsa",
+   "status": "candidate",
+   "url": "https://www.kitab.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-mahsa",
+   "status": "candidate",
+   "url": "https://www.pidc.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-one-academy-penang",
+   "status": "candidate",
+   "url": "https://www.toa.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-uniti-kota-bharu",
+   "status": "candidate",
+   "url": "https://www.kukb.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-widad",
+   "status": "candidate",
+   "url": "https://www.widad.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-yayasan-pahang",
+   "status": "candidate",
+   "url": "https://www.kyp.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-ketengah",
+   "status": "candidate",
+   "url": "https://www.kolejketengah.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-tesdec",
+   "status": "candidate",
+   "url": "https://www.tesdec.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-yayasan-islam-terengganu",
+   "status": "candidate",
+   "url": "https://www.kyit.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-institut-sinaran",
+   "status": "candidate",
+   "url": "https://www.institut-sinaran.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-almacrest",
+   "status": "candidate",
+   "url": "https://www.almacrest.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-cyberjaya-kota-kinabalu",
+   "status": "candidate",
+   "url": "https://www.kk.cyberjaya.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-ati",
+   "status": "candidate",
+   "url": "https://www.ati.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-mahsa-kampus-sabah",
+   "status": "candidate",
+   "url": "https://www.mahsa.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-sidma",
+   "status": "candidate",
+   "url": "https://www.sidma.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-teknologi-yayasan-sabah",
+   "status": "candidate",
+   "url": "https://www.ktys.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-akademi-maritim-sarawak",
+   "status": "candidate",
+   "url": "https://www.sma.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-bandar-regal",
+   "status": "candidate",
+   "url": "https://www.rccsrwk.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-antarabangsa-fame",
+   "status": "candidate",
+   "url": "https://www.fame.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-cyberjaya-kuching",
+   "status": "candidate",
+   "url": "https://www.kch.cyberjaya.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-satt",
+   "status": "candidate",
+   "url": "https://www.satt.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-segi-sarawak",
+   "status": "candidate",
+   "url": "https://www.segi.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-sunway-kuching",
+   "status": "candidate",
+   "url": "https://www.swck.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  },
+  {
+   "id": "my-pc-kolej-teknologi-sarawak",
+   "status": "candidate",
+   "url": "https://www.tcs.edu.my",
+   "checked": "2026-12-15",
+   "evidence": "Domain of the generic institutional email in the JPT register; homepage not confirmed (bot-protection page, network refusal, or not yet visited)"
+  }
+ ]
+}

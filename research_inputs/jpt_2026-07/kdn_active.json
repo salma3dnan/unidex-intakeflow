@@ -1,34 +1,25 @@
 [
  {
-  "top": 128,
+  "page": 1,
   "bil": 1,
+  "section": "UNIVERSITI SWASTA - JOHOR",
+  "name_lines": [
+   "Raffles University (RU)"
+  ],
+  "old_name": "Raffles University Iskandar",
+  "address": "G-05, Medini 7, Jalan Medini Sentral 5, Bandar Medini Iskandar Malaysia, 79250 Johor Bahru, Johor Alamat Lama: Menara Kotaraya, Level 9, Unit 09- 01, Jalan Trus, 80000 Johor Bahru, Johor Darul Takzim",
   "dates": [
    "31.10.2021",
    "30.10.2026",
    "09.08.2025",
    "08.08.2027"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 1,
-  "name_lines": [
-   "SWASTA - JOHOR",
-   "Raffles University (RU)",
-   "Nama lama: Raffles University",
-   "Iskandar"
-  ],
-  "section": "UNIVERSITI SWASTA - JOHOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 215,
-  "bil": 2,
-  "dates": [
-   "08.11.2021",
-   "07.11.2026",
-   "01.11.2025",
-   "31.10.2027"
-  ],
-  "rating": "SETARA 4 Berdaya Saing",
   "page": 1,
+  "bil": 2,
+  "section": "UNIVERSITI SWASTA - JOHOR",
   "name_lines": [
    "City University Kampus Johor",
    "Bharu (City University Johor",
@@ -37,19 +28,20 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - JOHOR"
+  "old_name": null,
+  "address": "PTD 233403, Jalan Bakar Batu, Kota Southkey, 80150 Johor Bharu Premis Tambahan: 1. G-01, Aras Bawah, Menara Selia, Persiaran Southkey 1, Johor Bharu, 80150 Johor 2. A-02-52, A-02-55, A-02-56, A-02-58, A-02-60, A-03-58 dan A- 03-59, Pusat Komersial Bayu Tasek, Persiaran Southkey 1, Johor Bharu, 80150 Johor",
+  "dates": [
+   "08.11.2021",
+   "07.11.2026",
+   "01.11.2025",
+   "31.10.2027"
+  ],
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 302,
-  "bil": 3,
-  "dates": [
-   "20.02.2023",
-   "19.02.2028",
-   "07.12.2025",
-   "06.12.2027"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 1,
+  "bil": 3,
+  "section": "UNIVERSITI SWASTA - JOHOR",
   "name_lines": [
    "Universiti Kuala Lumpur",
    "Kampus Cawangan Malaysian",
@@ -59,42 +51,38 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - JOHOR"
+  "old_name": null,
+  "address": "Persiaran Sinaran Ilmu, Bandar Seri Alam, 81750 Masai, Johor Darul Takzim",
+  "dates": [
+   "20.02.2023",
+   "19.02.2028",
+   "07.12.2025",
+   "06.12.2027"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 396,
+  "page": 1,
   "bil": 4,
+  "section": "UNIVERSITI SWASTA - MELAKA",
+  "name_lines": [
+   "Universiti Islam Melaka",
+   "(UNIMEL)"
+  ],
+  "old_name": "Universiti Melaka (UNIMEL) (University of Melaka)), Kolej Universiti Islam Melaka (KUIM)",
+  "address": "Batu 28, Kuala Sungai Baru, 78200, Alor Gajah, Melaka.",
   "dates": [
    "10.02.2022",
    "09.02.2027",
    "09.10.2025",
    "08.10.2026"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 1,
-  "name_lines": [
-   "SWASTA - MELAKA",
-   "Universiti Islam Melaka",
-   "(UNIMEL)",
-   "Nama Lama:",
-   "Universiti Melaka (UNIMEL)",
-   "(University of Melaka)),",
-   "Kolej Universiti Islam Melaka",
-   "(KUIM)"
-  ],
-  "section": "UNIVERSITI SWASTA - MELAKA"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 472,
-  "bil": 5,
-  "dates": [
-   "06.12.2024",
-   "05.12.2029",
-   "26.02.2026",
-   "25.02.2028"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 1,
+  "bil": 5,
+  "section": "UNIVERSITI SWASTA - MELAKA",
   "name_lines": [
    "Universiti Multimedia Kampus",
    "Melaka (Multimedia University,",
@@ -103,19 +91,20 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - MELAKA"
+  "old_name": null,
+  "address": "Jalan Ayer Keroh Lama, 75450 Bandaraya Melaka, Melaka",
+  "dates": [
+   "06.12.2024",
+   "05.12.2029",
+   "26.02.2026",
+   "25.02.2028"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 547,
-  "bil": 6,
-  "dates": [
-   "02.09.2022",
-   "01.09.2027",
-   "02.07.2026",
-   "01.07.2027"
-  ],
-  "rating": "Menyertai Berdaya Maju",
   "page": 1,
+  "bil": 6,
+  "section": "UNIVERSITI SWASTA - MELAKA",
   "name_lines": [
    "Universiti Geomatika Malaysia",
    "Melaka",
@@ -125,19 +114,20 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - MELAKA"
+  "old_name": null,
+  "address": "Blok A. M-1-1-1, Kompleks Yayasan Belia Sedunia (WAY), Hang Tuah Jaya, Lebuh Ayer Keroh, 75450 Ayer Keroh, Melaka",
+  "dates": [
+   "02.09.2022",
+   "01.09.2027",
+   "02.07.2026",
+   "01.07.2027"
+  ],
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 623,
-  "bil": 7,
-  "dates": [
-   "20.02.2023",
-   "19.02.2028",
-   "15.10.2025",
-   "14.10.2027"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 1,
+  "bil": 7,
+  "section": "UNIVERSITI SWASTA - MELAKA",
   "name_lines": [
    "Universiti Kuala Lumpur",
    "Kampus Cawangan Malaysian",
@@ -148,114 +138,112 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - MELAKA"
+  "old_name": null,
+  "address": "Lot 1988, Kawasan Perindustrian, Bandar Vendor, Taboh Naning, 78000 Alor Gajah, Melaka",
+  "dates": [
+   "20.02.2023",
+   "19.02.2028",
+   "15.10.2025",
+   "14.10.2027"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 709,
+  "page": 1,
   "bil": 8,
+  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "MILA University"
+  ],
+  "old_name": "Manipal International University (MIU), Malaysia",
+  "address": "No.1, Persiaran MIU, 71800 Nilai, Negeri Sembilan Alamat Lama : MAS Academy, No. 2, Jalan SS 7/13 Kelana Jaya, 47301 Petaling Jaya, Selangor Darul Ehsan",
   "dates": [
    "20.10.2025",
    "19.10.2030",
    "24.02.2025",
    "23.02.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 1,
-  "name_lines": [
-   "SWASTA - NEGERI SEMBILAN",
-   "MILA University",
-   "Nama Lama:",
-   "Manipal International University",
-   "(MIU), Malaysia"
-  ],
-  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 777,
+  "page": 1,
   "bil": 9,
+  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Universiti Antarabangsa INTI",
+   "(INTI International University)"
+  ],
+  "old_name": null,
+  "address": "Persiaran Perdana BBN, Putra Nilai, Bandar Baru Nilai, 71800 Nilai, Negeri Sembilan Premis Tambahan: PT 12268, Persiaran Perdana BBN, Putra Nilai, 71800 Nilai, Negeri Sembilan",
   "dates": [
    "27.05.2025",
    "26.05.2030",
    "01.09.2025",
    "31.08.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 1,
-  "name_lines": [
-   "Universiti Antarabangsa INTI",
-   "(INTI International University)"
-  ],
-  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 94,
+  "page": 2,
   "bil": 10,
+  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Universiti Nilai (Nilai",
+   "University)"
+  ],
+  "old_name": null,
+  "address": "No. 1, Persiaran Universiti, Putra Nilai, 71800, Nilai, Negeri Sembilan Darul Khusus",
   "dates": [
    "30.07.2022",
    "29.07.2027",
    "11.05.2025",
    "10.05.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 2,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Universiti Nilai (Nilai",
-   "University)"
-  ],
-  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 141,
+  "page": 2,
   "bil": 11,
+  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Universiti KPJ Healthcare (KPJ",
+   "Healthcare University)"
+  ],
+  "old_name": "Kolej Universiti KPJ Healthcare (KPJ Healthcare University College)",
+  "address": "Lot PT 17010, Persiaran Seriemas, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
   "dates": [
    "06.06.2026",
    "05.06.2031",
    "23.11.2025",
    "22.11.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 2,
-  "name_lines": [
-   "Universiti KPJ Healthcare (KPJ",
-   "Healthcare University)",
-   "Nama Lama: Kolej Universiti KPJ",
-   "Healthcare (KPJ Healthcare",
-   "University College)"
-  ],
-  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 187,
+  "page": 2,
   "bil": 12,
+  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Enforcement, Leadership and",
+   "Management University",
+   "(ELMU)"
+  ],
+  "old_name": null,
+  "address": "Persiaran Timur 1, Bandar Enstek, 71760 Nilai, Negeri Sembilan",
   "dates": [
    "21.02.2024",
    "20.02.2029",
    "07.03.2026",
    "06.03.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 2,
-  "name_lines": [
-   "Enforcement, Leadership and",
-   "Management University",
-   "(ELMU)",
-   "Universiti UCSI Kampus"
-  ],
-  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 244,
-  "bil": 13,
-  "dates": [
-   "07.10.2023",
-   "06.10.2028",
-   "30.07.2025",
-   "29.07.2027"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 2,
+  "bil": 13,
+  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
   "name_lines": [
+   "Universiti UCSI Kampus",
    "Bandar Springhill (UCSI",
    "University Bandar Springhill",
    "Campus)",
@@ -263,488 +251,498 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - NEGERI SEMBILAN"
+  "old_name": null,
+  "address": "Lot 8317, Bandar Springhill, Mukim Jimah, 71010 Port Dickson, Negeri Sembilan",
+  "dates": [
+   "07.10.2023",
+   "06.10.2028",
+   "30.07.2025",
+   "29.07.2027"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 328,
+  "page": 2,
   "bil": 14,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Asia e University (AeU)"
+  ],
+  "old_name": null,
+  "address": "Wisma Subang Jaya, No.106, Jalan SS 15/4, 47500 Subang Jaya, Selangor Alamat Lama : Tingkat Bawah, 6, 10, 17, dan 21, Blok Utama, Dataran Kewangan Darul Takaful, No.4, Jalan Sultan Sulaiman, 50000 Kuala Lumpur",
   "dates": [
    "18.10.2023",
    "17.10.2028",
    "30.07.2025",
    "29.07.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 2,
-  "name_lines": [
-   "Asia e University (AeU)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 392,
+  "page": 2,
   "bil": 15,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Binary University of",
+   "Management and",
+   "Entrepreneurship (BUME)"
+  ],
+  "old_name": null,
+  "address": "No.1, IOI Business Park, Persiaran Puchong Jaya Selatan, 47100 Puchong, Selangor Darul Ehsan",
   "dates": [
    "01.08.2022",
    "31.07.2027",
    "15.10.2024",
    "14.10.2026"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 2,
-  "name_lines": [
-   "Binary University of",
-   "Management and",
-   "Entrepreneurship (BUME)",
-   "City University"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 480,
+  "page": 2,
   "bil": 16,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "City University"
+  ],
+  "old_name": null,
+  "address": "Menara City U, No. 8, Jalan 51A/223, 46100 Petaling Jaya, Selangor Premis Tambahan: 1. PT 12061, Lingkaran Teknokrat 3 Barat, 63000 Cyberjaya, Selangor 2. 3500, Jalan Teknokrat 3, 63000 Cyberjaya Selangor Premis Tambahan Lama: 1. No. D-G-33A, D-G-33 & D-1-35, 8th Avenue Business Centre, Jalan Sungai Jernih 8/1, 46050 Petaling Jaya, Selangor 2. No.5 & No.7, Jalan 51A/223, 46100 Petaling Jaya, Selangor",
   "dates": [
    "08.11.2023",
    "07.11.2031",
    "01.11.2026",
    "31.10.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 2,
-  "name_lines": [],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 579,
+  "page": 2,
   "bil": 17,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Malaysia University of Science",
+   "and Technology (MUST)"
+  ],
+  "old_name": null,
+  "address": "Block B, Encorp Strand Garden Office, No. 12, Jalan PJU 5/1, Kota Damansara, 47810 Petaling Jaya, Selangor Darul Ehsan Alamat Lama : Unit GL33,Ground Floor,Blok C, Dataran Usahawan Kelana, Jalan SS 7/26, 47301 Kelana Jaya, Selangor Darul Ehsan",
   "dates": [
    "22.11.2022",
    "21.11.2027",
    "20.09.2026",
    "19.09.2027"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 2,
-  "name_lines": [
-   "Malaysia University of Science",
-   "and Technology (MUST)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 639,
+  "page": 2,
   "bil": 18,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Management and Science",
+   "University (MSU)"
+  ],
+  "old_name": null,
+  "address": "No. 4, Persiaran Olahraga, Seksyen 13M, 40000 Shah Alam, Selangor Darul Ehsan",
   "dates": [
    "24.08.2022",
    "23.08.2027",
    "06.06.2025",
    "05.06.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 2,
-  "name_lines": [
-   "Management and Science",
-   "University (MSU)",
-   "Putra Business School (PBS)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 690,
+  "page": 2,
   "bil": 19,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Putra Business School (PBS)"
+  ],
+  "old_name": null,
+  "address": "Bangunan Pejabat Timbalan Naib Canselor (Penyelidikan dan Inovasi) 43400 UPM Serdang Selangor Alamat lama: Putra Business School (PBS), 43400 UPM Serdang, Selangor Darul Ehsan",
   "dates": [
    "10.10.2022",
    "09.10.2027",
    "20.09.2026",
    "19.09.2028"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 2,
-  "name_lines": [],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 124,
+  "page": 3,
   "bil": 20,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Sunway University"
+  ],
+  "old_name": null,
+  "address": "No. 5, Jalan Universiti, Bandar Sunway, 47500 Subang Jaya Selangor Premis Tambahan: 1. No 72-G, 72-1, 74-G dan 74-1, Jalan PJS 11/7, Bandar Sunway, 46150 petaling Jaya, Selangor 2. Sunway Square, Jalan Lagoon Selatan, Sunway South Quay, 47500 Subang Jaya, Selangor Alamat Lama: No. 5, Jalan Universiti, Bandar Sunway, 46150 Petaling Jaya, Selangor Darul Ehsan",
   "dates": [
    "31.01.2026",
    "30.01.2031",
    "04.02.2026",
    "03.02.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 3,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Sunway University"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 210,
+  "page": 3,
   "bil": 21,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "UNITAR International",
+   "University"
+  ],
+  "old_name": null,
+  "address": "Tierra Crest, Jalan SS6/3 Kelana Jaya, 47301 Petaling Jaya, Selangor Alamat Lama: Blok C, Leisure Commerce Square,No. 29, Jalan PJS 8/9,46150 Petaling Jaya, Selangor Darul Ehsan",
   "dates": [
    "28.01.2025",
    "27.01.2030",
    "14.07.2025",
    "13.07.2027"
   ],
-  "rating": "SETARA 3 Berdaya Maju",
-  "page": 3,
-  "name_lines": [
-   "UNITAR International",
-   "University"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Maju"
  },
  {
-  "top": 280,
+  "page": 3,
   "bil": 22,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Sains dan Teknologi",
+   "Kuala Lumpur (Kuala Lumpur",
+   "University of Science and",
+   "Technology)"
+  ],
+  "old_name": "Universiti Infrastruktur Kuala Lumpur",
+  "address": "Unipark Suria, Jalan Ikram-Uniten, 43000 Kajang, Selangor Premis Tambahan: Blok 11, Unipark Suria, Jalan Ikram-Uniten, 43000 Kajang, Selangor",
   "dates": [
    "03.09.2022",
    "02.09.2027",
    "22.06.2025",
    "21.06.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 3,
-  "name_lines": [
-   "Universiti Sains dan Teknologi",
-   "Kuala Lumpur (Kuala Lumpur",
-   "University of Science and",
-   "Technology)",
-   "Nama Lama: Universiti",
-   "Infrastruktur Kuala Lumpur"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 350,
+  "page": 3,
   "bil": 23,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Islam Malaysia"
+  ],
+  "old_name": null,
+  "address": "Lot 287, Bangunan Aisyah, Jalan 16/3, Seksyen 16, 46350 Petaling Jaya, Selangor Alamat Lama: Blok I, MKN Embassy Techzone, Jalan Teknokrat 2, 63000 Cyberjaya, Selangor",
   "dates": [
    "14.07.2024",
    "13.07.2029",
    "26.11.2025",
    "27.11.2026"
   ],
-  "rating": "Menyertai Berdaya Maju",
+  "rating": "Tidak Menyertai / Berdaya Maju"
+ },
+ {
   "page": 3,
+  "bil": 24,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
-   "Universiti Islam Malaysia",
    "Universiti MAHSA (MAHSA",
    "University)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
- },
- {
-  "top": 447,
-  "bil": 24,
+  "old_name": null,
+  "address": "Jalan SP2, Bandar Saujana Putra, 42610 Jenjarom Kuala Langat, Selangor Premis Tambahan : 1. Kompleks Sukan, Jalan SP2, Bandar Saujana Putra, 42610 Jenjarom, Kuala Langat, Selangor 2. Tingkat 1 dan 9, Blok A, Jalan Universiti Campus, Jalan Elmu Off Jalan Universiti, 59100 Kuala Lumpur Alamat Lama: Jalan Universiti Campus, Jalan Elmu Off Jalan Universiti, 59100 Kuala Lumpur",
   "dates": [
    "18.02.2023",
    "17.02.2028",
    "08.11.2025",
    "07.11.2026"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 3,
-  "name_lines": [],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 547,
-  "bil": 25,
-  "dates": [
-   "06.12.2024",
-   "05.12.2029",
-   "16.04.2026",
-   "15.04.2028"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 3,
+  "bil": 25,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
    "Universiti Multimedia, Kampus",
    "Cyberjaya",
    "(Multimedia University,",
    "Cyberjaya Campus)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "old_name": null,
+  "address": "Jalan Multimedia, 63100 Cyberjaya, Selangor Darul Ehsan Premis Tambahan: Level 1, TM Convention Center, Jalan Pantai Baharu, 50672 Kuala Lumpur",
+  "dates": [
+   "06.12.2024",
+   "05.12.2029",
+   "16.04.2026",
+   "15.04.2028"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 621,
+  "page": 3,
   "bil": 26,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti SEGi (SEGi",
+   "University)"
+  ],
+  "old_name": null,
+  "address": "No. 9, Jalan Teknologi, Taman Sains Selangor, Kota Damansara PJU 5, 47810 Petaling Jaya, Selangor Darul Ehsan Premis Tambahan: Tingkat 13 dan 14 Segi Tower, No. B2-01 Blok 2, Jalan Teknologi 2/1D, Kota Damansara PJU 5, 47810 Petaling Jaya, Selangor",
   "dates": [
    "25.07.2022",
    "24.07.2027",
    "04.04.2026",
    "03.04.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 3,
-  "name_lines": [
-   "Universiti SEGi (SEGi",
-   "University)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 682,
+  "page": 3,
   "bil": 27,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Selangor (UNISEL)",
+   "Kampus Bestari Jaya"
+  ],
+  "old_name": null,
+  "address": "Jln. Timur Tambahan, 45600 Bestari Jaya, Selangor Darul Ehsan",
   "dates": [
    "01.03.2022",
    "28.02.2027",
    "29.03.2026",
    "28.03.2028"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 3,
-  "name_lines": [
-   "Universiti Selangor (UNISEL)",
-   "Kampus Bestari Jaya",
-   "Universiti Selangor (UNISEL)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 734,
+  "page": 3,
   "bil": 28,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Selangor (UNISEL)",
+   "Kampus Shah Alam",
+   "(Kampus Cawangan: Perakuan",
+   "pendaftaran bersekali dengan",
+   "kampus utama)"
+  ],
+  "old_name": null,
+  "address": "Jalan Zirkon A7/A, Seksyen 7, Off Persiaran Masjid, 40000 Shah Alam, Selangor Darul Ehsan",
   "dates": [
    "01.03.2022",
    "28.02.2027",
    "15.03.2025",
    "14.03.2027"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 3,
-  "name_lines": [
-   "Kampus Shah Alam",
-   "(Kampus Cawangan: Perakuan",
-   "pendaftaran bersekali dengan",
-   "kampus utama)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 790,
+  "page": 3,
   "bil": 29,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Taylor’s (Taylor’s",
+   "University)"
+  ],
+  "old_name": null,
+  "address": "Taylor’s Lakeside Campus, No. 1, Jalan Taylor’s, 47500 Subang Jaya, Selangor",
   "dates": [
    "26.09.2025",
    "25.09.2030",
    "07.03.2026",
    "06.03.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 3,
-  "name_lines": [
-   "Universiti Taylor’s (Taylor’s",
-   "University)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 93,
+  "page": 4,
   "bil": 30,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Teknologi Kreatif",
+   "Limkokwing (LUCT)"
+  ],
+  "old_name": null,
+  "address": "Inovasi 1, Jalan Teknokrat, Off Jalan APEC, 63000 Cyberjaya, Selangor Darul Ehsan",
   "dates": [
    "12.04.2022",
    "11.04.2027",
    "15.05.2026",
    "14.05.2027"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 4,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Universiti Teknologi Kreatif",
-   "Limkokwing (LUCT)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 139,
+  "page": 4,
   "bil": 31,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Tenaga Nasional",
+   "Kampus Putrajaya (UNITEN,",
+   "Kampus Putrajaya)"
+  ],
+  "old_name": null,
+  "address": "Jalan IKRAM-UNITEN, 43000 Kajang, Selangor",
   "dates": [
    "15.12.2024",
    "14.12.2029",
    "27.03.2026",
    "26.03.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 4,
-  "name_lines": [
-   "Universiti Tenaga Nasional",
-   "Kampus Putrajaya (UNITEN,",
-   "Kampus Putrajaya)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 192,
+  "page": 4,
   "bil": 32,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Terbuka Malaysia",
+   "(UNITEM)",
+   "(Open University Malaysia",
+   "(OUM))"
+  ],
+  "old_name": null,
+  "address": "Menara OUM, Blok C, Kompleks Kelana Centre Point, Jalan SS7/19, 47301 Petaling Jaya, Selangor Alamat lama: Blok B, Jalan Tun Ismail, 50480 Kuala Lumpur",
   "dates": [
    "23.05.2026",
    "22.05.2031",
    "14.11.2025",
    "13.11.2027"
   ],
-  "rating": "SETARA 3 Berdaya Maju",
-  "page": 4,
-  "name_lines": [
-   "Universiti Terbuka Malaysia",
-   "(UNITEM)",
-   "(Open University Malaysia",
-   "(OUM))",
-   "University Malaysia of"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Maju"
  },
  {
-  "top": 259,
+  "page": 4,
   "bil": 33,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "University Malaysia of",
+   "Computer Science &",
+   "Engineering (UNIMY)"
+  ],
+  "old_name": "University Malaysia of Computer Science and Engineering (Universiti Malaysia Sains Komputer dan Kejuruteraan)",
+  "address": "Aras 1 & 2, Block 2, VSQ@PJ City Centre, Jalan Utara, Seksyen 14, 46200, Petaling Jaya, Selangor Alamat Lama: No. 3410, Jalan Teknokrat 3, Cyber 4, 63000 Cyberjaya, Selangor",
   "dates": [
    "05.07.2023",
    "04.07.2028",
    "31.10.2025",
    "30.10.2026"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 4,
-  "name_lines": [
-   "Computer Science &",
-   "Engineering (UNIMY)",
-   "Nama Lama: University Malaysia",
-   "of Computer Science and",
-   "Engineering (Universiti Malaysia",
-   "Sains Komputer dan",
-   "Kejuruteraan)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 334,
+  "page": 4,
   "bil": 34,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Cyberjaya",
+   "(University of Cyberjaya",
+   "(UoC))"
+  ],
+  "old_name": "Kolej Universiti Sains Perubatan Cyberjaya (CUCMS)",
+  "address": "Persiaran Bestari, Cyber 11, 63000 Cyberjaya, Selangor",
   "dates": [
    "21.10.2024",
    "20.10.2029",
    "12.04.2025",
    "11.04.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 4,
-  "name_lines": [
-   "Universiti Cyberjaya",
-   "(University of Cyberjaya",
-   "(UoC))",
-   "Nama Lama :",
-   "Kolej Universiti Sains Perubatan",
-   "Cyberjaya (CUCMS)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 397,
-  "bil": 35,
-  "dates": [
-   "29.03.2023",
-   "28.03.2028",
-   "27.02.2026",
-   "26.02.2027"
-  ],
-  "rating": "Menyertai Tidak Menyertai",
   "page": 4,
+  "bil": 35,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
    "Universiti Keusahawanan",
    "Koperasi Malaysia (Malaysian",
    "Cooperative Entrepreneurship",
    "University)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "old_name": null,
+  "address": "Institut Koperasi Malaysia (IKMa) 103, Jalan Templer, 46700 Petaling Jaya, Selangor",
+  "dates": [
+   "29.03.2023",
+   "28.03.2028",
+   "27.02.2026",
+   "26.02.2027"
+  ],
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 449,
+  "page": 4,
   "bil": 36,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Islam Selangor (UIS)"
+  ],
+  "old_name": "Kolej Universiti Islam Antarabangsa Selangor (KUIS)",
+  "address": "Bandar Seri Putra, 43000 Bangi, Selangor Darul Ehsan",
   "dates": [
    "20.07.2023",
    "19.07.2028",
    "08.03.2025",
    "07.03.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 4,
-  "name_lines": [
-   "Universiti Islam Selangor (UIS)",
-   "Nama Lama: Kolej Universiti",
-   "Islam Antarabangsa Selangor",
-   "(KUIS)",
-   "University of Wollongong"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 509,
+  "page": 4,
   "bil": 37,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "University of Wollongong",
+   "Malaysia"
+  ],
+  "old_name": "UOW Malaysia KDU University College",
+  "address": "Lot 35921, Jalan Kontraktor U1/14, Seksyen U1, 40150 Shah Alam, Selangor Alamat Lama : SS 22/41, Damansara Jaya, 47400 Petaling Jaya, Selangor Dan No. 76, Jalan Universiti, 46200 Petaling Jaya, Selangor Darul Ehsan",
   "dates": [
    "10.11.2023",
    "09.11.2028",
    "08.07.2025",
    "07.07.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
+  "rating": "SETARA 4 / Berdaya Saing"
+ },
+ {
   "page": 4,
+  "bil": 38,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
-   "Malaysia",
-   "Nama Lama: UOW Malaysia",
-   "KDU University College",
    "Universiti HELP (HELP",
    "University)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
- },
- {
-  "top": 625,
-  "bil": 38,
+  "old_name": "Universiti HELP",
+  "address": "Kampus Subang 2, No. 2, Jalan Persiaran Cakerawala, Seksyen U4, 40150 Shah Alam, Selangor Premis Tambahan: 1. Wisma CL, No.5, Jalan Sri Semantan 1, Bukit Damansara 50490, Kuala Lumpur Alamat Lama: 1. ELM Business School, No. 15, Jalan Sri Semantan 1, Damansara Heights, 50490 Kuala Lumpur. 2. BZ-2, 50490 Pusat Bandar Damansara, Kuala Lumpur. Premis Tambahan Lama: 1. Wisma HELP, Lorong Dungun Kiri, Damansara Heights, 50490 Kuala Lumpur 2. Kompleks Pejabat Damansara, Jalan Dungun, 50490 Kuala Lumpur.",
   "dates": [
    "22.11.2021",
    "21.11.2026",
    "07.12.2025",
    "06.12.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 4,
-  "name_lines": [
-   "Nama Lama:",
-   "Universiti HELP"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 737,
+  "page": 4,
   "bil": 39,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Universiti Metropolitan Asia",
+   "(Asia Metropolitan University)"
+  ],
+  "old_name": null,
+  "address": "Level 11, Menara Summit, Persiaran Kewajipan USJ 1, UEP Subang Jaya, 47600 Subang Jaya, Selangor Alamat Lama: No.6 Jalan Lembah Bandar Seri Alam 81750 Johor Bahru Johor Darul Takzim",
   "dates": [
    "16.10.2022",
    "15.10.2027",
    "28.01.2026",
    "27.01.2028"
   ],
-  "rating": "SETARA 4 Berdaya Maju",
-  "page": 4,
-  "name_lines": [
-   "Universiti Metropolitan Asia",
-   "(Asia Metropolitan University)"
-  ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Maju"
  },
  {
-  "top": 126,
-  "bil": 40,
-  "dates": [
-   "16.10.2022",
-   "15.10.2027",
-   "23.12.2025",
-   "22.12.2026"
-  ],
-  "rating": "SETARA 4 Berdaya Maju",
   "page": 5,
+  "bil": 40,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
-   "NAMA INSTITUSI",
    "Universiti Metropolitan Asia",
    "Kampus Cyberjaya",
    "(Asia Metropolitan University,",
@@ -753,42 +751,44 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "old_name": null,
+  "address": "Unit 3, Level 1, Tower Block University of Cyberjaya, Persiaran Bestari, 63000 Cyberjaya, Selangor Premis Tambahan: Unit 1, Level 1, Tower Block, Universiti Metropolitan Asia, Persiaran Bestari, Cyber 11, 63000 Cyberjaya, Selangor Alamat Lama: G-8 Jalan Kemacahaya 11, Taman Kemacahaya Batu 9 43200 Cheras Selangor",
+  "dates": [
+   "16.10.2022",
+   "15.10.2027",
+   "23.12.2025",
+   "22.12.2026"
+  ],
+  "rating": "SETARA 4 / Berdaya Maju"
  },
  {
-  "top": 214,
-  "bil": 41,
-  "dates": [
-   "20.02.2023",
-   "19.02.2028",
-   "05.09.2025",
-   "04.09.2027"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 5,
+  "bil": 41,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
    "Universiti Kuala Lumpur",
    "Kampus Cawangan Malaysian",
    "France Institute (UniKL - MFI)",
    "(Kampus Cawangan: Perakuan",
    "pendaftaran bersekali dengan",
-   "kampus utama)",
-   "Universiti Kuala Lumpur"
+   "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
- },
- {
-  "top": 291,
-  "bil": 42,
+  "old_name": null,
+  "address": "Seksyen 14, Jalan Teras Jernang, 43650 Bandar Baru Bangi, Selangor Darul Ehsan",
   "dates": [
    "20.02.2023",
    "19.02.2028",
-   "19.10.2025",
-   "18.10.2027"
+   "05.09.2025",
+   "04.09.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
+  "rating": "SETARA 5 / Berdaya Saing"
+ },
+ {
   "page": 5,
+  "bil": 42,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
+   "Universiti Kuala Lumpur",
    "Kampus Cawangan Malaysian",
    "Institute of Aviation",
    "Technology (UniKL-MIAT)",
@@ -796,19 +796,20 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
- },
- {
-  "top": 376,
-  "bil": 43,
+  "old_name": null,
+  "address": "Lot 2891, Jalan Jenderam Hulu, 43800 Dengkil, Selangor Darul Ehsan Premis Tambahan: Persiaran 4, off Jalan Lapangan Terbang Subang, 47200 Subang, Selangor",
   "dates": [
    "20.02.2023",
    "19.02.2028",
-   "26.02.2026",
-   "25.02.2028"
+   "19.10.2025",
+   "18.10.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
+  "rating": "SETARA 5 / Berdaya Saing"
+ },
+ {
   "page": 5,
+  "bil": 43,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
    "Universiti Kuala Lumpur",
    "Kampus Cawangan British",
@@ -818,19 +819,20 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
- },
- {
-  "top": 466,
-  "bil": 44,
+  "old_name": null,
+  "address": "Batu 8 ¾, Jalan Sungai Pusu, 53100 Gombak, Selangor Darul Ehsan",
   "dates": [
    "20.02.2023",
    "19.02.2028",
-   "08.07.2025",
-   "07.07.2027"
+   "26.02.2026",
+   "25.02.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
+  "rating": "SETARA 5 / Berdaya Saing"
+ },
+ {
   "page": 5,
+  "bil": 44,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
    "Universiti Kuala Lumpur",
    "Kampus Cawangan Institute of",
@@ -839,461 +841,442 @@
    "MESTECH)",
    "(Kampus Cawangan: Perakuan",
    "pendaftaran bersekali dengan",
-   "kampus utama)",
-   "Universiti Tunku Abdul"
+   "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "old_name": null,
+  "address": "A1-9-3, A3-G-3, A5-G-3, A7-G-3, A11- G-3, Jalan TKS 1, Taman Kajang Sentral, 43000 Kajang, Selangor Darul Ehsan",
+  "dates": [
+   "20.02.2023",
+   "19.02.2028",
+   "08.07.2025",
+   "07.07.2027"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 572,
-  "bil": 45,
-  "dates": [
-   "11.06.2022",
-   "10.06.2027",
-   "31.07.2026",
-   "30.07.2028"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 5,
+  "bil": 45,
+  "section": "UNIVERSITI SWASTA – SELANGOR",
   "name_lines": [
+   "Universiti Tunku Abdul",
    "Rahman (UTAR), Kampus",
    "Cawangan Sungai Long",
    "(Kampus Cawangan: Perakuan",
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA – SELANGOR"
+  "old_name": null,
+  "address": "Lot PT 21144, Jalan Sg. Long, Bandar Sg. Long, Cheras, 43000 Kajang, Selangor Darul Ehsan Premis Tambahan: 1. Lot PT 21145, Jalan Persiaran Sungai Long 1, Bandar Sungai Long, Mukim Cheras, Daerah Hulu Langat, 43000 Kajang, Selangor 2. No. C2-G-01, Jalan Mewah 1, Hata Square, Pandan Mewah, 68000 Ampang, Selangor Premis Lama: Bangunan MMA, Jalan Pahang 53000, WP Kuala Lumpur",
+  "dates": [
+   "11.06.2022",
+   "10.06.2027",
+   "31.07.2026",
+   "30.07.2028"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 669,
+  "page": 5,
   "bil": 46,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Al-Madinah International",
+   "University (MEDIU)"
+  ],
+  "old_name": null,
+  "address": "Pusat Dagangan Salak II, No.18, Bangunan Hexa, Jalan 2/125E, Taman Desa Petaling, 57100 Wilayah Persekutuan Kuala Lumpur",
   "dates": [
    "20.06.2022",
    "19.06.2027",
    "06.09.2026",
    "05.09.2028"
   ],
-  "rating": "SETARA 3 Berdaya Maju",
+  "rating": "SETARA 3 / Berdaya Maju"
+ },
+ {
   "page": 5,
+  "bil": 47,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
   "name_lines": [
-   "SWASTA – KUALA LUMPUR",
-   "Al-Madinah International",
-   "University (MEDIU)",
    "Asia Pacific University of",
    "Technology and Innovation"
   ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
- },
- {
-  "top": 751,
-  "bil": 47,
+  "old_name": "Asia Pacific University of Technology & Innovation (Asia Pasific UTI)",
+  "address": "Blok A (Aras 3 - 8), Blok B (Aras B, 3 & 5 - 8), Blok D, Blok E (Aras 3 - 6 & 8 - 10), Blok J1 & J2, Spine, No. 11, Jalan Teknologi 5, Taman Teknologi Malaysia, Bukit Jalil, 57000 Wilayah Persekutuan Kuala Lumpur Alamat Lama: Lot 6, Taman Teknologi Malaysia, Bukit Jalil, 57000 Kuala Lumpur Premis Tambahan Lama: Tingkat Bawah, Tingkat 4 dan 5, Kompleks Perdagangan Mines Waterfront Business Park, 43000 Seri Kembangan, Selangor",
   "dates": [
    "06.07.2022",
    "05.07.2027",
    "12.04.2025",
    "11.04.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 5,
-  "name_lines": [
-   "Nama Lama: Asia Pacific",
-   "University of Technology &",
-   "Innovation (Asia Pasific UTI)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 102,
+  "page": 6,
   "bil": 48,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Asia School Of Business",
+   "(ASB)"
+  ],
+  "old_name": null,
+  "address": "No. 1 & 11, Jalan Dato’ Onn, 50480 Kuala Lumpur Alamat Lama: Sasana Kijang, 2, Jalan Dato` Onn, 50480 Kuala Lumpur",
   "dates": [
    "03.11.2025",
    "02.11.2030",
    "02.03.2026",
    "01.03.2028"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 6,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Asia School Of Business",
-   "(ASB)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 163,
+  "page": 6,
   "bil": 49,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "INCEIF University"
+  ],
+  "old_name": "International Centre for Education in Islamic Finance (INCEIF)",
+  "address": "Blok B, Lot 41, Seksyen 51, Jalan Tun Ismail, 50480 Kuala Lumpur Alamat Lama: Lorong Universiti A, 59100 Kuala Lumpur",
   "dates": [
    "06.08.2022",
    "05.08.2027",
    "29.08.2025",
    "28.08.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 6,
-  "name_lines": [
-   "INCEIF University",
-   "Nama Lama: International",
-   "Centre for Education in Islamic",
-   "Finance (INCEIF)",
-   "IMU University",
-   "Nama Lama: International",
-   "Medical University (IMU)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 286,
+  "page": 6,
   "bil": 50,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "IMU University"
+  ],
+  "old_name": "International Medical University (IMU)",
+  "address": "No. 126, Jalan Jalil Perkasa 19, Bukit Jalil, 57000 Kuala Lumpur Premis Tambahan: 1. IMU Chiropractic Centre, Block H, Unit 9 & 10, Ground Floor Setiawalk, Persiaran Wawasan, 47160 Puchong, Selangor 2. IMU Chiropractic Centre, G-08-GF, Block G, Setiawalk, Persiaran Wawasan, 47160 Puchong, Selangor 3. IMU University - Technology Park Campus, Lot 6, Jalan Inovasi 1, Taman Teknologi MRANTI, Bukit Jalil, 57000 Kuala Lumpur 4. IMU Hive 3 & 4, Jalan Inovasi 1, Taman Teknologi Malaysia, Bukit Jalil, 57000 Kuala Lumpur Premis Tambahan Lama: 1. No. 17-B, Jalan Barat Pudu, 55100 Kuala Lumpur. 2. IMU Learning, Innovation & Technology Block, Lot 6, Jalan A, Taman Teknologi Malaysia, Bukit Jalil, 57000 Kuala Lumpur",
   "dates": [
    "02.03.2026",
    "01.03.2031",
    "28.11.2024",
    "27.11.2026"
   ],
-  "rating": "SETARA 6 Berdaya Saing",
-  "page": 6,
-  "name_lines": [],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 6 / Berdaya Saing"
  },
  {
-  "top": 411,
+  "page": 6,
   "bil": 51,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti Malaya-Wales",
+   "(UM-WALES)"
+  ],
+  "old_name": "International University of Malaya - Wales (IUMW)",
+  "address": "Block A & Block C, Kampus Kota, Jalan Tun Ismail, 50480 Kuala Lumpur",
   "dates": [
    "12.03.2023",
    "11.03.2028",
    "28.01.2026",
    "27.01.2027"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 6,
-  "name_lines": [
-   "Universiti Malaya-Wales",
-   "(UM-WALES)",
-   "Nama Lama: International",
-   "University of Malaya - Wales",
-   "(IUMW)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 476,
+  "page": 6,
   "bil": 52,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Meritus University"
+  ],
+  "old_name": null,
+  "address": "Aras 2, 4, 5 dan 7, No. 44, Jalan Utusan (Jalan 6), Off Jalan Chan Sow Lin, 55200 Wilayah Persekutuan Kuala Lumpur Alamat Lama: No. 49-8, The Boulevard, Mid Valley City, Lingkaran Syed Putra, 59200 Kuala Lumpur",
   "dates": [
    "17.02.2026",
    "16.02.2031",
    "08.02.2026",
    "07.02.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 6,
-  "name_lines": [
-   "Meritus University",
-   "Perdana University"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 573,
+  "page": 6,
   "bil": 53,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Perdana University"
+  ],
+  "old_name": null,
+  "address": "Suite 5.3 Tingkat 5 Dan Suite 9.2 Tingkat 9, Wisma Chase Perdana, Changkat Semantan, Damansara Heights, 50490 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur. Premis Tambahan: Unit 4.1, 4.2, 4.3 Tingkat 4, Unit 6.2, 6.3 Tingkat 6, Unit 8.1, 8.2, 8.3 Tingkat 8, Unit 9.3 (B) Tingkat 9, Wisma Chase Perdana, Changkat Semantan, 50490 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur Alamat Lama: Blok B dan D1, Bangunan MAEPS, Jalan Maeps Perdana, 43400 Serdang,Selangor Darul Ehsan.",
   "dates": [
    "23.02.2026",
    "22.02.2031",
    "12.11.2026",
    "11.11.2028"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 6,
-  "name_lines": [
-   "Universiti Kuala Lumpur"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 718,
+  "page": 6,
   "bil": 54,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti Kuala Lumpur",
+   "(UniKL)"
+  ],
+  "old_name": null,
+  "address": "1016, Jalan Sultan Ismail, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur Premis Tambahan: 1. Lot 4-11 & Al-Fresco 2, 12, 23, 23A, 25, 65, 66, 66A. Lot 5-11, 12, 13, 13A, 15, 16, 17, 18, 19, 20 & 21. Quill City Mall 1018, Jalan Sultan Ismail, 50250 Kuala Lumpur. 2. Lot 438 - 439, Jalan Persiaran Gurney, Seksyen 87A, 54000 Kuala Lumpur. Premis Tambahan Lama: 1. Tingkat 8, 11 & 13A, Bangunan Yayasan Selangor, No. 74, Jalan Raja Muda Abdul Aziz, Kampung Baru, 50300 Kuala Lumpur. 2. Lot 1, Jalan Teknologi 3/5, Taman Sains Selangor 1, Kota Damansara, 47810 Petaling Jaya, Selangor",
   "dates": [
    "20.02.2023",
    "19.02.2028",
    "23.12.2025",
    "22.12.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 6,
-  "name_lines": [
-   "(UniKL)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 139,
+  "page": 7,
   "bil": 55,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti Kuala Lumpur",
+   "Kampus Cawangan Malaysia",
+   "Italy Design Institute",
+   "(UniKL-MIDI)"
+  ],
+  "old_name": "Universiti Kuala Lumpur Kampus Cawangan Institute of Product Design and Manufacturing (UniKL IPROM) (Kampus Cawangan: Perakuan pendaftaran bersekali dengan kampus utama)",
+  "address": "No.119, Jalan 7/91, Taman Shamelin Perkasa, Batu 3 ½ Miles, Cheras 56100 Kuala Lumpur",
   "dates": [
    "20.02.2023",
    "19.02.2028",
    "13.08.2025",
    "12.08.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Universiti Kuala Lumpur",
-   "Kampus Cawangan Malaysia",
-   "Italy Design Institute",
-   "(UniKL-MIDI)",
-   "Nama Lama:",
-   "Universiti Kuala Lumpur Kampus",
-   "Cawangan Institute of Product",
-   "Design and Manufacturing",
-   "(UniKL",
-   "IPROM)",
-   "(Kampus Cawangan: Perakuan",
-   "pendaftaran bersekali dengan",
-   "kampus utama)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 264,
+  "page": 7,
   "bil": 56,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti Tun Abdul Razak",
+   "(UNIRAZAK)"
+  ],
+  "old_name": null,
+  "address": "195 A, Jalan Tun Razak, 50400 Kuala Lumpur Premis Tambahan: Tingkat 13 & 13 A, Menara Liberty, 1008 Jalan Sultan Ismail, 50250 Kuala Lumpur Alamat Lama: Bangunan Bank Rakyat, Jalan Tangsi, 50480 Kuala Lumpur Premis Tambahan Lama: No. 15, Jalan Medan Tuanku 1, 50300 Kuala Lumpur",
   "dates": [
    "22.12.2023",
    "21.12.2028",
    "20.12.2025",
    "19.12.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "Universiti Tun Abdul Razak",
-   "(UNIRAZAK)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 346,
+  "page": 7,
   "bil": 57,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti UCSI (UCSI",
+   "University)"
+  ],
+  "old_name": null,
+  "address": "No.1, Jalan Menara Gading, UCSI Heights, Cheras, 56000 Kuala Lumpur",
   "dates": [
    "07.10.2023",
    "06.10.2028",
    "29.03.2026",
    "28.03.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "Universiti UCSI (UCSI",
-   "University)",
-   "Tunku Abdul Rahman"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 411,
+  "page": 7,
   "bil": 58,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Tunku Abdul Rahman",
+   "University of Management and",
+   "Technology (TAR UMT)"
+  ],
+  "old_name": "Kolej Universiti Tunku Abdul Rahman Kuala Lumpur (Kampus Induk)",
+  "address": "Jalan Genting Kelang, 53300 Setapak Kuala Lumpur",
   "dates": [
    "07.11.2022",
    "06.11.2027",
    "08.08.2025",
    "07.08.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "University of Management and",
-   "Technology (TAR UMT)",
-   "Nama Lama: Kolej Universiti",
-   "Tunku Abdul Rahman Kuala",
-   "Lumpur (Kampus Induk)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 474,
+  "page": 7,
   "bil": 59,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti Poly-Tech Malaysia",
+   "(UPTM)"
+  ],
+  "old_name": null,
+  "address": "Jalan 6/91,Taman Shamelin Perkasa, 56100 Cheras, Kuala Lumpur",
   "dates": [
    "06.01.2023",
    "05.01.2028",
    "09.01.2026",
    "08.01.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "Universiti Poly-Tech Malaysia",
-   "(UPTM)",
-   "GlobalNxt University"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 534,
+  "page": 7,
   "bil": 60,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "GlobalNxt University"
+  ],
+  "old_name": "Universiti Manipal GlobalNxt (Manipal GlobalNxt University)",
+  "address": "Lot 10-01 A, Level 10, Menara HLX, No.3 Jalan Kia Peng, 50450 Kuala Lumpur Alamat Lama: 1st Floor, South Wing Annex, PT4074 Jalan BBN1/7, 71800 Nilai, Negeri Sembilan",
   "dates": [
    "16.08.2022",
    "15.08.2027",
    "08.06.2025",
    "07.06.2027"
   ],
-  "rating": "Menyertai Berdaya Maju",
-  "page": 7,
-  "name_lines": [
-   "Nama Lama :",
-   "Universiti Manipal GlobalNxt",
-   "(Manipal GlobalNxt University)"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 612,
+  "page": 7,
   "bil": 61,
+  "section": "UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Universiti Antarabangsa",
+   "MAIWP (UniMAIWP) (MAIWP",
+   "International University)"
+  ],
+  "old_name": "Kolej Universiti Antarabangsa MAIWP (University College of MAIWP International) (UCMI), Kolej Universiti Antarabangsa PICOMS",
+  "address": "No.3, Jalan 31/10A, Kawasan Perindustrian IKS, Taman Batu Muda, Batu Caves, 68100 Kuala Lumpur Premis Tambahan: 1. Aras 2,8,9,11,13,14,15 & 20 Bangunan Bank Rakyat, Jalan Tangsi, Peti Surat 11024, 50732, Kuala Lumpur 2. Bangunan Wisma Baitulmal, No. 130-138, Jalan Ipoh, 51200 Kuala Lumpur",
   "dates": [
    "30.12.2025",
    "29.12.2030",
    "13.01.2026",
    "12.01.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "Universiti Antarabangsa",
-   "MAIWP (UniMAIWP) (MAIWP",
-   "International University)",
-   "Nama Lama: Kolej Universiti",
-   "Antarabangsa MAIWP",
-   "(University College of MAIWP",
-   "International) (UCMI), Kolej",
-   "Universiti Antarabangsa",
-   "PICOMS"
-  ],
-  "section": "UNIVERSITI SWASTA – KUALA LUMPUR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 703,
+  "page": 7,
   "bil": 62,
+  "section": "UNIVERSITI SWASTA – KEDAH",
+  "name_lines": [
+   "Universiti Islam Antarabangsa",
+   "Sultan Abdul Halim Mu’adzam",
+   "Shah (UniSHAMS)"
+  ],
+  "old_name": "Kolej Universiti INSANIAH (KUIN)",
+  "address": "Lot 3449, Kuala Ketil, 09300 Baling, Kedah Darul Aman",
   "dates": [
    "05.02.2023",
    "04.02.2028",
    "02.06.2025",
    "01.06.2027"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "SWASTA – KEDAH",
-   "Universiti Islam Antarabangsa",
-   "Sultan Abdul Halim Mu’adzam",
-   "Shah (UniSHAMS)",
-   "Nama Lama:",
-   "Kolej Universiti INSANIAH",
-   "(KUIN)"
-  ],
-  "section": "UNIVERSITI SWASTA – KEDAH"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 761,
+  "page": 7,
   "bil": 63,
+  "section": "UNIVERSITI SWASTA – KEDAH",
+  "name_lines": [
+   "Universiti AIMST (AIMST",
+   "University)"
+  ],
+  "old_name": null,
+  "address": "Batu 3 ½, Bukit Air Nasi, Jalan Bedong-Semeling, 08100 Bedong, Kedah Darul Aman",
   "dates": [
    "05.09.2024",
    "04.09.2029",
    "17.05.2025",
    "16.05.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 7,
-  "name_lines": [
-   "Universiti AIMST (AIMST",
-   "University)"
-  ],
-  "section": "UNIVERSITI SWASTA – KEDAH"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 100,
+  "page": 8,
   "bil": 64,
+  "section": "UNIVERSITI SWASTA – KEDAH",
+  "name_lines": [
+   "Universiti Antarabangsa",
+   "Albukhary (Albukhary",
+   "International University)"
+  ],
+  "old_name": null,
+  "address": "Jalan Tun Abdul Razak, 05200 Alor Setar, Kedah Darul Aman",
   "dates": [
    "15.06.2026",
    "14.06.2031",
    "01.09.2025",
    "31.08.2027"
   ],
-  "rating": "Menyertai Berdaya Maju",
-  "page": 8,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Universiti Antarabangsa",
-   "Albukhary (Albukhary",
-   "International University)"
-  ],
-  "section": "UNIVERSITI SWASTA – KEDAH"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 165,
+  "page": 8,
   "bil": 65,
+  "section": "UNIVERSITI SWASTA - PERAK",
+  "name_lines": [
+   "Universiti Teknologi Petronas",
+   "(UTP)"
+  ],
+  "old_name": null,
+  "address": "Seri Iskandar, 32610 Tronoh, Perak",
   "dates": [
    "28.03.2025",
    "27.03.2030",
    "18.05.2025",
    "17.05.2027"
   ],
-  "rating": "SETARA 6 Berdaya Saing",
-  "page": 8,
-  "name_lines": [
-   "SWASTA - PERAK",
-   "Universiti Teknologi Petronas",
-   "(UTP)",
-   "Quest International University"
-  ],
-  "section": "UNIVERSITI SWASTA - PERAK"
+  "rating": "SETARA 6 / Berdaya Saing"
  },
  {
-  "top": 249,
+  "page": 8,
   "bil": 66,
+  "section": "UNIVERSITI SWASTA - PERAK",
+  "name_lines": [
+   "Quest International University"
+  ],
+  "old_name": "Quest International University Perak",
+  "address": "No. 227, Plaza Teh Teng Seng & No. 122, Jalan Raja Permaisuri Bainun & No. 122, Jalan Haji Eusuff, Housing Trust, 30250 Ipoh, Perak Premis Tambahan: Ground Floor (Left Portion) 14592S & 14624S Plaza Teh Teng Seng, Jalan Raja Permaisuri Bainun (Jalan Kampar), 30250 Ipoh, Perak Premis Tambahan Lama: Lot 35008 & 34904 Jalan Raja Permaisuri Bainun, 30250 Ipoh Perak",
   "dates": [
    "10.03.2025",
    "09.03.2030",
    "31.10.2025",
    "30.10.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 8,
-  "name_lines": [
-   "Nama Lama:",
-   "Quest International University",
-   "Perak"
-  ],
-  "section": "UNIVERSITI SWASTA - PERAK"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 330,
+  "page": 8,
   "bil": 67,
+  "section": "UNIVERSITI SWASTA - PERAK",
+  "name_lines": [
+   "Universiti Tunku Abdul",
+   "Rahman (UTAR)"
+  ],
+  "old_name": null,
+  "address": "Jalan Universiti, Bandar Barat, 31900 Kampar, Perak Darul Ridzuan",
   "dates": [
    "11.06.2022",
    "10.06.2027",
    "22.04.2026",
    "21.04.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 8,
-  "name_lines": [
-   "Universiti Tunku Abdul",
-   "Rahman (UTAR)",
-   "Universiti Kuala Lumpur"
-  ],
-  "section": "UNIVERSITI SWASTA - PERAK"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 394,
-  "bil": 68,
-  "dates": [
-   "20.02.2023",
-   "19.02.2028",
-   "06.11.2025",
-   "05.11.2027"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 8,
+  "bil": 68,
+  "section": "UNIVERSITI SWASTA - PERAK",
   "name_lines": [
+   "Universiti Kuala Lumpur",
    "Kampus Cawangan Malaysian",
    "Institute of Marine Engineering",
    "Technology (UniKL-MIMET)",
@@ -1301,19 +1284,20 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - PERAK"
- },
- {
-  "top": 477,
-  "bil": 69,
+  "old_name": null,
+  "address": "Dataran Industri Teknologi Kejuruteraan Marin, Bandar Teknologi Maritim, Jalan Pantai Remis, 32200 Lumut, Perak Darul Ridzuan",
   "dates": [
    "20.02.2023",
    "19.02.2028",
-   "11.12.2025",
-   "10.12.2027"
+   "06.11.2025",
+   "05.11.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
+  "rating": "SETARA 5 / Berdaya Saing"
+ },
+ {
   "page": 8,
+  "bil": 69,
+  "section": "UNIVERSITI SWASTA - PERAK",
   "name_lines": [
    "Universiti Kuala Lumpur",
    "Kampus Cawangan Royal",
@@ -1323,180 +1307,174 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - PERAK"
+  "old_name": null,
+  "address": "No. 3, Jalan Greentown, 30450 Ipoh Perak Premis Tambahan lama: No. 24, 26, & 28, Lebuh Perusahaan Klebang , IGB International Industrial Park, Off Jalan Kuala Kangsar, 30100 Ipoh, Perak",
+  "dates": [
+   "20.02.2023",
+   "19.02.2028",
+   "11.12.2025",
+   "10.12.2027"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 561,
+  "page": 8,
   "bil": 70,
+  "section": "UNIVERSITI SWASTA - PERAK",
+  "name_lines": [
+   "Universiti Sultan Azlan Shah",
+   "(USAS)"
+  ],
+  "old_name": null,
+  "address": "Bukit Chandan, 33000 Bandar Diraja, Kuala Kangsar, Perak Darul Ridzuan Premis Tambahan: 1. D-G-9, D-G-10 dan Tingkat 1-3, Blok D, Unisquare Plot 3, Persiaran Puri Bestari 3, Taman Puri Bestari, 33000 Kuala Kangsar, Perak 2. Tingkat 1-3, Blok C Unisquare Plot 4, Persiaran Puri Bestari 3, Taman Puri Bestari, 33000 Kuala Kangsar, Perak",
   "dates": [
    "15.06.2026",
    "14.06.2031",
    "17.08.2026",
    "16.08.2028"
   ],
-  "rating": "Menyertai Berdaya Maju",
-  "page": 8,
-  "name_lines": [
-   "Universiti Sultan Azlan Shah",
-   "(USAS)"
-  ],
-  "section": "UNIVERSITI SWASTA - PERAK"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 639,
+  "page": 8,
   "bil": 71,
+  "section": "UNIVERSITI SWASTA – PERLIS",
+  "name_lines": [
+   "Universiti Muhammadiyah",
+   "Malaysia (UMAM)"
+  ],
+  "old_name": null,
+  "address": "Kompleks Unicity Perlis, Lot Aras G-3, Blok S1, Kompleks Desa Siswa, 02100 Padang Besar, Perlis",
   "dates": [
    "02.11.2023",
    "01.11.2028",
    "07.03.2025",
    "06.03.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 8,
-  "name_lines": [
-   "SWASTA – PERLIS",
-   "Universiti Muhammadiyah",
-   "Malaysia (UMAM)"
-  ],
-  "section": "UNIVERSITI SWASTA – PERLIS"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 150,
+  "page": 9,
   "bil": 72,
+  "section": "UNIVERSITI SWASTA – PERLIS",
+  "name_lines": [
+   "Universiti Islam Antarabangsa",
+   "Tuanku Syed Sirajuddin",
+   "(UniSIRAJ)"
+  ],
+  "old_name": "Kolej Universiti Islam Perlis (KUIPs)",
+  "address": "Lot 2-11 dan Lot 18-27, Rumah Kedai Dua Tingkat, Taman Seberang Jaya, Fasa 3, 02000 Kuala Perlis, Perlis Premis Tambahan: 1. Lot 1 Rumah Kedai Dua Tingkat Taman Seberang Jaya, Fasa 3, 02000 Kuala Perlis, Perlis 2. Lot 21571, 21577-21592-21605, 21606-21636, 21637-21656, PT3280, PT 3239-PT3258, Mukim Padang Siding, 02600 Arau, Perlis Alamat Lama: Lot 18 - 27, Taman Seberang Jaya Fasa 3, 02000 Kuala Perlis, Perlis Premis Tambahan Lama: Lot 2 - 11, Taman Seberang Jaya Fasa 3, 02000 Kuala Perlis, Perlis",
   "dates": [
    "15.11.2024",
    "14.11.2029",
    "19.11.2025",
    "18.11.2026"
   ],
-  "rating": "SETARA 3 Berdaya Saing",
-  "page": 9,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Universiti Islam Antarabangsa",
-   "Tuanku Syed Sirajuddin",
-   "(UniSIRAJ)",
-   "Nama Lama: Kolej Universiti",
-   "Islam Perlis (KUIPs)"
-  ],
-  "section": "UNIVERSITI SWASTA – PERLIS"
+  "rating": "SETARA 3 / Berdaya Saing"
  },
  {
-  "top": 274,
+  "page": 9,
   "bil": 73,
+  "section": "UNIVERSITI SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Universiti Terbuka Wawasan",
+   "(Wawasan Open University)"
+  ],
+  "old_name": null,
+  "address": "54, Jln Sultan Ahmad Shah, 10050 Pulau Pinang Premis Tambahan: Bangunan Wawasan No.7, 9, 13, 17, 19 GAT Lebuh China 10300, Georgetown Pulau Pinang",
   "dates": [
    "16.08.2021",
    "15.08.2026",
    "01.09.2025",
    "31.08.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 9,
-  "name_lines": [
-   "SWASTA - PULAU PINANG",
-   "Universiti Terbuka Wawasan",
-   "(Wawasan Open University)",
-   "Tunku Abdul Rahman",
-   "University of Management and"
-  ],
-  "section": "UNIVERSITI SWASTA - PULAU PINANG"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 363,
+  "page": 9,
   "bil": 74,
+  "section": "UNIVERSITI SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Tunku Abdul Rahman",
+   "University of Management and",
+   "Technology Cawangan Pulau",
+   "Pinang",
+   "(Kampus Cawangan: Perakuan",
+   "pendaftaran bersekali dengan",
+   "kampus utama)"
+  ],
+  "old_name": "Kolej Universiti Tunku Abdul Rahman Kampus Cawangan Pulau Pinang",
+  "address": "77, Lorong Lembah Permai 3, Tanjong Bungah, 11200 Tanjong Bungah, Pulau Pinang.",
   "dates": [
    "07.11.2022",
    "06.11.2027",
    "07.07.2026",
    "06.07.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 9,
-  "name_lines": [
-   "Technology Cawangan Pulau",
-   "Pinang",
-   "(Kampus Cawangan: Perakuan",
-   "pendaftaran bersekali dengan",
-   "kampus utama)",
-   "Nama Lama: Kolej Universiti",
-   "Tunku Abdul Rahman Kampus",
-   "Cawangan Pulau Pinang"
-  ],
-  "section": "UNIVERSITI SWASTA - PULAU PINANG"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 471,
+  "page": 9,
   "bil": 75,
+  "section": "UNIVERSITI SWASTA - PAHANG",
+  "name_lines": [
+   "DRB-HICOM University Of",
+   "Automotive Malaysia"
+  ],
+  "old_name": null,
+  "address": "Kompleks Automotif DRB-HICOM Pekan, Lot 1449, PT 2204, Kawasan Perindustrian Peramu Jaya, 26607 Pekan, Pahang Premis Tambahan: H.S.(D) 4546 PT 13225, Mukim Pekan, 26607 Pekan, Pahang",
   "dates": [
    "20.10.2025",
    "19.10.2030",
    "06.09.2025",
    "05.09.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 9,
-  "name_lines": [
-   "SWASTA - PAHANG",
-   "DRB-HICOM University Of",
-   "Automotive Malaysia"
-  ],
-  "section": "UNIVERSITI SWASTA - PAHANG"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 555,
+  "page": 9,
   "bil": 76,
+  "section": "UNIVERSITI SWASTA - PAHANG",
+  "name_lines": [
+   "Universiti Al-Quran Al-Sultan",
+   "Abdullah Ahmad Shah Pahang",
+   "(UNIQSAAS) (Al-Sultan",
+   "Abdullah Ahmad Shah Quranic",
+   "University Of Pahang)"
+  ],
+  "old_name": "Universiti Islam Pahang Sultan Ahmad Shah (UnIPSAS)",
+  "address": "KM 8, Jalan Gambang, 25150 Kuantan, Pahang",
   "dates": [
    "30.09.2026",
    "29.09.2031",
    "24.09.2026",
    "23.09.2028"
   ],
-  "rating": "Menyertai Berdaya Saing",
+  "rating": "Tidak Menyertai / Berdaya Saing"
+ },
+ {
   "page": 9,
+  "bil": 77,
+  "section": "UNIVERSITI SWASTA - PAHANG",
   "name_lines": [
-   "Universiti Al-Quran Al-Sultan",
-   "Abdullah Ahmad Shah Pahang",
-   "(UNIQSAAS) (Al-Sultan",
-   "Abdullah Ahmad Shah Quranic",
-   "University Of Pahang)",
-   "Nama Lama : Universiti Islam",
-   "Pahang Sultan Ahmad Shah",
-   "(UnIPSAS)",
    "Universiti UCYP (UCYP",
    "University)"
   ],
-  "section": "UNIVERSITI SWASTA - PAHANG"
- },
- {
-  "top": 679,
-  "bil": 77,
+  "old_name": "Kolej Universiti Yayasan Pahang",
+  "address": "Lot PT 88928 HSD 28230, Jalan Tanjung Lumpur, Mukim Kuala Kuantan, 26060 Kuantan Pahang Premis Tambahan: 1. Blok B, Fasa 1, Bangunan Kolej Yayasan Pahang (City Kampus), Kampus UiTM Sekilau, Lot 1842 Jalan Bukit Sekilau, 25200 Kuantan Pahang 2. Aras 2 Kompleks Yayasan Pahang, Tanjung Lumpur, 26060 Kuantan, Pahang 3. Lot PT 88929 Jalan Tanjung Lumpur, Kg. Peramu 26060, Kuantan Pahang Alamat Lama: Jalan Dato' Abdullah, Kampus Taman Gelora, 25050 Kuantan, Pahang",
   "dates": [
    "11.10.2023",
    "10.10.2028",
    "03.06.2026",
    "02.06.2028"
   ],
-  "rating": "Berdaya Maju",
-  "page": 9,
-  "name_lines": [
-   "Nama Lama :",
-   "Kolej Universiti Yayasan Pahang"
-  ],
-  "section": "UNIVERSITI SWASTA - PAHANG"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 109,
-  "bil": 78,
-  "dates": [
-   "15.12.2024",
-   "14.12.2029",
-   "28.02.2025",
-   "27.02.2027"
-  ],
-  "rating": "SETARA 5 Berdaya Saing",
   "page": 10,
+  "bil": 78,
+  "section": "UNIVERSITI SWASTA - PAHANG",
   "name_lines": [
-   "NAMA INSTITUSI",
    "Universiti Tenaga Nasional",
    "(UNITEN), Kampus Sultan Haji",
    "Ahmad Shah",
@@ -1504,1075 +1482,1032 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "UNIVERSITI SWASTA - PAHANG"
+  "old_name": null,
+  "address": "Wisma Sultan Ahmad Shah, 26700 Bandar Muadzam Shah, Pahang Darul Makmur",
+  "dates": [
+   "15.12.2024",
+   "14.12.2029",
+   "28.02.2025",
+   "27.02.2027"
+  ],
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 212,
+  "page": 10,
   "bil": 79,
+  "section": "UNIVERSITI SWASTA - SABAH",
+  "name_lines": [
+   "Tunku Abdul Rahman",
+   "University of Management and",
+   "Technology Cawangan Sabah"
+  ],
+  "old_name": "Kolej Universiti Tunku Abdul Rahman Cawangan Sabah (Kampus Cawangan: Perakuan pendaftaran bersekali dengan kampus utama)",
+  "address": "No.1 Jalan Alamesra, Alamesra, 88450 Kota Kinabalu Sabah",
   "dates": [
    "07.11.2022",
    "06.11.2027",
    "18.09.2026",
    "17.09.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 10,
-  "name_lines": [
-   "Tunku Abdul Rahman",
-   "University of Management and",
-   "Technology Cawangan Sabah",
-   "Nama Lama : Kolej Universiti",
-   "Tunku Abdul Rahman Cawangan",
-   "Sabah",
-   "(Kampus Cawangan: Perakuan",
-   "pendaftaran bersekali dengan",
-   "kampus utama)"
-  ],
-  "section": "UNIVERSITI SWASTA - SABAH"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 308,
+  "page": 10,
   "bil": 80,
+  "section": "UNIVERSITI SWASTA - SARAWAK",
+  "name_lines": [
+   "Universiti Teknologi Sarawak",
+   "(UTS)"
+  ],
+  "old_name": "Kolej Universiti Teknologi Sarawak",
+  "address": "No.1, Jalan Universiti, 96000 Sibu, Sarawak",
   "dates": [
    "08.11.2026",
    "07.11.2031",
    "12.06.2025",
    "11.06.2027"
   ],
-  "rating": "SETARA 4 Berdaya Maju",
-  "page": 10,
-  "name_lines": [
-   "SWASTA - SARAWAK",
-   "Universiti Teknologi Sarawak",
-   "(UTS)",
-   "Nama Lama: Kolej Universiti",
-   "Teknologi Sarawak",
-   "Universiti UCSI, Kampus"
-  ],
-  "section": "UNIVERSITI SWASTA - SARAWAK"
+  "rating": "SETARA 4 / Berdaya Maju"
  },
  {
-  "top": 375,
+  "page": 10,
   "bil": 81,
+  "section": "UNIVERSITI SWASTA - SARAWAK",
+  "name_lines": [
+   "Universiti UCSI, Kampus",
+   "Sarawak (UCSI University,",
+   "Sarawak Campus)"
+  ],
+  "old_name": null,
+  "address": "Tingkat 1 dan 3, Lot 2976, Blok 7, Muara Tebas Land District, Sejingkat, 93450 Kuching, Sarawak",
   "dates": [
    "13.10.2023",
    "12.10.2028",
    "28.10.2026",
    "27.10.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 10,
-  "name_lines": [
-   "Sarawak (UCSI University,",
-   "Sarawak Campus)"
-  ],
-  "section": "UNIVERSITI SWASTA - SARAWAK"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 456,
+  "page": 10,
   "bil": 1,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Newcastle University Medicine",
+   "Malaysia (NUMed)"
+  ],
+  "old_name": null,
+  "address": "1, Jalan Sarjana 1, Kota Ilmu, Educity@Iskandar, 79200 Iskandar Puteri, Johor Premis Tambahan: 12A & 14A, Jalan Eko Botani 3/3, Taman Eko Botani, 79100 Iskandar Puteri, Johor",
   "dates": [
    "10.03.2024",
    "09.03.2029",
    "12.07.2025",
    "11.07.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 10,
-  "name_lines": [
-   "CAWANGAN LUAR NEGERI",
-   "Newcastle University Medicine",
-   "Malaysia (NUMed)"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 518,
+  "page": 10,
   "bil": 2,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "University of Reading Malaysia"
+  ],
+  "old_name": null,
+  "address": "PTD 154972, Persiaran Graduan, Kota Ilmu, 79200 Iskandar Puteri, Johor Darul Takzim Alamat Lama: Aras 7, Menara Kotaraya, Jalan Trus, 80000 Johor Bahru, Johor",
   "dates": [
    "31.07.2023",
    "30.07.2028",
    "27.02.2026",
    "26.02.2028"
   ],
-  "rating": "SETARA 2 Berdaya Saing",
-  "page": 10,
-  "name_lines": [
-   "University of Reading Malaysia",
-   "University of Southampton"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 2 / Berdaya Saing"
  },
  {
-  "top": 590,
+  "page": 10,
   "bil": 3,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "University of Southampton",
+   "Malaysia (UoSM)"
+  ],
+  "old_name": "University of Southampton Malaysia Campus (USMC)",
+  "address": "C0301, C0302, C0401, Blok C Eko Galleria, Jalan Eko Botani 3, Taman Eko Botani, 79100 Johor Alamat Lama: Persiaran Canselor, Kota Ilmu Educity @ Iskandar, 79200 Nusajaya, Johor Darul Takzim",
   "dates": [
    "31.10.2026",
    "30.10.2031",
    "06.06.2025",
    "05.06.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 10,
-  "name_lines": [
-   "Malaysia (UoSM)",
-   "Nama Lama :",
-   "University of Southampton",
-   "Malaysia Campus (USMC)"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 670,
+  "page": 10,
   "bil": 4,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Monash University Malaysia"
+  ],
+  "old_name": null,
+  "address": "Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
   "dates": [
    "20.03.2025",
    "19.03.2030",
    "28.01.2026",
    "27.01.2028"
   ],
-  "rating": "SETARA 6 Berdaya Saing",
-  "page": 10,
-  "name_lines": [
-   "Monash University Malaysia"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 6 / Berdaya Saing"
  },
  {
-  "top": 753,
+  "page": 10,
   "bil": 5,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "University of Nottingham",
+   "Malaysia (UNM)",
+   "(Universiti Nottingham",
+   "Malaysia)"
+  ],
+  "old_name": "The University of Nottingham Malaysia Campus (UNIM)",
+  "address": "Jalan Broga, 43500 Semenyih, Selangor Premis Tambahan: Aras 2, Chulan Tower, Jalan Conlay, 50450 Kuala Lumpur",
   "dates": [
    "19.08.2025",
    "18.08.2030",
    "11.12.2024",
    "10.12.2026"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 10,
-  "name_lines": [
-   "University of Nottingham",
-   "Malaysia (UNM)",
-   "(Universiti Nottingham",
-   "Malaysia)",
-   "Nama Lama : The University of",
-   "Nottingham Malaysia Campus",
-   "(UNIM)"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 111,
+  "page": 11,
   "bil": 6,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Universiti Xiamen Malaysia",
+   "(Xiamen University Malaysia)"
+  ],
+  "old_name": "Xiamen University Malaysia Campus",
+  "address": "Jalan Sunsuria, Bandar Sunsuria, 43900 Sepang, Selangor",
   "dates": [
    "13.11.2025",
    "12.11.2030",
    "16.06.2025",
    "15.06.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 11,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Universiti Xiamen Malaysia",
-   "(Xiamen University Malaysia)",
-   "Nama Lama:",
-   "Xiamen University Malaysia",
-   "Campus"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 177,
+  "page": 11,
   "bil": 7,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "University of Tsukuba,",
+   "Malaysia"
+  ],
+  "old_name": null,
+  "address": "Tingkat 5, 6, 7, 8, 12, 14 dan 16, Wisma R&D Universiti Malaya, Jalan Pantai Baharu, 59100 Kuala Lumpur",
   "dates": [
    "16.08.2024",
    "15.08.2029",
    "22.08.2025",
    "21.08.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 11,
-  "name_lines": [
-   "University of Tsukuba,",
-   "Malaysia",
-   "Heriot-Watt University"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 247,
+  "page": 11,
   "bil": 8,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Heriot-Watt University",
+   "Malaysia"
+  ],
+  "old_name": null,
+  "address": "No. 1, Jalan Venna P5/2, Presint 5, 62200 Putrajaya Alamat Lama : Level 2, Menara PJH, No 2, Jalan Tun Abdul Razak, Presint 2, 62100 Putrajaya",
   "dates": [
    "25.09.2022",
    "24.09.2027",
    "12.03.2026",
    "11.03.2028"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 11,
-  "name_lines": [
-   "Malaysia",
-   "Royal College of Surgeons In",
-   "Ireland and University College"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 357,
+  "page": 11,
   "bil": 9,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Royal College of Surgeons In",
+   "Ireland and University College",
+   "Dublin Malaysia Campus"
+  ],
+  "old_name": "Kolej Perubatan Pulau Pinang",
+  "address": "Tingkat 2B, Tingkat 8 dan Tingkat 11B, No.54, Jalan Sultan Ahmad Shah, 10050 Georgetown, Pulau Pinang Premis Tambahan: 1. No 4, Jalan Sepoy Lines, 10450 Georgetown, Pulau Pinang 2. Tingkat 25, No.51, Jalan Sultan Ahmad Shah, 10050 Georgetown, Pulau Pinang Premis Tambahan Lama: Allied Healthcare Centre of Excellence (AHCOE), Tingkat 2, 63 Jalan Sungai Pinang, 10150 George Town, Pulau Pinang",
   "dates": [
    "09.03.2023",
    "08.03.2028",
    "07.05.2026",
    "06.05.2028"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 11,
-  "name_lines": [
-   "Dublin Malaysia Campus",
-   "Nama Lama:",
-   "Kolej Perubatan Pulau Pinang"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 453,
+  "page": 11,
   "bil": 10,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Swinburne University of",
+   "Technology Sarawak Campus"
+  ],
+  "old_name": null,
+  "address": "Jalan Simpang Tiga, 93350 Kuching, Sarawak",
   "dates": [
    "05.06.2024",
    "04.06.2029",
    "19.11.2026",
    "18.11.2028"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 11,
-  "name_lines": [
-   "Swinburne University of",
-   "Technology Sarawak Campus"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 513,
+  "page": 11,
   "bil": 11,
+  "section": "KAMPUS CAWANGAN LUAR NEGERI",
+  "name_lines": [
+   "Curtin University, Malaysia"
+  ],
+  "old_name": "Curtin University, Sarawak Malaysia",
+  "address": "CDT 250, 98009 Miri Sarawak",
   "dates": [
    "17.09.2022",
    "16.09.2027",
    "01.12.2024",
    "30.11.2026"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 11,
-  "name_lines": [
-   "Curtin University, Malaysia",
-   "Nama Lama :",
-   "Curtin University, Sarawak",
-   "Malaysia"
-  ],
-  "section": "KAMPUS CAWANGAN LUAR NEGERI"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 606,
+  "page": 11,
   "bil": 1,
+  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR",
+  "name_lines": [
+   "Kolej Universiti Selatan",
+   "(Southern University College)"
+  ],
+  "old_name": null,
+  "address": "PTD 64888, KM 15, Jalan Skudai, Peti Surat 76, 81300 Skudai, Johor Premis Tambahan: 1. Bangunan Pendidikan Antarabangsa, PTD 64888, KM 15, Jalan Skudai, Peti Surat 76, 81300 Skudai, Johor 2. Bangunan Perubatan Tradisional Cina , PTD 64888, KM 15, Jalan Skudai, Peti Surat 76, 81300 Skudai, Johor",
   "dates": [
    "10.08.2022",
    "09.08.2027",
    "21.05.2025",
    "20.05.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 11,
-  "name_lines": [
-   "Kolej Universiti Selatan",
-   "(Southern University College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 695,
+  "page": 11,
   "bil": 2,
+  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR",
+  "name_lines": [
+   "Netherlands Maritime",
+   "University College (NMUC)"
+  ],
+  "old_name": "Netherlands Maritime Institute of Technology (NMIT)",
+  "address": "Level 11-14, Kotaraya Office Tower, Galleria@Kotaraya, Jalan Abdullah Ibrahim, 80000 Johor Bahru, Johor Premis Tambahan Lama: No.1, Jalan Persiaran Canselor 1, Kota Ilmu, Educity@Iskandar, 79200 Nusajaya, Johor",
   "dates": [
    "09.10.2024",
    "08.10.2029",
    "11.04.2026",
    "10.04.2028"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 11,
-  "name_lines": [
-   "Netherlands Maritime",
-   "University College (NMUC)",
-   "Nama Lama:",
-   "Netherlands Maritime Institute of",
-   "Technology (NMIT)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 764,
+  "page": 11,
   "bil": 3,
+  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR",
+  "name_lines": [
+   "Kolej Universiti Islam Johor",
+   "Sultan Ibrahim (KUIJSI)"
+  ],
+  "old_name": "Kolej Pengajian Islam Johor (MARSAH)",
+  "address": "Jalan Heman, Kg. Aman, Larkin Jaya, 80350 Johor Bahru, Johor Alamat Lama: Jalan Gertak Merah, 80000 Johor Bahru, Johor Darul Takzim",
   "dates": [
    "19.08.2024",
    "18.08.2029",
    "24.09.2024",
    "23.09.2026"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 11,
-  "name_lines": [
-   "Kolej Universiti Islam Johor",
-   "Sultan Ibrahim (KUIJSI)",
-   "Nama Lama: Kolej Pengajian",
-   "Islam Johor (MARSAH)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 114,
+  "page": 12,
   "bil": 4,
+  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR",
+  "name_lines": [
+   "Kolej Universiti Yayasan",
+   "Pelajaran Johor (KUYPJ)",
+   "(Yayasan Pelajaran Johor",
+   "University College)"
+  ],
+  "old_name": "Kolej Yayasan Pelajaran Johor",
+  "address": "KM16, Jalan Kulai – Kota Tinggi 81900 Kota Tinggi Johor Alamat Lama : Jalan Ahad Kampung Ungku Mohsin, 80350 Johor Bahru, Johor Darul Takzim.",
   "dates": [
    "07.10.2025",
    "06.10.2030",
    "12.12.2025",
    "11.12.2027"
   ],
-  "rating": "MyQUEST 5",
-  "page": 12,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Universiti Yayasan",
-   "Pelajaran Johor (KUYPJ)",
-   "(Yayasan Pelajaran Johor",
-   "University College)",
-   "Nama Lama:",
-   "Kolej Yayasan Pelajaran Johor"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – JOHOR"
+  "rating": "MyQUEST 5 / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 226,
+  "page": 12,
   "bil": 5,
+  "section": "KOLEJ UNIVERSITI SWASTA – MELAKA",
+  "name_lines": [
+   "Kolej Universiti Manipal",
+   "Malaysia (Manipal University",
+   "College Malaysia (MUCM))"
+  ],
+  "old_name": null,
+  "address": "Lot 463-1 Jalan Batu Hampar, Bukit Baru, 75150 Melaka Tengah, Melaka Premis Tambahan: 1. Bangunan Laksamana Cheng Ho, 148 Jalan Laksamana Cheng Ho, 75000 Melaka Tengah, Melaka 2. Lot 2161-2163, Parit Bunga, 84900 Tangkak, Johor 3. No. 1, No. 2, No. 3 dan No. 10, Jalan Komersial Sutera Wangi 1, Pusat Komersial Sutera Wangi, Batu Berendam, 75350 Melaka Tengah, Melaka",
   "dates": [
    "28.12.2025",
    "27.12.2030",
    "17.01.2025",
    "16.01.2027"
   ],
-  "rating": "MyQUEST 4 Tidak Menyertai",
-  "page": 12,
-  "name_lines": [
-   "Kolej Universiti Manipal",
-   "Malaysia (Manipal University",
-   "College Malaysia (MUCM))"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – MELAKA"
+  "rating": "MyQUEST 4 / Tidak Menyertai"
  },
  {
-  "top": 320,
+  "page": 12,
   "bil": 6,
+  "section": "KOLEJ UNIVERSITI SWASTA – MELAKA",
+  "name_lines": [
+   "Kolej Universiti Agrosains",
+   "Malaysia (University College of",
+   "Agroscience Malaysia)"
+  ],
+  "old_name": null,
+  "address": "Lot 2020, 2048 dan 2049, Ayer Pa’abas, 78000 Alor Gajah, Melaka Premis Tambahan: 1. Lot 2049 (Fakulti Agrosains), Ayer Pa'abas 78000, Alor Gajah, Melaka 2. Kolej Kediaman C dan D, Lot 4778, Ayer Pa'abas, 78000 Alor Gajah, Melaka",
   "dates": [
    "11.12.2024",
    "10.12.2029",
    "05.10.2025",
    "04.10.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 12,
-  "name_lines": [
-   "Kolej Universiti Agrosains",
-   "Malaysia (University College of",
-   "Agroscience Malaysia)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – MELAKA"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 399,
+  "page": 12,
   "bil": 7,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "First City University College"
+  ],
+  "old_name": null,
+  "address": "No 1, Persiaran Bukit Utama, Bandar Utama, 47800 Petaling Jaya, Selangor",
   "dates": [
    "23.10.2025",
    "22.10.2030",
    "21.05.2025",
    "20.05.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 12,
-  "name_lines": [
-   "UNIVERSITI SWASTA – SELANGOR",
-   "First City University College"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 461,
+  "page": 12,
   "bil": 8,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Fairview"
+  ],
+  "old_name": null,
+  "address": "No. 2A, Jalan TP2, Sime UEP Industrial Park, 47600 UEP Subang Jaya, Selangor Premis Tambahan: Blok B, 4178 Jalan 1/27D, Section 6, Wangsa Maju, 53300 Kuala Lumpur",
   "dates": [
    "03.02.2022",
    "02.02.2027",
    "24.06.2024",
    "23.06.2026"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 12,
-  "name_lines": [
-   "Kolej Universiti Fairview",
-   "Kolej Universiti Lincoln"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 592,
+  "page": 12,
   "bil": 9,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Lincoln"
+  ],
+  "old_name": null,
+  "address": "No. 12, 14, 16 & 18, Jalan SS 6/12, 47301 Petaling Jaya, Selangor Alamat Lama : Blok A, Mayang Plaza, No. 1, Jalan SS 26/2, 47301 Petaling Jaya, Selangor Darul Ehsan Premis Tambahan Lama: 1. No. 1-1 (Tingkat Bawah), 21-2, 23- 2, Jalan SS 26/4, Mayang Plaza, Taman Mayang Jaya, 47301 Petaling Jaya, Selangor 2. No. 2 (Tingkat G, 1, 2, 3 ,4 & 5), Jalan SS 7/13, Kelana Jaya, 47301 Petaling Jaya, Selangor 3. Tingkat 1, No. 1E-1, Jalan SS26/9 Mayang Plaza, Taman Mayang, 47301 Petaling Jaya, Selangor 4. 55C, 57C dan 59C Tingkat 3,Taman Bukit Emas, Jalan SS25/2,47301 Petaling Jaya, Selangor 5. Tingkat 3, No. 1D-3A, Blok C, Jalan SS26/9 Mayang Plaza, Taman Mayang, 47301 Petaling Jaya, Selangor 6. Tingkat 1, No. 15-1, Blok B, Jalan SS26/4 Mayang Plaza, Taman Mayang, 47301 Petaling Jaya, Selangor",
   "dates": [
    "18.08.2026",
    "17.08.2031",
    "01.04.2026",
    "31.03.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 12,
-  "name_lines": [],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 724,
+  "page": 12,
   "bil": 10,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti New Era (New",
+   "Era University College)"
+  ],
+  "old_name": null,
+  "address": "Lot 5, Seksyen 10, Jalan Bukit, 43000 Kajang, Selangor Premis Tambahan: No. 7-1 & 9-1 (1St Floor), Lorong 4/137C, Batu 5, Jalan Klang Lama, 58200 Kuala Lumpur",
   "dates": [
    "30.12.2021",
    "29.12.2026",
    "07.12.2025",
    "06.12.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 12,
-  "name_lines": [
-   "Kolej Universiti New Era (New",
-   "Era University College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 133,
+  "page": 13,
   "bil": 11,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Saito"
+  ],
+  "old_name": null,
+  "address": "No. 16, 18 & 20, Tingkat 1, Jalan Tengah, Seksyen 52, 46200 Petaling Jaya, Selangor Premis tambahan: 1. No. 24, 1st Floor, dan 2nd Floor, Jalan 52/18, 46200 Petaling Jaya, Selangor 2. No. 12, First Floor, Jalan Yong Shook Lin, 46200 Petaling Jaya, Selangor 3. Tingkat Bawah, 1, 3,4,5,6 Wisma RYU, No. 81, Jalan 2/90, Taman Pertama, Cheras, 56100 Kuala Lumpur Premis Tambahan Lama: 1st Floor, No.8, Jalan Tengah, PJ New Town Centre, 46000 Petaling Jaya, Selangor",
   "dates": [
    "22.06.2022",
    "21.06.2027",
    "04.04.2026",
    "03.04.2028"
   ],
-  "rating": "Menyertai Berdaya Maju",
-  "page": 13,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Universiti Saito"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 217,
+  "page": 13,
   "bil": 12,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Genovasi",
+   "(Genovasi University College)"
+  ],
+  "old_name": null,
+  "address": "Lot 2A, Jalan 13/2, Seksyen 13, 46200 Petaling Jaya, Selangor",
   "dates": [
    "14.12.2023",
    "13.12.2028",
    "03.09.2025",
    "02.09.2026"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 13,
-  "name_lines": [
-   "Kolej Universiti Genovasi",
-   "(Genovasi University College)",
-   "Alfa University College (AUC)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 316,
+  "page": 13,
   "bil": 13,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Alfa University College (AUC)"
+  ],
+  "old_name": "Kolej Alfa (Alfa College)",
+  "address": "Lot 13, Persiaran Kewajipan, USJ 1, 47620 Subang Jaya, Selangor Premis Tambahan: 1. CT-01-3A, 1st Floor, Corporate Tower, Subang Square, 47500 Subang Jaya, Selangor 2. CT-G-03, Corporate Tower, Subang Square, 47500 Subang Jaya, Selangor 3. CT-01-03, 1st Floor, Corporate Tower, Subang Square, 47500 Subang Jaya, Selangor Alamat Lama: CT-11 & CT-12, Corporate Tower, Subang Square, Jalan SS15/4G, 47500 Subang Jaya, Selangor Premis Tambahan Lama : CT-08-04 & CT-08-05, Corporate Tower, Subang Square, Jalan SS15/4G, 47500 Subang Jaya, Selangor",
   "dates": [
    "24.12.2026",
    "23.12.2031",
    "05.10.2026",
    "04.10.2028"
   ],
-  "rating": "Tidak Menyertai",
-  "page": 13,
-  "name_lines": [
-   "Nama Lama: Kolej Alfa (Alfa",
-   "College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 4 *Penarafan diberi pada status Kolej / Tidak Menyertai"
  },
  {
-  "top": 425,
+  "page": 13,
   "bil": 14,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Penerbangan",
+   "dan Inovasi Malaysia",
+   "(University College of Aviation",
+   "and Innovation Malaysia)"
+  ],
+  "old_name": "University College of Aviation Malaysia (UniCAM), Kolej Pengurusan Penerbangan",
+  "address": "Lot PT 2141, Jalan Kajang Dengkil, Jenderam Hilir 43800 Dengkil, Sepang, Selangor Alamat Lama: No.20, 22 & 24, Aras Bawah & Aras 1, Jalan 4/12B, Seksyen 4 Tambahan, 43650 Bandar Baru Bangi, Selangor",
   "dates": [
    "23.12.2026",
    "22.12.2031",
    "19.11.2026",
    "18.11.2027"
   ],
-  "rating": "MyQUEST 5 Tidak Menyertai",
-  "page": 13,
-  "name_lines": [
-   "Kolej Universiti Penerbangan",
-   "dan Inovasi Malaysia",
-   "(University College of Aviation",
-   "and Innovation Malaysia)",
-   "Nama Lama: University College",
-   "of Aviation Malaysia (UniCAM),",
-   "Kolej Pengurusan Penerbangan",
-   "Kolej Universiti Inovatif"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 5 / Tidak Menyertai"
  },
  {
-  "top": 499,
+  "page": 13,
   "bil": 15,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Inovatif",
+   "(Innovative University College)"
+  ],
+  "old_name": "Kolej Antarabangsa Inovatif",
+  "address": "Unit GL35, C201-217, Block C, Kelana Square, No.17, Jalan SS7/26, 47301 Petaling Jaya, Selangor Alamat Lama : Unit 902, Tingkat 9 & Unit 1002, Tingkat 10,Menara Mutiara Majestic, Jalan Othman, Seksyen 3, 46000 Petaling Jaya, Selangor",
   "dates": [
    "16.04.2024",
    "15.04.2029",
    "01.04.2026",
    "31.03.2028"
   ],
-  "rating": "",
-  "page": 13,
-  "name_lines": [
-   "(Innovative University College)",
-   "Nama Lama: Kolej Antarabangsa",
-   "Inovatif"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 3 *Penarafan diberi pada status Kolej / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 579,
+  "page": 13,
   "bil": 16,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Antarabangsa",
+   "Spektrum (Spectrum",
+   "International University",
+   "College)"
+  ],
+  "old_name": "Kolej Antarabangsa Teknologi Spektrum",
+  "address": "13-LG hingga 13-1 dan 13-3, Blok A, Jalan OP 1/2 Off Jalan Puchong, Puchong Business Park, 47160 Puchong, Selangor Premis Tambahan: Lot 2F-26A, Second Floor Main Place, Jalan USJ 21/10, Persiaran Kewajipan, 47630 Subang Jaya, Selangor",
   "dates": [
    "30.05.2024",
    "29.05.2029",
    "29.10.2024",
    "28.10.2026"
   ],
-  "rating": "MyQUEST 5 Tidak Menyertai",
-  "page": 13,
-  "name_lines": [
-   "Kolej Universiti Antarabangsa",
-   "Spektrum (Spectrum",
-   "International University",
-   "College)",
-   "Nama Lama: Kolej Antarabangsa",
-   "Teknologi Spektrum"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 5 / Tidak Menyertai"
  },
  {
-  "top": 661,
+  "page": 13,
   "bil": 17,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Antarabangsa",
+   "Pengurusan dan Sukan",
+   "(International University",
+   "College of Management and",
+   "Sports)"
+  ],
+  "old_name": "Kolej Antarabangsa Pengurusan dan Sukan (International College of Management and Sports (ICMS))",
+  "address": "Level 13, Lot 13A & 13B, Menara PKNS Petaling Jaya, No.17, Jalan Yong Shook Lin, 46050 Petaling Jaya, Selangor Alamat Lama: No. 27, Jalan RU 7/1, Section 7, 46050 Petaling Jaya, Selangor",
   "dates": [
    "24.10.2024",
    "23.10.2029",
    "28.05.2026",
    "27.05.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 13,
-  "name_lines": [
-   "Kolej Universiti Antarabangsa",
-   "Pengurusan dan Sukan",
-   "(International University",
-   "College of Management and",
-   "Sports)",
-   "Nama Lama:",
-   "Kolej Antarabangsa Pengurusan",
-   "dan Sukan (International College",
-   "of Management and Sports",
-   "(ICMS))"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 742,
+  "page": 13,
   "bil": 18,
+  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR",
+  "name_lines": [
+   "Kolej Universiti Vision"
+  ],
+  "old_name": "Kolej Vision",
+  "address": "No 127 – 527, Jalan SS6/12, Kelana Jaya, 47301 Petaling Jaya, Selangor Premis Tambahan : 1. No 125 – 525 Jalan SS6/12, Kelana Jaya, 47300 Petaling Jaya,Selangor 2. No 119, Tingkat 2, 3 dan 4, Jalan SS6/12, SS6, 47301 Petaling Jaya, Selangor",
   "dates": [
    "13.05.2025",
    "12.05.2030",
    "09.11.2025",
    "08.11.2026"
   ],
-  "rating": "MyQUEST 4",
-  "page": 13,
-  "name_lines": [
-   "Kolej Universiti Vision",
-   "Nama Lama: Kolej Vision"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 4 / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 101,
+  "page": 14,
   "bil": 19,
+  "section": "KOLEJ UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Universiti BERJAYA",
+   "(BERJAYA University College)"
+  ],
+  "old_name": "Kolej Universiti Hospitaliti Berjaya",
+  "address": "Tingkat 11 (Barat) dan Tingkat 14 (Timur), Berjaya Times Square, No.1, Jalan Imbi, 55100 Kuala Lumpur",
   "dates": [
    "15.11.2023",
    "14.11.2028",
    "23.09.2025",
    "22.09.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 14,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Universiti BERJAYA",
-   "(BERJAYA University College)",
-   "Nama Lama:",
-   "Kolej Universiti Hospitaliti",
-   "Berjaya",
-   "Kolej Universiti UNITAR Kuala"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 179,
+  "page": 14,
   "bil": 20,
+  "section": "KOLEJ UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Universiti UNITAR Kuala",
+   "Lumpur (UNITAR University",
+   "College Kuala Lumpur)"
+  ],
+  "old_name": "Kuala Lumpur Metropolitan University College (KLMUC)",
+  "address": "01-03, 09-01, 09-02, 09-03, 09-04 & 09-05, Wisma Hong Leong, 18 Jalan Perak 50450 Wilayah Persekutuan Kuala Lumpur Premis Tambahan: Unit 2.01, 2.02 & 2.03, Level 2, Wisma Hong Leong, 18, Jalan Perak, 50450 Kuala Lumpur Alamat Lama: Tingkat G, Tingkat 1-3, Wisma Sachdev,16-2, Jalan Raja Laut, 50350 Kuala Lumpur",
   "dates": [
    "04.09.2026",
    "03.09.2031",
    "22.01.2027",
    "21.01.2029"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 14,
-  "name_lines": [
-   "Lumpur (UNITAR University",
-   "College Kuala Lumpur)",
-   "Nama Lama: Kuala Lumpur",
-   "Metropolitan University College",
-   "(KLMUC)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 272,
+  "page": 14,
   "bil": 21,
+  "section": "KOLEJ UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Universiti Veritas (Veritas",
+   "University College)"
+  ],
+  "old_name": "Vinayaka Mission International University College (VMIUC)",
+  "address": "Tingkat G,M, 1 Dan 2, No. 14, Jalan Vivekananda, Off Jalan Tun Sambanthan, 50470 Brickfields, Kuala Lumpur Alamat Lama: Aras 6, Menara NB 1, No. 5050, Jalan Bagan Luar, 12000 Butterworth, Pulau Pinang Premis Tambahan Lama: Aras 4 (City View), Menara NB, Jalan Bagan Luar, 12000 Butterworth, Pulau Pinang",
   "dates": [
    "12.03.2023",
    "11.03.2028",
    "10.11.2026",
    "09.11.2028"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 14,
-  "name_lines": [
-   "Kolej Universiti Veritas (Veritas",
-   "University College)",
-   "Nama lama :",
-   "Vinayaka Mission International",
-   "University College (VMIUC)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 352,
+  "page": 14,
   "bil": 22,
+  "section": "KOLEJ UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Universiti Kings (Kings",
+   "University College)"
+  ],
+  "old_name": "Kolej Kings (Kings College)",
+  "address": "Lot 3344, Seksyen 41, Jalan Sultan Ismail, 50250 Kuala Lumpur Alamat Lama : 1. Ting. 3, Plaza Petaling, 65-67, Jalan Petaling, 50000 Kuala Lumpur 2. Tingkat 7, Bangunan Faber Imperial Court, Jalan Sultan Ismail, 50250 Kuala Lumpur",
   "dates": [
    "26.05.2023",
    "25.05.2028",
    "23.12.2025",
    "22.12.2027"
   ],
-  "rating": "",
-  "page": 14,
-  "name_lines": [
-   "Kolej Universiti Kings (Kings",
-   "University College)",
-   "Nama Lama : Kolej Kings (Kings",
-   "College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 4 *Penarafan diberi pada status Kolej / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 417,
+  "page": 14,
   "bil": 23,
+  "section": "KOLEJ UNIVERSITI SWASTA – KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Universiti IJN (IJN",
+   "University College)"
+  ],
+  "old_name": "Kolej IJN",
+  "address": "No.145, Blok A & B, Jalan Tun Razak, 50400 Kuala Lumpur Premis Tambahan: 1. Tingkat 10 & 11, Bangunan Yayasan Selangor, Jalan Raja Muda Abdul Aziz, Kampung Baru, 50300 Kuala Lumpur",
   "dates": [
    "13.05.2025",
    "12.05.2030",
    "01.11.2025",
    "31.10.2027"
   ],
-  "rating": "",
-  "page": 14,
-  "name_lines": [
-   "Kolej Universiti IJN (IJN",
-   "University College)",
-   "Nama Lama: Kolej IJN"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SELANGOR"
+  "rating": "MyQUEST 3 *Penarafan diberi pada status Kolej / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 498,
+  "page": 14,
   "bil": 24,
+  "section": "KOLEJ UNIVERSITI SWASTA – PULAU PINANG",
+  "name_lines": [
+   "UOW Malaysia KDU Penang",
+   "University College"
+  ],
+  "old_name": "Kolej Universiti KDU Penang (KDU Penang University College)",
+  "address": "PMT 755, Persiaran Cassia Barat 3, Bandar Cassia, 14110 Bandar Cassia, Pulau Pinang Alamat Lama : 32, Jalan Anson, 10400 Pulau Pinang Premis Tambahan Lama: PMT 755, Persiaran Cassia Barat 3, Bandar Cassia, 14110 Bandar Cassia, Pulau Pinang",
   "dates": [
    "19.10.2025",
    "18.10.2030",
    "20.12.2025",
    "19.12.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 14,
-  "name_lines": [
-   "UOW Malaysia KDU Penang",
-   "University College",
-   "Nama lama:",
-   "Kolej Universiti KDU Penang",
-   "(KDU Penang University",
-   "College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – PULAU PINANG"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 579,
+  "page": 14,
   "bil": 25,
+  "section": "KOLEJ UNIVERSITI SWASTA – PULAU PINANG",
+  "name_lines": [
+   "Kolej Universiti Teknologi",
+   "Antarabangsa Twintech",
+   "(Twintech International",
+   "University College of",
+   "Technology)"
+  ],
+  "old_name": "Kolej Universiti Teknologi Antarabangsa Twintech, Kampus Sri Damansara",
+  "address": "No.64, Lebuh Bishop, 10200 Georgetown, Pulau Pinang Alamat Lama: Blok E, Pusat Perdagangan Sri Damansara Persiaran Industri, Bandar Sri Damansara, 52200 Kuala Lumpur",
   "dates": [
    "14.09.2023",
    "13.09.2028",
    "02.07.2026",
    "01.07.2027"
   ],
-  "rating": "SETARA 3 Tidak Menyertai",
-  "page": 14,
-  "name_lines": [
-   "Kolej Universiti Teknologi",
-   "Antarabangsa Twintech",
-   "(Twintech International",
-   "University College of",
-   "Technology)",
-   "Nama Lama: Kolej Universiti",
-   "Teknologi Antarabangsa",
-   "Twintech, Kampus Sri",
-   "Damansara"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – PULAU PINANG"
+  "rating": "SETARA 3 / Tidak Menyertai"
  },
  {
-  "top": 649,
-  "bil": 26,
-  "dates": [
-   "25.10.2022",
-   "24.10.2027",
-   "10.09.2025",
-   "09.09.2027"
-  ],
-  "rating": "Menyertai Berdaya Maju",
   "page": 14,
+  "bil": 26,
+  "section": "KOLEJ UNIVERSITI SWASTA – PULAU PINANG",
   "name_lines": [
    "Kolej Universiti Komunikasi",
    "Han Chiang (Han Chiang",
    "University College Of",
    "Communication)"
   ],
-  "section": "KOLEJ UNIVERSITI SWASTA – PULAU PINANG"
+  "old_name": null,
+  "address": "Jalan Lim Lean Teng, 11600 Georgetown, Pulau Pinang",
+  "dates": [
+   "25.10.2022",
+   "24.10.2027",
+   "10.09.2025",
+   "09.09.2027"
+  ],
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 737,
+  "page": 14,
   "bil": 27,
+  "section": "KOLEJ UNIVERSITI SWASTA – KELANTAN",
+  "name_lines": [
+   "Kolej Universiti Islam",
+   "Antarabangsa Sultan Ismail",
+   "Petra (KIAS)",
+   "(Sultan Ismail Petra",
+   "International Islamic",
+   "University College)"
+  ],
+  "old_name": "Kolej Islam Antarabangsa Sultan Ismail Petra (KIAS) (Sultan Ismail Petra International Islamic College)",
+  "address": "KM 12, Jalan Kuala Krai, Peti Surat 68, Nilam Puri, 15730 Kota Bharu, Kelantan",
   "dates": [
    "23.12.2021",
    "22.12.2026",
    "28.12.2025",
    "27.12.2027"
   ],
-  "rating": "MyQUEST 4 Tidak Menyertai",
-  "page": 14,
-  "name_lines": [
-   "Antarabangsa Sultan Ismail",
-   "Petra (KIAS)",
-   "(Sultan Ismail Petra",
-   "International Islamic",
-   "University College)",
-   "Nama lama: Kolej Islam",
-   "Antarabangsa Sultan Ismail",
-   "Petra (KIAS) (Sultan Ismail Petra",
-   "International Islamic College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – KELANTAN"
+  "rating": "MyQUEST 4 / Tidak Menyertai"
  },
  {
-  "top": 95,
+  "page": 15,
   "bil": 28,
+  "section": "KOLEJ UNIVERSITI SWASTA – PAHANG",
+  "name_lines": [
+   "Kolej Universiti Widad (Widad",
+   "University College)"
+  ],
+  "old_name": "Kolej Universiti Shahputra",
+  "address": "BIM Point, Bandar Indera Mahkota, 25200 Kuantan, Pahang",
   "dates": [
    "11.03.2026",
    "10.03.2031",
    "09.11.2025",
    "08.11.2027"
   ],
-  "rating": "SETARA 5 Berdaya Saing",
-  "page": 15,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Universiti Widad (Widad",
-   "University College)",
-   "Nama Lama :",
-   "Kolej Universiti Shahputra"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – KELANTAN"
+  "rating": "SETARA 5 / Berdaya Saing"
  },
  {
-  "top": 159,
+  "page": 15,
   "bil": 29,
+  "section": "KOLEJ UNIVERSITI SWASTA – TERENGGANU",
+  "name_lines": [
+   "Kolej Universiti Bestari",
+   "(University College Bestari)"
+  ],
+  "old_name": null,
+  "address": "Putera Jaya, Permaisuri, 22100 Setiu, Terengganu Darul Iman",
   "dates": [
    "01.08.2022",
    "31.07.2027",
    "15.03.2025",
    "14.03.2027"
   ],
-  "rating": "SETARA 4 Berdaya Saing",
-  "page": 15,
-  "name_lines": [
-   "Kolej Universiti Bestari",
-   "(University College Bestari)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – TERENGGANU"
+  "rating": "SETARA 4 / Berdaya Saing"
  },
  {
-  "top": 241,
+  "page": 15,
   "bil": 30,
+  "section": "KOLEJ UNIVERSITI SWASTA – SABAH",
+  "name_lines": [
+   "Kolej Universiti Borneo Utara",
+   "(KUBU)",
+   "(North Borneo University",
+   "College (NBUC))"
+  ],
+  "old_name": "Kolej Universiti Teknologi Antarabangsa Twintech (TWINTECH), Kampus Sabah",
+  "address": "Wisma Angkatan Hebat, 1 Borneo, Jalan Sulaman, 88400 Kota Kinabalu, Sabah Alamat Lama: Lot. 47, Blok F, Alamesra Plaza Permai, Jalan Sulaman Kuala Menggatal, 88400 Kota Kinabalu, Sabah",
   "dates": [
    "09.04.2023",
    "08.04.2028",
    "08.03.2026",
    "07.03.2028"
   ],
-  "rating": "SETARA 1 Berdaya Saing",
-  "page": 15,
-  "name_lines": [
-   "Kolej Universiti Borneo Utara",
-   "(KUBU)",
-   "(North Borneo University",
-   "College (NBUC))",
-   "Nama Lama:",
-   "Kolej Universiti Teknologi",
-   "Antarabangsa Twintech",
-   "(TWINTECH), Kampus Sabah"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SABAH"
+  "rating": "SETARA 1 / Berdaya Saing"
  },
  {
-  "top": 316,
-  "bil": 31,
-  "dates": [
-   "21.08.2024",
-   "20.08.2029",
-   "26.11.2025",
-   "25.11.2026"
-  ],
-  "rating": "SETARA 2 Berdaya Saing",
   "page": 15,
+  "bil": 31,
+  "section": "KOLEJ UNIVERSITI SWASTA – SABAH",
   "name_lines": [
    "Kolej Universiti Yayasan",
    "Sabah (KUYS)",
    "(University College Sabah",
    "Foundation (UCSF))"
   ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SABAH"
+  "old_name": null,
+  "address": "Jalan Sanzac, Sembulan, 88100 Kota Kinabalu, Sabah Premis Tambahan: Blok C, Jalan Sanzac, Sembulan, 88100 Kota Kinabalu, Sabah",
+  "dates": [
+   "21.08.2024",
+   "20.08.2029",
+   "26.11.2025",
+   "25.11.2026"
+  ],
+  "rating": "SETARA 2 / Berdaya Saing"
  },
  {
-  "top": 390,
+  "page": 15,
   "bil": 32,
+  "section": "KOLEJ UNIVERSITI SWASTA – SABAH",
+  "name_lines": [
+   "Kolej Universiti Jesselton",
+   "(Jesselton University College)"
+  ],
+  "old_name": "Kolej Jesselton (Jesselton College)",
+  "address": "Block E, Lot 8 (Ground, 1st dan 2nd Floor), Lot 7(2nd Floor), Lot 6(2nd Floor) dan Lot 5(2nd Floor), Metro Town, Jalan Lintas, 88300, Kota Kinabalu, Sabah Alamat Lama: S-2-1, Blok A, City Mall,88300 Kota Kinabalu, Sabah Alamat Lama: Tingkat 2, (MPKK Shoplot No 1-2) Tingkat 3, 1-3 & 2-3,Jalan Damai, 88300 Kota Kinabalu, Sabah",
   "dates": [
    "28.04.2022",
    "27.04.2027",
    "19.10.2026",
    "18.10.2028"
   ],
-  "rating": "Tidak Menyertai",
-  "page": 15,
-  "name_lines": [
-   "Kolej Universiti Jesselton",
-   "(Jesselton University College)",
-   "Nama Lama: Kolej Jesselton",
-   "(Jesselton College)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SABAH"
+  "rating": "MyQUEST 5 *Penarafan diberi pada status Kolej / Tidak Menyertai"
  },
  {
-  "top": 472,
+  "page": 15,
   "bil": 33,
+  "section": "KOLEJ UNIVERSITI SWASTA – SABAH",
+  "name_lines": [
+   "Kolej Universiti AMC"
+  ],
+  "old_name": "AMC College (Kolej AMC)",
+  "address": "Lot 44, 1st Floor, Likas Square Commercial Centre, 88400 Kota Kinabalu, Sabah Premis Tambahan Lama: Lot 1, 4, 6 & 8, 35, 41, 43, 1st Floor, Likas Square Commercial Centre, 88400 Kota Kinabalu, Sabah",
   "dates": [
    "16.08.2023",
    "15.08.2028",
    "14.10.2025",
    "13.10.2027"
   ],
-  "rating": "MyQUEST 4",
-  "page": 15,
-  "name_lines": [
-   "Kolej Universiti AMC",
-   "Nama Lama: AMC College (Kolej",
-   "AMC)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SABAH"
+  "rating": "MyQUEST 4 / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 566,
+  "page": 15,
   "bil": 34,
+  "section": "KOLEJ UNIVERSITI SWASTA – SARAWAK",
+  "name_lines": [
+   "Kolej Universiti i-CATS (i-CATS",
+   "University College (i-CATS",
+   "UC))"
+  ],
+  "old_name": "Kolej Antarabangsa Teknologi Lanjutan Sarawak (International College Advanced Technology Sarawak)",
+  "address": "Jalan Stampin Timur, 93350, Kuching, Sarawak Premis Tambahan: 1. Jalan Canna, Off Jalan Wan Alwi, Tabuan Jaya, 93350 Kuching, Sarawak 2. Tingkat 5,6,7 & 8, Tower B Tropics City, Lot 19924, Block 11, Muara Tebas Land District, Jalan Kampung Tabuan Dayak, 93350 Kuching, Sarawak",
   "dates": [
    "03.12.2025",
    "02.12.2030",
    "24.02.2025",
    "03.02.2027"
   ],
-  "rating": "MyQUEST 5",
-  "page": 15,
-  "name_lines": [
-   "UNIVERSITI SWASTA – SARAWAK",
-   "Kolej Universiti i-CATS (i-CATS",
-   "University College (i-CATS",
-   "UC))",
-   "Nama Lama: Kolej Antarabangsa",
-   "Teknologi Lanjutan Sarawak",
-   "(International College Advanced",
-   "Technology Sarawak)"
-  ],
-  "section": "KOLEJ UNIVERSITI SWASTA – SARAWAK"
+  "rating": "MyQUEST 5 / Tidak Menyertai *Penafaran diberi pada status Kolej"
  },
  {
-  "top": 668,
+  "page": 15,
   "bil": 1,
+  "section": "KOLEJ SWASTA - JOHOR",
+  "name_lines": [
+   "Institut Akauntan KTC",
+   "Cawangan Johor Bahru"
+  ],
+  "old_name": null,
+  "address": "No. 2E/F/G, Jalan Giam, Off Jalan Tebrau, Majidee Park, 80250 Johor Bahru, Johor Darul Takzim Premis tambahan: No.30, 30B, 32B, Jalan Tanjong 2, Taman Desa Cemerlang, 81800 Ulu Tiram, Johor Darul Takzim Alamat Lama: 34, Jalan Wong Ah Fook, 80000 Johor Bahru",
   "dates": [
    "01.01.2024",
    "31.12.2028",
    "14.11.2025",
    "13.11.2026"
   ],
-  "rating": "MyQUEST 3 Tidak Menyertai",
-  "page": 15,
-  "name_lines": [
-   "Institut Akauntan KTC",
-   "Cawangan Johor Bahru"
-  ],
-  "section": "KOLEJ SWASTA - JOHOR"
+  "rating": "MyQUEST 3 / Tidak Menyertai"
  },
  {
-  "top": 747,
+  "page": 15,
   "bil": 2,
+  "section": "KOLEJ SWASTA - JOHOR",
+  "name_lines": [
+   "Institut Sains & Teknologi",
+   "Darul Takzim (INSTEDT)"
+  ],
+  "old_name": null,
+  "address": "Aras 3, Afiniti Wellness, No. 3, Jalan Medini Utara 1, Medini Iskandar, 79200 Iskandar Puteri, Johor Alamat Lama: Bangunan Kejora, Jalan Dato’ Onn, Bandar Penawar, 81930 Kota Tinggi, Johor",
   "dates": [
    "14.10.2025",
    "13.10.2030",
    "20.12.2026",
    "19.12.2028"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 15,
-  "name_lines": [
-   "Institut Sains & Teknologi",
-   "Darul Takzim (INSTEDT)"
-  ],
-  "section": "KOLEJ SWASTA - JOHOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 797,
+  "page": 15,
   "bil": 3,
+  "section": "KOLEJ SWASTA - JOHOR",
+  "name_lines": [
+   "Kolej Internasional Crescendo"
+  ],
+  "old_name": null,
+  "address": "No.3, Jalan Lebuh Cemerlang, Taman Desa Cemerlang, 81800 Ulu Tiram, Johor",
   "dates": [
    "27.10.2025",
    "26.10.2030",
    "16.08.2025",
    "15.08.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 15,
-  "name_lines": [
-   "Kolej Internasional Crescendo"
-  ],
-  "section": "KOLEJ SWASTA - JOHOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 101,
+  "page": 16,
   "bil": 4,
+  "section": "KOLEJ SWASTA - JOHOR",
+  "name_lines": [
+   "Kolej Antarabangsa MDIS",
+   "Malaysia (MDIS Malaysia",
+   "International College)"
+  ],
+  "old_name": "Kolej MDIS Malaysia",
+  "address": "Educity Iskandar, Persiaran Graduan, Kota Ilmu, 79200 Iskandar Puteri, Johor Alamat Lama: Suite 17.02, Level 17, Johor Bahru City Square (Office Tower), 106-108, Jalan Wong Ah Fook, 80000 Johor Bahru",
   "dates": [
    "08.03.2024",
    "07.03.2029",
    "19.08.2025",
    "18.08.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Antarabangsa MDIS",
-   "Malaysia (MDIS Malaysia",
-   "International College)",
-   "Nama Lama:",
-   "Kolej MDIS Malaysia"
-  ],
-  "section": "KOLEJ SWASTA - JOHOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 159,
+  "page": 16,
   "bil": 5,
+  "section": "KOLEJ SWASTA - JOHOR",
+  "name_lines": [
+   "Kolej Sunway Johor Bahru",
+   "(Sunway College Johor Bahru)"
+  ],
+  "old_name": "Kolej Sunway Cawangan Johor Bahru",
+  "address": "No. 3, Jalan Austin Heights Utama, Taman Mount Austin, 81100 Johor Bahru Premis Tambahan : Block B, Lot 110033, Jalan Austin Heights Utama, Taman Mount Austin, 81100 Johor Bahru, Johor",
   "dates": [
    "26.11.2025",
    "25.11.2030",
    "21.02.2027",
    "20.02.2029"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "Kolej Sunway Johor Bahru",
-   "(Sunway College Johor Bahru)",
-   "Nama Lama : Kolej Sunway",
-   "Cawangan Johor Bahru"
-  ],
-  "section": "KOLEJ SWASTA - JOHOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 232,
+  "page": 16,
   "bil": 6,
+  "section": "KOLEJ SWASTA – MELAKA",
+  "name_lines": [
+   "Akademi Laut Malaysia",
+   "(ALAM)"
+  ],
+  "old_name": "Akademi Laut Malaysia Melaka (ALAM)",
+  "address": "Batu 30, Kampung Tanjung Dahan, Kuala Sungai Baru, 78200 Kuala Sungai Baru Melaka",
   "dates": [
    "01.01.2026",
    "31.12.2030",
    "13.01.2026",
    "12.01.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "Akademi Laut Malaysia",
-   "(ALAM)",
-   "Nama Lama:",
-   "Akademi Laut Malaysia Melaka",
-   "(ALAM)",
-   "Kolej Antarabangsa Yayasan"
-  ],
-  "section": "KOLEJ SWASTA – MELAKA"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 307,
+  "page": 16,
   "bil": 7,
+  "section": "KOLEJ SWASTA – MELAKA",
+  "name_lines": [
+   "Kolej Antarabangsa Yayasan",
+   "Melaka (International College",
+   "of Yayasan Melaka)"
+  ],
+  "old_name": "Kolej Yayasan Melaka",
+  "address": "No. 1, Jalan Bukit Sebukor, 75150 Melaka Alamat Lama: No. 1, Jalan Bukit Sebukor, 75150 Melaka dan Ground Floor, Kolej Kediaman KAYM, Rumah Pangsa Bachang Permai, Jalan Tun Fatimah, Taman Bachang Permai, 75350 Melaka",
   "dates": [
    "01.01.2026",
    "31.12.2030",
    "15.04.2026",
    "14.04.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "Melaka (International College",
-   "of Yayasan Melaka)",
-   "Nama Lama: Kolej Yayasan",
-   "Melaka"
-  ],
-  "section": "KOLEJ SWASTA – MELAKA"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 394,
-  "bil": 8,
-  "dates": [
-   "28.11.2021",
-   "27.11.2026",
-   "29.11.2025",
-   "28.11.2026"
-  ],
-  "rating": "MyQUEST 4 Berdaya Saing",
   "page": 16,
+  "bil": 8,
+  "section": "KOLEJ SWASTA – MELAKA",
   "name_lines": [
    "Kolej Antarabangsa Sains dan",
    "Teknologi Melaka",
@@ -2580,276 +2515,276 @@
    "of Science & Technology",
    "(MICOST)"
   ],
-  "section": "KOLEJ SWASTA – MELAKA"
+  "old_name": null,
+  "address": "Lot 925, Blok C, Wisma Yayasan Melaka, Jalan Hang Tuah, 75300 Melaka Alamat Lama: Aras Bawah, 3,4,6 & 8, Bangunan Graha Maju, Jalan Hang Tuah, 75300 Melaka Premis Tambahan Lama: Blok A, M1-1-1, Kompleks Yayasan Belia Sedunia, Hang Tuah Jaya, Lebur Ayer Keroh, 75450 Melaka",
+  "dates": [
+   "28.11.2021",
+   "27.11.2026",
+   "29.11.2025",
+   "28.11.2026"
+  ],
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 487,
+  "page": 16,
   "bil": 9,
+  "section": "KOLEJ SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Kolej Antarabangsa Timur",
+   "Barat (East West International",
+   "College)"
+  ],
+  "old_name": "Kolej Timur Barat",
+  "address": "Aras 1 & 2, Blok A02, A03 & A04, Jalan Dataran Sentral 1, Dataran Sentral, 70200 Seremban, Negeri Sembilan Alamat Lama: Aras G, 1 & 2, Blok A01, A02 & A03 dan Aras G, 1 & 2, Blok B01, Jalan Dataran Sentral 2, Dataran Sentral, 70200 Seremban, Negeri Sembilan",
   "dates": [
    "25.02.2023",
    "24.02.2028",
    "08.12.2025",
    "07.12.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "SWASTA - NEGERI SEMBILAN",
-   "Kolej Antarabangsa Timur",
-   "Barat (East West International",
-   "College)",
-   "Nama Lama: Kolej Timur Barat",
-   "Kolej UNITI"
-  ],
-  "section": "KOLEJ SWASTA - NEGERI SEMBILAN"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 574,
+  "page": 16,
   "bil": 10,
+  "section": "KOLEJ SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Kolej UNITI"
+  ],
+  "old_name": null,
+  "address": "Uniti Village, PT 4566, Kampung Tanjung Agas, Batu 18, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan Darul Khusus Premis Tambahan: Lot 6098, 6100, 6104, 6111, 6115, 6116, 6117, 6118, 6122 & 6123, Nur Andalus 1, Kampung Tanjung Agas, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan Alamat Lama: Kompleks Uniti, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan Darul Khusus",
   "dates": [
    "01.01.2024",
    "31.12.2028",
    "05.03.2026",
    "04.03.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 16,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - NEGERI SEMBILAN"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 661,
+  "page": 16,
   "bil": 11,
+  "section": "KOLEJ SWASTA - NEGERI SEMBILAN",
+  "name_lines": [
+   "Kolej Antarabangsa Meatech",
+   "(Meatech International",
+   "College)"
+  ],
+  "old_name": "Kolej Meatech (Meatech College)",
+  "address": "Unit L2-11 dan L2-12, Tingkat 2, Tower B, Youth City Residence, Vision City, Bandar Nilai Utama, 71800 Nilai, Negeri Sembilan Alamat Lama: Blok-A1, Persiaran UTL, Bandar Universiti Teknologi Lagenda, Batu 12, 71700 Mantin, Negeri Sembilan Darul Khusus.",
   "dates": [
    "02.10.2022",
    "01.10.2027",
    "12.11.2025",
    "11.11.2026"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 16,
-  "name_lines": [
-   "Kolej Antarabangsa Meatech",
-   "(Meatech International",
-   "College)",
-   "Nama Lama : Kolej Meatech",
-   "(Meatech College)"
-  ],
-  "section": "KOLEJ SWASTA - NEGERI SEMBILAN"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 735,
+  "page": 16,
   "bil": 12,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Akademi Pertama Rekabentuk",
+   "dan Komunikasi",
+   "(The One Academy of",
+   "Communication Design)"
+  ],
+  "old_name": null,
+  "address": "Level 1-25, Blok B4, Leisure Commerce Square, No. 9, Jalan PJS 8/9, 46150 Petaling Jaya, Selangor",
   "dates": [
    "02.07.2022",
    "01.07.2027",
    "05.01.2026",
    "04.01.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "SWASTA - SELANGOR",
-   "Akademi Pertama Rekabentuk",
-   "dan Komunikasi",
-   "(The One Academy of",
-   "Communication Design)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 788,
+  "page": 16,
   "bil": 13,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "German Malaysian Institute",
+   "(GMI)"
+  ],
+  "old_name": null,
+  "address": "Jalan Ilmiah, Taman Universiti, 43000 Kajang, Selangor",
   "dates": [
    "23.09.2023",
    "22.09.2028",
    "20.02.2025",
    "19.02.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 16,
-  "name_lines": [
-   "German Malaysian Institute",
-   "(GMI)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 98,
+  "page": 17,
   "bil": 14,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Institut Makanan Malaysia",
+   "(Food Institute of Malaysia)"
+  ],
+  "old_name": "Institut Makanan Malaysia",
+  "address": "No 41-51, Jalan SS 6/12, Kelana Jaya, 47302 Petaling Jaya, Selangor",
   "dates": [
    "16.06.2023",
    "15.06.2028",
    "15.05.2026",
    "14.05.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 17,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Institut Makanan Malaysia",
-   "(Food Institute of Malaysia)",
-   "Nama Lama: Institut Makanan",
-   "Malaysia"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 159,
+  "page": 17,
   "bil": 15,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Antarabangsa Imperia",
+   "(International College Imperia)"
+  ],
+  "old_name": "Kolej Imperia (Imperia College)",
+  "address": "CT-13-(03-04) Corporate Tower, Subang Square, Jln. SS 15/4G, 47500 Subang Jaya, Selangor Alamat Lama: Suite 11.01, Level 11, Menara Summit, Persiaran Kewajipan USJ 1, 47600 UEP Subang Jaya, Selangor",
   "dates": [
    "26.06.2022",
    "25.06.2027",
    "07.02.2025",
    "06.02.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 17,
-  "name_lines": [
-   "Kolej Antarabangsa Imperia",
-   "(International College Imperia)",
-   "Nama Lama: Kolej Imperia",
-   "(Imperia College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 220,
+  "page": 17,
   "bil": 16,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "INTEC Education College"
+  ],
+  "old_name": null,
+  "address": "Jalan Senangin 1, 17/2A, Seksyen 17, 40200 Shah Alam, Selangor",
   "dates": [
    "17.12.2022",
    "16.12.2027",
    "09.10.2026",
    "08.10.2028"
   ],
-  "rating": "MyQUEST 2 Berdaya Saing",
+  "rating": "MyQUEST 2 / Berdaya Saing"
+ },
+ {
   "page": 17,
+  "bil": 17,
+  "section": "KOLEJ SWASTA - SELANGOR",
   "name_lines": [
-   "INTEC Education College",
    "Kolej Peninsula Shah Alam",
    "(Peninsula College Shah Alam)"
   ],
-  "section": "KOLEJ SWASTA - SELANGOR"
- },
- {
-  "top": 296,
-  "bil": 17,
+  "old_name": "Kolej ALC",
+  "address": "Lot 57325, 2, Persiaran Sg. Hampar Seksyen 32, 40460 Shah Alam, Selangor Darul Ehsan Premis Tambahan : S.03-10 & S.19-23A, Tingkat 2, Klang Parade, KM 2, Jalan Meru, 41050 Klang, Selangor Alamat Lama: No.4, 6, 22 & 24 Jalan Kapar, 41400 Klang, Selangor",
   "dates": [
    "17.04.2023",
    "16.04.2028",
    "28.07.2026",
    "27.07.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 17,
-  "name_lines": [
-   "Nama Lama :",
-   "Kolej ALC"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 381,
+  "page": 17,
   "bil": 18,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Antarabangsa INTI",
+   "Subang (INTI International",
+   "College Subang)"
+  ],
+  "old_name": null,
+  "address": "No. 3, Jalan SS 15/8, Lot 29, 31, 33, 67, 69, 71, 47500 Subang Jaya, Selangor Premis Tambahan: No.1, Jalan Subang Utama, 47500 Subang Jaya, Selangor",
   "dates": [
    "02.12.2021",
    "01.12.2026",
    "26.02.2026",
    "25.02.2028"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 17,
-  "name_lines": [
-   "Kolej Antarabangsa INTI",
-   "Subang (INTI International",
-   "College Subang)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 458,
+  "page": 17,
   "bil": 19,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej ASA (ASA College)"
+  ],
+  "old_name": null,
+  "address": "No. 6-1, 8-2, 10-2 & 12-2, Jalan Bandar Rawang 11, Pusat Bandar Rawang, 48000 Rawang, Selangor Premis Tambahan: 1. No. 27-2, 29-2, 31-2 dan 33-2, Jalan Bandar Rawang 12, Pusat Bandar Rawang,48000 Rawang, Selangor 2. No.8, Jalan Bandar Rawang 11, Pusat Bandar Rawang, Selangor",
   "dates": [
    "18.05.2026",
    "17.05.2031",
    "02.08.2026",
    "01.08.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 17,
-  "name_lines": [
-   "Kolej ASA (ASA College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 518,
+  "page": 17,
   "bil": 20,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Dar Al-Hikmah"
+  ],
+  "old_name": null,
+  "address": "Kompleks Dar Al-Hikmah, Sg. Ramal Dalam, 43000 Kajang, Selangor",
   "dates": [
    "17.01.2026",
    "16.01.2031",
    "26.06.2025",
    "25.06.2027"
   ],
-  "rating": "MyQUEST 4 Tidak Menyertai",
-  "page": 17,
-  "name_lines": [
-   "Kolej Dar Al-Hikmah",
-   "Kolej Antarabangsa Despark"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Tidak Menyertai"
  },
  {
-  "top": 568,
+  "page": 17,
   "bil": 21,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Antarabangsa Despark",
+   "(Despark International",
+   "College)"
+  ],
+  "old_name": "Kolej Despark",
+  "address": "Lot 20, Jalan 51A/223, Seksyen 51A, 46100 Petaling Jaya, Selangor Alamat Lama: 7B, Jalan Bersatu 13/4, Seksyen 13, 46200 Petaling Jaya, Selangor",
   "dates": [
    "09.09.2022",
    "08.09.2027",
    "21.05.2025",
    "20.05.2027"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 17,
-  "name_lines": [
-   "(Despark International",
-   "College)",
-   "Nama Lama:",
-   "Kolej Despark"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 636,
+  "page": 17,
   "bil": 22,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Antarabangsa Seni",
+   "Kreatif Teknologi International",
+   "College of Creative Arts",
+   "Technology (CAT)"
+  ],
+  "old_name": "Kolej Epitome (Epitome College)",
+  "address": "Penthouse 2, Wisma LYL, 12, Jalan 51A/223, Seksyen 51A, 46100 Petaling Jaya, Selangor Alamat Lama: Tingkat 2 dan 2A, The 19 USJ City Mall, Persiaran Kewajipan USJ 19, 47620 Subang Jaya, Selangor Darul Ehsan",
   "dates": [
    "22.04.2023",
    "21.04.2028",
    "14.08.2025",
    "13.08.2026"
   ],
-  "rating": "MyQUEST 2 Berdaya Maju",
-  "page": 17,
-  "name_lines": [
-   "Kolej Antarabangsa Seni",
-   "Kreatif Teknologi International",
-   "College of Creative Arts",
-   "Technology (CAT)",
-   "Nama Lama:",
-   "Kolej Epitome (Epitome College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 2 / Berdaya Maju"
  },
  {
-  "top": 712,
-  "bil": 23,
-  "dates": [
-   "28.08.2026",
-   "27.08.2031",
-   "08.02.2025",
-   "07.02.2027"
-  ],
-  "rating": "Menyertai Berdaya Saing",
   "page": 17,
+  "bil": 23,
+  "section": "KOLEJ SWASTA - SELANGOR",
   "name_lines": [
    "Kolej IACT (Pengiklanan,",
    "Komunikasi dan Teknologi",
@@ -2858,439 +2793,421 @@
    "Advertising, Communication",
    "and Technology)"
   ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "old_name": null,
+  "address": "Blok 2, Unit 10-02, 12-02, 13-01, 13-02 dan 17-02, VSQ @ PJ City Centre, Jalan Utara, Seksyen 14, 46200 Petaling Jaya, Selangor Alamat Lama: Blok F, C dan D, Jaya One, Jalan Universiti, 46500 Petaling Jaya, Selangor",
+  "dates": [
+   "28.08.2026",
+   "27.08.2031",
+   "08.02.2025",
+   "07.02.2027"
+  ],
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 116,
+  "page": 18,
   "bil": 24,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "UOW Malaysia KDU College"
+  ],
+  "old_name": "Kolej KDU (PJ)",
+  "address": "Tingkat 5, Lot 91902, Utropolis Glenmarie, Jalan Kontraktor U1/14, Seksyen U1, 40150 Shah Alam, Selangor Alamat Lama: 1. No.76A, Jalan Universiti, Petaling Jaya, 46200 Selangor 2. Jalan SS 22/41, Damansara Jaya, 47400 Petaling Jaya, Selangor",
   "dates": [
    "05.04.2022",
    "04.04.2027",
    "08.08.2025",
    "07.08.2027"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 18,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "UOW Malaysia KDU College",
-   "Nama Lama: Kolej KDU (PJ)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 198,
+  "page": 18,
   "bil": 25,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "UOW Malaysia College"
+  ],
+  "old_name": "Kolej Kesihatan Ramsay Sime Darby (Ramsay Sime Darby Healthcare College)",
+  "address": "Level 6 Glenmarie Campus, Jalan Kontraktor U1/14, Seksyen U1, 40150 Shah Alam Selangor Alamat Lama: Level 12-16, Top Glove Tower, No. 16, Persiaran Setia Dagang, Bandar Setia Alam, Seksyen U13, 40170 Shah Alam, Selangor",
   "dates": [
    "04.07.2022",
    "03.07.2027",
    "16.05.2025",
    "15.05.2027"
   ],
-  "rating": "MyQUEST 4 Tidak Menyertai",
-  "page": 18,
-  "name_lines": [
-   "UOW Malaysia College",
-   "Nama Lama :",
-   "Kolej Kesihatan Ramsay Sime",
-   "Darby (Ramsay Sime Darby",
-   "Healthcare College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Tidak Menyertai"
  },
  {
-  "top": 271,
+  "page": 18,
   "bil": 26,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej MSU Shah Alam (MSU",
+   "College Shah Alam)"
+  ],
+  "old_name": "Pusat Teknologi Pengurusan Lanjutan (PTPL) Shah Alam",
+  "address": "Level 5, Science Tower, University Drive Off, Persiaran Olahraga, Seksyen 13, 40100 Shah Alam, Selangor Alamat Lama: 17-G Blok A, Blok C, Jalan Equestrian, 13/52, Off Jalan Persiaran Sukan, Seksyen 13, 40100 Shah Alam, Selangor",
   "dates": [
    "27.12.2023",
    "26.12.2028",
    "07.02.2025",
    "06.02.2027"
   ],
-  "rating": "MyQUEST 5 Tidak Menyertai",
-  "page": 18,
-  "name_lines": [
-   "Kolej MSU Shah Alam (MSU",
-   "College Shah Alam)",
-   "Nama Lama :",
-   "Pusat Teknologi Pengurusan",
-   "Lanjutan (PTPL) Shah Alam"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Tidak Menyertai"
  },
  {
-  "top": 325,
+  "page": 18,
   "bil": 27,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Otomotif TOC (The",
+   "Otomotif College)"
+  ],
+  "old_name": null,
+  "address": "No.10 Jalan 19/1, Seksyen 19 46300 Petaling Jaya, Selangor",
   "dates": [
    "20.05.2025",
    "19.05.2030",
    "29.03.2025",
    "28.03.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 18,
-  "name_lines": [
-   "Kolej Otomotif TOC (The",
-   "Otomotif College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 367,
+  "page": 18,
   "bil": 28,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Penerbangan Admal"
+  ],
+  "old_name": null,
+  "address": "Lot 24-26-28-30-32-34, BBST Business Park, Jalan 2, Medan 120, Bandar Baru Salak Tinggi, 43900 Sepang, Selangor",
   "dates": [
    "24.06.2026",
    "23.06.2031",
    "15.05.2026",
    "14.05.2028"
   ],
-  "rating": "MyQUEST 3 Tidak Menyertai",
-  "page": 18,
-  "name_lines": [
-   "Kolej Penerbangan Admal",
-   "Kolej Perdana"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Tidak Menyertai"
  },
  {
-  "top": 430,
+  "page": 18,
   "bil": 29,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Perdana"
+  ],
+  "old_name": null,
+  "address": "C-2-23, C-2-23A, 8 Avenue, Jalan 8/1, Seksyen 8, 46050 Petaling Jaya, Selangor Premis Tambahan: 1. B-G-22, Pusat Perniagaan Seksyen 8 (8 Avenue), Jalan Sungai Jernih 8/1, 46050 Petaling Jaya, Selangor 2. B-G-21, Pusat Perniagaan Seksyen 8 (8 Avenue), Jalan Sungai Jernih 8/1, 46050 Petaling Jaya, Selangor",
   "dates": [
    "03.02.2026",
    "02.02.2031",
    "02.07.2026",
    "01.07.2027"
   ],
-  "rating": "Menyertai Berdaya Maju",
-  "page": 18,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 507,
+  "page": 18,
   "bil": 30,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "IMU College Subang Jaya"
+  ],
+  "old_name": "Kolej Perubatan Antarabangsa Subang Jaya, Malaysia (International Medical College Subang Jaya, Malaysia)",
+  "address": "Lot T3.66B, Tingkat 3, Summit Complex, Persiaran Kewajipan USJ 1, 47600 UEP Subang Jaya, Selangor",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "14.08.2026",
    "13.08.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 18,
-  "name_lines": [
-   "IMU College Subang Jaya",
-   "Nama Lama :",
-   "Kolej Perubatan Antarabangsa",
-   "Subang Jaya, Malaysia",
-   "(International Medical College",
-   "Subang Jaya, Malaysia)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 582,
+  "page": 18,
   "bil": 31,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Point (Point College)"
+  ],
+  "old_name": "Institut Seni Neo-Art",
+  "address": "Suite 2-1, Main Tower, Sunsuria Avenue, Persiaran Mahogani, PJU 5, Kota Damansara, 47810 Petaling Jaya, Selangor Alamat Lama: Hokkien Huay Kuan Building 2d, 2nd Floor, Jalan Yahya Awal, 80000 Johor Bahru, Johor",
   "dates": [
    "09.06.2023",
    "08.06.2028",
    "19.11.2025",
    "18.11.2026"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 18,
-  "name_lines": [
-   "Kolej Point (Point College)",
-   "Nama Lama :",
-   "Institut Seni Neo-Art"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 666,
+  "page": 18,
   "bil": 32,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej SEGi Petaling Jaya",
+   "(SEGi College Petaling Jaya)"
+  ],
+  "old_name": "Kolej SEGi Kota Damansara, Kolej Teknologi SEGI",
+  "address": "Tingkat Bawah – Tingkat 12 dan Tingkat 15, SEGi Tower, No. B2-01, 10.3.2, Blok 2, Jalan Teknologi 2/1D, Kota Damansara PJU 5, 47810 Petaling Jaya, Selangor Alamat Lama: No.41, Jalan Hang Lekiu, Bangunan Hokkien, 50100 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "03.10.2025",
    "02.10.2027"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 18,
-  "name_lines": [
-   "Kolej SEGi Petaling Jaya",
-   "(SEGi College Petaling Jaya)",
-   "Nama Lama : Kolej SEGi Kota",
-   "Damansara, Kolej Teknologi",
-   "SEGI"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 741,
+  "page": 18,
   "bil": 33,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej SEGi Subang Jaya"
+  ],
+  "old_name": "Kolej Antarabangsa Summit",
+  "address": "Menara A, Edumetro, Persiaran Subang Permai, USJ 1, 47500 Subang Jaya, Selangor Alamat Lama: Persiaran Kewajipan USJ 1, UEP Subang Jaya, 47600 Subang Jaya, Selangor",
   "dates": [
    "04.01.2026",
    "03.01.2031",
    "21.02.2026",
    "20.02.2028"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 18,
-  "name_lines": [
-   "Kolej SEGi Subang Jaya",
-   "Nama Lama:",
-   "Kolej Antarabangsa Summit"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 115,
+  "page": 19,
   "bil": 34,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Sunway (Sunway",
+   "College)"
+  ],
+  "old_name": "Kolej Sunway (Kuala Lumpur)",
+  "address": "No. 2, Jalan Universiti, 47500 Bandar Sunway, Selangor Premis Tambahan : V01-06 & 07, Velocity Office 1, Lingkaran SV, Sunway Velocity, 55100 Kuala Lumpur Alamat Lama: No. 20 Jalan PJS 11/5, Bandar Sunway, 46150 Petaling Jaya Selangor",
   "dates": [
    "24.09.2022",
    "23.09.2027",
    "25.02.2026",
    "24.02.2028"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 19,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Sunway (Sunway",
-   "College)",
-   "Nama Lama: Kolej Sunway",
-   "(Kuala Lumpur)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 195,
+  "page": 19,
   "bil": 35,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Taylor's (Taylor's",
+   "College)"
+  ],
+  "old_name": "Kolej Taylor’s Sri Hartamas",
+  "address": "Blok E (East Wing), Taylor's Lakeside Campus, No 1, Jalan Taylor's, 47500 Subang Jaya, Selangor Alamat Lama : No.G1, Ground Floor, No.62, Jalan Sri Hartamas, Sri Hartamas, 50480 Kuala Lumpur",
   "dates": [
    "18.11.2025",
    "17.11.2030",
    "26.01.2025",
    "25.01.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 19,
-  "name_lines": [
-   "Kolej Taylor's (Taylor's",
-   "College)",
-   "Nama Lama :",
-   "Kolej Taylor’s Sri Hartamas",
-   "Kolej Cyberjaya Central"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 285,
+  "page": 19,
   "bil": 36,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Cyberjaya Central",
+   "(Cyberjaya College Central)"
+  ],
+  "old_name": "Kolej Asia Metropolitan Kota Bharu (Asia Metropolitan College Kota Bharu)",
+  "address": "Unit 2, Level 1, Tower Block, University of Cyberjaya, Persiaran Bestari, Cyber 11, 63000 Cyberjaya, Selangor Alamat lama : Lot 197-200, Seksyen 19, Jalan Hamzah, 15050 Kota Bharu, Kelantan Premis Tambahan Lama: Lot 197-200, Jalan Hamzah, Seksyen 19,15200 Kota Bharu, Kelantan dan Lot 342, Seksyen 21, Jalan Sultan Yahya Petra, 15000 Kota Bharu, Kelantan",
   "dates": [
    "06.03.2023",
    "05.03.2028",
    "29.09.2026",
    "28.09.2027"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 19,
-  "name_lines": [
-   "(Cyberjaya College Central)",
-   "Nama Lama :",
-   "Kolej Asia Metropolitan Kota",
-   "Bharu (Asia Metropolitan College",
-   "Kota Bharu)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 389,
+  "page": 19,
   "bil": 37,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Brickfields Asia"
+  ],
+  "old_name": null,
+  "address": "Tingkat 3, 3A, 5, 7, 10 & 11 Blok 2, Bangunan VSQ PJCC, No.4A (PT5), Jalan Utara, Seksyen 52, 46200 Petaling Jaya, Selangor Premis Tambahan: Tingkat 7, 10 & 11 Blok 2, Bangunan VSQ PJCC, No.4A (PT5), Jalan Utara, Seksyen 52, 46200 Petaling Jaya, Selangor Alamat Lama: 68-2, Jalan Tun Sambanthan, Brickfields, 50470 Kuala Lumpur",
   "dates": [
    "11.10.2024",
    "10.10.2029",
    "02.07.2025",
    "01.07.2027"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 19,
-  "name_lines": [
-   "Kolej Brickfields Asia"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 480,
+  "page": 19,
   "bil": 38,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Reliance College"
+  ],
+  "old_name": "Reliance College (Reliance School of Tourism)",
+  "address": "Level 13, Block 2, Menara VSQ@PJ City Centre, 46300 Petaling Jaya, Selangor Alamat Lama : Level 6, Block E, Pusat Komersial Southgate, No. 2, Jalan Dua, Jalan Chan Sow Lin, 55200 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "06.03.2026",
    "05.03.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 19,
-  "name_lines": [
-   "Reliance College",
-   "Nama lama: Reliance College",
-   "(Reliance School of Tourism)",
-   "Kolej Mantissa"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 575,
+  "page": 19,
   "bil": 39,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Mantissa"
+  ],
+  "old_name": null,
+  "address": "Unit 3A, Level 3, Menara PKNS Petaling Jaya, No.17, Jalan Yong Shook Lin, 46050, petaling Jaya, Selangor Alamat Lama: Tingkat 1, Bangunan AHP, No 2, Jalan Tun Mohd Fuad 3, Taman Tun Dr Ismail, 60000 Kuala Lumpur Premis Tambahan Lama : 1. 15B & 17B, Jalan Tun Mohd Fuad 3, Taman Tun Dr. Ismail, 60000 Kuala Lumpur 2. (Blok B) & 1A-1B, Jalan Wan Kadir 2, Taman Tun Dr. Ismail, 60000 Kuala Lumpur",
   "dates": [
    "08.03.2026",
    "07.03.2031",
    "20.12.2025",
    "19.12.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Maju",
-  "page": 19,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Maju"
  },
  {
-  "top": 664,
+  "page": 19,
   "bil": 40,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej Sri"
+  ],
+  "old_name": null,
+  "address": "I-G-1, Blok I, Pusat Komersial Parklane, No.21, Jalan SS7/26, 47301 Petaling Jaya, Selangor Alamat Lama: No. 5, Jalan Udang Harimau 1, Medan Niaga Kepong, 51200 Kuala Lumpur",
   "dates": [
    "01.07.2025",
    "30.06.2030",
    "06.03.2026",
    "05.03.2027"
   ],
-  "rating": "MyQUEST 3 Tidak Menyertai",
-  "page": 19,
-  "name_lines": [
-   "Kolej Sri"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Tidak Menyertai"
  },
  {
-  "top": 725,
+  "page": 19,
   "bil": 41,
+  "section": "KOLEJ SWASTA - SELANGOR",
+  "name_lines": [
+   "Kolej UNIKOP"
+  ],
+  "old_name": null,
+  "address": "Blok 3420, Persiaran Semarak Api, Cyber 4, 63000 Cyberjaya Selangor Alamat Lama: No 16 Jalan 58/10, Taman Koperasi Polis Fasa 2, 68100 Batu Caves, Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "03.11.2026",
    "02.11.2028"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 19,
-  "name_lines": [
-   "Kolej UNIKOP"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 106,
+  "page": 20,
   "bil": 42,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Yes"
+  ],
+  "old_name": "Akademi YES",
+  "address": "Suite C-0-5, Blok C dan C-11-3, No.12, Megan Avenue ll, Jalan Yap Kwan Seng, 50450 Kuala Lumpur Premis Tambahan: C-L-G-2 dan C-9-3, Block C, 9th Floor Megan Avenue II, Jalan Yap Kwan Seng, 50450 Kuala Lumpur",
   "dates": [
    "02.04.2023",
    "01.04.2028",
    "04.03.2026",
    "03.03.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
+  "rating": "MyQUEST 4 / Berdaya Saing"
+ },
+ {
   "page": 20,
+  "bil": 43,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
   "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Antarabangsa Yes",
-   "Nama Lama: Akademi YES",
    "Akademi HELP (HELP",
    "Academy)"
   ],
-  "section": "KOLEJ SWASTA - SELANGOR"
- },
- {
-  "top": 202,
-  "bil": 43,
+  "old_name": null,
+  "address": "Paras 3, Wisma HELP, Lorong Dungun Kiri, Off Jalan Dungun, Damansara Heights, 50490 Kuala Lumpur Premis Tambahan: Paras 5 & 7, Wisma HELP Lorong Dungun Kiri, Off Jalan Dungun, Damansara Heights, 50490 Kuala Lumpur Alamat Lama: Aras 3, Blok E, Kompleks Pusat Damansara, Jalan Dungun, 50490 Kuala Lumpur Premis Tambahan Lama: Aras 3, Blok E, Kompleks Pejabat Damansara, Jalan Dungun 50490 Kuala Lumpur",
   "dates": [
    "27.05.2023",
    "26.05.2028",
    "27.05.2025",
    "26.05.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 20,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 300,
+  "page": 20,
   "bil": 44,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej IIMAT (IIMAT College)"
+  ],
+  "old_name": "Institut Pengurusan dan Teknologi Antarabangsa (International Institute of Management and Technology)",
+  "address": "Tingkat Bawah, 1 & 4 Wisma TLT, 51 & 51A, Jalan Ipoh, 51200, Kuala Lumpur Premis Tambahan: Tingkat 4, Wisma TLT, 51 dan 51A, Jalan Ipoh, 51200 Kuala Lumpur",
   "dates": [
    "05.11.2023",
    "04.11.2028",
    "04.08.2026",
    "03.08.2027"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 20,
-  "name_lines": [
-   "Kolej IIMAT (IIMAT College)",
-   "Nama Lama:",
-   "Institut Pengurusan dan",
-   "Teknologi Antarabangsa",
-   "(International Institute of",
-   "Management and Technology)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 371,
+  "page": 20,
   "bil": 45,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Profesional MAIWP",
+   "(KPMAIWP) (MAIWP",
+   "Professional College)"
+  ],
+  "old_name": "Kolej Profesional Baitulmal Kuala Lumpur (Baitulmal Professional College Kuala Lumpur)",
+  "address": "Lot 1363, Jalan Perkasa, Off Jalan Kampung Pandan, 55100 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "27.06.2025",
    "26.06.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 20,
-  "name_lines": [
-   "Kolej Profesional MAIWP",
-   "(KPMAIWP) (MAIWP",
-   "Professional College)",
-   "Nama Lama : Kolej Profesional",
-   "Baitulmal Kuala Lumpur",
-   "(Baitulmal Professional College",
-   "Kuala Lumpur)",
-   "Institut Teknologi DSH (DSH"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 465,
+  "page": 20,
   "bil": 46,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Institut Teknologi DSH (DSH",
+   "Institute of Technology)"
+  ],
+  "old_name": "Institut Sains Kesihatan DSH",
+  "address": "Unit J73A-2, J88-1, J88-2, D75-2, E59- 0, F41-3, Platinum Walk, No.2, Jalan Langkawi, Taman Danau Kota, Setapak, 53300 Kuala Lumpur Premis Tambahan: 1. Unit E55-2, H62-2, & D77-2, Platinum Walk, No.2, Jalan Langkawi, Taman Danau Kota, Setapak, 53300 Kuala Lumpur 2. Unit D71-3,F45-2, F47-2, J76-2 & J83A-2, Platinum Walk, No.2, Jalan Langkawi, Taman Danau Kota, Setapak, 53300 Kuala Lumpur Alamat Lama: 109-111, BT 1 ½ Jalan Ipoh, 51200 Kuala Lumpur",
   "dates": [
    "31.03.2023",
    "30.03.2028",
    "27.02.2026",
    "26.02.2027"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 20,
-  "name_lines": [
-   "Institute of Technology)",
-   "Nama Lama:",
-   "Institut Sains Kesihatan DSH"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 565,
-  "bil": 47,
-  "dates": [
-   "01.01.2023",
-   "31.12.2027",
-   "06.01.2026",
-   "05.01.2028"
-  ],
-  "rating": "MyQUEST 6 Berdaya Saing",
   "page": 20,
+  "bil": 47,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
   "name_lines": [
    "Institut Teknologi Maklumat",
    "Asia Pasifik",
@@ -3298,402 +3215,382 @@
    "Information Technology)",
    "(APIIT)"
   ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "old_name": null,
+  "address": "Aras 2 Blok A & Aras 4 Blok B, Jalan Teknologi 5, Taman Teknologi Malaysia, Bukit Jalil, 57000 Kuala Lumpur Premis Lama: Lot 6, Taman Teknologi Malaysia, Bukit Jalil, 57000 Kuala Lumpur",
+  "dates": [
+   "01.01.2023",
+   "31.12.2027",
+   "06.01.2026",
+   "05.01.2028"
+  ],
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 650,
+  "page": 20,
   "bil": 48,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej UCSI (UCSI College)"
+  ],
+  "old_name": "1. Kolej Antarabangsa Lux (Lux International College) 2. Akademi Profesional UCSI (UCSI Professional Academy)",
+  "address": "Wisma UCSI, Lot 39890, Jalan Cerdas, Taman Connaught, 56000 Cheras, Wilayah Persekutuan Kuala Lumpur Alamat lama : Lot 12734, Jalan Choo Lip Kung, Taman Taynton View Cheras, 56000 Kuala Lumpur",
   "dates": [
    "20.03.2022",
    "19.03.2027",
    "20.03.2026",
    "19.03.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 20,
-  "name_lines": [
-   "Kolej UCSI (UCSI College)",
-   "Nama Lama :",
-   "1. Kolej Antarabangsa Lux (Lux",
-   "International College)",
-   "2. Akademi Profesional UCSI",
-   "(UCSI",
-   "Professional Academy)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 734,
+  "page": 20,
   "bil": 49,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej LSBF (LSBF College)"
+  ],
+  "old_name": "Kolej Antarabangsa Elite (Elite International College)",
+  "address": "Tingkat 1-3, No 49, Jalan Hang Lekiu, 50100 Kuala Lumpur Alamat Lama: No.24-26 (1st -3rd Floor) & No. 28 (2nd floor), Jalan Sireh, 41050 Klang, Selangor Premis Tambahan Lama: Lot No. C5F 16 dan 17, IOI Business Part, No.1, Persiaran Puchong Jaya Selatan, 47170 Puchong, Selangor",
   "dates": [
    "20.01.2025",
    "19.01.2030",
    "17.03.2026",
    "16.03.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 20,
-  "name_lines": [
-   "Kolej LSBF (LSBF College)",
-   "Nama Lama:",
-   "Kolej Antarabangsa Elite (Elite",
-   "International College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 117,
+  "page": 21,
   "bil": 50,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Goon",
+   "(Goon International College)"
+  ],
+  "old_name": "Institut Goon Alamat Lama:No. 19, Jalan Belia, Off Jalan Raja Laut, 50350 Kuala Lumpur",
+  "address": "Level 11-16, Bangunan Cahaya Suria, Jalan Tun Tan Siew Sin, City Centre, 50050 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur Premis Tambahan: 1. Ground Floor, Wisma Eagle Eye, 103, Jalan Tun H.S. Lee, 50000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur 2. Level 2,3,7 dan 8, Bangunan Cahaya Suria, Jalan Tun Tan Siew Sin, City Centre, 50050 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "27.02.2026",
    "26.02.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Antarabangsa Goon",
-   "(Goon International College)",
-   "Nama Lama: Institut Goon",
-   "Alamat Lama:No. 19, Jalan",
-   "Belia, Off Jalan Raja Laut, 50350",
-   "Kuala Lumpur"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 211,
+  "page": 21,
   "bil": 51,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa MAHSA",
+   "AVENUE (MAHSA AVENUE",
+   "International College)"
+  ],
+  "old_name": "1. Kolej Antarabangsa Metro Prima (Metro Prima International College) 2. Kolej Antarabangsa Mahsa Prima (Mahsa Prima International College)",
+  "address": "Tingkat 3 dan 4, Blok A, Jalan Ilmu, Off Jalan Universiti, 59100 Kuala Lumpur",
   "dates": [
    "01.10.2021",
    "30.09.2026",
    "20.12.2026",
    "19.12.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "Kolej Antarabangsa MAHSA",
-   "AVENUE (MAHSA AVENUE",
-   "International College)",
-   "Nama Lama:",
-   "1. Kolej Antarabangsa Metro",
-   "Prima (Metro Prima International",
-   "College)",
-   "2. Kolej Antarabangsa Mahsa",
-   "Prima (Mahsa Prima",
-   "International",
-   "College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 305,
+  "page": 21,
   "bil": 52,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa",
+   "Pengurusan Hotel YTL"
+  ],
+  "old_name": null,
+  "address": "Tingkat 2, 3, 5-10, Yeoh Tiong Lay Plaza, 55 Jalan Bukit Bintang 55100 Kuala Lumpur Premis Tambahan: L4-01, Level 4, Annexe Block, The Starhill, 181, Jalan Bukit Bintang, 55100 Kuala Lumpur Alamat Lama: SHC/T12, Aras 1A-2, T2(B), Aras 6 Relish, Relish B – Annex, FF1 – FF11, Aras 7 Muse, Starhill Gallery, 181 Jalan Bukit bintang, 55100 Kuala Lumpur",
   "dates": [
    "26.10.2025",
    "25.10.2030",
    "03.11.2026",
    "02.11.2028"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 21,
-  "name_lines": [
-   "Kolej Antarabangsa",
-   "Pengurusan Hotel YTL"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 371,
+  "page": 21,
   "bil": 53,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Travex"
+  ],
+  "old_name": null,
+  "address": "Lot 1.01, 1st Floor, Plaza First Nationwide, No. 161, Jln Tun H.S. Lee, 50000 Kuala Lumpur",
   "dates": [
    "03.05.2021",
    "02.05.2026",
    "16.01.2026",
    "15.01.2027"
   ],
-  "rating": "MyQUEST 2 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "Kolej Antarabangsa Travex"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 2 / Berdaya Saing"
  },
  {
-  "top": 420,
+  "page": 21,
   "bil": 54,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa YPC (YPC",
+   "International College)"
+  ],
+  "old_name": "Kolej Teknologi YPC-iTWEB",
+  "address": "Tingkat 3 dan 4, Plaza Pandan, Jalan Perdana 4/1, Pandan Perdana, 55300 Kuala Lumpur Alamat Lama: No. 7, Jalan Jejaka, Taman Maluri, Cheras, 55100 Kuala Lumpur",
   "dates": [
    "10.02.2026",
    "09.02.2031",
    "05.01.2026",
    "04.01.2028"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "Kolej Antarabangsa YPC (YPC",
-   "International College)",
-   "Nama Lama :",
-   "Kolej Teknologi YPC-iTWEB"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 480,
+  "page": 21,
   "bil": 55,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej ICAN (ICAN College)"
+  ],
+  "old_name": "Kolej Integrasi Kejururawatan dan Kesihatan Bersekutu",
+  "address": "Level 10 & 11, Menara Maxisegar, Jalan Pandan Indah 4/2, Pandan Indah, 55100 Kuala Lumpur Premis Tambahan Lama: Tingkat 14, Menara Maxisegar, Jalan Pandan Indah 4/2, Pandan Indah, 55100 Kuala Lumpur",
   "dates": [
    "10.06.2023",
    "09.06.2028",
    "09.08.2026",
    "08.08.2027"
   ],
-  "rating": "Menyertai Berdaya Maju",
-  "page": 21,
-  "name_lines": [
-   "Kolej ICAN (ICAN College)",
-   "Nama Lama:",
-   "Kolej Integrasi Kejururawatan",
-   "dan Kesihatan Bersekutu"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Maju"
  },
  {
-  "top": 530,
+  "page": 21,
   "bil": 56,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Islam Antarabangsa"
+  ],
+  "old_name": null,
+  "address": "No 1 Jalan 31/10 A, Taman Batu Muda, Mukim Batu , 68100 Kuala Lumpur",
   "dates": [
    "28.08.2021",
    "27.08.2026",
    "23.09.2025",
    "22.09.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "Kolej Islam Antarabangsa",
-   "Kolej Methodist Kuala Lumpur"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 576,
+  "page": 21,
   "bil": 57,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Methodist Kuala Lumpur"
+  ],
+  "old_name": null,
+  "address": "Off Jalan Tun Sambanthan 4, Brickfields, 50470 Kuala Lumpur Premis Tambahan: Lot 1264, SK (P) Methodist Jalan Tun Sambanthan 4, Brickfields, 50470 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "11.11.2025",
    "10.11.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 21,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 640,
+  "page": 21,
   "bil": 58,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Mont",
+   "Royale (Mont Royale",
+   "International College)"
+  ],
+  "old_name": "Kolej Mont Royale (Mont Royale College)",
+  "address": "C-2-10 & C-2-11 Plaza Damas 3, 60 Jalan Sri Hartamas 1, 50480 Wilayah Persekutuan Kuala Lumpur Alamat Lama: Suite 628, Tingkat 6, Pan Global Plaza,Jalan Wong Ah Fook, 80000 Johor Bahru, Johor Darul Takzim",
   "dates": [
    "07.01.2025",
    "06.01.2030",
    "08.08.2025",
    "07.08.2026"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "Kolej Antarabangsa Mont",
-   "Royale (Mont Royale",
-   "International College)",
-   "Nama Lama:",
-   "Kolej Mont Royale (Mont Royale",
-   "College)",
-   "Kolej Antarabangsa Moname"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 731,
+  "page": 21,
   "bil": 59,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Moname",
+   "(Moname International",
+   "College)"
+  ],
+  "old_name": "1. Kolej Multimedia In-House 2. Kolej IHM 3. Kolej IHM (IHM College)",
+  "address": "G & M Floor, Bangunan Yee Seng, 15 Jalan Raja Chulan, 50200 Kuala Lumpur Premis tambahan: Tingkat 12, Bangunan Yee Seng 15, Jalan Raja Chulan, 50200 Kuala Lumpur Alamat Lama: G, M & 7th Floor, Bangunan Yee Seng, 15 Jalan Raja Chulan,50200 Kuala Lumpur Premis Tambahan Lama : Basement & Tingkat 9, Bangunan Yee Seng, 15, Jalan Raja Chulan, 50200 Kuala Lumpur",
   "dates": [
    "11.06.2025",
    "10.06.2030",
    "14.07.2026",
    "13.07.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 21,
-  "name_lines": [
-   "(Moname International",
-   "College)",
-   "Nama Lama :",
-   "1. Kolej Multimedia In-House",
-   "2. Kolej IHM",
-   "3. Kolej IHM (IHM College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 94,
+  "page": 22,
   "bil": 60,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Muzik Antarabangsa",
+   "(ICOM)"
+  ],
+  "old_name": null,
+  "address": "Wisma ICOM, Lot 126, Seksyen 85A, Lorong Setapak, 53000 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "20.10.2025",
    "19.10.2027"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Muzik Antarabangsa",
-   "(ICOM)",
-   "Kolej Pengajian Tinggi Raffles"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 148,
+  "page": 22,
   "bil": 61,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Pengajian Tinggi Raffles",
+   "(Raffles College of Higher",
+   "Education)"
+  ],
+  "old_name": "Institut Senireka Raffles",
+  "address": "No. 1, Lorong Damai 3, Off Jalan Aman, 55000 Kuala Lumpur Premis Tambahan: Lot 106, Blok D, No.1 Lorong Damai 3, Off Jalan Aman 55000 Kuala Lumpur",
   "dates": [
    "01.01.2024",
    "31.12.2028",
    "08.09.2026",
    "07.09.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "(Raffles College of Higher",
-   "Education)",
-   "Nama Lama: Institut Senireka",
-   "Raffles",
-   "Kolej Antarabangsa Northern",
-   "Kuala Lumpur"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 246,
+  "page": 22,
   "bil": 62,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Northern",
+   "Kuala Lumpur",
+   "(Northern Kuala Lumpur",
+   "International College)"
+  ],
+  "old_name": null,
+  "address": "Unit 01-01, First Floor, Pusat Perdagangan Berpadu (United Point), No.10, Jalan Lang Emas, 51200 Kuala Lumpur Premis Tambahan: 1. B-10-15, B-12-15, Block B, Megan Avenue II, 12, Jalan Yap Kwan Seng, 50450, Kuala Lumpur 2. 1st Floor and 2nd Floor, No.138-140, Jalan Petaling, 50000, Kuala Lumpur Nama Lama: Kolej Pintar Alamat Lama: Lot 5114, No. 15B (1st Floor), Jalan Silang, Pekan lama, 52100 Kepong, Kuala Lumpur",
   "dates": [
    "10.07.2025",
    "09.07.2030",
    "23.11.2025",
    "22.11.2026"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "(Northern Kuala Lumpur",
-   "International College)"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 336,
+  "page": 22,
   "bil": 63,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej SEGi Kuala Lumpur",
+   "(SEGi College Kuala Lumpur)"
+  ],
+  "old_name": "Kolej Systematic Kuala Lumpur",
+  "address": "No. 33-35, Bangunan Segi, Jalan Hang Lekiu, 50100 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
    "17.06.2026",
    "16.06.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "Kolej SEGi Kuala Lumpur",
-   "(SEGi College Kuala Lumpur)",
-   "Nama Lama:",
-   "Kolej Systematic Kuala Lumpur",
-   "Kolej Antarabangsa Imperium"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 397,
+  "page": 22,
   "bil": 64,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Antarabangsa Imperium",
+   "(Imperium International",
+   "College)"
+  ],
+  "old_name": "Kolej Seni dan Teknologi HELP (HELP College of Arts and Technology)",
+  "address": "3.01 Aras 1-7, Kompleks Metro Pudu, 1, Jalan Metro Pudu 2, Fraser Business Park, 55200 Kuala Lumpur Alamat Lama: PT No 619, Seksyen 92, Jalan Loke Yew, 55100 Kuala Lumpur",
   "dates": [
    "19.07.2025",
    "18.07.2030",
    "24.03.2025",
    "23.03.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Maju",
-  "page": 22,
-  "name_lines": [
-   "(Imperium International",
-   "College)",
-   "Nama lama :",
-   "Kolej Seni dan Teknologi HELP",
-   "(HELP College of Arts and",
-   "Technology)",
-   "Kolej Teknologi Antarabangsa"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Maju"
  },
  {
-  "top": 480,
+  "page": 22,
   "bil": 65,
+  "section": "KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR",
+  "name_lines": [
+   "Kolej Teknologi Antarabangsa",
+   "Cybernetics"
+  ],
+  "old_name": null,
+  "address": "154-3-12 Kompleks Maluri, Jalan Jejaka, Taman Maluri, 55100 Kuala Lumpur",
   "dates": [
    "01.01.2023",
    "31.12.2027",
-   "24.07.2026"
+   "24.07.2026",
+   "28.08.2026",
+   "28.08.2026"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "Cybernetics"
-  ],
-  "section": "KOLEJ SWASTA - SELANGOR"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 560,
+  "page": 22,
   "bil": 66,
+  "section": "KOLEJ SWASTA - PERAK",
+  "name_lines": [
+   "Kolej FELCRA (FELCRA",
+   "College)"
+  ],
+  "old_name": null,
+  "address": "Bandar Baru Seberang Perak, Kampung Gajah, 36800 Kampung Gajah, Perak",
   "dates": [
    "18.01.2025",
    "17.01.2030",
    "14.05.2026",
    "13.05.2027"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "SWASTA - PERAK",
-   "Kolej FELCRA (FELCRA",
-   "College)"
-  ],
-  "section": "KOLEJ SWASTA - PERAK"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 606,
+  "page": 22,
   "bil": 67,
+  "section": "KOLEJ SWASTA - PERAK",
+  "name_lines": [
+   "Kolej Sunway Ipoh (Sunway",
+   "College Ipoh)"
+  ],
+  "old_name": null,
+  "address": "No. 1, 3, 5, 7, 9 & 11, Persiaran SCI 2/2, Sunway City Ipoh, 31150 Ipoh, Perak",
   "dates": [
    "28.02.2025",
    "27.02.2030",
    "25.07.2025",
    "24.07.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "Kolej Sunway Ipoh (Sunway",
-   "College Ipoh)"
-  ],
-  "section": "KOLEJ SWASTA - PERAK"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 668,
-  "bil": 68,
-  "dates": [
-   "01.01.2023",
-   "31.12.2027",
-   "01.11.2026",
-   "31.10.2028"
-  ],
-  "rating": "MyQUEST 4 Berdaya Saing",
   "page": 22,
+  "bil": 68,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
   "name_lines": [
    "Kampus Cawangan:",
    "Kolej MCKL (Pulau Pinang)",
@@ -3701,539 +3598,528 @@
    "pendaftaran bersekali dengan",
    "kampus utama)"
   ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "old_name": null,
+  "address": "Lebuhraya Pykett, 10400 George Town, Pulau Pinang",
+  "dates": [
+   "01.01.2023",
+   "31.12.2027",
+   "01.11.2026",
+   "31.10.2028"
+  ],
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 720,
+  "page": 22,
   "bil": 69,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej Antarabangsa Stradford",
+   "(Stradford International",
+   "College)"
+  ],
+  "old_name": "Institut Teknologi Silicon",
+  "address": "2796 (Ground, 1st, 2nd dan 3rd Floor), 2790 (Ground, 1st dan 3rd Floor), 2807 (Ground, 1st, 2nd & 3rd Floor), 2806 (1st, 2nd & 3rd Floor) dan 2808 (3rd Floor), Jalan Chain Ferry, Taman Inderawasih, 13600 Prai, Pulau Pinang",
   "dates": [
    "05.06.2025",
    "04.06.2030",
    "13.03.2026",
    "12.03.2027"
   ],
-  "rating": "MyQUEST 4 Tidak Menyertai",
-  "page": 22,
-  "name_lines": [
-   "Kolej Antarabangsa Stradford",
-   "(Stradford International",
-   "College)",
-   "Nama Lama:",
-   "Institut Teknologi Silicon"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 4 / Tidak Menyertai"
  },
  {
-  "top": 761,
+  "page": 22,
   "bil": 70,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej Disted"
+  ],
+  "old_name": null,
+  "address": "No 340, Jalan Macalister, 10450 Georgetown Pulau Pinang",
   "dates": [
    "12.07.2025",
    "11.07.2030",
    "20.12.2026",
    "19.12.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 22,
-  "name_lines": [
-   "Kolej Disted"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 96,
+  "page": 23,
   "bil": 71,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej Equator (Equator",
+   "College)"
+  ],
+  "old_name": null,
+  "address": "No. 8-A, Lorong Amoy, 10050 Georgetown, Pulau Pinang Premis Tambahan: No. 7 Leith Street, 10200 Georgetown, Pulau Pinang",
   "dates": [
    "01.05.2025",
    "30.04.2030",
    "11.11.2025",
    "10.11.2027"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
+  "rating": "MyQUEST 6 / Berdaya Saing"
+ },
+ {
   "page": 23,
+  "bil": 72,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
   "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Equator (Equator",
-   "College)",
    "Kolej Integrasi Perkembangan",
    "Kemahiran (IPK) (IPK College)"
   ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
- },
- {
-  "top": 177,
-  "bil": 72,
+  "old_name": "Institut Paramount",
+  "address": "No. 1664, Jalan Kulim, 14000 Bukit Mertajam, Pulau Pinang Premis Tambahan: 1. Tingkat 1 dan 2, No. 1663 Jalan Kulim, 14000 Bukit Mertajam, Pulau Pinang 2. Tingkat Bawah, 1 dan 2, No 1666 dan 1667 Jalan Kulim, 14000 Bukit Mertajam, Pulau Pinang 3. Tingkat Bawah, 1 dan 2, No 1668 Jalan Kulim, 14000 Bukit Mertajam, Pulau Pinang Alamat Lama: No.1, Tingkat 1, Jalan Selasih, Taman Semarak, 09000 Kulim, Kedah",
   "dates": [
    "03.08.2022",
    "02.08.2027",
    "18.12.2025",
    "17.12.2027"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 23,
-  "name_lines": [
-   "Nama Lama:",
-   "Institut Paramount"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 264,
+  "page": 23,
   "bil": 73,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej INTI Antarabangsa Pulau",
+   "Pinang (INTI International",
+   "College Penang)"
+  ],
+  "old_name": "Kolej INTI Antarabangsa Pulau Pinang",
+  "address": "1-Z, Lebuh Bukit Jambul, 11900 Bayan Lepas, Pulau Pinang Alamat Tambahan: Aras G, Blok B dan Aras 1 Blok C Sains @USM No.10, Persiaran Bukit Jambul, 11900 Bayan Lepas, Pulau Pinang",
   "dates": [
    "18.01.2025",
    "17.01.2030",
    "21.12.2025",
    "20.02.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 23,
-  "name_lines": [
-   "Kolej INTI Antarabangsa Pulau",
-   "Pinang (INTI International",
-   "College Penang)",
-   "Nama Lama:",
-   "Kolej INTI Antarabangsa Pulau",
-   "Pinang",
-   "Kolej Peninsula Georgetown"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 344,
+  "page": 23,
   "bil": 74,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej Peninsula Georgetown",
+   "(Peninsula College",
+   "Georgetown)"
+  ],
+  "old_name": "Kolej I-Systems Bukit Mertajam",
+  "address": "The Ship Campus, No.1, Education Boulevard, One Auto Hub, Batu Kawan Industrial Park, Bandar Cassia, 14110 Simpang Ampat, Pulau Pinang Alamat Lama: G45, The Summit BM Plaza dan Tingkat 7, Wisma Summit, No. 566, Jalan Arumugam Pillai, 14000 Bukit Mertajam, Pulau Pinang Premis tambahan lama: 3H-3-1,2,3 & 3A Straits Quay, Jalan Seri Tanjung Pinang, Tanjung Tokong, 10470 Pulau Pinang",
   "dates": [
    "02.09.2025",
    "01.09.2030",
    "20.12.2025",
    "19.12.2026"
   ],
-  "rating": "Menyertai Tidak Menyertai",
-  "page": 23,
-  "name_lines": [
-   "(Peninsula College",
-   "Georgetown)",
-   "Nama Lama:",
-   "Kolej I-Systems Bukit Mertajam"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "Tidak Menyertai / Tidak Menyertai"
  },
  {
-  "top": 429,
+  "page": 23,
   "bil": 75,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej Antarabangsa MAHSA",
+   "(MAHSA",
+   "International College)"
+  ],
+  "old_name": "Kolej Pergigian Antarabangsa Pulau Pinang (Penang International Dental College)",
+  "address": "Tingkat 3, 17, 18, 19, 20 dan 21, NB Tower, No. 5050, Jalan Bagan Luar, 12000 Butterworth, Pulau Pinang Premis Tambahan: Tingkat 3, 17 dan 18, NB Tower, No. 5050, Jalan Bagan Luar, 12000 Butterworth, Pulau Pinang",
   "dates": [
    "06.02.2023",
    "05.02.2028",
    "10.12.2025",
    "09.12.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 23,
-  "name_lines": [
-   "Kolej Antarabangsa MAHSA",
-   "(MAHSA",
-   "International College)",
-   "Nama Lama: Kolej Pergigian",
-   "Antarabangsa Pulau Pinang",
-   "(Penang International Dental",
-   "College)",
-   "Kolej SEGi Pulau Pinang"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 539,
+  "page": 23,
   "bil": 76,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej SEGi Pulau Pinang"
+  ],
+  "old_name": null,
+  "address": "No. 43, Jalan Green Hall, 10200 Georgetown Pulau Pinang Premis Tambahan: 1. No.42, Jalan Green Hall, 10200 Georgetown Pulau Pinang 2. No.15, Jalan Green Hall, 10200 Georgetown Pulau Pinang Alamat Lama : No. 15,No.43, No. 47 (Tingkat 2 &3, Mutiara I&P), & No. 50 (Ground Floor), Green Hall, 10200 Pulau Pinang Alamat Premis Tambahan Lama: No. 45 (Tingkat Bawah, 1 & 2), Jalan Green Hall, 10200 Georgetown Pulau Pinang",
   "dates": [
    "01.01.2024",
    "31.12.2028",
    "27.02.2026",
    "26.02.2028"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 23,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 643,
+  "page": 23,
   "bil": 77,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "Kolej Sentral Pulau Pinang",
+   "(Sentral College Penang)"
+  ],
+  "old_name": "Kolej Teknologi Sentral Pulau Pinang",
+  "address": "Menara Sentral, No.3 Penang Street, Georgetown, 10200 Pulau Pinang Alamat Lama: No.49 dan 66 A dan B, Jalan Zainal Abidin, 10400 Pulau Pinang",
   "dates": [
    "08.10.2022",
    "07.10.2027",
    "21.05.2025",
    "20.06.2027"
   ],
-  "rating": "MyQUEST 5 Tidak Menyertai",
-  "page": 23,
-  "name_lines": [
-   "Kolej Sentral Pulau Pinang",
-   "(Sentral College Penang)",
-   "Nama Lama :",
-   "Kolej Teknologi Sentral Pulau",
-   "Pinang"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "MyQUEST 5 / Tidak Menyertai"
  },
  {
-  "top": 703,
+  "page": 23,
   "bil": 78,
+  "section": "KOLEJ SWASTA - PULAU PINANG",
+  "name_lines": [
+   "The One Academy Penang"
+  ],
+  "old_name": null,
+  "address": "Unit 3C-1-3, 3C-1-3A, 3C-1-5, 3H-1-1, 3H-1-2, 3H-1-3, 3H-1-3A, 3H-3A-1, 3H- 3A-2, Straits Quay, Jalan Seri Tanjung Pinang, Tanjong Tokong, 10470 George Town, Pulau Pinang Alamat Lama: No. 33, Jalan Anson, 10400 Georgetown Pulau Pinang",
   "dates": [
    "05.01.2025",
    "04.01.2030",
    "23.09.2026",
    "22.09.2028"
   ],
-  "rating": "Menyertai Berdaya Saing",
-  "page": 23,
-  "name_lines": [
-   "The One Academy Penang"
-  ],
-  "section": "KOLEJ SWASTA - PULAU PINANG"
+  "rating": "Tidak Menyertai / Berdaya Saing"
  },
  {
-  "top": 782,
+  "page": 23,
   "bil": 79,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Institut Seni Sabah (Sabah",
+   "Institute of Art)"
+  ],
+  "old_name": null,
+  "address": "Aras 3 dan 4, Blok C, Lorong Sanzac, Jalan Ibu Pejabat JKR Sembulan, 88100 Kota Kinabalu, Sabah Alamat Lama: Lot 66, Blok K, KK Times Square, Off Coastal Highway, 88100 Kota Kinabalu, Sabah",
   "dates": [
    "03.07.2023",
    "02.07.2028",
    "09.10.2025",
    "08.10.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Maju",
-  "page": 23,
-  "name_lines": [
-   "Institut Seni Sabah (Sabah",
-   "Institute of Art)"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 4 / Berdaya Maju"
  },
  {
-  "top": 87,
+  "page": 24,
   "bil": 80,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Institut Sinaran"
+  ],
+  "old_name": null,
+  "address": "KM10, Jalan Tuaran Bypass, 88450 Kota Kinabalu, Sabah",
   "dates": [
    "07.06.2022",
    "06.06.2027",
    "12.03.2025",
    "11.03.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Institut Sinaran",
-   "Kolej Antarabangsa Almacrest"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 124,
+  "page": 24,
   "bil": 81,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej Antarabangsa Almacrest",
+   "(Almacrest International",
+   "College)"
+  ],
+  "old_name": null,
+  "address": "Suite 1-8-E2, E7-E14, 8th Floor CPS Tower Centre Point Sabah, No. 1 Jalan Centre Point, 88000 Kota Kinabalu, Sabah",
   "dates": [
    "06.12.2023",
    "05.12.2028",
    "29.12.2025",
    "28.12.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "(Almacrest International",
-   "College)",
-   "Kolej Cyberjaya Kota Kinabalu"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 187,
+  "page": 24,
   "bil": 82,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej Cyberjaya Kota Kinabalu"
+  ],
+  "old_name": "1. Kolej Masterskill Kampus Metro Kota Kinabalu 2. Kolej Asia Metropolitan Kota Kinabalu (Asia Metropolitan College Kota Kinabalu)",
+  "address": "Lot 33-40, Blok C, Plaza Juta, 4th Mile, Jalan Tuaran – Likas, 89400 Kota Kinabalu, Sabah",
   "dates": [
    "06.03.2023",
    "05.03.2028",
    "07.12.2025",
    "06.12.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "Nama Lama :",
-   "1. Kolej Masterskill",
-   "Kampus Metro Kota Kinabalu",
-   "2. Kolej Asia Metropolitan Kota",
-   "Kinabalu (Asia Metropolitan",
-   "College Kota Kinabalu)",
-   "Kolej ATI (ATI College)"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 294,
+  "page": 24,
   "bil": 83,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej ATI (ATI College)"
+  ],
+  "old_name": "Institut Pelancongan ASIA",
+  "address": "Tingkat 4 & Tingkat 6, Blok B & Blok C, Bangunan UCSF, Off Jalan Mat Salleh, Jalan Sanzac, 88100 Kota Kinabalu, Sabah Premis Tambahan : No. 99, Tingkat Bawah - Tingkat 3, Jalan Gaya, P.O Box 13636, 88841 Kota Kinabalu, Sabah Alamat Lama: Tingkat Bawah – Tingkat 6, Lot 26, Lorong Dewan, 88000, Kota Kinabalu, Sabah Premis Tambahan Lama: No.85, Tingkat 2-3 & No. 99, Tingkat 1, Jalan Gaya, P.O Box 13636, 88841 Kota Kinabalu, Sabah",
   "dates": [
    "01.01.2024",
    "31.12.2028",
    "08.12.2025",
    "07.12.2027"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "Nama Lama :",
-   "Institut Pelancongan ASIA"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 427,
+  "page": 24,
   "bil": 84,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej UNITAR Kota Kinabalu",
+   "(UNITAR College Kota",
+   "Kinabalu)"
+  ],
+  "old_name": "Kolej Cosmopoint Kota Kinabalu (Cosmopoint College Kota Kinabalu)",
+  "address": "Lot 102, 103, 104 & 105, Block P, Alamesra Plaza Utama Phase 3, Alamesra, Along Sulaman Coastal, Kuala Menggatal 88400 Kota Kinabalu, Sabah Alamat Lama: Wisma TIMES, No.2, 1 KM Jalan Tuaran By Pass, 88450 Kota Kinabalu, Sabah",
   "dates": [
    "01.02.2023",
    "31.01.2028",
    "10.01.2025",
    "09.01.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "Kolej UNITAR Kota Kinabalu",
-   "(UNITAR College Kota",
-   "Kinabalu)",
-   "Nama Lama :",
-   "Kolej Cosmopoint Kota Kinabalu",
-   "(Cosmopoint College Kota",
-   "Kinabalu)"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 561,
+  "page": 24,
   "bil": 85,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej INTI Sabah"
+  ],
+  "old_name": null,
+  "address": "Batu 2.5, Jalan Tuaran, 88450 Kota Kinabalu Sabah Alamat Lama: Level 2 (South Wing) & Level 5, KM10, Jalan Tuaran Bypass, 88450 Kota Kinabalu, Sabah Premis Tambahan Lama: Carnation Block Floor 1-3, Phase 3, Off Jalan Kompleks JKR, Taman Putatan Baru, Putatan Point, 88200 Putatan, Kota Kinabalu, Sabah",
   "dates": [
    "11.12.2024",
    "10.12.2029",
    "28.11.2024",
    "27.11.2026"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "Kolej INTI Sabah",
-   "Kolej MSU Sabah (MSU"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 711,
+  "page": 24,
   "bil": 86,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej MSU Sabah (MSU",
+   "College Sabah)"
+  ],
+  "old_name": "Kolej PTPL Sabah",
+  "address": "Lot C-01-01, Parcel No. C-01 Aeropod Commercial Square Jalan Aeropod, Off Jalan Kepayan 88200 Kota Kinabalu, Sabah Alamat Lama: Lot EG-11, Tingkat Bawah, Blok E, Bangunan KWSP, Jalan Karamunsing, 88100 Kota Kinabalu, Sabah. Premis Tambahan Lama: Premis Tambahan: 1. Lot C-02-3A, Parcel No. C-03A, Aeropod Commercial Square, Jalan Aeropod, Off Jalan Kepayan, 88200 Kota Kinabalu, Sabah 2. Lot C-02-05, Parcel No. C-05, Aeropod Commercial Square, Jalan Aeropod, Off Jalan Kepayan, 88200 Kota Kinabalu, Sabah 3. Lot C-03-02, C-03-03, C-03-04, Parcel No. C-03, Aeropod Commercial Square, Jalan Aeropod, Off Jalan Kepayan, 88200 Kota Kinabalu, Sabah",
   "dates": [
    "25.11.2026",
    "24.11.2031",
    "24.06.2026",
    "23.06.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 24,
-  "name_lines": [
-   "College Sabah)",
-   "Nama Lama : Kolej PTPL Sabah"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 136,
+  "page": 25,
   "bil": 87,
+  "section": "KOLEJ SWASTA – SABAH",
+  "name_lines": [
+   "Kolej SIDMA"
+  ],
+  "old_name": "Inst. Pengurusan Dinamik, Sabah",
+  "address": "No. 6-10, Blok B dan No 11-15, Blok C, Aras Bawah, 1,2 dan 3, Bundusan Commercial Centre 2, Penampang, 88300 Kota Kinabalu Sabah Alamat Lama: Wisma Prudential, Lot 10, Kolam Plaza, Jalan Lintas, Luyang, 88300 Kota Kinabalu, Sabah Premis Tambahan Lama : 1. Lot 9, Blok A, Ground Floor, Bundusan Commercial Centre, Jalan Bundusan, Penampang, 88300 Kota Kinabalu, Sabah 2. SH-16-0, Lot 16, Ground Floor dan 1st Floor, Blok D, Bundusan Commercial Centre II, Jalan Bundusan, Penampang, 88300 Kota Kinabalu, Sabah",
   "dates": [
    "17.06.2026",
    "16.06.2031",
    "07.07.2025",
    "06.07.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej SIDMA",
-   "Nama Lama:",
-   "Inst. Pengurusan Dinamik,",
-   "Sabah"
-  ],
-  "section": "KOLEJ SWASTA – SABAH"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 232,
+  "page": 25,
   "bil": 88,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Institut Methodist Pilley",
+   "(Methodist Pilley Institute)"
+  ],
+  "old_name": null,
+  "address": "Jalan Lily, 96000 Sibu, Sarawak Alamat Lama: Jalan Lily, Off Jalan Tun Abang Haji Openg, Peti surat 760, 96008 Sibu, Sarawak",
   "dates": [
    "21.04.2026",
    "20.04.2031",
    "06.01.2026",
    "05.01.2028"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "SWASTA - SARAWAK",
-   "Institut Methodist Pilley",
-   "(Methodist Pilley Institute)"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 271,
+  "page": 25,
   "bil": 89,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Institut Teknologi RIAM"
+  ],
+  "old_name": null,
+  "address": "Lot 1305, 3.5 Miles Riam Road, 98000 Miri, Sarawak",
   "dates": [
    "14.07.2024",
    "13.07.2029",
    "27.02.2026",
    "26.02.2028"
   ],
-  "rating": "MyQUEST 5 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "Institut Teknologi RIAM",
-   "Kolej Antarabangsa Fajar"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 5 / Berdaya Saing"
  },
  {
-  "top": 356,
+  "page": 25,
   "bil": 90,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej Antarabangsa Fajar"
+  ],
+  "old_name": null,
+  "address": "Lot 2994-2997, Block 2 M.C.L.D, Jalan Pujut 7, Pujut 5C, 98000 Miri Sarawak Premis Tambahan: Tingkat 1 dan 2, Lot 2990 dan Tingkat 1, Lot 2991, Blok 2 M.C.L.D, Jalan Pujut 7, Pujut 5C, 98000 Miri, Sarawak Alamat Lama: Tingkat 1, Lot 2419-2420, Blok 5, Boulevard Commercial Centre, 98000 Miri, Sarawak dan Tingkat 1-2, Lot 2507-2508, Blok 5, Boulevard Commercial Centre, 98000 Miri, Sarawak Premis Tambahan Lama: Lot 2520 Miri Concession Land District, 98000 Miri, Sarawak",
   "dates": [
    "20.10.2025",
    "19.10.2030",
    "25.06.2025",
    "24.06.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 25,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 447,
+  "page": 25,
   "bil": 91,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej Antarabangsa FAME",
+   "(FAME International College)"
+  ],
+  "old_name": "Kolej Antarabangsa FTMS (FTMS International College)",
+  "address": "Lot 7691, Lot 16, Kuching Centre Land District, Off Jalan Song, 93350 Kuching, Sarawak",
   "dates": [
    "03.04.2024",
    "02.04.2029",
    "14.12.2025",
    "13.12.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "Kolej Antarabangsa FAME",
-   "(FAME International College)",
-   "Nama Lama:",
-   "Kolej Antarabangsa FTMS",
-   "(FTMS International College)"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 505,
+  "page": 25,
   "bil": 92,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej Cyberjaya Kuching",
+   "(Cyberjaya College Kuching)"
+  ],
+  "old_name": "Kolej Asia Metropolitan Kuching (Asia Metropolitan College Kuching)",
+  "address": "Lot 51 (Tkt Bawah, 1, 2 dan 3), Blok 218, NNLD Jalan Stapok, Jalan Batu Kawah Junction, 93250 Kuching, Sarawak",
   "dates": [
    "01.10.2023",
    "30.09.2028",
    "08.03.2026",
    "07.03.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "Kolej Cyberjaya Kuching",
-   "(Cyberjaya College Kuching)",
-   "Nama Lama: Kolej Asia",
-   "Metropolitan Kuching",
-   "(Asia Metropolitan College",
-   "Kuching)",
-   "Kolej IBS"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 582,
+  "page": 25,
   "bil": 93,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej IBS"
+  ],
+  "old_name": null,
+  "address": "Lot 1116 - 1119, Bangunan Tabung Baitulmal, Jalan Sehati, Pelita Commercial Centre, 98000 Miri, Sarawak Premis Tambahan: 1. Lot 1114, Bangunan Tabung Baitulmal, Jalan Sehati, Pelita Commercial Centre, 98000 Miri, Sarawak 2. Lot 1115, Bangunan Tabung Baitulmal, Jalan Sehati, Pelita Commercial Centre, 98000 Miri, Sarawak",
   "dates": [
    "18.01.2025",
    "17.01.2030",
    "23.12.2025",
    "22.12.2027"
   ],
-  "rating": "MyQUEST 6 Tidak Menyertai",
-  "page": 25,
-  "name_lines": [],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 6 / Tidak Menyertai"
  },
  {
-  "top": 663,
+  "page": 25,
   "bil": 94,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej I-Systems Kuching"
+  ],
+  "old_name": "Kolej IBMS Cawangan Sibu",
+  "address": "Ground, First and Second Floor, Lot 1495-1502, Block 12, Muara Tabuan Land District (MTLD), 93350 Kuching, Sarawak Premis Tambahan: Survey Lot No. 3123-3127, 3133, 3134, 3136 & 3137, Parents Lot 2988, Jalan Usahajaya, Muara Tabuan, 93350 Kuching, Sarawak",
   "dates": [
    "12.12.2025",
    "11.12.2030",
    "21.08.2026",
    "20.08.2027"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "Kolej I-Systems Kuching",
-   "Nama Lama:",
-   "Kolej IBMS Cawangan Sibu"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  },
  {
-  "top": 726,
+  "page": 25,
   "bil": 95,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej MSU Sarawak (MSU",
+   "College Sarawak)"
+  ],
+  "old_name": "Pusat Teknologi dan Pengurusan Lanjutan (PTPL) Sarawak",
+  "address": "Stampark, Jalan Stutong, Taman Satria Jaya, BDC Stampin, 93350 Kuching, Sarawak",
   "dates": [
    "20.09.2023",
    "19.09.2028",
    "16.11.2025",
    "15.11.2027"
   ],
-  "rating": "MyQUEST 4 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "Kolej MSU Sarawak (MSU",
-   "College Sarawak)",
-   "Nama Lama :",
-   "Pusat Teknologi dan Pengurusan",
-   "Lanjutan (PTPL) Sarawak"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 4 / Berdaya Saing"
  },
  {
-  "top": 779,
+  "page": 25,
   "bil": 96,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej SEGi Sarawak"
+  ],
+  "old_name": null,
+  "address": "211, Jalan Bukit Mata Kuching, 93100 Kuching, Sarawak Premis Tambahan: Sublot 14-18, Jalan Tun Jugah, 93350 Kuching, Sarawak",
   "dates": [
    "01.01.2024",
    "31.12.2028",
    "19.02.2026",
    "18.02.2028"
   ],
-  "rating": "MyQUEST 6 Berdaya Saing",
-  "page": 25,
-  "name_lines": [
-   "Kolej SEGi Sarawak"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 6 / Berdaya Saing"
  },
  {
-  "top": 96,
+  "page": 26,
   "bil": 97,
+  "section": "KOLEJ SWASTA - SARAWAK",
+  "name_lines": [
+   "Kolej Teknologi Sarawak"
+  ],
+  "old_name": "Kolej Twintech Sarawak",
+  "address": "Kompleks Kebajikan Laila Taib (PERYATIM), Lot 459, Block 14, Jalan Sultan Tengah, Petra Jaya, 93050 Kuching, Sarawak",
   "dates": [
    "11.01.2023",
    "10.01.2028",
    "28.12.2026",
    "27.12.2028"
   ],
-  "rating": "MyQUEST 3 Berdaya Saing",
-  "page": 26,
-  "name_lines": [
-   "NAMA INSTITUSI",
-   "Kolej Teknologi Sarawak",
-   "Nama Lama:",
-   "Kolej Twintech Sarawak"
-  ],
-  "section": "KOLEJ SWASTA - SARAWAK"
+  "rating": "MyQUEST 3 / Berdaya Saing"
  }
 ]

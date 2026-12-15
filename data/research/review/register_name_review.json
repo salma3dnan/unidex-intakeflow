@@ -1,0 +1,178 @@
+{
+  "purpose": "Manual review (2026-12-15) of register rows whose name and address share the first PDF column. name_lines = how many column-1 lines form the institution name in the register; the remaining lines are the address. Optional abbr/names_alt come from the same register cell.",
+  "source": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (JPT)",
+  "reviewed": "2026-12-15",
+  "rows": [
+    {
+      "page": 31,
+      "first_line": "University of Reading Malaysia",
+      "name_lines": 1
+    },
+    {
+      "page": 32,
+      "first_line": "University of Tsukuba, Malaysia",
+      "name_lines": 1
+    },
+    {
+      "page": 33,
+      "first_line": "Royal College of Surgeons In Ireland",
+      "name_lines": 3
+    },
+    {
+      "page": 33,
+      "first_line": "Curtin University, Malaysia",
+      "name_lines": 1
+    },
+    {
+      "page": 55,
+      "first_line": "Kolej Antarabangsa EduCity",
+      "name_lines": 1
+    },
+    {
+      "page": 59,
+      "first_line": "Kolej Antarabangsa Sains dan",
+      "name_lines": 2,
+      "names_alt": [
+        "Melaka International College of Science & Technology"
+      ],
+      "abbr": "MICOST"
+    },
+    {
+      "page": 64,
+      "first_line": "Kolej Profesional dan Pengurusan",
+      "name_lines": 2
+    },
+    {
+      "page": 68,
+      "first_line": "Kolej Consist",
+      "name_lines": 1
+    },
+    {
+      "page": 69,
+      "first_line": "Kolej Antarabangsa Seni Kreatif",
+      "name_lines": 1,
+      "names_alt": [
+        "International College of Creative Arts Technology"
+      ],
+      "abbr": "CAT",
+      "name": "Kolej Antarabangsa Seni Kreatif Teknologi"
+    },
+    {
+      "page": 73,
+      "first_line": "Kolej Mutiara",
+      "name_lines": 1
+    },
+    {
+      "page": 80,
+      "first_line": "Limkokwing Executive Leadership",
+      "name_lines": 2
+    },
+    {
+      "page": 80,
+      "first_line": "Les' Copaque Animation Academy",
+      "name_lines": 1
+    },
+    {
+      "page": 84,
+      "first_line": "Kolej Sri",
+      "name_lines": 1
+    },
+    {
+      "page": 95,
+      "first_line": "Kolej Methodist Kuala Lumpur",
+      "name_lines": 1
+    },
+    {
+      "page": 114,
+      "first_line": "Kolej UNITI Kota Bharu",
+      "name_lines": 1
+    },
+    {
+      "page": 119,
+      "first_line": "Kolej Yayasan Islam Terengganu",
+      "name_lines": 1
+    },
+    {
+      "page": 120,
+      "first_line": "Institut Sains dan Pengurusan",
+      "name_lines": 1
+    },
+    {
+      "page": 122,
+      "first_line": "Kolej Geomatika Keningau, Sabah",
+      "name_lines": 3,
+      "names_alt": [
+        "Geomatika College Keningau, Sabah"
+      ]
+    },
+    {
+      "page": 125,
+      "first_line": "Kolej Teknologi Yayasan Sabah",
+      "name_lines": 3,
+      "names_alt": [
+        "Yayasan Sabah College of Technology"
+      ]
+    },
+    {
+      "page": 4,
+      "first_line": "Enforcement, Leadership and",
+      "name_lines": 2,
+      "abbr": "ELMU"
+    },
+    {
+      "page": 7,
+      "first_line": "UNITAR International University",
+      "name_lines": 1
+    },
+    {
+      "page": 8,
+      "first_line": "Universiti Multimedia, Kampus",
+      "name_lines": 4,
+      "names_alt": [
+        "Multimedia University, Cyberjaya Campus"
+      ]
+    },
+    {
+      "page": 12,
+      "first_line": "Universiti HELP",
+      "name_lines": 2,
+      "names_alt": [
+        "HELP University"
+      ],
+      "campus_note": "Address in the register is Kampus Subang 2, Shah Alam"
+    },
+    {
+      "page": 30,
+      "first_line": "Universiti UCSI, Kampus Sarawak",
+      "name_lines": 2,
+      "names_alt": [
+        "UCSI University, Sarawak Campus"
+      ]
+    },
+    {
+      "page": 45,
+      "first_line": "UOW Malaysia KDU Penang",
+      "name_lines": 2
+    },
+    {
+      "page": 48,
+      "first_line": "Kolej Universiti TATI",
+      "name_lines": 2,
+      "name": "Kolej Universiti TATI",
+      "names_alt": [
+        "University College TATI"
+      ],
+      "abbr": "UC TATI"
+    },
+    {
+      "page": 35,
+      "first_line": "Kolej Universiti Manipal Malaysia",
+      "name_lines": 3,
+      "name": "Kolej Universiti Manipal Malaysia",
+      "names_alt": [
+        "Manipal University College Malaysia"
+      ],
+      "abbr": "MUCM"
+    }
+  ]
+}

@@ -32,7 +32,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -53,19 +54,28 @@
             "phone"
           ],
           "evidence": "Register page 51, section KOLEJ SWASTA - JOHOR, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 15, Bil. 1: \"Institut Akauntan KTC Cawangan Johor Bahru\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [],
-      "international_campus_approvals": [
-        {
-          "name": "Institut Akauntan KTC Cawangan Johor Bahru",
-          "list": "active",
-          "approval_start": "2025-11-14",
-          "approval_end": "2026-11-13",
-          "rating": "MyQUEST 3 Tidak Menyertai"
-        }
-      ]
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-11-14",
+        "approval_end": "2026-11-13",
+        "rating": "MyQUEST 3 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-omega",
@@ -77,7 +87,7 @@
       "state": "johor",
       "city": null,
       "address": "Suite No. 21-02, Level 21, Johor Bahru City Square, No. 106-108, Jalan Wong Ah Fook, 80000 Johor Bahru, Johor",
-      "website": null,
+      "website": "https://www.omega.edu.my",
       "phone": "07-2223533",
       "email": "admin@omega.edu.my",
       "registration": {
@@ -102,7 +112,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -125,7 +137,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-institut-sains-and-teknologi",
@@ -137,7 +151,7 @@
       "state": "johor",
       "city": null,
       "address": "Aras 3, Afiniti Wellness, No. 3, Jalan, Medini Utara 1, Medini Iskandar, 79200 Iskandar Puteri, Johor",
-      "website": null,
+      "website": "https://www.instedt.edu.my",
       "phone": "07-585 5008",
       "email": "admin@instedt.edu.my",
       "registration": {
@@ -159,9 +173,12 @@
         "abbr",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -182,10 +199,30 @@
             "email"
           ],
           "evidence": "Register page 52, section KOLEJ SWASTA - JOHOR, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 15, Bil. 2: \"Institut Sains & Teknologi Darul Takzim (INSTEDT)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-12-20",
+        "approval_end": "2028-12-19",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-institut-teknologi-a-n-s-johor-bahru",
@@ -439,7 +476,7 @@
       "international_approval": {
         "approval_start": "2025-08-16",
         "approval_end": "2027-08-15",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -522,7 +559,7 @@
       "international_approval": {
         "approval_start": "2025-08-19",
         "approval_end": "2027-08-18",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -537,7 +574,7 @@
       "state": "johor",
       "city": null,
       "address": "Suite 28.01, Level 28, City Square, 108 Jalan Wong Ah Fook, 80000, Johor Bahru, Johor",
-      "website": null,
+      "website": "https://www.metropoint.edu.my",
       "phone": "07-2217501 / 07-2217502",
       "email": "info@metropoint.edu.my",
       "registration": {
@@ -563,7 +600,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -587,7 +626,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-poly-tech-mara-batu-pahat",
@@ -781,20 +822,20 @@
       "international_approval": {
         "approval_start": "2027-02-21",
         "approval_end": "2029-02-20",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
-      "id": "my-pc-kolej-antarabangsa-educity-educity-complex-1-south-block",
-      "name": "Kolej Antarabangsa EduCity Educity Complex 1, South Block",
+      "id": "my-pc-kolej-antarabangsa-educity",
+      "name": "Kolej Antarabangsa EduCity",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "johor",
       "city": null,
-      "address": "Persiaran Graduan Kota Ilmu, Educity, 79200 Iskandar Puteri, Johor Bahru, Johor",
-      "website": null,
+      "address": "Educity Complex 1, South Block, Persiaran Graduan Kota Ilmu, Educity, 79200 Iskandar Puteri, Johor Bahru, Johor",
+      "website": "https://www.educity.com.my",
       "phone": "07-5353201",
       "email": "info.ievsb@educity.com.my",
       "registration": {
@@ -808,6 +849,7 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -817,9 +859,19 @@
         "email"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 55: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -828,6 +880,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -841,7 +894,7 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 55."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
@@ -1040,7 +1093,7 @@
       "international_approval": {
         "approval_start": "2026-01-13",
         "approval_end": "2028-01-12",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -1113,7 +1166,7 @@
       "state": "melaka",
       "city": null,
       "address": "No. 1, Jalan Bukit Sebukor, 75150 Melaka",
-      "website": null,
+      "website": "https://www.kym.edu.my",
       "phone": "06-2817732",
       "email": "info@kym.edu.my",
       "registration": {
@@ -1137,9 +1190,12 @@
         "names_alt",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -1160,10 +1216,30 @@
             "email"
           ],
           "evidence": "Register page 57, section KOLEJ SWASTA - MELAKA, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 16, Bil. 7: \"Kolej Antarabangsa Yayasan Melaka (International College of Yayasan Melaka)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-04-15",
+        "approval_end": "2028-04-14",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-unitar-melaka",
@@ -1239,7 +1315,7 @@
       "state": "melaka",
       "city": null,
       "address": "Pusat Perubatan Klebang, 75200, Bandaraya Melaka, Melaka",
-      "website": null,
+      "website": "https://www.orientalnilam.edu.my",
       "phone": "06-334 0008",
       "email": "admin@orientalnilam.edu.my",
       "registration": {
@@ -1266,7 +1342,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -1302,12 +1380,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2017-11-14",
         "approval_end": "2019-11-13",
-        "rating": "4 Tidak Menyertai 14.11.2017"
+        "rating": "MyQUEST 4 / Tidak Menyertai"
       }
     },
     {
@@ -1504,19 +1584,21 @@
       "international_approval": {
         "approval_start": "2023-11-16",
         "approval_end": "2025-11-15",
-        "rating": "5 Berdaya Saing 16.11.2023"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
-      "id": "my-pc-kolej-antarabangsa-sains-dan-teknologi-melaka-melaka-interna",
-      "name": "Kolej Antarabangsa Sains dan Teknologi Melaka Melaka International College of Science & Technology",
+      "id": "my-pc-kolej-antarabangsa-sains-dan-teknologi-melaka",
+      "name": "Kolej Antarabangsa Sains dan Teknologi Melaka",
       "abbr": "MICOST",
-      "names_alt": [],
+      "names_alt": [
+        "Melaka International College of Science & Technology"
+      ],
       "category": "private_college",
       "status": "registered",
       "state": "melaka",
       "city": null,
-      "address": "Lot 925, Blok C, Wisma Yayasan Melaka, Jalan Hang Tuah, 75300 Melaka",
+      "address": "Melaka International College of, Science & Technology (MICOST), Lot 925, Blok C, Wisma Yayasan Melaka, Jalan Hang Tuah, 75300 Melaka",
       "website": null,
       "phone": "06 - 2883126 / 06 - 2883127 / 06-2883128",
       "email": null,
@@ -1531,19 +1613,30 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
+        "abbr",
+        "names_alt",
         "state",
         "phone",
         "international_students"
       ],
-      "unverified_fields": [
-        "abbr",
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "names_alt"
+          ],
+          "evidence": "Register page 59: first 2 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -1552,10 +1645,13 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
             "registration",
+            "abbr",
+            "names_alt",
             "state",
             "phone"
           ],
@@ -1575,14 +1671,12 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 59."
-      ],
+      "notes": [],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-11-29",
         "approval_end": "2026-11-28",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -1595,7 +1689,7 @@
       "state": "negeri-sembilan",
       "city": null,
       "address": "Tingkat Bawah 1,2,3 & 4, Kompleks, 1, 7465-7470, Jalan BBN 1/1A, Putra, Point 1, 71800 Bandar Baru Nilai, Negeri Sembilan",
-      "website": null,
+      "website": "https://www.gis.edu.my",
       "phone": "06-8500688",
       "email": "info@gis.edu.my",
       "registration": {
@@ -1619,7 +1713,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -1654,12 +1750,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2025-02-14",
         "approval_end": "2026-02-13",
-        "rating": "4 Berdaya Saing 14.02.2025"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -1699,7 +1797,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1723,10 +1822,28 @@
             "email"
           ],
           "evidence": "Register page 60, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 2, Bil. 4: \"Kolej Antarabangsa Murni (Murni International College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2015-04-25",
+        "approval_end": "2017-04-24",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-timur-barat",
@@ -1806,7 +1923,7 @@
       "international_approval": {
         "approval_start": "2025-12-08",
         "approval_end": "2027-12-07",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -1821,7 +1938,7 @@
       "state": "negeri-sembilan",
       "city": null,
       "address": "Lot 25, Jalan Kaunselor 2, College, Heights Garden Resort, 71700, Pajam, Mantin, Negeri Sembilan",
-      "website": null,
+      "website": "https://www.uic.edu.my",
       "phone": "06-7582589",
       "email": "info@uic.edu.my",
       "registration": {
@@ -1848,7 +1965,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -1884,12 +2003,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2015-04-28",
         "approval_end": "2017-04-27",
-        "rating": "4 Berdaya Saing 28.04.2015"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -2082,7 +2203,7 @@
       "state": "negeri-sembilan",
       "city": null,
       "address": "Lot 5409, Mukim Ampangan, Jalan Sikamat, 70400 Seremban, Negeri Sembilan",
-      "website": null,
+      "website": "https://www.tafeseremban.edu.my",
       "phone": "06-7610936 / 019- 2149894",
       "email": "academic@tafeseremban.edu.my",
       "registration": {
@@ -2108,7 +2229,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -2143,12 +2266,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2014-12-30",
         "approval_end": "2016-12-29",
-        "rating": "4 Tidak Menyertai 30.12.2014"
+        "rating": "MyQUEST 4 / Tidak Menyertai"
       }
     },
     {
@@ -2161,7 +2286,7 @@
       "state": "negeri-sembilan",
       "city": null,
       "address": "Uniti Village, PT 4566, Kampung, Tanjung Agas, Batu 18, Pasir, Panjang, 71250 Port Dickson, Negeri, Sembilan",
-      "website": null,
+      "website": "https://www.uniti.edu.my",
       "phone": "06-6490350",
       "email": "info@uniti.edu.my",
       "registration": {
@@ -2182,9 +2307,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -2204,10 +2332,30 @@
             "email"
           ],
           "evidence": "Register page 63, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 9"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 16, Bil. 10: \"Kolej UNITI\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-05",
+        "approval_end": "2028-03-04",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-meatech",
@@ -2287,7 +2435,7 @@
       "international_approval": {
         "approval_start": "2025-11-12",
         "approval_end": "2026-11-11",
-        "rating": "Menyertai Tidak Menyertai"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -2349,16 +2497,16 @@
       "notes": []
     },
     {
-      "id": "my-pc-kolej-profesional-dan-pengurusan-klia-laman-korporat-pnb",
-      "name": "Kolej Profesional dan Pengurusan KLIA Laman Korporat PNB",
+      "id": "my-pc-kolej-profesional-dan-pengurusan-klia",
+      "name": "Kolej Profesional dan Pengurusan KLIA",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "negeri-sembilan",
       "city": null,
-      "address": "Persiaran Seriemas 3, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
-      "website": null,
+      "address": "Laman Korporat PNB, Persiaran Seriemas 3, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
+      "website": "https://www.kliacollege.edu.my",
       "phone": "06-7904800",
       "email": "enquiry@kliacollege.edu.my",
       "registration": {
@@ -2372,6 +2520,7 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -2381,9 +2530,19 @@
         "email"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 64: first 2 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -2392,6 +2551,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -2405,7 +2565,7 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 64."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
@@ -2420,7 +2580,7 @@
       "state": "selangor",
       "city": null,
       "address": "Level 1-25, Blok B4, Leisure, Commerce Square, No. 9, Jalan PJS, 8/9, 46150 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.toa.edu.my",
       "phone": "03-7875 5510",
       "email": "academic@toa.edu.my",
       "registration": {
@@ -2445,7 +2605,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -2481,12 +2643,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-01-05",
         "approval_end": "2028-01-04",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -2561,7 +2725,7 @@
       "state": "selangor",
       "city": null,
       "address": "Jalan Ilmiah, Taman Universiti, 43000 Kajang, Selangor",
-      "website": null,
+      "website": "https://www.gmi.edu.my",
       "phone": "03-89219000",
       "email": "enquiry@gmi.edu.my",
       "registration": {
@@ -2586,7 +2750,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -2622,12 +2788,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-02-20",
         "approval_end": "2027-02-19",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -2640,7 +2808,7 @@
       "state": "selangor",
       "city": null,
       "address": "No 38-40 Jalan 20/16A, Taman, Paramount, 46300 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.euinstitute.edu.my",
       "phone": "03-78759137/ 03-78756279 / 03-78771887",
       "email": "enquiry@euinstitute.edu.my",
       "registration": {
@@ -2663,7 +2831,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -2686,7 +2856,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-institut-makanan-malaysia",
@@ -2766,7 +2938,7 @@
       "international_approval": {
         "approval_start": "2026-05-15",
         "approval_end": "2027-05-14",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -2849,7 +3021,7 @@
       "international_approval": {
         "approval_start": "2014-05-27",
         "approval_end": "2016-05-26",
-        "rating": "Tidak Menyertai 27.05.2014"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -2864,7 +3036,7 @@
       "state": "selangor",
       "city": null,
       "address": "CT-13-(03-04) Corporate Tower, Subang Square, Jln. SS 15/4G, 47500, Subang Jaya, Selangor",
-      "website": null,
+      "website": "https://www.imperia.edu.my",
       "phone": "03-80816626 / 03-80234215",
       "email": "enquiry-iit@imperia.edu.my",
       "registration": {
@@ -2891,7 +3063,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -2927,12 +3101,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-02-07",
         "approval_end": "2027-02-06",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -2966,7 +3142,8 @@
         "registration",
         "state",
         "website",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2988,10 +3165,28 @@
             "phone"
           ],
           "evidence": "Register page 66, section KOLEJ SWASTA - SELANGOR, Bil. 8"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 17, Bil. 16: \"INTEC Education College\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-10-09",
+        "approval_end": "2028-10-08",
+        "rating": "MyQUEST 2 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-peninsula-shah-alam",
@@ -3028,7 +3223,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -3050,10 +3246,28 @@
             "phone"
           ],
           "evidence": "Register page 66, section KOLEJ SWASTA - SELANGOR, Bil. 9"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 17, Bil. 17: \"Kolej Peninsula Shah Alam (Peninsula College Shah Alam)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-07-28",
+        "approval_end": "2028-07-27",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-inti-subang",
@@ -3131,7 +3345,7 @@
       "international_approval": {
         "approval_start": "2026-02-26",
         "approval_end": "2028-02-25",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -3214,7 +3428,7 @@
       "international_approval": {
         "approval_start": "2015-04-17",
         "approval_end": "2017-04-18",
-        "rating": "Berdaya Maju 17.04.2015"
+        "rating": "Tidak Menyertai / Berdaya Maju"
       }
     },
     {
@@ -3229,7 +3443,7 @@
       "state": "selangor",
       "city": null,
       "address": "Tingkat 2, Kompleks Taman Seni, Islam Selangor, No. 2A Persiaran, Damai, Seksyen 10, 40100 Shah, Alam, Selangor",
-      "website": null,
+      "website": "https://www.restucollege.edu.my",
       "phone": "03-50302520",
       "email": "admin@restucollege.edu.my",
       "registration": {
@@ -3256,7 +3470,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -3292,12 +3508,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2017-06-13",
         "approval_end": "2019-06-12",
-        "rating": "Tidak Menyertai 13.06.2017"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -3376,7 +3594,7 @@
       "international_approval": {
         "approval_start": "2026-08-02",
         "approval_end": "2027-08-01",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -3391,7 +3609,7 @@
       "state": "selangor",
       "city": null,
       "address": "Lot No. 12159, Jalan Cyber Point 6, Cyber 8, 63000 Sepang, Selangor",
-      "website": null,
+      "website": "https://www.mycsi.edu.my",
       "phone": "03-8094 9999",
       "email": "info@mycsi.edu.my",
       "registration": {
@@ -3415,9 +3633,12 @@
         "names_alt",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -3438,22 +3659,42 @@
             "email"
           ],
           "evidence": "Register page 67, section KOLEJ SWASTA - SELANGOR, Bil. 14"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 2, Bil. 10: \"Kolej Pengajian Keselamatan dan Penyiasatan Malaysia (Malaysian College for Security and Investigation Studies)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2015-07-03",
+        "approval_end": "2017-07-02",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
-      "id": "my-pc-kolej-consist-mzh-centre-lot-330-tingkat-bawah",
-      "name": "Kolej Consist MZH Centre, Lot 330 (Tingkat Bawah",
+      "id": "my-pc-kolej-consist",
+      "name": "Kolej Consist",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "selangor",
       "city": null,
-      "address": "3, 4 & 5), Batu 8, Jalan Ulu Kelang, 68000 Ampang, Selangor",
-      "website": null,
+      "address": "MZH Centre, Lot 330 (Tingkat Bawah, 3, 4 & 5), Batu 8, Jalan Ulu Kelang, 68000 Ampang, Selangor",
+      "website": "https://www.consist.edu.my",
       "phone": "03-41089355",
       "email": "infocollege@consist.edu.my",
       "registration": {
@@ -3467,18 +3708,30 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 68: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -3487,6 +3740,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -3496,12 +3750,30 @@
             "email"
           ],
           "evidence": "Register page 68, section KOLEJ SWASTA - SELANGOR, Bil. 15"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 2, Bil. 11: \"Kolej Consist\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 68."
-      ]
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2018-11-19",
+        "approval_end": "2019-11-18",
+        "rating": "MyQUEST 3 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-dar-al-hikmah",
@@ -3535,7 +3807,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -3558,10 +3831,28 @@
             "email"
           ],
           "evidence": "Register page 68, section KOLEJ SWASTA - SELANGOR, Bil. 16"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 17, Bil. 20: \"Kolej Dar Al-Hikmah\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-26",
+        "approval_end": "2027-06-25",
+        "rating": "MyQUEST 4 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-despark",
@@ -3575,7 +3866,7 @@
       "state": "selangor",
       "city": null,
       "address": "Lot 20, Jalan 51A/223, Seksyen 51A, 46100 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.desparkcollege.edu.my",
       "phone": "03-79555585",
       "email": "admin@desparkcollege.edu.my",
       "registration": {
@@ -3599,9 +3890,12 @@
         "names_alt",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -3622,10 +3916,30 @@
             "email"
           ],
           "evidence": "Register page 69, section KOLEJ SWASTA - SELANGOR, Bil. 17"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 17, Bil. 21: \"Kolej Antarabangsa Despark (Despark International College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-05-21",
+        "approval_end": "2027-05-20",
+        "rating": "MyQUEST 6 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-dika",
@@ -3659,7 +3973,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -3682,12 +3997,30 @@
             "email"
           ],
           "evidence": "Register page 69, section KOLEJ SWASTA - SELANGOR, Bil. 18"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 3, Bil. 12: \"Kolej Dika (Dika College)\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
         "Listed under the SELANGOR section of the register, but the address is in kuala-lumpur."
-      ]
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2022-08-09",
+        "approval_end": "2023-08-08",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-doma",
@@ -3699,7 +4032,7 @@
       "state": "selangor",
       "city": null,
       "address": "12-14, Tingkat 2 dan 3, Jalan SS22/25, Damansara Jaya, Petaling Jaya, 47400 Selangor",
-      "website": null,
+      "website": "https://www.doma.edu.my",
       "phone": "03-7710 0692",
       "email": "enquiry@doma.edu.my",
       "registration": {
@@ -3722,7 +4055,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -3745,19 +4080,23 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
-      "id": "my-pc-kolej-antarabangsa-seni-kreatif-teknologi-international-coll",
-      "name": "Kolej Antarabangsa Seni Kreatif Teknologi International College of Creative Arts Technology",
+      "id": "my-pc-kolej-antarabangsa-seni-kreatif-teknologi",
+      "name": "Kolej Antarabangsa Seni Kreatif Teknologi",
       "abbr": "CAT",
-      "names_alt": [],
+      "names_alt": [
+        "International College of Creative Arts Technology"
+      ],
       "category": "private_college",
       "status": "registered",
       "state": "selangor",
       "city": null,
-      "address": "Penthouse 2, Wisma LYL, 12, Jalan, 51A/223, Seksyen 51A, 46100, Petaling Jaya, Selangor",
-      "website": null,
+      "address": "Teknologi International College of, Creative Arts Technology (CAT), Penthouse 2, Wisma LYL, 12, Jalan, 51A/223, Seksyen 51A, 46100, Petaling Jaya, Selangor",
+      "website": "https://www.epitome.edu.my",
       "phone": "03-80116408 / 03-8011 1337",
       "email": "inquiry@epitome.edu.my",
       "registration": {
@@ -3773,20 +4112,33 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
+        "abbr",
+        "names_alt",
         "state",
         "phone",
         "email",
         "international_students"
       ],
       "unverified_fields": [
-        "abbr",
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "names_alt"
+          ],
+          "evidence": "Register page 69: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -3795,10 +4147,13 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
             "registration",
+            "abbr",
+            "names_alt",
             "state",
             "phone",
             "email"
@@ -3820,13 +4175,13 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 69."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-08-14",
         "approval_end": "2026-08-13",
-        "rating": "MyQUEST 2 Berdaya Maju"
+        "rating": "MyQUEST 2 / Berdaya Maju"
       }
     },
     {
@@ -3897,7 +4252,7 @@
       "state": "selangor",
       "city": null,
       "address": "IACT College (International, Advertising, Communication and, Technology), Blok 2, Unit 10-02, 12-02, 13-01, 13-02, dan 17-02, VSQ @ PJ City Centre, Jalan Utara, Seksyen 14, 46200 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.iact.edu.my",
       "phone": "03-7947 2200",
       "email": "enquiries@iact.edu.my",
       "registration": {
@@ -3922,7 +4277,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -3958,12 +4315,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-02-08",
         "approval_end": "2027-02-07",
-        "rating": "Menyertai Berdaya Saing"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -4003,7 +4362,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4027,10 +4387,28 @@
             "email"
           ],
           "evidence": "Register page 70, section KOLEJ SWASTA - SELANGOR, Bil. 23"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 3, Bil. 13: \"Kolej iCOOP (iCOOP College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2018-10-18",
+        "approval_end": "2019-10-17",
+        "rating": "MyQUEST 3 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-i-cti",
@@ -4168,7 +4546,7 @@
       "international_approval": {
         "approval_start": "2016-12-14",
         "approval_end": "2018-12-13",
-        "rating": "Tidak Menyertai 14.12.2016"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -4181,7 +4559,7 @@
       "state": "selangor",
       "city": null,
       "address": "Tingkat 5, Lot 91902, Utropolis, Glenmarie, Jalan Kontraktor U1/14, Seksyen U1, 40150 Shah Alam, Selangor",
-      "website": null,
+      "website": "https://www.uow.edu.my",
       "phone": "03-5565 0538",
       "email": "enquiry@uow.edu.my",
       "registration": {
@@ -4207,7 +4585,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4242,12 +4622,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-08-08",
         "approval_end": "2027-08-07",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -4320,7 +4702,7 @@
       "state": "selangor",
       "city": null,
       "address": "Level 6 Glenmarie Campus, Jalan, Kontraktor U1/14, Seksyen U1, 40150, Shah Alam Selangor",
-      "website": null,
+      "website": "https://www.uow.edu.my",
       "phone": "03-5565 0538",
       "email": "enquiry@uow.edu.my",
       "registration": {
@@ -4346,7 +4728,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4381,12 +4765,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-05-16",
         "approval_end": "2027-05-15",
-        "rating": "MyQUEST 4 Tidak Menyertai"
+        "rating": "MyQUEST 4 / Tidak Menyertai"
       }
     },
     {
@@ -4457,7 +4843,7 @@
       "state": "selangor",
       "city": null,
       "address": "Lot 1, AIM Point Plaza, Bandar, Sungai Emas, 42700 Banting, Selangor",
-      "website": null,
+      "website": "https://www.mcs.edu.my",
       "phone": "03-3181 2020",
       "email": "admin@mcs.edu.my",
       "registration": {
@@ -4481,7 +4867,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4517,13 +4905,14 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Registration period in the 2026-07-31 register ended on 2026-05-06; check the next register edition."
+        "Registration period in the 2026-07-31 register ended on 2026-05-06; check the next register edition.",
+        "Website is a candidate from the register email domain; not yet confirmed."
       ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2024-04-15",
         "approval_end": "2026-04-14",
-        "rating": "5 Berdaya Saing 15.04.2024"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -4538,7 +4927,7 @@
       "state": "selangor",
       "city": null,
       "address": "Level 5, Science Tower, University Drive Off, Persiaran Olahraga, Seksyen 13, 40100 Shah Alam, Selangor",
-      "website": null,
+      "website": "https://www.msucollege.edu.my",
       "phone": "03-5521 6787/6580",
       "email": "enquiry@msucollege.edu.my",
       "registration": {
@@ -4565,7 +4954,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4601,25 +4992,27 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-02-07",
         "approval_end": "2027-02-06",
-        "rating": "MyQUEST 5 Tidak Menyertai"
+        "rating": "MyQUEST 5 / Tidak Menyertai"
       }
     },
     {
-      "id": "my-pc-kolej-mutiara-a13-1-a13-2a-a13-2b-a13-3a-a13",
-      "name": "Kolej Mutiara A13-1, A13-2A, A13-2B, A13-3A, A13-",
+      "id": "my-pc-kolej-mutiara",
+      "name": "Kolej Mutiara",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "selangor",
       "city": null,
-      "address": "3B, A15-1, A15-2A, A15-2B, A15-3A, A15-3B, A17-2A, A17-2B, A17-3A dan, A17-3B Jalan TKS-1, Taman Kajang, Sentral, 43000 Kajang, Selangor",
-      "website": null,
+      "address": "A13-1, A13-2A, A13-2B, A13-3A, A13-, 3B, A15-1, A15-2A, A15-2B, A15-3A, A15-3B, A17-2A, A17-2B, A17-3A dan, A17-3B Jalan TKS-1, Taman Kajang, Sentral, 43000 Kajang, Selangor",
+      "website": "https://www.kolejmutiara.edu.my",
       "phone": "03-8739 0290 / 03-8739 0420",
       "email": "enquiry@kolejmutiara.edu.my",
       "registration": {
@@ -4635,6 +5028,7 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -4644,9 +5038,19 @@
         "email"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 73: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -4655,6 +5059,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -4668,7 +5073,7 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 73."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
@@ -4683,7 +5088,7 @@
       "state": "selangor",
       "city": null,
       "address": "No.10 Jalan 19/1, Seksyen 19 46300, Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.toc.edu.my",
       "phone": "03-79552811",
       "email": "info@toc.edu.my",
       "registration": {
@@ -4708,7 +5113,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4744,12 +5151,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-03-29",
         "approval_end": "2027-03-28",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -4843,7 +5252,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4865,10 +5275,28 @@
             "phone"
           ],
           "evidence": "Register page 74, section KOLEJ SWASTA - SELANGOR, Bil. 35"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 18, Bil. 28: \"Kolej Penerbangan Admal\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-05-15",
+        "approval_end": "2028-05-14",
+        "rating": "MyQUEST 3 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-perdana",
@@ -4880,7 +5308,7 @@
       "state": "selangor",
       "city": null,
       "address": "C-2-23, C-2-23A, 8 Avenue, Jalan 8/1, Seksyen 8, 46050 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.kolejperdana.edu.my",
       "phone": "03- 76138567",
       "email": "registry@kolejperdana.edu.my",
       "registration": {
@@ -4901,9 +5329,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4923,10 +5354,30 @@
             "email"
           ],
           "evidence": "Register page 74, section KOLEJ SWASTA - SELANGOR, Bil. 36"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 18, Bil. 29: \"Kolej Perdana\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-07-02",
+        "approval_end": "2027-07-01",
+        "rating": "Tidak Menyertai / Berdaya Maju"
+      }
     },
     {
       "id": "my-pc-kolej-raudhah",
@@ -4938,7 +5389,7 @@
       "state": "selangor",
       "city": null,
       "address": "Unit D-1-1, D-1-2, D-1-3, D-1-4, D-1-5, & D-1-6, Block D, CBD Perdana 3, Jalan Perdana, Cyber 12, 63000, Cyberjaya Selangor",
-      "website": null,
+      "website": "https://www.raudhahcollege.edu.my",
       "phone": null,
       "email": "info@raudhahcollege.edu.my",
       "registration": {
@@ -4962,7 +5413,9 @@
         "state",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -4984,7 +5437,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-perniagaan-bersepadu-malaysia",
@@ -4998,7 +5453,7 @@
       "state": "selangor",
       "city": null,
       "address": "No 11,13,15 Jalan 52/8, Merdeka Square, PJ New Town, 46200 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.mib.edu.my",
       "phone": "03-79569011",
       "email": "info@mib.edu.my",
       "registration": {
@@ -5025,7 +5480,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5062,13 +5519,14 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Registration period in the 2026-07-31 register ended on 2022-05-16; check the next register edition."
+        "Registration period in the 2026-07-31 register ended on 2022-05-16; check the next register edition.",
+        "Website is a candidate from the register email domain; not yet confirmed."
       ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2018-05-18",
         "approval_end": "2019-05-17",
-        "rating": "4 Berdaya Saing 18.05.2018"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -5083,7 +5541,7 @@
       "state": "selangor",
       "city": null,
       "address": "No. 3-06-01, 3-06-02, 3-06-03, 3-07-01, 3-07-02 dan 3-07-03, Presint Alami, Persiaran Akuatik, Seksyen 13, 40100 Shah Alam, Selangor",
-      "website": null,
+      "website": "https://www.seed.edu.my",
       "phone": "03-55246633",
       "email": "enquiry@seed.edu.my",
       "registration": {
@@ -5110,7 +5568,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5134,7 +5594,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-imu-college-subang-jaya",
@@ -5210,7 +5672,7 @@
       "international_approval": {
         "approval_start": "2026-08-14",
         "approval_end": "2027-08-13",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -5223,7 +5685,7 @@
       "state": "selangor",
       "city": null,
       "address": "Suite 2-1, Main Tower, Sunsuria, Avenue, Persiaran Mahogani, PJU 5, Kota Damansara, 47810 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.point.edu.my",
       "phone": "03-61516332",
       "email": "enquiry@point.edu.my",
       "registration": {
@@ -5249,7 +5711,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5284,12 +5748,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-11-19",
         "approval_end": "2026-11-18",
-        "rating": "Menyertai Tidak Menyertai"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -5364,7 +5830,7 @@
       "international_approval": {
         "approval_start": "2016-04-03",
         "approval_end": "2018-04-02",
-        "rating": "5 Berdaya Saing 03.04.2016"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -5377,7 +5843,7 @@
       "state": "selangor",
       "city": null,
       "address": "Tingkat 2, Mines 2, Pusat, Perdagangan Mines, Jalan Mines 2, The Mines Wellness City, 43300, Seri Kembangan, Selangor",
-      "website": null,
+      "website": "https://www.portman.edu.my",
       "phone": "03-89413733",
       "email": "enquiry@portman.edu.my",
       "registration": {
@@ -5400,7 +5866,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5423,7 +5891,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-antarabangsa-origin",
@@ -5437,7 +5907,7 @@
       "state": "selangor",
       "city": null,
       "address": "J-2-1 dan J-2-2, Setiawalk, Pusat, Bandar Puchong, 47160 Puchong, Selangor",
-      "website": null,
+      "website": "https://www.origin-int-college.edu.my",
       "phone": "03-5022 4635 / 017 - 935 8599",
       "email": "registry@origin-int-college.edu.my",
       "registration": {
@@ -5463,7 +5933,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5487,7 +5959,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-aimst",
@@ -5626,7 +6100,7 @@
       "international_approval": {
         "approval_start": "2025-10-03",
         "approval_end": "2027-10-02",
-        "rating": "MyQUEST 6 Berdaya Saing"
+        "rating": "MyQUEST 6 / Berdaya Saing"
       }
     },
     {
@@ -5705,7 +6179,7 @@
       "international_approval": {
         "approval_start": "2026-02-21",
         "approval_end": "2028-02-20",
-        "rating": "MyQUEST 6 Berdaya Saing"
+        "rating": "MyQUEST 6 / Berdaya Saing"
       }
     },
     {
@@ -5718,7 +6192,7 @@
       "state": "selangor",
       "city": null,
       "address": "No. 2, Jalan Universiti, 47500 Bandar, Sunway, Selangor",
-      "website": null,
+      "website": "https://www.sunway.edu.my",
       "phone": "03-7491 8675 / 03-7491 8622 (",
       "email": "registry-gclu@sunway.edu.my",
       "registration": {
@@ -5744,7 +6218,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5779,12 +6255,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-02-25",
         "approval_end": "2028-02-24",
-        "rating": "MyQUEST 6 Berdaya Saing"
+        "rating": "MyQUEST 6 / Berdaya Saing"
       }
     },
     {
@@ -5797,7 +6275,7 @@
       "state": "selangor",
       "city": null,
       "address": "No. 46 dan 48, Pusat Perniagaan, Suria Puchong, Jalan Suria, Puchong 1, 47110 Puchong, Selangor",
-      "website": null,
+      "website": "https://www.taj.edu.my",
       "phone": "05-5286666 / 05-5277013",
       "email": "enquiry@taj.edu.my",
       "registration": {
@@ -5820,7 +6298,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5844,7 +6324,8 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Registration period in the 2026-07-31 register ended on 2020-01-17; check the next register edition."
+        "Registration period in the 2026-07-31 register ended on 2020-01-17; check the next register edition.",
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
@@ -5859,7 +6340,7 @@
       "state": "selangor",
       "city": null,
       "address": "Ground & 1st Floor, Kompleks, Penchala, 50 Jalan Penchala, Off, Jalan Templer, 46050 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.act.edu.my",
       "phone": "03-7781 2300",
       "email": "info@act.edu.my",
       "registration": {
@@ -5886,7 +6367,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -5922,12 +6405,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2016-03-01",
         "approval_end": "2018-03-01",
-        "rating": "Tidak Menyertai 01.03.2016"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -6002,7 +6487,7 @@
       "state": "selangor",
       "city": null,
       "address": "Level 1, Tiara Crest, Jalan SS6/3, Kelana Jaya, 47301 Petaling Jaya, Selangor",
-      "website": null,
+      "website": "https://www.unitar.my",
       "phone": "03-76277200/ 03-76278135",
       "email": "enquiries@unitar.my",
       "registration": {
@@ -6027,7 +6512,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -6050,7 +6537,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-yayasan-uem",
@@ -6082,7 +6571,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -6103,22 +6593,40 @@
             "phone"
           ],
           "evidence": "Register page 80, section KOLEJ SWASTA - SELANGOR, Bil. 53"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 3, Bil. 18: \"Kolej Yayasan UEM\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2018-05-18",
+        "approval_end": "2020-05-17",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
-      "id": "my-pc-limkokwing-executive-leadership-college-inovasi-4-1-jalan-te",
-      "name": "Limkokwing Executive Leadership College Inovasi 4-1, Jalan Teknokrat 1/1, Cyberjaya, Selangor",
+      "id": "my-pc-limkokwing-executive-leadership-college",
+      "name": "Limkokwing Executive Leadership College",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registration_expired",
       "state": "selangor",
       "city": null,
-      "address": null,
-      "website": null,
+      "address": "Inovasi 4-1, Jalan Teknokrat 1/1, Cyberjaya, Selangor",
+      "website": "https://www.limkwing.edu.my",
       "phone": "03-83178888",
       "email": "enquiry@limkwing.edu.my",
       "registration": {
@@ -6132,18 +6640,30 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 80: first 2 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -6152,6 +6672,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -6161,25 +6682,43 @@
             "email"
           ],
           "evidence": "Register page 80, section KOLEJ SWASTA - SELANGOR, Bil. 54"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 3, Bil. 19: \"Limkokwing Executive Leadership College\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
         "Registration period in the 2026-07-31 register ended on 2023-03-26; check the next register edition.",
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 80."
-      ]
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2017-01-20",
+        "approval_end": "2019-01-19",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
-      "id": "my-pc-les-copaque-animation-academy-mr2-01-04",
-      "name": "Les' Copaque Animation Academy MR2-01-04",
+      "id": "my-pc-les-copaque-animation-academy",
+      "name": "Les' Copaque Animation Academy",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "selangor",
       "city": null,
-      "address": "Jalan Lompat Tinggi 13/33, Seksyen 13, 40100 Shah Alam, Selangor",
-      "website": null,
+      "address": "MR2-01-04, Jalan Lompat Tinggi 13/33, Seksyen 13, 40100 Shah Alam, Selangor",
+      "website": "https://www.lcaa.edu.my",
       "phone": "03-55245212",
       "email": "registrar@lcaa.edu.my",
       "registration": {
@@ -6193,18 +6732,30 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 80: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -6213,6 +6764,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -6222,12 +6774,30 @@
             "email"
           ],
           "evidence": "Register page 80, section KOLEJ SWASTA - SELANGOR, Bil. 55"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 3, Bil. 20: \"Les' Copaque Animation Academy\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 80."
-      ]
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2020-12-13",
+        "approval_end": "2021-12-12",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-taylor-s",
@@ -6241,7 +6811,7 @@
       "state": "selangor",
       "city": null,
       "address": "Blok E (East Wing), Taylor's Lakeside Campus, No 1, Jalan Taylor's, 47500 Subang Jaya, Selangor",
-      "website": null,
+      "website": "https://www.taylors.edu.my",
       "phone": "03-5629 5000",
       "email": "registry@taylors.edu.my",
       "registration": {
@@ -6268,7 +6838,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -6304,12 +6876,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-01-26",
         "approval_end": "2027-01-25",
-        "rating": "Menyertai Berdaya Saing"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -6349,7 +6923,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -6373,10 +6948,28 @@
             "email"
           ],
           "evidence": "Register page 81, section KOLEJ SWASTA - SELANGOR, Bil. 57"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 4, Bil. 21: \"Kolej Beyond Four (Beyond Four College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2024-10-15",
+        "approval_end": "2025-10-14",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-cyberjaya-central",
@@ -6413,7 +7006,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -6435,10 +7029,28 @@
             "phone"
           ],
           "evidence": "Register page 81, section KOLEJ SWASTA - SELANGOR, Bil. 58"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 19, Bil. 36: \"Kolej Cyberjaya Central (Cyberjaya College Central)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-09-29",
+        "approval_end": "2027-09-28",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-nippon-designers-school-malaysia",
@@ -6452,7 +7064,7 @@
       "state": "selangor",
       "city": null,
       "address": "F-01-01, E2-01-01, E2-01-02 Tingkat 1, & E-02-06 Tingkat 2, Sunway Geo, Avenue, Jalan Lagoon Selatan, Sunway South Quay, Bandar, Sunway, 47500 Subang Jaya, Selangor",
-      "website": null,
+      "website": "https://www.nds.edu.my",
       "phone": "03 5650 5149",
       "email": "info@nds.edu.my",
       "registration": {
@@ -6476,7 +7088,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -6500,7 +7114,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-brickfields-asia",
@@ -6576,7 +7192,7 @@
       "international_approval": {
         "approval_start": "2025-07-02",
         "approval_end": "2027-07-01",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -6591,7 +7207,7 @@
       "state": "selangor",
       "city": null,
       "address": "C7 Centrepoint Business Park, Jalan Tanjung Keramat 26/35, Seksyen 26, 40400 Shah Alam, Selangor",
-      "website": null,
+      "website": "https://www.ttc.edu.my",
       "phone": "03- 58871550",
       "email": "info@ttc.edu.my",
       "registration": {
@@ -6617,7 +7233,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -6641,7 +7259,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-premier",
@@ -6717,7 +7337,7 @@
       "international_approval": {
         "approval_start": "2014-01-17",
         "approval_end": "2016-01-16",
-        "rating": "Tidak Menyertai 17.01.2014"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -6796,7 +7416,7 @@
       "international_approval": {
         "approval_start": "2026-03-06",
         "approval_end": "2027-03-05",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -6831,7 +7451,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -6854,21 +7475,39 @@
             "email"
           ],
           "evidence": "Register page 83, section KOLEJ SWASTA - SELANGOR, Bil. 64"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 19, Bil. 39: \"Kolej Mantissa\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-20",
+        "approval_end": "2027-12-19",
+        "rating": "MyQUEST 4 / Berdaya Maju"
+      }
     },
     {
-      "id": "my-pc-kolej-sri-i-g-1-blok-i-pusat-komersial-parklane-no-21-jalan-",
-      "name": "Kolej Sri I-G-1, Blok I, Pusat Komersial Parklane, No.21, Jalan SS7/26",
+      "id": "my-pc-kolej-sri",
+      "name": "Kolej Sri",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "selangor",
       "city": null,
-      "address": "47301 Petaling Jaya, Selangor",
+      "address": "I-G-1, Blok I, Pusat Komersial, Parklane, No.21, Jalan SS7/26, 47301 Petaling Jaya, Selangor",
       "website": "https://www.sri.college.edu.my",
       "phone": "03-62795588 / 03-62795689 / 03-62795665",
       "email": "info@sricollege.edu.my",
@@ -6883,6 +7522,7 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -6890,12 +7530,21 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 84: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -6904,6 +7553,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -6914,12 +7564,28 @@
             "email"
           ],
           "evidence": "Register page 84, section KOLEJ SWASTA - SELANGOR, Bil. 65"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 19, Bil. 40: \"Kolej Sri\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 84."
-      ]
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-06",
+        "approval_end": "2027-03-05",
+        "rating": "MyQUEST 3 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-unikop",
@@ -6993,7 +7659,7 @@
       "international_approval": {
         "approval_start": "2026-11-03",
         "approval_end": "2028-11-02",
-        "rating": "Menyertai Berdaya Saing"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -7252,7 +7918,7 @@
       "international_approval": {
         "approval_start": "2026-03-04",
         "approval_end": "2027-03-03",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -7285,7 +7951,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -7306,10 +7973,28 @@
             "phone"
           ],
           "evidence": "Register page 86, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 20, Bil. 43: \"Akademi HELP (HELP Academy)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-05-27",
+        "approval_end": "2027-05-26",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-iimat",
@@ -7387,7 +8072,7 @@
       "international_approval": {
         "approval_start": "2026-08-04",
         "approval_end": "2027-08-03",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -7530,7 +8215,7 @@
       "international_approval": {
         "approval_start": "2025-06-27",
         "approval_end": "2027-06-26",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -7609,7 +8294,7 @@
       "international_approval": {
         "approval_start": "2024-07-25",
         "approval_end": "2026-07-24",
-        "rating": "5 Berdaya Saing 25.07.2024"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -7683,7 +8368,7 @@
           "supports": [
             "international_students"
           ],
-          "evidence": "Active list page 20, Bil. 46: \"Institute of Technology)\""
+          "evidence": "Active list page 20, Bil. 46: \"Institut Teknologi DSH (DSH Institute of Technology)\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -7692,7 +8377,7 @@
       "international_approval": {
         "approval_start": "2026-02-27",
         "approval_end": "2027-02-26",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -7769,7 +8454,7 @@
       "international_approval": {
         "approval_start": "2026-01-06",
         "approval_end": "2028-01-05",
-        "rating": "MyQUEST 6 Berdaya Saing"
+        "rating": "MyQUEST 6 / Berdaya Saing"
       }
     },
     {
@@ -7846,7 +8531,7 @@
       "international_approval": {
         "approval_start": "2026-03-20",
         "approval_end": "2028-03-19",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -7925,7 +8610,7 @@
       "international_approval": {
         "approval_start": "2026-03-17",
         "approval_end": "2028-03-16",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -8010,7 +8695,7 @@
       "international_approval": {
         "approval_start": "2026-02-27",
         "approval_end": "2027-02-26",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -8043,7 +8728,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8064,12 +8750,30 @@
             "phone"
           ],
           "evidence": "Register page 90, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 14"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 4, Bil. 24: \"Kolej Antarabangsa Greencity\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
         "Registration period in the 2026-07-31 register ended on 2026-05-09; check the next register edition."
-      ]
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2022-06-30",
+        "approval_end": "2023-06-29",
+        "rating": "MyQUEST 5 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-mahsa-avenue",
@@ -8153,7 +8857,7 @@
       "international_approval": {
         "approval_start": "2026-12-20",
         "approval_end": "2028-12-19",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -8230,7 +8934,7 @@
       "international_approval": {
         "approval_start": "2026-11-03",
         "approval_end": "2028-11-02",
-        "rating": "Menyertai Tidak Menyertai"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -8268,7 +8972,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8290,10 +8995,28 @@
             "phone"
           ],
           "evidence": "Register page 91, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 17"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 4, Bil. 25: \"Kolej Meridian Saito (Meridian Saito College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2015-02-17",
+        "approval_end": "2017-02-16",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-travex",
@@ -8305,7 +9028,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "Lot 1.01, 1st Floor, Plaza First, Nationwide, No. 161, Jln Tun H.S., Lee, 50000 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.travexcollege.com",
       "phone": "03-20722673",
       "email": "inquiry@travexcollege.com",
       "registration": {
@@ -8329,7 +9052,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -8365,13 +9090,14 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Registration period in the 2026-07-31 register ended on 2026-05-02; check the next register edition."
+        "Registration period in the 2026-07-31 register ended on 2026-05-02; check the next register edition.",
+        "Website is a candidate from the register email domain; not yet confirmed."
       ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-01-16",
         "approval_end": "2027-01-15",
-        "rating": "MyQUEST 2 Berdaya Saing"
+        "rating": "MyQUEST 2 / Berdaya Saing"
       }
     },
     {
@@ -8446,7 +9172,7 @@
       "international_approval": {
         "approval_start": "2016-06-07",
         "approval_end": "2017-06-06",
-        "rating": "Tidak Menyertai 07.06.2016"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -8461,7 +9187,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "Tingkat 3 dan 4, Plaza Pandan, Jalan Perdana 4/1, Pandan Perdana, 55300 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.ypccollege.edu.my",
       "phone": "03-9283 3799",
       "email": "info@ypccollege.edu.my",
       "registration": {
@@ -8488,7 +9214,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -8524,12 +9252,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-01-05",
         "approval_end": "2028-01-04",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -8661,7 +9391,7 @@
           "supports": [
             "international_students"
           ],
-          "evidence": "Inactive list page 4, Bil. 27: \"Kolej Binary (City Campus) Kolej Sentral Metropolitan (Central Metropolitan College)\""
+          "evidence": "Inactive list page 4, Bil. 27: \"Kolej Binary (City Campus)\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -8670,7 +9400,7 @@
       "international_approval": {
         "approval_start": "2019-09-05",
         "approval_end": "2020-09-04",
-        "rating": "4 Berdaya Saing 05.09.2019"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -8772,7 +9502,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8794,10 +9525,28 @@
             "phone"
           ],
           "evidence": "Register page 93, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 24"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 4, Bil. 28: \"Kolej Sentral Metropolitan (Central Metropolitan College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2022-03-24",
+        "approval_end": "2024-03-23",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-ican",
@@ -8809,7 +9558,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "Level 10 & 11, Menara Maxisegar, Jalan Pandan Indah 4/2, Pandan, Indah, 55100 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.ican.edu.my",
       "phone": "03-42925088 /6088",
       "email": "enquiry@ican.edu.my",
       "registration": {
@@ -8835,7 +9584,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -8870,12 +9621,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-08-09",
         "approval_end": "2027-08-08",
-        "rating": "Menyertai Berdaya Maju"
+        "rating": "Tidak Menyertai / Berdaya Maju"
       }
     },
     {
@@ -8910,7 +9663,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8933,10 +9687,28 @@
             "email"
           ],
           "evidence": "Register page 94, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 26"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 21, Bil. 56: \"Kolej Islam Antarabangsa\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-09-23",
+        "approval_end": "2027-09-22",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-oneworld-hanxin",
@@ -9001,15 +9773,15 @@
       "notes": []
     },
     {
-      "id": "my-pc-kolej-methodist-kuala-lumpur-off-jalan-tun-sambanthan-4",
-      "name": "Kolej Methodist Kuala Lumpur Off Jalan Tun Sambanthan 4",
+      "id": "my-pc-kolej-methodist-kuala-lumpur",
+      "name": "Kolej Methodist Kuala Lumpur",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "kuala-lumpur",
       "city": null,
-      "address": "Brickfields, 50470 Kuala Lumpur",
+      "address": "Off Jalan Tun Sambanthan 4, Brickfields, 50470 Kuala Lumpur",
       "website": "https://www.mckl.edu.my",
       "phone": "03-2274 1851",
       "email": null,
@@ -9026,18 +9798,28 @@
         "Kolej MCKL (Pulau Pinang) Lebuhraya Pykett, 10400 George Town, Pulau Pinang"
       ],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
         "website",
-        "phone"
+        "phone",
+        "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 95: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -9046,6 +9828,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -9055,11 +9838,36 @@
             "phone"
           ],
           "evidence": "Register page 95, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 28"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 21, Bil. 57: \"Kolej Methodist Kuala Lumpur\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 95."
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-11-11",
+        "approval_end": "2027-11-10",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      },
+      "international_campus_approvals": [
+        {
+          "name": "Kampus Cawangan: Kolej MCKL (Pulau Pinang)",
+          "list": "active",
+          "approval_start": "2026-11-01",
+          "approval_end": "2028-10-31",
+          "rating": "MyQUEST 4 / Berdaya Saing"
+        }
       ]
     },
     {
@@ -9146,7 +9954,7 @@
       "international_approval": {
         "approval_start": "2025-08-08",
         "approval_end": "2026-08-07",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -9185,7 +9993,8 @@
         "names_alt",
         "state",
         "website",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9208,10 +10017,28 @@
             "phone"
           ],
           "evidence": "Register page 95, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 30"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 21, Bil. 59: \"Kolej Antarabangsa Moname (Moname International College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-07-14",
+        "approval_end": "2028-07-13",
+        "rating": "MyQUEST 3 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-muzik-antarabangsa",
@@ -9282,7 +10109,7 @@
           "supports": [
             "international_students"
           ],
-          "evidence": "Active list page 22, Bil. 60: \"Kolej Muzik Antarabangsa (ICOM) Kolej Pengajian Tinggi Raffles\""
+          "evidence": "Active list page 22, Bil. 60: \"Kolej Muzik Antarabangsa (ICOM)\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -9291,7 +10118,7 @@
       "international_approval": {
         "approval_start": "2025-10-20",
         "approval_end": "2027-10-19",
-        "rating": "Menyertai Berdaya Saing"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -9304,7 +10131,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "A-0-1B, A-1-1, A-1-2, A-1-3, A-1-4, A-, 2-1, A-2-2, A-2-3, A-2-4, A-7-1, A-7-2, Wisma HB, Megan Avenue II, Jalan Yap Kwan Seng, 50450 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.atc2u.edu.my",
       "phone": "03-20310266/012-5242102",
       "email": "enquiries@atc2u.edu.my",
       "registration": {
@@ -9328,9 +10155,12 @@
         "abbr",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -9351,10 +10181,30 @@
             "email"
           ],
           "evidence": "Register page 96, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 32"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 5, Bil. 29: \"Advance Tertiary College (ATC)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2020-08-21",
+        "approval_end": "2021-08-20",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-pengajian-tinggi-raffles",
@@ -9391,7 +10241,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9413,10 +10264,28 @@
             "phone"
           ],
           "evidence": "Register page 96, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 33"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 22, Bil. 61: \"Kolej Pengajian Tinggi Raffles (Raffles College of Higher Education)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-09-08",
+        "approval_end": "2028-09-07",
+        "rating": "MyQUEST 3 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-northern-kuala-lumpur",
@@ -9455,7 +10324,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9479,10 +10349,28 @@
             "email"
           ],
           "evidence": "Register page 97, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 34"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 22, Bil. 62: \"Kolej Antarabangsa Northern Kuala Lumpur (Northern Kuala Lumpur International College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-11-23",
+        "approval_end": "2026-11-22",
+        "rating": "Tidak Menyertai / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-queens",
@@ -9494,7 +10382,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "No. 2, Tingkat B, G, M, 1, 2 dan 5, Jalan Dewan Sultan Sulaiman 1, Off Jalan Tunku Abdul Rahman, Seksyen 41, 50300 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.queens.edu.my",
       "phone": "03-26928999",
       "email": "inquiry@queens.edu.my",
       "registration": {
@@ -9517,7 +10405,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -9540,7 +10430,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-sains-geospatial-dan-teknologi",
@@ -9616,7 +10508,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "No. 33-35, Bangunan Segi, Jalan, Hang Lekiu, 50100 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.segi.edu.my",
       "phone": "03-2070 2078",
       "email": "infokl@segi.edu.my",
       "registration": {
@@ -9643,7 +10535,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -9679,12 +10573,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-06-17",
         "approval_end": "2028-06-16",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -9722,7 +10618,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9744,10 +10641,28 @@
             "phone"
           ],
           "evidence": "Register page 98, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 38"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 22, Bil. 64: \"Kolej Antarabangsa Imperium (Imperium International College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-03-24",
+        "approval_end": "2027-03-23",
+        "rating": "MyQUEST 4 / Berdaya Maju"
+      }
     },
     {
       "id": "my-pc-kolej-seni-kreatif-snips",
@@ -9848,7 +10763,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9872,10 +10788,28 @@
             "email"
           ],
           "evidence": "Register page 99, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 40"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 5, Bil. 30: \"Kolej Seri Stamford (Seri Stamford College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2020-07-14",
+        "approval_end": "2022-07-13",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-space",
@@ -9953,7 +10887,7 @@
       "international_approval": {
         "approval_start": "2025-07-24",
         "approval_end": "2026-07-23",
-        "rating": "2 Berdaya Maju 24.07.2025"
+        "rating": "MyQUEST 2 / Berdaya Maju"
       }
     },
     {
@@ -9966,7 +10900,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "16,18 & 20, Jalan 1/137C Batu 5, Jalan Klang Lama, 58200 Kuala, Lumpur",
-      "website": null,
+      "website": "https://www.newton.edu.my",
       "phone": "03-7971 9229",
       "email": "registrar@newton.edu.my",
       "registration": {
@@ -9992,7 +10926,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -10027,12 +10963,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2022-06-21",
         "approval_end": "2024-06-20",
-        "rating": "5 Berdaya Saing 21.06.2022"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -10101,7 +11039,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "154-3-12 Kompleks Maluri, Jalan Jejaka, Taman Maluri, 55100 Kuala Lumpur",
-      "website": null,
+      "website": "https://www.cybernetics.edu.my",
       "phone": "03-92874881",
       "email": "corporate@cybernetics.edu.my",
       "registration": {
@@ -10122,9 +11060,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -10144,10 +11085,30 @@
             "email"
           ],
           "evidence": "Register page 100, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 44"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 22, Bil. 65: \"Kolej Teknologi Antarabangsa Cybernetics\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-07-24",
+        "approval_end": "2026-08-28",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-tmc",
@@ -10159,7 +11120,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "A-GR-1 Blok A, Menara Uncang, Emas, 85, Jalan Loke Yew 55200, Kuala Lumpur",
-      "website": null,
+      "website": "https://www.tmc.edu.my",
       "phone": "03-9282 1000 / 012-702 9822",
       "email": "admin@tmc.edu.my",
       "registration": {
@@ -10185,7 +11146,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -10220,12 +11183,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2012-12-24",
         "approval_end": "2014-12-23",
-        "rating": "Tidak Menyertai 24.12.2012"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -10416,7 +11381,7 @@
       "international_approval": {
         "approval_start": "2016-03-02",
         "approval_end": "2018-03-01",
-        "rating": "4 Berdaya Saing 02.03.2016"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -10429,7 +11394,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "No.6-M, 6-1, 6-2, 6-3, Jalan Tun, Sambanthan 3, Brickfields, 50470, Kuala Lumpur",
-      "website": null,
+      "website": "https://www.sdckl.edu.my",
       "phone": "03-51151199 / 03-92130505",
       "email": "admin@sdckl.edu.my",
       "registration": {
@@ -10452,9 +11417,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -10474,10 +11442,30 @@
             "email"
           ],
           "evidence": "Register page 101, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 49"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 5, Bil. 34: \"Kolej Abricks (Abricks College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2023-12-07",
+        "approval_end": "2024-12-06",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-meritus",
@@ -10489,7 +11477,7 @@
       "state": "kuala-lumpur",
       "city": null,
       "address": "Aras 6, No.44, Jalan Utusan (Jalan 6), Off Jalan Chan Sow Lin, 55200, Wilayah Persekutuan Kuala Lumpur",
-      "website": null,
+      "website": "https://www.merituscollege.edu.my",
       "phone": "03-2730 5025",
       "email": "admin@merituscollege.edu.my",
       "registration": {
@@ -10515,7 +11503,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -10550,12 +11540,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2016-09-05",
         "approval_end": "2018-09-04",
-        "rating": "Tidak Menyertai 05.09.2016"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -10866,7 +11858,7 @@
       "state": "perak",
       "city": null,
       "address": "No. 100 - 102, Jalan Abdul Razak, 30100 Ipoh, Perak",
-      "website": null,
+      "website": "https://www.taj.edu.my",
       "phone": "05-5286666",
       "email": "enquiry@taj.edu.my",
       "registration": {
@@ -10893,7 +11885,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -10929,12 +11923,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2015-11-16",
         "approval_end": "2016-11-15",
-        "rating": "Tidak Menyertai 16.11.2015"
+        "rating": "Tidak Menyertai / Tidak Menyertai"
       }
     },
     {
@@ -11071,7 +12067,7 @@
       "international_approval": {
         "approval_start": "2026-05-14",
         "approval_end": "2027-05-13",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -11084,7 +12080,7 @@
       "state": "perak",
       "city": null,
       "address": "4-6, Jalan Ali Pitchay, 30250 Ipoh, Perak",
-      "website": null,
+      "website": "https://www.keris.edu.my",
       "phone": "05-241 6666",
       "email": "admin@keris.edu.my",
       "registration": {
@@ -11107,7 +12103,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -11130,7 +12128,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-lake-view",
@@ -11229,7 +12229,8 @@
         "registration",
         "state",
         "website",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11251,10 +12252,28 @@
             "phone"
           ],
           "evidence": "Register page 104, section KOLEJ SWASTA - PERAK, Bil. 7"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 6, Bil. 40: \"Kolej Raudhah Bukit Merah\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2016-08-22",
+        "approval_end": "2018-08-21",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-pia",
@@ -11266,7 +12285,7 @@
       "state": "perak",
       "city": null,
       "address": "116K-3, Jalan Permaisuri Bainun, 30250 Ipoh, Perak",
-      "website": null,
+      "website": "https://www.pia.edu.my",
       "phone": "05-2555969",
       "email": "enquiries@pia.edu.my",
       "registration": {
@@ -11291,7 +12310,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -11314,7 +12335,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-poly-tech-mara-ipoh",
@@ -11384,7 +12407,7 @@
       "state": "perak",
       "city": null,
       "address": "No. 1, 3, 5, 7, 9 & 11, Persiaran SCI, 2/2, Sunway City Ipoh, 31150 Ipoh, Perak",
-      "website": null,
+      "website": "https://www.sunway.edu.my",
       "phone": "05-545 4398",
       "email": "infoipoh@sunway.edu.my",
       "registration": {
@@ -11409,7 +12432,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -11445,12 +12470,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-07-25",
         "approval_end": "2027-07-24",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -11583,7 +12610,7 @@
       "state": "perlis",
       "city": null,
       "address": "No. 12-24, Taman Haz Melati, 02400 Beseri, Perlis",
-      "website": null,
+      "website": "https://www.iptip.edu.my",
       "phone": "04-938 4801",
       "email": "info@iptip.edu.my",
       "registration": {
@@ -11607,7 +12634,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -11631,7 +12660,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-advance-tertiary-college-penang",
@@ -11833,7 +12864,7 @@
       "international_approval": {
         "approval_start": "2026-03-13",
         "approval_end": "2027-03-12",
-        "rating": "MyQUEST 4 Tidak Menyertai"
+        "rating": "MyQUEST 4 / Tidak Menyertai"
       }
     },
     {
@@ -11846,7 +12877,7 @@
       "state": "penang",
       "city": null,
       "address": "142-L, Level 4, Burmah Place, Jalan, Burmah, 10050 Georgetown, Pulau Pinang",
-      "website": null,
+      "website": "https://www.mvuc.edu.my",
       "phone": "04-2261295",
       "email": "admin@mvuc.edu.my",
       "registration": {
@@ -11873,7 +12904,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -11910,13 +12943,14 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Registration period in the 2026-07-31 register ended on 2024-07-26; check the next register edition."
+        "Registration period in the 2026-07-31 register ended on 2024-07-26; check the next register edition.",
+        "Website is a candidate from the register email domain; not yet confirmed."
       ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2023-09-20",
         "approval_end": "2024-09-19",
-        "rating": "2 Tidak Menyertai 20.09.2023"
+        "rating": "MyQUEST 2 / Tidak Menyertai"
       }
     },
     {
@@ -12057,7 +13091,7 @@
       "international_approval": {
         "approval_start": "2026-12-20",
         "approval_end": "2028-12-19",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -12070,7 +13104,7 @@
       "state": "penang",
       "city": null,
       "address": "No. 8-A, Lorong Amoy, 10050, Georgetown, Pulau Pinang",
-      "website": null,
+      "website": "https://www.equator.edu.my",
       "phone": "04-2281315 / 04-226 5116",
       "email": "info@equator.edu.my",
       "registration": {
@@ -12094,7 +13128,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -12125,16 +13161,18 @@
           "supports": [
             "international_students"
           ],
-          "evidence": "Active list page 23, Bil. 71: \"Kolej Equator (Equator College) Kolej Integrasi Perkembangan Kemahiran (IPK) (IPK College)\""
+          "evidence": "Active list page 23, Bil. 71: \"Kolej Equator (Equator College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-11-11",
         "approval_end": "2027-11-10",
-        "rating": "MyQUEST 6 Berdaya Saing"
+        "rating": "MyQUEST 6 / Berdaya Saing"
       }
     },
     {
@@ -12173,7 +13211,8 @@
         "abbr",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12196,10 +13235,28 @@
             "phone"
           ],
           "evidence": "Register page 109, section KOLEJ SWASTA - PULAU PINANG, Bil. 8"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 23, Bil. 72: \"Kolej Integrasi Perkembangan Kemahiran (IPK) (IPK College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-18",
+        "approval_end": "2027-12-17",
+        "rating": "MyQUEST 6 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-inti-antarabangsa-pulau-pinang",
@@ -12279,7 +13336,7 @@
       "international_approval": {
         "approval_start": "2025-12-21",
         "approval_end": "2027-02-20",
-        "rating": "MyQUEST 5 Berdaya Saing"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
@@ -12292,7 +13349,7 @@
       "state": "penang",
       "city": null,
       "address": "Bangunan Tahfiz, Kompleks Masjid, Negeri Pulau Pinang, Jalan Air Hitam, 11400 George Town, Pulau Pinang",
-      "website": null,
+      "website": "https://www.kitab.edu.my",
       "phone": "04-8272216 / 04-8381688",
       "email": "admin@kitab.edu.my",
       "registration": {
@@ -12317,7 +13374,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -12353,12 +13412,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2018-08-14",
         "approval_end": "2019-08-13",
-        "rating": "Berdaya Saing 14.08.2018"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -12396,7 +13457,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12418,10 +13480,28 @@
             "phone"
           ],
           "evidence": "Register page 110, section KOLEJ SWASTA - PULAU PINANG, Bil. 11"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 23, Bil. 74: \"Kolej Peninsula Georgetown (Peninsula College Georgetown)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-20",
+        "approval_end": "2026-12-19",
+        "rating": "Tidak Menyertai / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-kejururawatan-dan-sains-kesihatan-adventist",
@@ -12617,7 +13697,7 @@
       "state": "penang",
       "city": null,
       "address": "Tingkat 3, 17, 18, 19, 20 dan 21, NB, Tower, No. 5050, Jalan Bagan Luar, 12000 Butterworth, Pulau Pinang",
-      "website": null,
+      "website": "https://www.pidc.edu.my",
       "phone": "04-3325050",
       "email": "contact@pidc.edu.my",
       "registration": {
@@ -12644,7 +13724,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -12680,12 +13762,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-12-10",
         "approval_end": "2027-12-09",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -12718,7 +13802,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12739,10 +13824,28 @@
             "phone"
           ],
           "evidence": "Register page 112, section KOLEJ SWASTA - PULAU PINANG, Bil. 16"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 23, Bil. 76: \"Kolej SEGi Pulau Pinang\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-02-27",
+        "approval_end": "2028-02-26",
+        "rating": "MyQUEST 6 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-sentral-pulau-pinang",
@@ -12822,7 +13925,7 @@
       "international_approval": {
         "approval_start": "2025-05-21",
         "approval_end": "2027-06-20",
-        "rating": "MyQUEST 5 Tidak Menyertai"
+        "rating": "MyQUEST 5 / Tidak Menyertai"
       }
     },
     {
@@ -12899,7 +14002,7 @@
       "international_approval": {
         "approval_start": "2017-07-05",
         "approval_end": "2018-07-04",
-        "rating": "3 Berdaya Saing 05.07.2017"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -12912,7 +14015,7 @@
       "state": "penang",
       "city": null,
       "address": "Unit 3C-1-3, 3C-1-3A, 3C-1-5, 3H-1-1, 3H-1-2, 3H-1-3, 3H-1-3A, 3H-3A-1, 3H-, 3A-2, Straits Quay, Jalan Seri, Tanjung Pinang, Tanjong Tokong, 10470 George Town, Pulau Pinang",
-      "website": null,
+      "website": "https://www.toa.edu.my",
       "phone": "04-2103000",
       "email": "academic@toa.edu.my",
       "registration": {
@@ -12936,7 +14039,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -12971,12 +14076,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-09-23",
         "approval_end": "2028-09-22",
-        "rating": "Menyertai Berdaya Saing"
+        "rating": "Tidak Menyertai / Berdaya Saing"
       }
     },
     {
@@ -13154,16 +14261,16 @@
       "notes": []
     },
     {
-      "id": "my-pc-kolej-uniti-kota-bharu-alamat-baru-lot-1911-jalan-pantai",
-      "name": "Kolej UNITI Kota Bharu Alamat baru : Lot 1911, Jalan Pantai",
+      "id": "my-pc-kolej-uniti-kota-bharu",
+      "name": "Kolej UNITI Kota Bharu",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "kelantan",
       "city": null,
-      "address": "Cahaya Bulan, 15350 Kota Bharu, Kelantan",
-      "website": null,
+      "address": "Alamat baru : Lot 1911, Jalan Pantai, Cahaya Bulan, 15350 Kota Bharu, Kelantan",
+      "website": "https://www.kukb.edu.my",
       "phone": "09-7747449 / 7745451 / 7747450",
       "email": "info@kukb.edu.my",
       "registration": {
@@ -13179,6 +14286,7 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -13188,9 +14296,19 @@
         "email"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 114: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -13199,6 +14317,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -13212,7 +14331,7 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 114."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
@@ -13307,7 +14426,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13328,10 +14448,28 @@
             "phone"
           ],
           "evidence": "Register page 115, section KOLEJ SWASTA - KELANTAN, Bil. 5"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 6, Bil. 44: \"Kolej Poly-Tech MARA Kota Bharu\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2020-03-05",
+        "approval_end": "2022-03-04",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-teknologi-darulnaim",
@@ -13517,7 +14655,7 @@
       "state": "pahang",
       "city": null,
       "address": "B10, Mezzanine Floor, Jalan IM 3/13, BIM Point, Bandar Indera Mahkota, 25200 Kuantan, Pahang.",
-      "website": null,
+      "website": "https://www.widad.edu.my",
       "phone": "09-5737777",
       "email": "webmaster@widad.edu.my",
       "registration": {
@@ -13542,7 +14680,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -13565,7 +14705,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-yayasan-pahang",
@@ -13579,7 +14721,7 @@
       "state": "pahang",
       "city": null,
       "address": "Taman Gelora, Jalan Dato' Abdullah, 25050 Kuantan, Pahang",
-      "website": null,
+      "website": "https://www.kyp.edu.my",
       "phone": "09-3169900 / 017-9718068",
       "email": "information@kyp.edu.my",
       "registration": {
@@ -13605,7 +14747,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -13629,7 +14773,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-al-quran-terengganu-kampus-padang-midin",
@@ -13701,7 +14847,7 @@
       "state": "terengganu",
       "city": null,
       "address": "Jalan Sultan Sulaiman, Bandar Al, Muktafi Billah Shah, 23400 Dungun, Terengganu",
-      "website": null,
+      "website": "https://www.kolejketengah.edu.my",
       "phone": "09-8222861 / 011- 6254 8080",
       "email": "admin@kolejketengah.edu.my",
       "registration": {
@@ -13724,7 +14870,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -13747,7 +14895,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-unitar-kuala-terengganu",
@@ -13821,7 +14971,7 @@
       "state": "terengganu",
       "city": null,
       "address": "Kawasan Perindustrian Bukit Kor, 21600 Marang, Terengganu",
-      "website": null,
+      "website": "https://www.tesdec.edu.my",
       "phone": "09-6272222",
       "email": "info@tesdec.edu.my",
       "registration": {
@@ -13846,7 +14996,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -13869,7 +15021,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-msu-terengganu",
@@ -14007,20 +15161,20 @@
       "international_approval": {
         "approval_start": "2024-07-14",
         "approval_end": "2026-07-31",
-        "rating": "5 Berdaya Saing 14.07.2024"
+        "rating": "MyQUEST 5 / Berdaya Saing"
       }
     },
     {
-      "id": "my-pc-kolej-yayasan-islam-terengganu-kampus-binjai-jalan-air-putih",
-      "name": "Kolej Yayasan Islam Terengganu Kampus Binjai, Jalan Air Putih",
+      "id": "my-pc-kolej-yayasan-islam-terengganu",
+      "name": "Kolej Yayasan Islam Terengganu",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "terengganu",
       "city": null,
-      "address": "24000, Kemaman, Terengganu",
-      "website": null,
+      "address": "Kampus Binjai, Jalan Air Putih, 24000, Kemaman, Terengganu",
+      "website": "https://www.kyit.edu.my",
       "phone": "09 - 8503560 / 09 - 6300300",
       "email": "admin@kyit.edu.my",
       "registration": {
@@ -14036,6 +15190,7 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -14045,9 +15200,19 @@
         "email"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 119: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -14056,6 +15221,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -14069,19 +15235,19 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 119."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
-      "id": "my-pc-institut-sains-dan-pengurusan-tb-900-jalan-chong-thien-vun",
-      "name": "Institut Sains dan Pengurusan TB 900, Jalan Chong Thien Vun",
+      "id": "my-pc-institut-sains-dan-pengurusan",
+      "name": "Institut Sains dan Pengurusan",
       "abbr": null,
       "names_alt": [],
       "category": "private_college",
       "status": "registered",
       "state": "sabah",
       "city": null,
-      "address": "Mile 3, 91000 Tawau, Sabah",
+      "address": "TB 900, Jalan Chong Thien Vun, Mile 3, 91000 Tawau, Sabah",
       "website": null,
       "phone": "089-779 623",
       "email": null,
@@ -14096,17 +15262,27 @@
       "old_names": [],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name"
+          ],
+          "evidence": "Register page 120: first 1 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -14115,6 +15291,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -14123,12 +15300,28 @@
             "phone"
           ],
           "evidence": "Register page 120, section KOLEJ SWASTA - SABAH, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 6, Bil. 46: \"Institut Sains dan Pengurusan\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 120."
-      ]
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2020-01-07",
+        "approval_end": "2021-01-06",
+        "rating": "MyQUEST 4 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-institut-seni-sabah",
@@ -14210,7 +15403,7 @@
       "international_approval": {
         "approval_start": "2025-10-09",
         "approval_end": "2027-10-08",
-        "rating": "MyQUEST 4 Berdaya Maju"
+        "rating": "MyQUEST 4 / Berdaya Maju"
       }
     },
     {
@@ -14223,7 +15416,7 @@
       "state": "sabah",
       "city": null,
       "address": "KM10, Jalan Tuaran Bypass, 88450 Kota Kinabalu, Sabah",
-      "website": null,
+      "website": "https://www.institut-sinaran.edu.my",
       "phone": "088-492924 / 088-492925",
       "email": "enquiry@institut-sinaran.edu.my",
       "registration": {
@@ -14244,9 +15437,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -14266,10 +15462,30 @@
             "email"
           ],
           "evidence": "Register page 120, section KOLEJ SWASTA - SABAH, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 24, Bil. 80: \"Institut Sinaran\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-03-12",
+        "approval_end": "2027-03-11",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kinabalu-commercial-college",
@@ -14301,7 +15517,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14322,12 +15539,30 @@
             "phone"
           ],
           "evidence": "Register page 121, section KOLEJ SWASTA - SABAH, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 7, Bil. 47: \"Kinabalu Commercial College\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
         "Registration period in the 2026-07-31 register ended on 2019-12-31; check the next register edition."
-      ]
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2017-08-01",
+        "approval_end": "2018-07-31",
+        "rating": "MyQUEST 4 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-almacrest",
@@ -14341,7 +15576,7 @@
       "state": "sabah",
       "city": null,
       "address": "Suite 1-8-E2, E7-E14, 8th Floor CPS, Tower Centre Point Sabah, No. 1, Jalan Centre Point, 88000 Kota, Kinabalu, Sabah",
-      "website": null,
+      "website": "https://www.almacrest.edu.my",
       "phone": "088-312 223",
       "email": "admin@almacrest.edu.my",
       "registration": {
@@ -14363,9 +15598,12 @@
         "names_alt",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -14386,10 +15624,30 @@
             "email"
           ],
           "evidence": "Register page 121, section KOLEJ SWASTA - SABAH, Bil. 5"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 24, Bil. 81: \"Kolej Antarabangsa Almacrest (Almacrest International College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-29",
+        "approval_end": "2027-12-28",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-cyberjaya-kota-kinabalu",
@@ -14401,7 +15659,7 @@
       "state": "sabah",
       "city": null,
       "address": "Lot 33-40, Blok C, Plaza Juta, 4th, Mile, Jalan Tuaran – Likas, 89400, Kota Kinabalu, Sabah",
-      "website": null,
+      "website": "https://www.kk.cyberjaya.edu.my",
       "phone": "088-431025 / 088-431026 / 088-431035/ 088",
       "email": "inquiry@kk.cyberjaya.edu.my",
       "registration": {
@@ -14424,9 +15682,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -14446,10 +15707,30 @@
             "email"
           ],
           "evidence": "Register page 121, section KOLEJ SWASTA - SABAH, Bil. 6"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 24, Bil. 82: \"Kolej Cyberjaya Kota Kinabalu\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-07",
+        "approval_end": "2027-12-06",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-ati",
@@ -14461,7 +15742,7 @@
       "state": "sabah",
       "city": null,
       "address": "Tingkat 4 & Tingkat 6, Blok B & Blok, C, Bangunan UCSF, Off Jalan Mat, Salleh, Jalan Sanzac, 88100 Kota Kinabalu, Sabah",
-      "website": null,
+      "website": "https://www.ati.edu.my",
       "phone": "088-253731 / 088-253732",
       "email": "admin@ati.edu.my",
       "registration": {
@@ -14484,9 +15765,12 @@
         "registration",
         "state",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -14506,10 +15790,30 @@
             "email"
           ],
           "evidence": "Register page 121, section KOLEJ SWASTA - SABAH, Bil. 7"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 24, Bil. 83: \"Kolej ATI (ATI College)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-08",
+        "approval_end": "2027-12-07",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-unitar-kota-kinabalu",
@@ -14587,7 +15891,7 @@
       "international_approval": {
         "approval_start": "2025-01-10",
         "approval_end": "2027-01-09",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -14618,6 +15922,7 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
@@ -14626,10 +15931,19 @@
         "state",
         "phone"
       ],
-      "unverified_fields": [
-        "name"
-      ],
+      "unverified_fields": [],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "names_alt"
+          ],
+          "evidence": "Register page 122: first 3 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -14638,6 +15952,7 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
@@ -14650,9 +15965,7 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 122."
-      ]
+      "notes": []
     },
     {
       "id": "my-pc-kolej-inti-sabah",
@@ -14684,7 +15997,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14705,10 +16019,28 @@
             "phone"
           ],
           "evidence": "Register page 123, section KOLEJ SWASTA - SABAH, Bil. 10"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 24, Bil. 85: \"Kolej INTI Sabah\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2024-11-28",
+        "approval_end": "2026-11-27",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-i-systems-kota-kinabalu",
@@ -14798,7 +16130,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14819,12 +16152,30 @@
             "phone"
           ],
           "evidence": "Register page 123, section KOLEJ SWASTA - SABAH, Bil. 12"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 7, Bil. 48: \"Kolej Kiara (Kiara College)\""
         }
       ],
       "last_verified": "2026-12-15",
       "notes": [
         "Registration period in the 2026-07-31 register ended on 2025-12-31; check the next register edition."
-      ]
+      ],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2016-10-31",
+        "approval_end": "2017-10-31",
+        "rating": "MyQUEST 4 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-mahsa-kampus-sabah",
@@ -14836,7 +16187,7 @@
       "state": "sabah",
       "city": null,
       "address": "Lot C-100B, Lower Ground Floor , 1, Borneo Hypermall, Jalan Sulaiman, 88400 Kota Kinabalu, Sabah",
-      "website": null,
+      "website": "https://www.mahsa.edu.my",
       "phone": "088-448819 / 088-447082 / 088-447112",
       "email": "infosabah@mahsa.edu.my",
       "registration": {
@@ -14859,7 +16210,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -14882,7 +16235,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-msu-sabah",
@@ -14919,7 +16274,8 @@
         "registration",
         "names_alt",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14941,10 +16297,28 @@
             "phone"
           ],
           "evidence": "Register page 124, section KOLEJ SWASTA - SABAH, Bil. 14"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 24, Bil. 86: \"Kolej MSU Sabah (MSU College Sabah)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-06-24",
+        "approval_end": "2028-06-23",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-sidma",
@@ -14956,7 +16330,7 @@
       "state": "sabah",
       "city": null,
       "address": "No. 6-10, Blok B dan No 11-15, Blok C, Aras Bawah, 1,2 dan 3, Bundusan Commercial Centre 2, Penampang, 88300 Kota Kinabalu, Sabah",
-      "website": null,
+      "website": "https://www.sidma.edu.my",
       "phone": "088-712560/ 088-732000/ 088-732012/ 088-7",
       "email": "info@sidma.edu.my",
       "registration": {
@@ -14982,7 +16356,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -15017,25 +16393,29 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-07-07",
         "approval_end": "2027-07-06",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
-      "id": "my-pc-kolej-teknologi-yayasan-sabah-kampus-induk-sembulan-jalan-ib",
-      "name": "Kolej Teknologi Yayasan Sabah Kampus Induk Sembulan, Jalan Ibu",
+      "id": "my-pc-kolej-teknologi-yayasan-sabah",
+      "name": "Kolej Teknologi Yayasan Sabah",
       "abbr": null,
-      "names_alt": [],
+      "names_alt": [
+        "Yayasan Sabah College of Technology"
+      ],
       "category": "private_college",
       "status": "registration_expired",
       "state": "sabah",
       "city": null,
-      "address": "Pejabat JKR, Off Jalan Mat Salleh, Sembulan, 88100 Kota Kinabalu, Sabah",
-      "website": null,
+      "address": "Kampus Induk Sembulan, Jalan Ibu, Pejabat JKR, Off Jalan Mat Salleh, Sembulan, 88100 Kota Kinabalu, Sabah",
+      "website": "https://www.ktys.edu.my",
       "phone": "088-239639",
       "email": "info@ktys.edu.my",
       "registration": {
@@ -15051,18 +16431,31 @@
       ],
       "campuses_listed": [],
       "verified_fields": [
+        "name",
         "category",
         "status",
         "address",
         "registration",
+        "names_alt",
         "state",
         "phone",
         "email"
       ],
       "unverified_fields": [
-        "name"
+        "website"
       ],
       "sources": [
+        {
+          "id": "name-review",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Manual review of the register row layout",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "names_alt"
+          ],
+          "evidence": "Register page 125: first 3 line(s) of column 1 form the name; data/research/review/register_name_review.json"
+        },
         {
           "id": "jpt_register",
           "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
@@ -15071,10 +16464,12 @@
           "retrieved": "2026-12-15",
           "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
           "supports": [
+            "name",
             "category",
             "status",
             "address",
             "registration",
+            "names_alt",
             "state",
             "phone",
             "email"
@@ -15085,7 +16480,7 @@
       "last_verified": "2026-12-15",
       "notes": [
         "Registration period in the 2026-07-31 register ended on 2026-05-01; check the next register edition.",
-        "Name read from the register may include address text (PDF columns overlap); confirm on register page 125."
+        "Website is a candidate from the register email domain; not yet confirmed."
       ]
     },
     {
@@ -15156,7 +16551,7 @@
       "state": "sarawak",
       "city": null,
       "address": "No. 2, Upper Lanang Road, 96000 Sibu, Sarawak",
-      "website": null,
+      "website": "https://www.sma.edu.my",
       "phone": "084-216799",
       "email": "info@sma.edu.my",
       "registration": {
@@ -15182,7 +16577,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -15206,7 +16603,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-institut-methodist-pilley",
@@ -15284,7 +16683,7 @@
       "international_approval": {
         "approval_start": "2026-01-06",
         "approval_end": "2028-01-05",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -15299,7 +16698,7 @@
       "state": "sarawak",
       "city": null,
       "address": "Lot 2764 (Tingkat 1), Lot 2765 (Tingkat Bawah dan 1), Lot 2766 (Tingkat 1), Blok 10, Jalan Tun Ahmad Zaidi, Adruce, 93150 Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.rccsrwk.edu.my",
       "phone": "082-242411",
       "email": "info@rccsrwk.edu.my",
       "registration": {
@@ -15326,7 +16725,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -15363,13 +16764,14 @@
       ],
       "last_verified": "2026-12-15",
       "notes": [
-        "Registration period in the 2026-07-31 register ended on 2023-08-15; check the next register edition."
+        "Registration period in the 2026-07-31 register ended on 2023-08-15; check the next register edition.",
+        "Website is a candidate from the register email domain; not yet confirmed."
       ],
       "international_students": "approval_inactive",
       "international_approval": {
         "approval_start": "2023-03-08",
         "approval_end": "2024-03-07",
-        "rating": "4 Tidak Menyertai 08.03.2023"
+        "rating": "MyQUEST 4 / Tidak Menyertai"
       }
     },
     {
@@ -15404,7 +16806,8 @@
         "state",
         "website",
         "phone",
-        "email"
+        "email",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15427,10 +16830,28 @@
             "email"
           ],
           "evidence": "Register page 127, section KOLEJ SWASTA - SARAWAK, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 25, Bil. 89: \"Institut Teknologi RIAM\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-02-27",
+        "approval_end": "2028-02-26",
+        "rating": "MyQUEST 5 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-fajar",
@@ -15463,7 +16884,8 @@
         "registration",
         "state",
         "website",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15485,10 +16907,28 @@
             "phone"
           ],
           "evidence": "Register page 127, section KOLEJ SWASTA - SARAWAK, Bil. 5"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 25, Bil. 90: \"Kolej Antarabangsa Fajar\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-25",
+        "approval_end": "2027-06-24",
+        "rating": "MyQUEST 4 / Berdaya Saing"
+      }
     },
     {
       "id": "my-pc-kolej-antarabangsa-fame",
@@ -15502,7 +16942,7 @@
       "state": "sarawak",
       "city": null,
       "address": "Lot 7691, Lot 16, Kuching Centre, Land District, Off Jalan Song, 93350, Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.fame.edu.my",
       "phone": "082-285777",
       "email": "enquiries@fame.edu.my",
       "registration": {
@@ -15529,7 +16969,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -15565,12 +17007,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2025-12-14",
         "approval_end": "2027-12-13",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -15643,7 +17087,7 @@
       "state": "sarawak",
       "city": null,
       "address": "Lot 51 (Tkt Bawah, 1, 2 dan 3), Blok 218, NNLD Jalan Stapok, Jalan Batu Kawah Junction, 93250 Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.kch.cyberjaya.edu.my",
       "phone": "082-688777",
       "email": "inquiry@kch.cyberjaya.edu.my",
       "registration": {
@@ -15670,7 +17114,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -15706,12 +17152,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-03-08",
         "approval_end": "2028-03-07",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -15806,7 +17254,8 @@
         "address",
         "registration",
         "state",
-        "phone"
+        "phone",
+        "international_students"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15827,10 +17276,28 @@
             "phone"
           ],
           "evidence": "Register page 128, section KOLEJ SWASTA - SARAWAK, Bil. 10"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 25, Bil. 93: \"Kolej IBS\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-23",
+        "approval_end": "2027-12-22",
+        "rating": "MyQUEST 6 / Tidak Menyertai"
+      }
     },
     {
       "id": "my-pc-kolej-i-systems-kuching",
@@ -15908,7 +17375,7 @@
       "international_approval": {
         "approval_start": "2026-08-21",
         "approval_end": "2027-08-20",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
@@ -16045,7 +17512,7 @@
       "international_approval": {
         "approval_start": "2025-11-16",
         "approval_end": "2027-11-15",
-        "rating": "MyQUEST 4 Berdaya Saing"
+        "rating": "MyQUEST 4 / Berdaya Saing"
       }
     },
     {
@@ -16058,7 +17525,7 @@
       "state": "sarawak",
       "city": null,
       "address": "Lot 243, 245, 246, 247, 248 dan 251, Seksyen 8, KTLD, Jalan Haji Taha, dan, Lot 11, 12, 13 dan 14, Seksyen 13, KTLD, Jalan Datuk Ajibah Bol, 93400 Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.satt.edu.my",
       "phone": "082-230586",
       "email": "admin@satt.edu.my",
       "registration": {
@@ -16081,7 +17548,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -16104,7 +17573,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-segi-sarawak",
@@ -16116,7 +17587,7 @@
       "state": "sarawak",
       "city": null,
       "address": "211, Jalan Bukit Mata Kuching, 93100 Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.segi.edu.my",
       "phone": "082-252 566",
       "email": "infoswk@segi.edu.my",
       "registration": {
@@ -16140,7 +17611,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -16175,12 +17648,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-02-19",
         "approval_end": "2028-02-18",
-        "rating": "MyQUEST 6 Berdaya Saing"
+        "rating": "MyQUEST 6 / Berdaya Saing"
       }
     },
     {
@@ -16261,7 +17736,7 @@
       "state": "sarawak",
       "city": null,
       "address": "No.1, Plaza Song, Lot 12168, Blok 16, KCLD, Jalan Tun Jugah, 93350 Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.swck.edu.my",
       "phone": "082-451221",
       "email": "info@swck.edu.my",
       "registration": {
@@ -16285,7 +17760,9 @@
         "phone",
         "email"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -16309,7 +17786,9 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ]
     },
     {
       "id": "my-pc-kolej-teknologi-sarawak",
@@ -16321,7 +17800,7 @@
       "state": "sarawak",
       "city": null,
       "address": "Kompleks Kebajikan Laila Taib, (PERYATIM), Lot 459, Block 14, Jalan Sultan Tengah, Petra Jaya, 93050 Kuching, Sarawak",
-      "website": null,
+      "website": "https://www.tcs.edu.my",
       "phone": "082-444999",
       "email": "info@tcs.edu.my",
       "registration": {
@@ -16347,7 +17826,9 @@
         "email",
         "international_students"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "website"
+      ],
       "sources": [
         {
           "id": "jpt_register",
@@ -16382,12 +17863,14 @@
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [],
+      "notes": [
+        "Website is a candidate from the register email domain; not yet confirmed."
+      ],
       "international_students": "approved",
       "international_approval": {
         "approval_start": "2026-12-28",
         "approval_end": "2028-12-27",
-        "rating": "MyQUEST 3 Berdaya Saing"
+        "rating": "MyQUEST 3 / Berdaya Saing"
       }
     },
     {
