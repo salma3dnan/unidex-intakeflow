@@ -29,3 +29,13 @@ def test_validator_rejects_unsourced_or_unlabelled_values():
     assert any('not supported' in e for e in validate_record({**base, 'website': 'https://x.edu.my', 'verified_fields': ['name', 'category', 'website']}))
     assert any('unknown state' in e for e in validate_record({**base, 'state': 'atlantis', 'unverified_fields': ['state']}))
     assert any('source is required' in e for e in validate_record({**base, 'sources': []}))
+
+
+def test_private_register_import_keeps_no_personal_contacts():
+    reg = json.loads((ROOT / 'research_inputs' / 'jpt_2026-07' / 'register.json').read_text(encoding='utf-8'))
+    assert reg and all('c3' not in e for e in reg)          # chief-executive column dropped
+    recs = [r for r in validate_all()[0] if r['category'].startswith('private') or r['category'] == 'foreign_branch_campus']
+    assert len(recs) == len(reg)
+    for r in recs:
+        assert not any(k in r for k in ('chief_executive', 'ceo', 'ceo_phone'))
+        assert r['registration']['register_edition'] == '2026-07-31'

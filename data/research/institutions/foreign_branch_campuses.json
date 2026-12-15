@@ -1,0 +1,759 @@
+{
+  "category": "foreign_branch_campus",
+  "reference_list": "mohe_private_hei_register",
+  "institutions": [
+    {
+      "id": "my-bc-newcastle-university-medicine-malaysia",
+      "name": "Newcastle University Medicine Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "johor",
+      "city": null,
+      "address": "1, Jalan Sarjana 1, Kota Ilmu, Educity@Iskandar, 79200 Iskandar, Puteri, Johor",
+      "website": null,
+      "phone": "07-5553800",
+      "email": "provost.office@newcastle.edu.my",
+      "registration": {
+        "start": "2024-03-10",
+        "end": "2029-03-09",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 1,
+        "register_page": 31
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 1"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-bc-university-of-reading-malaysia-ptd-154972-persiaran-graduan",
+      "name": "University of Reading Malaysia PTD 154972, Persiaran Graduan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "johor",
+      "city": null,
+      "address": "Kota Ilmu, 79200 Iskandar Puteri, Johor",
+      "website": null,
+      "phone": "07-23456789",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-07-31",
+        "end": "2028-07-30",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 2,
+        "register_page": 31
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 2"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 31."
+      ]
+    },
+    {
+      "id": "my-bc-university-of-southampton-malaysia",
+      "name": "University of Southampton Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "johor",
+      "city": null,
+      "address": "C0301, C0302, C0401, Blok C Eko, Galleria, Jalan Eko Botani 3, Taman, Eko Botani, 79100 Johor",
+      "website": null,
+      "phone": "07-5602560",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2026-10-31",
+        "end": "2031-10-30",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 3,
+        "register_page": 31
+      },
+      "old_names": [
+        "University of Southampton Malaysia Campus (USMC)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 3"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-bc-monash-university-malaysia",
+      "name": "Monash University Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Lagoon Selatan, Bandar, Sunway, 47500 Petaling Jaya, Selangor",
+      "website": null,
+      "phone": "03-55146000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-03-20",
+        "end": "2030-03-19",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 4,
+        "register_page": 32
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 10, Bil. 4: \"Monash University Malaysia\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-01-28",
+        "approval_end": "2028-01-27",
+        "rating": "SETARA 6 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-bc-university-of-nottingham-malaysia",
+      "name": "University of Nottingham Malaysia",
+      "abbr": "UNM",
+      "names_alt": [
+        "Universiti Nottingham Malaysia"
+      ],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Broga, 43500 Semenyih, Selangor",
+      "website": "https://www.nottingham.edu.my",
+      "phone": "03-8924 8000",
+      "email": "enquiries@nottingham.edu.my",
+      "registration": {
+        "start": "2025-08-19",
+        "end": "2030-08-18",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 5,
+        "register_page": 32
+      },
+      "old_names": [
+        "The University of Nottingham Malaysia Campus (UNIM)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "names_alt",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "names_alt",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 5"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 10, Bil. 5: \"University of Nottingham Malaysia (UNM) (Universiti Nottingham Malaysia)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2024-12-11",
+        "approval_end": "2026-12-10",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-bc-universiti-xiamen-malaysia",
+      "name": "Universiti Xiamen Malaysia",
+      "abbr": null,
+      "names_alt": [
+        "Xiamen University Malaysia"
+      ],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Sunsuria, Bandar Sunsuria, 43900 Sepang, Selangor",
+      "website": null,
+      "phone": "03-8800 6800",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-11-13",
+        "end": "2030-11-12",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 6,
+        "register_page": 32
+      },
+      "old_names": [
+        "Xiamen University Malaysia Campus"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 6"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 11, Bil. 6: \"Universiti Xiamen Malaysia (Xiamen University Malaysia)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-16",
+        "approval_end": "2027-06-15",
+        "rating": "Menyertai Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-bc-university-of-tsukuba-malaysia",
+      "name": "University of Tsukuba, Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Tingkat 5, 6, 7, 8, 12, 14 dan 16, Wisma R&D Universiti Malaya, Jalan Pantai Baharu, 59100 Kuala Lumpur",
+      "website": null,
+      "phone": "03-2246-3356",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-08-16",
+        "end": "2029-08-15",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 7,
+        "register_page": 32
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 7"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 32."
+      ]
+    },
+    {
+      "id": "my-bc-heriot-watt-university-malaysia",
+      "name": "Heriot-Watt University Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "putrajaya",
+      "city": null,
+      "address": "No. 1, Jalan Venna P5/2, Presint 5, 62200 Putrajaya",
+      "website": null,
+      "phone": "03-8894 3821 / 03-8894 3876",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-09-25",
+        "end": "2027-09-24",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 8,
+        "register_page": 32
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 8"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-bc-royal-college-of-surgeons-in-ireland-and-university-college-",
+      "name": "Royal College of Surgeons In Ireland and University College Dublin Malaysia Campus",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": null,
+      "city": null,
+      "address": "Tingkat 2B, Tingkat 8 dan Tingkat, 11B, No.54, Jalan Sultan Ahmad, Shah, 10050 Georgetown, Pulau, Pinang",
+      "website": null,
+      "phone": "04-2171999",
+      "email": "enquiry@rumc.edu.my",
+      "registration": {
+        "start": "2023-03-09",
+        "end": "2028-03-08",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 9,
+        "register_page": 33
+      },
+      "old_names": [
+        "Kolej Perubatan Pulau Pinang"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 9"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 33."
+      ]
+    },
+    {
+      "id": "my-bc-swinburne-university-of-technology-sarawak-campus",
+      "name": "Swinburne University of Technology Sarawak Campus",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "sarawak",
+      "city": null,
+      "address": "Jalan Simpang Tiga, 93350 Kuching, Sarawak",
+      "website": "https://www.swinburne.edu.my",
+      "phone": "082-415353",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-06-05",
+        "end": "2029-06-04",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 10,
+        "register_page": 33
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 10"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_campus_approvals": [
+        {
+          "name": "Swinburne University of Technology Sarawak Campus",
+          "list": "active",
+          "approval_start": "2026-11-19",
+          "approval_end": "2028-11-18",
+          "rating": "SETARA 5 Berdaya Saing"
+        }
+      ]
+    },
+    {
+      "id": "my-bc-curtin-university-malaysia",
+      "name": "Curtin University, Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "foreign_branch_campus",
+      "status": "registered",
+      "state": "sarawak",
+      "city": null,
+      "address": "CDT 250, 98009 Miri Sarawak",
+      "website": null,
+      "phone": "085-630100",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-09-17",
+        "end": "2027-09-16",
+        "register_edition": "2026-07-31",
+        "register_section": "KAMPUS CAWANGAN LUAR NEGERI",
+        "register_bil": 11,
+        "register_page": 33
+      },
+      "old_names": [
+        "Curtin University, Sarawak Malaysia"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 11"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 11, Bil. 11: \"Curtin University, Malaysia\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 33."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2024-12-01",
+        "approval_end": "2026-11-30",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    }
+  ]
+}

@@ -4,16 +4,15 @@
     {
       "id": "R1",
       "what": "Official reference lists",
-      "status": "in_progress",
+      "status": "done",
       "done": [
         "20 public universities (MOHE)",
         "36 polytechnics (MOHE/JPPKK)",
-        "104 community colleges from the JPPKK directory (UPU says 106; gap of 2 recorded)"
+        "104 community colleges from the JPPKK directory (UPU says 106; gap of 2 recorded)",
+        "358 private HEIs from the JPT register of 31 Jul 2026 (65 universities, 11 foreign branch campuses, 39 university colleges, 243 colleges)",
+        "KDN international-student approval lists (31 Jul 2026, updated 20 Aug 2026): 278 rows; 183 matched; 135 institutions with active approval"
       ],
-      "next": [
-        "private HEI register (JPT, blocked - owner download)",
-        "KDN-approved list for international students (JPT, blocked - owner download)"
-      ]
+      "next": []
     },
     {
       "id": "R2",
@@ -52,14 +51,6 @@
   ],
   "blockers": [
     {
-      "what": "Private HEI register (Senarai Daftar IPTS, 31 Julai 2026)",
-      "detail": "Hosted on Google Drive; robots.txt disallows automated fetching. Owner to download the PDF from the JPT page and add it to research_inputs/."
-    },
-    {
-      "what": "KDN approval list (IPTS allowed to enrol international students)",
-      "detail": "Same Google Drive source; same owner action."
-    },
-    {
       "what": "EMGS MyCAS institution directory",
       "detail": "mycas.educationmalaysia.gov.my/institutions.html currently returns no results; not usable as a source."
     },
@@ -70,6 +61,15 @@
     {
       "what": "Community college count",
       "detail": "JPPKK directory lists 104 entries; UPUOnline 2026 FAQ states 106. Two colleges not yet identified."
+    },
+    {
+      "what": "Private HEI name review",
+      "detail": "24 names in the register PDF share a line with address text; marked unverified with the register page to check."
+    },
+    {
+      "what": "Unmatched KDN approval rows",
+      "detail": "95 rows in reference_lists/kdn_international_approval_2026_07.json have no confident match (page breaks, campus names); international status for those is not set."
     }
-  ]
+  ],
+  "task_queue": []
 }

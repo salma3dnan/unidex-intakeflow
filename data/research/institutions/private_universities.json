@@ -1,0 +1,4962 @@
+{
+  "category": "private_university",
+  "reference_list": "mohe_private_hei_register",
+  "institutions": [
+    {
+      "id": "my-pu-raffles-university",
+      "name": "Raffles University",
+      "abbr": "RU",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "johor",
+      "city": null,
+      "address": "G-05, Medini 7, Jalan Medini Sentral, 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor",
+      "website": "https://www.raffles-university.edu.my",
+      "phone": "07-5352515",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2021-10-31",
+        "end": "2026-10-30",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - JOHOR",
+        "register_bil": 1,
+        "register_page": 1
+      },
+      "old_names": [
+        "Raffles University Iskandar"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 1, section UNIVERSITI SWASTA - JOHOR, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 1, Bil. 1: \"Raffles University (RU)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-08-09",
+        "approval_end": "2027-08-08",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-metropolitan-asia",
+      "name": "Universiti Metropolitan Asia",
+      "abbr": null,
+      "names_alt": [
+        "Asia Metropolitan University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Level 11, Menara Summit, Persiaran, Kewajipan USJ 1, UEP Subang Jaya, 47600 Subang Jaya, Selangor",
+      "website": null,
+      "phone": "03-90805888",
+      "email": "info@amu.edu.my",
+      "registration": {
+        "start": "2022-10-16",
+        "end": "2027-10-15",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - JOHOR",
+        "register_bil": 2,
+        "register_page": 1
+      },
+      "old_names": [],
+      "campuses_listed": [
+        "Universiti Metropolitan Asia Kampus Cyberjaya (Asia Metropolitan University, Cyberjaya Campus), Unit 3, Level 1, Tower Block University of Cyberjaya, Persiaran Bestari, 63000 Cyberjaya, Selangor"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 1, section UNIVERSITI SWASTA - JOHOR, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 4, Bil. 39: \"Universiti Metropolitan Asia (Asia Metropolitan University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Listed under the JOHOR section of the register, but the address is in selangor."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-01-28",
+        "approval_end": "2028-01-27",
+        "rating": "SETARA 4 Berdaya Maju"
+      },
+      "international_campus_approvals": [
+        {
+          "name": "Universiti Metropolitan Asia Kampus Cyberjaya (Asia Metropolitan University, Cyberjaya Campus)",
+          "list": "active",
+          "approval_start": "2025-12-23",
+          "approval_end": "2026-12-22",
+          "rating": "SETARA 4 Berdaya Maju"
+        }
+      ]
+    },
+    {
+      "id": "my-pu-universiti-islam-melaka",
+      "name": "Universiti Islam Melaka",
+      "abbr": "UNIMEL",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "melaka",
+      "city": null,
+      "address": "Batu 28, Kuala Sungai Baru, 78200, Alor Gajah, Melaka.",
+      "website": null,
+      "phone": "06-3878382",
+      "email": "info@unimel.edu.my",
+      "registration": {
+        "start": "2022-02-10",
+        "end": "2027-02-09",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - MELAKA",
+        "register_bil": 1,
+        "register_page": 2
+      },
+      "old_names": [
+        "Universiti Melaka (UNIMEL) (University of Melaka))"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 2, section UNIVERSITI SWASTA - MELAKA, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 1, Bil. 4: \"Universiti Islam Melaka (UNIMEL)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-10-09",
+        "approval_end": "2026-10-08",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-mila-university",
+      "name": "MILA University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "No.1, Persiaran MIU, 71800 Nilai, Negeri Sembilan",
+      "website": null,
+      "phone": "06-7989200 / 06-7989203 / 016-6029942",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-10-20",
+        "end": "2030-10-19",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+        "register_bil": 1,
+        "register_page": 3
+      },
+      "old_names": [
+        "Manipal International University (MIU), Malaysia"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 1, Bil. 8: \"MILA University\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-02-24",
+        "approval_end": "2027-02-23",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-antarabangsa-inti",
+      "name": "Universiti Antarabangsa INTI",
+      "abbr": null,
+      "names_alt": [
+        "INTI International University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "Persiaran Perdana BBN, Putra Nilai, Bandar Baru Nilai, 71800 Nilai, Negeri Sembilan",
+      "website": "https://www.newinti.edu.my",
+      "phone": "06-7982000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-05-27",
+        "end": "2030-05-26",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+        "register_bil": 2,
+        "register_page": 3
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 1, Bil. 9: \"Universiti Antarabangsa INTI (INTI International University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-09-01",
+        "approval_end": "2027-08-31",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-nilai",
+      "name": "Universiti Nilai",
+      "abbr": null,
+      "names_alt": [
+        "Nilai University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "No. 1, Persiaran Universiti, Putra, Nilai, 71800, Nilai, Negeri Sembilan",
+      "website": null,
+      "phone": "060-850 2338",
+      "email": "enquiry@nilai.edu.my",
+      "registration": {
+        "start": "2022-07-30",
+        "end": "2027-07-29",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+        "register_bil": 3,
+        "register_page": 3
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 10: \"Universiti Nilai (Nilai University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-05-11",
+        "approval_end": "2027-05-10",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-kpj-healthcare",
+      "name": "Universiti KPJ Healthcare",
+      "abbr": null,
+      "names_alt": [
+        "KPJ Healthcare University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "Lot PT 17010, Persiaran Seriemas, Kota Seriemas, 71800 Nilai, Negeri, Sembilan",
+      "website": null,
+      "phone": "06-726 9129",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2026-06-06",
+        "end": "2031-06-05",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+        "register_bil": 4,
+        "register_page": 3
+      },
+      "old_names": [
+        "Kolej Universiti KPJ Healthcare (KPJ Healthcare University College)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 11: \"Universiti KPJ Healthcare (KPJ Healthcare University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-11-23",
+        "approval_end": "2027-11-22",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-enforcement-leadership-and-management-university",
+      "name": "Enforcement, Leadership and Management University",
+      "abbr": "ELMU",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "Persiaran Timur 1, Bandar Enstek, 71760 Nilai, Negeri Sembilan",
+      "website": null,
+      "phone": "06-733 2800",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-02-21",
+        "end": "2029-02-20",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - NEGERI SEMBILAN",
+        "register_bil": 5,
+        "register_page": 4
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [
+        "abbr",
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 4, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 5"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 12: \"Enforcement, Leadership and Management University (ELMU) Universiti UCSI Kampus\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 4."
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-07",
+        "approval_end": "2027-03-06",
+        "rating": "Menyertai Tidak Menyertai"
+      }
+    },
+    {
+      "id": "my-pu-asia-e-university",
+      "name": "Asia e University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Wisma Subang Jaya, No.106, Jalan SS 15/4, 47500 Subang Jaya, Selangor",
+      "website": null,
+      "phone": "03-2785 0000",
+      "email": "enquiries@aeu.edu.my",
+      "registration": {
+        "start": "2023-10-18",
+        "end": "2028-10-17",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 1,
+        "register_page": 4
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 4, section UNIVERSITI SWASTA - SELANGOR, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 14: \"Asia e University (AeU)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-07-30",
+        "approval_end": "2027-07-29",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-binary-university-of-management-and-entrepreneurship",
+      "name": "Binary University of Management and Entrepreneurship",
+      "abbr": "BUME",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "No.1, IOI Business Park, Persiaran, Puchong Jaya Selatan, 47100, Puchong, Selangor",
+      "website": null,
+      "phone": "03-80706590",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-08-01",
+        "end": "2027-07-31",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 2,
+        "register_page": 4
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 4, section UNIVERSITI SWASTA - SELANGOR, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 15: \"Binary University of Management and Entrepreneurship (BUME) City University\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2024-10-15",
+        "approval_end": "2026-10-14",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-city-university",
+      "name": "City University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Menara City U, No. 8, Jalan 51A/223, 46100 Petaling Jaya, Selangor",
+      "website": null,
+      "phone": "03-79491600",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2026-11-08",
+        "end": "2031-11-07",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 3,
+        "register_page": 4
+      },
+      "old_names": [],
+      "campuses_listed": [
+        "City University Kampus Johor Bharu (City University Johor Bharu Campus) PTD 233403, Jalan Bakar Batu, Kota Southkey, 80150 Johor Bharu"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 4, section UNIVERSITI SWASTA - SELANGOR, Bil. 3"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_campus_approvals": [
+        {
+          "name": "City University Kampus Johor Bharu (City University Johor Bharu Campus)",
+          "list": "active",
+          "approval_start": "2025-11-01",
+          "approval_end": "2027-10-31",
+          "rating": "SETARA 4 Berdaya Saing"
+        }
+      ]
+    },
+    {
+      "id": "my-pu-malaysia-university-of-science-and-technology",
+      "name": "Malaysia University of Science and Technology",
+      "abbr": "MUST",
+      "names_alt": [
+        "Universiti Sains dan Teknologi Malaysia"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Block B, Encorp Strand Garden, Office, No. 12, Jalan PJU 5/1, Kota, Damansara, 47810 Petaling Jaya, Selangor",
+      "website": null,
+      "phone": "03-6150 8177",
+      "email": "registrar@must.edu.my",
+      "registration": {
+        "start": "2022-11-22",
+        "end": "2027-11-21",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 4,
+        "register_page": 5
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 5, section UNIVERSITI SWASTA - SELANGOR, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 17: \"Malaysia University of Science and Technology (MUST)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-09-20",
+        "approval_end": "2027-09-19",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-misi",
+      "name": "Universiti MISI",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Lot 08-02 & 09-02B, Level 8, Plaza, Masalam, No. 2, Jalan Tengku, Ampuan Zabedah E9/E, Seksyen 9, 40100 Shah Alam, Selangor",
+      "website": null,
+      "phone": "03-7841 4842",
+      "email": null,
+      "registration": {
+        "start": "2022-09-07",
+        "end": "2027-09-06",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 5,
+        "register_page": 6
+      },
+      "old_names": [
+        "Malaysia Institute For Supply Chain Innovation (MISI)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone"
+          ],
+          "evidence": "Register page 6, section UNIVERSITI SWASTA - SELANGOR, Bil. 5"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 1, Bil. 1: \"Universiti MISI (MISI University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2022-12-07",
+        "approval_end": "2023-12-06",
+        "rating": "3 Berdaya Maju 07.12.2022"
+      }
+    },
+    {
+      "id": "my-pu-management-and-science-university",
+      "name": "Management and Science University",
+      "abbr": "MSU",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "No. 4, Persiaran Olahraga, Seksyen 13M, 40000 Shah Alam, Selangor",
+      "website": null,
+      "phone": "03-5521 6868",
+      "email": "enquiry@msu.edu.my",
+      "registration": {
+        "start": "2022-08-24",
+        "end": "2027-08-23",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 6,
+        "register_page": 6
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 6, section UNIVERSITI SWASTA - SELANGOR, Bil. 6"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 2, Bil. 18: \"Management and Science University (MSU) Putra Business School (PBS)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-06",
+        "approval_end": "2027-06-05",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-putra-business-school",
+      "name": "Putra Business School",
+      "abbr": "PBS",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Bangunan Pejabat Timbalan Naib, Canselor (Penyelidikan dan Inovasi), 43400 UPM Serdang Selangor",
+      "website": "https://www.putrabusinessschool.edu.my",
+      "phone": "03-97691790 / 03-97691792",
+      "email": "enquiry@putrabs.edu.my",
+      "registration": {
+        "start": "2022-10-10",
+        "end": "2027-10-09",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 7,
+        "register_page": 6
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 6, section UNIVERSITI SWASTA - SELANGOR, Bil. 7"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-sunway-university",
+      "name": "Sunway University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "No. 5, Jalan Universiti, Bandar, Sunway, 47500 Subang Jaya, Selangor",
+      "website": "https://www.sunway.edu.my",
+      "phone": "03-74918622",
+      "email": "registry-gclu@sunway.edu.my",
+      "registration": {
+        "start": "2026-01-31",
+        "end": "2031-01-30",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 8,
+        "register_page": 6
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 6, section UNIVERSITI SWASTA - SELANGOR, Bil. 8"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 3, Bil. 20: \"Sunway University\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-02-04",
+        "approval_end": "2028-02-03",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-unitar-international-university-tierra-crest-jalan-ss6-3-kel",
+      "name": "UNITAR International University Tierra Crest, Jalan SS6/3 Kelana",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jaya, 47301 Petaling Jaya, Selangor",
+      "website": "https://www.unitar.my",
+      "phone": "03-7627 7200",
+      "email": "enquiries@unitar.my",
+      "registration": {
+        "start": "2025-01-28",
+        "end": "2030-01-27",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 9,
+        "register_page": 7
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 7, section UNIVERSITI SWASTA - SELANGOR, Bil. 9"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 7."
+      ]
+    },
+    {
+      "id": "my-pu-universiti-sains-dan-teknologi-kuala-lumpur",
+      "name": "Universiti Sains dan Teknologi Kuala Lumpur",
+      "abbr": null,
+      "names_alt": [
+        "Kuala Lumpur University of Science and Technology"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Unipark Suria, Jalan Ikram-Uniten, 43000 Kajang, Selangor",
+      "website": null,
+      "phone": "03-8926 6993",
+      "email": "inquiry@klust.edu.my",
+      "registration": {
+        "start": "2022-09-03",
+        "end": "2027-09-02",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 10,
+        "register_page": 7
+      },
+      "old_names": [
+        "Universiti Infrastruktur Kuala Lumpur"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 7, section UNIVERSITI SWASTA - SELANGOR, Bil. 10"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 3, Bil. 22: \"Universiti Sains dan Teknologi Kuala Lumpur (Kuala Lumpur University of Science and Technology)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-22",
+        "approval_end": "2027-06-21",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-islam-malaysia",
+      "name": "Universiti Islam Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Lot 287, Bangunan Aisyah, Jalan, 16/3, Seksyen 16, 46350 Petaling, Jaya, Selangor",
+      "website": null,
+      "phone": "03-83246666",
+      "email": "info@uim.edu.my",
+      "registration": {
+        "start": "2024-07-14",
+        "end": "2029-07-13",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 11,
+        "register_page": 8
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 8, section UNIVERSITI SWASTA - SELANGOR, Bil. 11"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-mahsa",
+      "name": "Universiti MAHSA",
+      "abbr": null,
+      "names_alt": [
+        "MAHSA University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan SP2, Bandar Saujana Putra, 42610 Jenjarom Kuala Langat, Selangor",
+      "website": null,
+      "phone": "03-5102 2000 (",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-02-18",
+        "end": "2028-02-17",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 12,
+        "register_page": 8
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 8, section UNIVERSITI SWASTA - SELANGOR, Bil. 12"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-multimedia-kampus-cyberjaya",
+      "name": "Universiti Multimedia, Kampus Cyberjaya",
+      "abbr": null,
+      "names_alt": [
+        "Multimedia University, Cyberjaya Campus"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Multimedia, 63100 Cyberjaya, Selangor",
+      "website": null,
+      "phone": "03-83125011/ 03-83125145/ 03-83125038",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-12-06",
+        "end": "2029-12-05",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 13,
+        "register_page": 8
+      },
+      "old_names": [],
+      "campuses_listed": [
+        "Universiti Multimedia Kampus Melaka (Multimedia University, Melaka Campus) Jalan Ayer Keroh Lama, 75450 Bandaraya Melaka, Melaka"
+      ],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 8, section UNIVERSITI SWASTA - SELANGOR, Bil. 13"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 8."
+      ],
+      "international_campus_approvals": [
+        {
+          "name": "Universiti Multimedia, Kampus Cyberjaya (Multimedia University, Cyberjaya Campus)",
+          "list": "active",
+          "approval_start": "2026-04-16",
+          "approval_end": "2028-04-15",
+          "rating": "SETARA 5 Berdaya Saing"
+        }
+      ]
+    },
+    {
+      "id": "my-pu-universiti-segi",
+      "name": "Universiti SEGi",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "No. 9, Jalan Teknologi, Taman Sains, Selangor, Kota Damansara PJU 5, 47810 Petaling Jaya, Selangor",
+      "website": null,
+      "phone": "03 - 6145 2777",
+      "email": null,
+      "registration": {
+        "start": "2022-07-25",
+        "end": "2027-07-24",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 14,
+        "register_page": 9
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone"
+          ],
+          "evidence": "Register page 9, section UNIVERSITI SWASTA - SELANGOR, Bil. 14"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 3, Bil. 26: \"Universiti SEGi (SEGi University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-04-04",
+        "approval_end": "2028-04-03",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-selangor-kampus-bestari-jaya",
+      "name": "Universiti Selangor Kampus Bestari Jaya",
+      "abbr": "UNISEL",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jln. Timur Tambahan, 45600 Bestari, Jaya, Selangor",
+      "website": "https://www.unisel.edu.my",
+      "phone": "03-3280 5004",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-03-01",
+        "end": "2027-02-28",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 15,
+        "register_page": 9
+      },
+      "old_names": [],
+      "campuses_listed": [
+        "Universiti Selangor (UNISEL) Kampus Shah Alam Jalan Zirkon A7/A, Seksyen 7, Off Persiaran Masjid, 40000 Shah Alam, Selangor"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 9, section UNIVERSITI SWASTA - SELANGOR, Bil. 15"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-taylor-s",
+      "name": "Universiti Taylor’s",
+      "abbr": null,
+      "names_alt": [
+        "Taylor’s University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Taylor’s Lakeside Campus, No. 1, Jalan Taylor’s, 47500 Subang Jaya, Selangor",
+      "website": null,
+      "phone": "03-5629 5000",
+      "email": "registry@taylors.edu.my",
+      "registration": {
+        "start": "2025-09-26",
+        "end": "2030-09-25",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 16,
+        "register_page": 10
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 10, section UNIVERSITI SWASTA - SELANGOR, Bil. 16"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 3, Bil. 29: \"Universiti Taylor’s (Taylor’s University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-07",
+        "approval_end": "2028-03-06",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-teknologi-kreatif-limkokwing",
+      "name": "Universiti Teknologi Kreatif Limkokwing",
+      "abbr": "LUCT",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Inovasi 1, Jalan Teknokrat, Off Jalan APEC, 63000 Cyberjaya, Selangor",
+      "website": null,
+      "phone": "03-8317 8994 / 03-8317 8832 / 03-8317 863",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-04-12",
+        "end": "2027-04-11",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 17,
+        "register_page": 10
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 10, section UNIVERSITI SWASTA - SELANGOR, Bil. 17"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 4, Bil. 30: \"Universiti Teknologi Kreatif Limkokwing (LUCT)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-05-15",
+        "approval_end": "2027-05-14",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-tenaga-nasional-kampus-putrajaya",
+      "name": "Universiti Tenaga Nasional Kampus Putrajaya",
+      "abbr": null,
+      "names_alt": [
+        "UNITEN, Kampus Putrajaya"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan IKRAM-UNITEN, 43000 Kajang, Selangor",
+      "website": "https://www.uniten.edu.my",
+      "phone": "03-89212020 / 03",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-12-15",
+        "end": "2029-12-14",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 18,
+        "register_page": 10
+      },
+      "old_names": [],
+      "campuses_listed": [
+        "Universiti Tenaga Nasional (UNITEN), Kampus Sultan Haji Ahmad Shah Wisma Sultan Ahmad Shah, 26700 Bandar Muadzam Shah, Pahang"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 10, section UNIVERSITI SWASTA - SELANGOR, Bil. 18"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_campus_approvals": [
+        {
+          "name": "Universiti Tenaga Nasional Kampus Putrajaya (UNITEN, Kampus Putrajaya)",
+          "list": "active",
+          "approval_start": "2026-03-27",
+          "approval_end": "2028-03-26",
+          "rating": "SETARA 5 Berdaya Saing"
+        }
+      ]
+    },
+    {
+      "id": "my-pu-universiti-terbuka-malaysia",
+      "name": "Universiti Terbuka Malaysia (Open University Malaysia )",
+      "abbr": "UNITEM",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Menara OUM, Blok C, Kompleks, Kelana Centre Point, Jalan SS7/19, 47301 Petaling Jaya, Selangor",
+      "website": "https://www.oum.edu.my",
+      "phone": "03-7801 1800 / 03-7801 2000",
+      "email": "enquiries@oum.edu.my",
+      "registration": {
+        "start": "2026-05-23",
+        "end": "2031-05-22",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 19,
+        "register_page": 11
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 11, section UNIVERSITI SWASTA - SELANGOR, Bil. 19"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 4, Bil. 32: \"Universiti Terbuka Malaysia (UNITEM) (Open University Malaysia (OUM)) University Malaysia of\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-11-14",
+        "approval_end": "2027-11-13",
+        "rating": "SETARA 3 Berdaya Maju"
+      }
+    },
+    {
+      "id": "my-pu-university-malaysia-of-computer-science-and-engineering",
+      "name": "University Malaysia of Computer Science and Engineering",
+      "abbr": "UNIMY",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Aras 1 & 2, Block 2, VSQ@PJ City, Centre, Jalan Utara, Seksyen 14, 46200, Petaling Jaya, Selangor",
+      "website": null,
+      "phone": "03-3310 1882 / 012-857 0919 / 011-1018 09",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-07-05",
+        "end": "2028-07-04",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 20,
+        "register_page": 11
+      },
+      "old_names": [
+        "University Malaysia of Computer Science and Engineering (Universiti Malaysia Sains Komputer dan Kejuruteraan)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 11, section UNIVERSITI SWASTA - SELANGOR, Bil. 20"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-cyberjaya",
+      "name": "Universiti Cyberjaya (University of Cyberjaya )",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Persiaran Bestari, Cyber 11, 63000 Cyberjaya, Selangor",
+      "website": null,
+      "phone": "03-8313 7000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-10-21",
+        "end": "2029-10-20",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 21,
+        "register_page": 11
+      },
+      "old_names": [
+        "Kolej Universiti Sains Perubatan Cyberjaya (CUCMS)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 11, section UNIVERSITI SWASTA - SELANGOR, Bil. 21"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 4, Bil. 34: \"Universiti Cyberjaya (University of Cyberjaya (UoC))\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-04-12",
+        "approval_end": "2027-04-11",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-keusahawanan-koperasi-malaysia",
+      "name": "Universiti Keusahawanan Koperasi Malaysia",
+      "abbr": null,
+      "names_alt": [
+        "Malaysian Cooperative Entrepreneurship University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Institut Koperasi Malaysia (IKMa), 103, Jalan Templer, 46700 Petaling Jaya, Selangor",
+      "website": null,
+      "phone": "03 - 79649026",
+      "email": "ukkmeducation@gmail.com",
+      "registration": {
+        "start": "2023-03-29",
+        "end": "2028-03-28",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 22,
+        "register_page": 11
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 11, section UNIVERSITI SWASTA - SELANGOR, Bil. 22"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 4, Bil. 35: \"Universiti Keusahawanan Koperasi Malaysia (Malaysian Cooperative Entrepreneurship University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-02-27",
+        "approval_end": "2027-02-26",
+        "rating": "Menyertai Tidak Menyertai"
+      }
+    },
+    {
+      "id": "my-pu-universiti-islam-selangor",
+      "name": "Universiti Islam Selangor",
+      "abbr": "UIS",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Bandar Seri Putra, 43000 Bangi, Selangor",
+      "website": null,
+      "phone": "03-8911 7000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-07-20",
+        "end": "2028-07-19",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 23,
+        "register_page": 12
+      },
+      "old_names": [
+        "Kolej Universiti Islam Antarabangsa Selangor (KUIS)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 12, section UNIVERSITI SWASTA - SELANGOR, Bil. 23"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 4, Bil. 36: \"Universiti Islam Selangor (UIS)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-03-08",
+        "approval_end": "2027-03-07",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-university-of-wollongong-malaysia",
+      "name": "University of Wollongong Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Lot 35921, Jalan Kontraktor U1/14, Seksyen U1, 40150 Shah Alam, Selangor",
+      "website": null,
+      "phone": "03-5565 0538",
+      "email": "enquiry@uow.edu.my",
+      "registration": {
+        "start": "2023-11-10",
+        "end": "2028-11-09",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 24,
+        "register_page": 12
+      },
+      "old_names": [
+        "UOW Malaysia KDU University College"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 12, section UNIVERSITI SWASTA - SELANGOR, Bil. 24"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-help-kampus-subang-2-no-2-jalan",
+      "name": "Universiti HELP Kampus Subang 2, No. 2, Jalan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "selangor",
+      "city": null,
+      "address": "Persiaran Cakerawala, Seksyen U4, 40150 Shah Alam, Selangor",
+      "website": null,
+      "phone": "03-27162000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2021-11-22",
+        "end": "2026-11-21",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SELANGOR",
+        "register_bil": 25,
+        "register_page": 12
+      },
+      "old_names": [
+        "Universiti HELP"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 12, section UNIVERSITI SWASTA - SELANGOR, Bil. 25"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 12."
+      ]
+    },
+    {
+      "id": "my-pu-al-madinah-international-university",
+      "name": "Al-Madinah International University",
+      "abbr": "MEDIU",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Pusat Dagangan Salak II, No.18, Bangunan Hexa, Jalan 2/125E, Taman Desa Petaling, 57100 Wilayah Persekutuan Kuala, Lumpur",
+      "website": null,
+      "phone": "03-9055 5200",
+      "email": "registrar@mediu.edu.my",
+      "registration": {
+        "start": "2022-06-20",
+        "end": "2027-06-19",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 1,
+        "register_page": 13
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 13, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 5, Bil. 46: \"Al-Madinah International University (MEDIU) Asia Pacific University of Technology and Innovation\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-09-06",
+        "approval_end": "2028-09-05",
+        "rating": "SETARA 3 Berdaya Maju"
+      }
+    },
+    {
+      "id": "my-pu-asia-pacific-university-of-technology-and-innovation",
+      "name": "Asia Pacific University of Technology and Innovation",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Blok A (Aras 3 - 8), Blok B (Aras B, 3 & 5 - 8), Blok D, Blok E (Aras 3 - 6 & 8 - 10), Blok J1 & J2, Spine, No. 11, Jalan Teknologi 5, Taman Teknologi, Malaysia, Bukit Jalil, 57000 Wilayah, Persekutuan Kuala Lumpur",
+      "website": "https://www.apu.edu.my",
+      "phone": "03-8996 1000 / 03-8992 5236 / 03-8992 523",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-07-06",
+        "end": "2027-07-05",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 2,
+        "register_page": 13
+      },
+      "old_names": [
+        "Asia Pacific University of Technology & Innovation (Asia Pasific UTI)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 13, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 2"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-asia-school-of-business",
+      "name": "Asia School Of Business",
+      "abbr": "ASB",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "No. 1 & 11, Jalan Dato’ Onn, 50480 Kuala Lumpur",
+      "website": null,
+      "phone": "03-2023 3128",
+      "email": "registry@asb.edu.my",
+      "registration": {
+        "start": "2025-11-03",
+        "end": "2030-11-02",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 3,
+        "register_page": 14
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 14, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 6, Bil. 48: \"Asia School Of Business (ASB)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-02",
+        "approval_end": "2028-03-01",
+        "rating": "Menyertai Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-inceif-university",
+      "name": "INCEIF University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Blok B, Lot 41, Seksyen 51, Jalan Tun Ismail, 50480 Kuala Lumpur",
+      "website": null,
+      "phone": "03-76514000",
+      "email": "enquiries@inceif.edu.my",
+      "registration": {
+        "start": "2022-08-06",
+        "end": "2027-08-05",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 4,
+        "register_page": 14
+      },
+      "old_names": [
+        "International Centre for Education in Islamic Finance (INCEIF)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 14, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 6, Bil. 49: \"INCEIF University\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-08-29",
+        "approval_end": "2027-08-28",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-imu-university",
+      "name": "IMU University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "No. 126, Jalan Jalil Perkasa 19, Bukit, Jalil, 57000 Kuala Lumpur",
+      "website": null,
+      "phone": "03-8656 7228",
+      "email": "registry@imu.edu.my",
+      "registration": {
+        "start": "2026-03-02",
+        "end": "2031-03-01",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 5,
+        "register_page": 14
+      },
+      "old_names": [
+        "International Medical University (IMU)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 14, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 5"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-malaya-wales",
+      "name": "Universiti Malaya-Wales",
+      "abbr": "UM-WALES",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Block A & Block C, Kampus Kota, Jalan Tun Ismail, 50480 Kuala Lumpur",
+      "website": null,
+      "phone": "03-2617 3000",
+      "email": "enquiry@umwales.edu.my",
+      "registration": {
+        "start": "2023-03-12",
+        "end": "2028-03-11",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 6,
+        "register_page": 15
+      },
+      "old_names": [
+        "International University of Malaya - Wales (IUMW)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 15, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 6"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 6, Bil. 51: \"Universiti Malaya-Wales (UM-WALES)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-01-28",
+        "approval_end": "2027-01-27",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-meritus-university",
+      "name": "Meritus University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Aras 2, 4, 5 dan 7, No. 44, Jalan, Utusan (Jalan 6), Off Jalan Chan Sow, Lin, 55200 Wilayah Persekutuan, Kuala Lumpur",
+      "website": null,
+      "phone": "03-2730 5015",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2026-02-17",
+        "end": "2031-02-16",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 7,
+        "register_page": 15
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 15, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 7"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-perdana-university",
+      "name": "Perdana University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Suite 5.3 Tingkat 5 Dan Suite 9.2, Tingkat 9, Wisma Chase Perdana, Changkat Semantan, Damansara, Heights, 50490 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur.",
+      "website": "https://www.perdanauniversity.edu.my",
+      "phone": "03-20116478",
+      "email": "enquiry@perdanauniversity.edu.my",
+      "registration": {
+        "start": "2026-02-23",
+        "end": "2031-02-22",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 8,
+        "register_page": 16
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 16, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 8"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-kuala-lumpur",
+      "name": "Universiti Kuala Lumpur",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "1016, Jalan Sultan Ismail, 50250, Kuala Lumpur, Wilayah Persekutuan, Kuala Lumpur",
+      "website": "https://www.unikl.edu.my",
+      "phone": "03-21754000",
+      "email": "enquiry@unikl.edu.my",
+      "registration": {
+        "start": "2023-02-20",
+        "end": "2028-02-19",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 9,
+        "register_page": 16
+      },
+      "old_names": [
+        "Universiti Kuala Lumpur Kampus Cawangan Institute of Product Design and Manufacturing (UniKL IPROM)"
+      ],
+      "campuses_listed": [
+        "1 Universiti Kuala Lumpur Kampus Cawangan Malaysian France Institute (UniKL - MFI) Seksyen 14, Jalan Teras Jernang, 43650 Bandar Baru Bangi, Selangor",
+        "2 Universiti Kuala Lumpur Kampus Cawangan Malaysian Spanish Institute (UniKL-MSI) Lot 13-16, Kulim Hi-Tech Park, 09000 Kulim, Kedah",
+        "3 Universiti Kuala Lumpur Kampus Cawangan Malaysian Institute of Chemical & Bioengineering Technology (UniKL-MICET) Lot 1988, Kawasan Perindustrian, Bandar Vendor, Taboh Naning, 78000 Alor Gajah, Mela",
+        "4 Universiti Kuala Lumpur Kampus Cawangan Malaysian Institute of Aviation Technology (UniKL-MIAT) Lot 2891, Jalan Jenderam Hulu, 43800 Dengkil, Selangor",
+        "5 Universiti Kuala Lumpur Kampus Cawangan British Malaysian Institute (UniKL-BMI) Batu 8 ¾, Jalan Sungai Pusu, 53100 Gombak, Selangor",
+        "6 Universiti Kuala Lumpur Kampus Cawangan Malaysian Institute of Marine Engineering Technology (UniKL-MIMET) Dataran Industri Teknologi Kejuruteraan Marin, Bandar Teknologi Maritim, Jalan Pantai Remis",
+        "7 Universiti Kuala Lumpur Kampus Cawangan Royal College of Medicine Perak (UniKL -RCMP) No. 3, Jalan Greentown, 30450 Ipoh Perak",
+        "8 Universiti Kuala Lumpur Kampus Cawangan Malaysian Institute of Industrial Technology (UniKL- MITEC) Persiaran Sinaran Ilmu, Bandar Seri Alam, 81750 Masai, Johor",
+        "9 Universiti Kuala Lumpur Kampus Cawangan Institute of Medical Science Technology (UniKL- MESTECH) A1-9-3, A3-G-3, A5-G-3, A7-G-3, A11- G-3, Jalan TKS 1, Taman Kajang Sentral, 43000 Kajang, Selangor",
+        "10 Universiti Kuala Lumpur Kampus Cawangan Malaysia Italy Design Institute (UniKL-MIDI) No.119, Jalan 7/91, Taman Shamelin Perkasa, Batu 3 ½ Miles, Cheras 56100 Kuala Lumpur"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 16, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 9"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 6, Bil. 53: \"Universiti Kuala Lumpur\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_campus_approvals": [
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Malaysian Institute of Industrial Technology (UniKL-MITEC)",
+          "list": "active",
+          "approval_start": "2025-12-07",
+          "approval_end": "2027-12-06",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Malaysian Institute of Chemical & Bioengineering Technology (UniKL-MICET)",
+          "list": "active",
+          "approval_start": "2025-10-15",
+          "approval_end": "2027-10-14",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Malaysian France Institute (UniKL - MFI)",
+          "list": "active",
+          "approval_start": "2025-09-05",
+          "approval_end": "2027-09-04",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan British Malaysian Institute (UniKL-BMI)",
+          "list": "active",
+          "approval_start": "2026-02-26",
+          "approval_end": "2028-02-25",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Institute of Medical Science Technology (UniKL- MESTECH)",
+          "list": "active",
+          "approval_start": "2025-07-08",
+          "approval_end": "2027-07-07",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Malaysia Italy Design Institute (UniKL-MIDI)",
+          "list": "active",
+          "approval_start": "2025-08-13",
+          "approval_end": "2027-08-12",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Royal College of Medicine Perak (UniKL -RCMP)",
+          "list": "active",
+          "approval_start": "2025-12-11",
+          "approval_end": "2027-12-10",
+          "rating": "SETARA 5 Berdaya Saing"
+        },
+        {
+          "name": "Universiti Kuala Lumpur Kampus Cawangan Malaysian Spanish Institute (UniKL-MSI)",
+          "list": "inactive",
+          "approval_start": "2024-07-28",
+          "approval_end": "2026-06-27",
+          "rating": "5 Berdaya Saing 28.07.2024"
+        }
+      ],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-11-12",
+        "approval_end": "2028-11-11",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-tun-abdul-razak",
+      "name": "Universiti Tun Abdul Razak",
+      "abbr": "UNIRAZAK",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "195 A, Jalan Tun Razak, 50400 Kuala Lumpur",
+      "website": "https://unirazak.edu.my",
+      "phone": "03-2730 7000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-12-22",
+        "end": "2028-12-21",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 10,
+        "register_page": 20
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 20, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 10"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 7, Bil. 56: \"Universiti Tun Abdul Razak (UNIRAZAK)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-12-20",
+        "approval_end": "2027-12-19",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-ucsi",
+      "name": "Universiti UCSI",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "No.1, Jalan Menara Gading, UCSI Heights, Cheras, 56000 Kuala Lumpur, Universiti UCSI Kampus Bandar, Springhill (UCSI University Bandar, Springhill Campus), Lot 8317, Bandar Springhill, Mukim Jimah, 71010 Port Dickson, Negeri Sembilan",
+      "website": null,
+      "phone": "03-91018880",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-10-07",
+        "end": "2028-10-06",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 11,
+        "register_page": 20
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 20, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 11"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 7, Bil. 57: \"Universiti UCSI (UCSI University) Tunku Abdul Rahman\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-03-29",
+        "approval_end": "2028-03-28",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-geomatika-malaysia",
+      "name": "Universiti Geomatika Malaysia",
+      "abbr": null,
+      "names_alt": [
+        "University of Geomatika Malaysia"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Chancellery Office, 5-5-7 Tingkat 5, Prima Peninsular, Jalan Setiawangsa 11, Taman, Setiawangsa, 54200 Kuala Lumpur",
+      "website": null,
+      "phone": "03-42524576",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-09-02",
+        "end": "2027-09-01",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 12,
+        "register_page": 20
+      },
+      "old_names": [
+        "Kolej Universiti Geomatika"
+      ],
+      "campuses_listed": [
+        "Universiti Geomatika Malaysia Melaka (University of Geomatika Malaysia Melaka) Blok A. M-1-1-1, Kompleks Yayasan Belia Sedunia (WAY), Hang Tuah Jaya, Lebuh Ayer Keroh, 75450 Ayer Keroh, Melaka"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 20, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 12"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Inactive list page 5, Bil. 37: \"Universiti Geomatika Malaysia (University of Geomatika Malaysia)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approval_inactive",
+      "international_approval": {
+        "approval_start": "2025-07-24",
+        "approval_end": "2026-07-23",
+        "rating": "Berdaya Maju 24.07.2025"
+      }
+    },
+    {
+      "id": "my-pu-tunku-abdul-rahman-university-of-management-and-technology",
+      "name": "Tunku Abdul Rahman University of Management and Technology",
+      "abbr": "TAR UMT",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Jalan Genting Kelang, Setapak, 53300 Kuala Lumpur",
+      "website": null,
+      "phone": "03-41450100/123",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-11-07",
+        "end": "2027-11-06",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 13,
+        "register_page": 21
+      },
+      "old_names": [
+        "Kolej Universiti Tunku Abdul Rahman Kuala Lumpur (Kampus Induk)",
+        "Kolej Universiti Tunku Abdul Rahman Kampus Cawangan Pulau Pinang",
+        "Kolej Universiti Tunku Abdul Rahman Kampus Cawangan Perak",
+        "Kolej Universiti Tunku Abdul Rahman Kampus Cawangan Johor",
+        "Kolej Universiti Tunku Abdul Rahman Cawangan Pahang",
+        "Kolej Universiti Tunku Abdul Rahman Cawangan Sabah"
+      ],
+      "campuses_listed": [
+        "1 Tunku Abdul Rahman University of Management and Technology Cawangan Pulau Pinang 77, Lorong Lembah Permai 3, Tanjong Bungah, 11200 Tanjong Bungah, Pulau Pinang.",
+        "2 Tunku Abdul Rahman University of Management and Technology Cawangan Perak Jalan Kolej, Taman Bandar Baru, 31900 Kampar, Perak",
+        "3 Tunku Abdul Rahman University of Management and Technology Cawangan Johor Jalan Segamat/ Labis, 85000 Segamat, Johor",
+        "4 Tunku Abdul Rahman University of Management and Technology Cawangan Pahang Jalan IM 9/2, Indera Mahkota 9, 25200 Kuantan, Pahang",
+        "5 Tunku Abdul Rahman University of Management and Technology Cawangan Sabah No.1 Jalan Alamesra, Alamesra, 88450 Kota Kinabalu Sabah"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 21, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 13"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_campus_approvals": [
+        {
+          "name": "Tunku Abdul Rahman University of Management and Technology Cawangan Sabah",
+          "list": "active",
+          "approval_start": "2026-09-18",
+          "approval_end": "2028-09-17",
+          "rating": "SETARA 5 Berdaya Saing"
+        }
+      ]
+    },
+    {
+      "id": "my-pu-universiti-poly-tech-malaysia",
+      "name": "Universiti Poly-Tech Malaysia",
+      "abbr": "UPTM",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Jalan 6/91,Taman Shamelin Perkasa, 56100 Cheras, Kuala Lumpur",
+      "website": null,
+      "phone": "03-92069700",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-01-06",
+        "end": "2028-01-05",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 14,
+        "register_page": 23
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 23, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 14"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 7, Bil. 59: \"Universiti Poly-Tech Malaysia (UPTM) GlobalNxt University\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-01-09",
+        "approval_end": "2027-01-08",
+        "rating": "Menyertai Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-globalnxt-university",
+      "name": "GlobalNxt University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "Lot 10-01 A, Level 10, Menara HLX, No.3 Jalan Kia Peng, 50450 Kuala, Lumpur",
+      "website": null,
+      "phone": "03-26392488",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2022-08-16",
+        "end": "2027-08-15",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 15,
+        "register_page": 23
+      },
+      "old_names": [
+        "Universiti Manipal GlobalNxt (Manipal GlobalNxt University)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 23, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 15"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-antarabangsa-maiwp",
+      "name": "Universiti Antarabangsa MAIWP",
+      "abbr": null,
+      "names_alt": [
+        "MAIWP International University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kuala-lumpur",
+      "city": null,
+      "address": "No.3, Jalan 31/10A, Kawasan, Perindustrian IKS, Taman Batu, Muda, Batu Caves, 68100 Kuala, Lumpur",
+      "website": null,
+      "phone": "03-61920600 / 700",
+      "email": "info@ucmi.edu.my",
+      "registration": {
+        "start": "2025-12-30",
+        "end": "2030-12-29",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KUALA LUMPUR",
+        "register_bil": 16,
+        "register_page": 23
+      },
+      "old_names": [
+        "Kolej Universiti Antarabangsa MAIWP (University College of MAIWP International) (UCMI)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 23, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 16"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 7, Bil. 61: \"Universiti Antarabangsa MAIWP (UniMAIWP) (MAIWP International University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-01-13",
+        "approval_end": "2027-01-12",
+        "rating": "Menyertai Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-islam-antarabangsa-sultan-abdul-halim-mu-adzam-sh",
+      "name": "Universiti Islam Antarabangsa Sultan Abdul Halim Mu’adzam Shah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kedah",
+      "city": null,
+      "address": "Lot 3449, Kuala Ketil, 09300 Baling, Kedah",
+      "website": "https://www.unishams.edu.my",
+      "phone": "04-499 1000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-02-05",
+        "end": "2028-02-04",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KEDAH",
+        "register_bil": 1,
+        "register_page": 24
+      },
+      "old_names": [
+        "Kolej Universiti INSANIAH (KUIN)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 24, section UNIVERSITI SWASTA - KEDAH, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 7, Bil. 62: \"Universiti Islam Antarabangsa Sultan Abdul Halim Mu’adzam Shah (UniSHAMS)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-02",
+        "approval_end": "2027-06-01",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-aimst",
+      "name": "Universiti AIMST",
+      "abbr": null,
+      "names_alt": [
+        "AIMST University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kedah",
+      "city": null,
+      "address": "Batu 3 ½, Bukit Air Nasi, Jalan, Bedong-Semeling, 08100 Bedong, Kedah",
+      "website": null,
+      "phone": "04-429 8000",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-09-05",
+        "end": "2029-09-04",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KEDAH",
+        "register_bil": 2,
+        "register_page": 24
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 24, section UNIVERSITI SWASTA - KEDAH, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 7, Bil. 63: \"Universiti AIMST (AIMST University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-05-17",
+        "approval_end": "2027-05-16",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-antarabangsa-albukhary",
+      "name": "Universiti Antarabangsa Albukhary",
+      "abbr": null,
+      "names_alt": [
+        "Albukhary International University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "kedah",
+      "city": null,
+      "address": "Jalan Tun Abdul Razak, 05200 Alor, Setar, Kedah",
+      "website": null,
+      "phone": "04-7747300",
+      "email": "info@aiu.edu.my",
+      "registration": {
+        "start": "2026-08-16",
+        "end": "2031-08-15",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - KEDAH",
+        "register_bil": 3,
+        "register_page": 25
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 25, section UNIVERSITI SWASTA - KEDAH, Bil. 3"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 8, Bil. 64: \"Universiti Antarabangsa Albukhary (Albukhary International University)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-09-01",
+        "approval_end": "2027-08-31",
+        "rating": "Menyertai Berdaya Maju"
+      }
+    },
+    {
+      "id": "my-pu-universiti-sultan-azlan-shah",
+      "name": "Universiti Sultan Azlan Shah",
+      "abbr": "USAS",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "perak",
+      "city": null,
+      "address": "Bukit Chandan, 33000 Kuala, Kangsar, Perak",
+      "website": null,
+      "phone": "05-7732618 / 7732206",
+      "email": "adminaudit@usas.edu.my",
+      "registration": {
+        "start": "2026-06-15",
+        "end": "2031-06-14",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PERAK",
+        "register_bil": 1,
+        "register_page": 25
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 25, section UNIVERSITI SWASTA - PERAK, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 8, Bil. 70: \"Universiti Sultan Azlan Shah (USAS)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-08-17",
+        "approval_end": "2028-08-16",
+        "rating": "Menyertai Berdaya Maju"
+      }
+    },
+    {
+      "id": "my-pu-universiti-teknologi-petronas",
+      "name": "Universiti Teknologi Petronas",
+      "abbr": "UTP",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "perak",
+      "city": null,
+      "address": "32610 Seri Iskandar, Perak",
+      "website": null,
+      "phone": "05-3688367/ 05-3688345",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-03-28",
+        "end": "2030-03-27",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PERAK",
+        "register_bil": 2,
+        "register_page": 25
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 25, section UNIVERSITI SWASTA - PERAK, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 8, Bil. 65: \"Universiti Teknologi Petronas (UTP) Quest International University\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-05-18",
+        "approval_end": "2027-05-17",
+        "rating": "SETARA 6 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-quest-international-university",
+      "name": "Quest International University",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "perak",
+      "city": null,
+      "address": "No. 227, Plaza Teh Teng Seng &, No. 122, Jalan Raja Permaisuri, Bainun & No. 122, Jalan Haji Eusuff, Housing Trust, 30250 Ipoh, Perak",
+      "website": null,
+      "phone": "05-2490500",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-03-10",
+        "end": "2030-03-09",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PERAK",
+        "register_bil": 3,
+        "register_page": 25
+      },
+      "old_names": [
+        "Quest International University Perak"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 25, section UNIVERSITI SWASTA - PERAK, Bil. 3"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-tunku-abdul-rahman",
+      "name": "Universiti Tunku Abdul Rahman",
+      "abbr": "UTAR",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "perak",
+      "city": null,
+      "address": "Jalan Universiti, Bandar Barat, 31900 Kampar, Perak",
+      "website": "https://www.utar.edu.my",
+      "phone": "05-468 8888",
+      "email": "info@utar.edu.my",
+      "registration": {
+        "start": "2022-06-11",
+        "end": "2027-06-10",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PERAK",
+        "register_bil": 4,
+        "register_page": 26
+      },
+      "old_names": [],
+      "campuses_listed": [
+        "Universiti Tunku Abdul Rahman (UTAR), Kampus Cawangan Sungai Long Lot PT 21144, Jalan Sg. Long, Bandar Sg. Long, Cheras, 43000 Kajang, Selangor"
+      ],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 26, section UNIVERSITI SWASTA - PERAK, Bil. 4"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 8, Bil. 67: \"Universiti Tunku Abdul Rahman (UTAR) Universiti Kuala Lumpur\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-04-22",
+        "approval_end": "2028-04-21",
+        "rating": "SETARA 5 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-muhammadiyah-malaysia",
+      "name": "Universiti Muhammadiyah Malaysia",
+      "abbr": "UMAM",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "perlis",
+      "city": null,
+      "address": "Kompleks Unicity Perlis, Lot Aras G-3, Blok S1, Kompleks Desa Siswa, 02100 Padang Besar, Perlis",
+      "website": "https://umam.edu.my",
+      "phone": "04-9462472",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-11-02",
+        "end": "2028-11-01",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PERLIS",
+        "register_bil": 1,
+        "register_page": 27
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 27, section UNIVERSITI SWASTA - PERLIS, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 8, Bil. 71: \"Universiti Muhammadiyah Malaysia (UMAM)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-03-07",
+        "approval_end": "2027-03-06",
+        "rating": "Menyertai Tidak Menyertai"
+      }
+    },
+    {
+      "id": "my-pu-universiti-islam-antarabangsa-tuanku-syed-sirajuddin",
+      "name": "Universiti Islam Antarabangsa Tuanku Syed Sirajuddin",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "perlis",
+      "city": null,
+      "address": "Lot 2-11 dan Lot 18-27, Rumah Kedai, Dua Tingkat, Taman Seberang Jaya, Fasa 3, 02000 Kuala Perlis, Perlis",
+      "website": null,
+      "phone": "04-9851150",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2024-11-15",
+        "end": "2029-11-14",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PERLIS",
+        "register_bil": 2,
+        "register_page": 27
+      },
+      "old_names": [
+        "Kolej Universiti Islam Perlis (KUIPs)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 27, section UNIVERSITI SWASTA - PERLIS, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 9, Bil. 72: \"Universiti Islam Antarabangsa Tuanku Syed Sirajuddin (UniSIRAJ)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-11-19",
+        "approval_end": "2026-11-18",
+        "rating": "SETARA 3 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-terbuka-wawasan",
+      "name": "Universiti Terbuka Wawasan",
+      "abbr": null,
+      "names_alt": [
+        "Wawasan Open University"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "penang",
+      "city": null,
+      "address": "54, Jln Sultan Ahmad Shah, 10050 Pulau Pinang",
+      "website": "https://www.wou.edu.my",
+      "phone": "04-218 0333",
+      "email": "enquiry@wou.edu.my",
+      "registration": {
+        "start": "2026-08-16",
+        "end": "2031-08-15",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PULAU PINANG",
+        "register_bil": 1,
+        "register_page": 28
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 28, section UNIVERSITI SWASTA - PULAU PINANG, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 9, Bil. 73: \"Universiti Terbuka Wawasan (Wawasan Open University) Tunku Abdul Rahman University of Management and\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-09-01",
+        "approval_end": "2027-08-31",
+        "rating": "SETARA 4 Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-drb-hicom-university-of-automotive-malaysia",
+      "name": "DRB-HICOM University Of Automotive Malaysia",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "pahang",
+      "city": null,
+      "address": "Kompleks Automotif DRB-HICOM, Pekan, Lot 1449, PT 2204, Kawasan, Perindustrian Peramu Jaya, 26607, Pekan, Pahang",
+      "website": null,
+      "phone": "09-424 2400",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2025-10-20",
+        "end": "2030-10-19",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PAHANG",
+        "register_bil": 1,
+        "register_page": 28
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 28, section UNIVERSITI SWASTA - PAHANG, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 9, Bil. 75: \"DRB-HICOM University Of Automotive Malaysia\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-09-06",
+        "approval_end": "2027-09-05",
+        "rating": "Menyertai Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-al-quran-al-sultan-abdullah-ahmad-shah-pahang",
+      "name": "Universiti Al-Quran Al-Sultan Abdullah Ahmad Shah Pahang",
+      "abbr": "UNIQSAAS",
+      "names_alt": [
+        "Al-Sultan Abdullah Ahmad Shah Quranic University Of Pahang"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "pahang",
+      "city": null,
+      "address": "KM 8, Jalan Gambang, 25150, Kuantan, Pahang",
+      "website": null,
+      "phone": "09-553 5555",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2026-09-30",
+        "end": "2031-09-29",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PAHANG",
+        "register_bil": 2,
+        "register_page": 28
+      },
+      "old_names": [
+        "Universiti Islam Pahang Sultan Ahmad Shah (UnIPSAS)"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "names_alt",
+        "state",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 28, section UNIVERSITI SWASTA - PAHANG, Bil. 2"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 9, Bil. 76: \"Universiti Al-Quran Al-Sultan Abdullah Ahmad Shah Pahang (UNIQSAAS) (Al-Sultan Abdullah Ahmad Shah Quranic University Of Pahang)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2026-09-24",
+        "approval_end": "2028-09-23",
+        "rating": "Menyertai Berdaya Saing"
+      }
+    },
+    {
+      "id": "my-pu-universiti-ucyp",
+      "name": "Universiti UCYP",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "pahang",
+      "city": null,
+      "address": "Lot PT 88928 HSD 28230, Jalan, Tanjung Lumpur, Mukim Kuala, Kuantan, 26060 Kuantan Pahang",
+      "website": null,
+      "phone": "09-316 9999",
+      "email": "information@kyp.edu.my",
+      "registration": {
+        "start": "2023-10-11",
+        "end": "2028-10-10",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - PAHANG",
+        "register_bil": 3,
+        "register_page": 29
+      },
+      "old_names": [
+        "Kolej Universiti Yayasan Pahang"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 29, section UNIVERSITI SWASTA - PAHANG, Bil. 3"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-ucsi-kampus-terengganu",
+      "name": "Universiti UCSI Kampus Terengganu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "terengganu",
+      "city": null,
+      "address": "PT 11065, Bukit Khor Marang, Mukim Rusila, 21600 Marang, Terengganu",
+      "website": null,
+      "phone": "09-6281880",
+      "email": null,
+      "registration": {
+        "start": "2023-11-12",
+        "end": "2028-11-11",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - TERENGGANU",
+        "register_bil": 1,
+        "register_page": 30
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "state",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "state",
+            "phone"
+          ],
+          "evidence": "Register page 30, section UNIVERSITI SWASTA - TERENGGANU, Bil. 1"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": []
+    },
+    {
+      "id": "my-pu-universiti-teknologi-sarawak",
+      "name": "Universiti Teknologi Sarawak",
+      "abbr": "UTS",
+      "names_alt": [],
+      "category": "private_university",
+      "status": "registered",
+      "state": "sarawak",
+      "city": null,
+      "address": "No.1, Jalan Universiti, 96000 Sibu, Sarawak",
+      "website": "https://www.uts.edu.my",
+      "phone": "084-367300 / 084 -367366",
+      "email": "enquiry@uts.edu.my",
+      "registration": {
+        "start": "2026-11-08",
+        "end": "2031-11-07",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SARAWAK",
+        "register_bil": 1,
+        "register_page": 30
+      },
+      "old_names": [
+        "Kolej Universiti Teknologi Sarawak"
+      ],
+      "campuses_listed": [],
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "address",
+        "registration",
+        "abbr",
+        "state",
+        "website",
+        "phone",
+        "email",
+        "international_students"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "address",
+            "registration",
+            "abbr",
+            "state",
+            "website",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 30, section UNIVERSITI SWASTA - SARAWAK, Bil. 1"
+        },
+        {
+          "id": "kdn_approval",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif / tidak aktif)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "updated 20 Ogos 2026; supplied by the owner",
+          "supports": [
+            "international_students"
+          ],
+          "evidence": "Active list page 10, Bil. 80: \"Universiti Teknologi Sarawak (UTS)\""
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [],
+      "international_students": "approved",
+      "international_approval": {
+        "approval_start": "2025-06-12",
+        "approval_end": "2027-06-11",
+        "rating": "SETARA 4 Berdaya Maju"
+      }
+    },
+    {
+      "id": "my-pu-universiti-ucsi-kampus-sarawak",
+      "name": "Universiti UCSI, Kampus Sarawak",
+      "abbr": null,
+      "names_alt": [
+        "UCSI University, Sarawak Campus"
+      ],
+      "category": "private_university",
+      "status": "registered",
+      "state": "sarawak",
+      "city": null,
+      "address": "Tingkat 1 dan 3, Lot 2976, Blok 7, Muara Tebas Land District, Sejingkat, 93450 Kuching, Sarawak",
+      "website": null,
+      "phone": "082-596965",
+      "email": "[personal email removed]",
+      "registration": {
+        "start": "2023-10-13",
+        "end": "2028-10-12",
+        "register_edition": "2026-07-31",
+        "register_section": "UNIVERSITI SWASTA - SARAWAK",
+        "register_bil": 2,
+        "register_page": 30
+      },
+      "old_names": [],
+      "campuses_listed": [],
+      "verified_fields": [
+        "category",
+        "status",
+        "address",
+        "registration",
+        "names_alt",
+        "state",
+        "phone",
+        "email"
+      ],
+      "unverified_fields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "id": "jpt_register",
+          "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
+          "title": "Senarai Daftar IPTS (kemaskini sehingga 31 Julai 2026)",
+          "publisher": "Jabatan Pendidikan Tinggi (JPT), KPT",
+          "retrieved": "2026-12-15",
+          "document": "7. Senarai Daftar IPTS 31 Julai 2026.pdf (supplied by the owner from the JPT Google Drive folder)",
+          "supports": [
+            "category",
+            "status",
+            "address",
+            "registration",
+            "names_alt",
+            "state",
+            "phone",
+            "email"
+          ],
+          "evidence": "Register page 30, section UNIVERSITI SWASTA - SARAWAK, Bil. 2"
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Name read from the register may include address text (PDF columns overlap); confirm on register page 30."
+      ]
+    }
+  ]
+}

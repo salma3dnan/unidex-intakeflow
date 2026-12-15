@@ -3,12 +3,1803 @@
   "title": "Senarai Daftar IPTS (registered private higher education institutions)",
   "publisher": "Jabatan Pendidikan Tinggi (JPT), MOHE",
   "url": "https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta",
-  "latest_edition_seen": "Senarai Daftar IPTS 31 Julai 2026.pdf (Google Drive folder linked from the JPT page)",
-  "retrieved": null,
-  "expected_count": 371,
-  "entries": [],
-  "status": "blocked",
-  "blocker": "The PDF is hosted on Google Drive, whose robots.txt disallows automated fetching. Not bypassed. Owner action: download the latest 'Senarai Daftar IPTS' and 'Senarai Daftar IPTS Kelulusan KDN' PDFs from the JPT page and add them to research_inputs/ (or attach them in the chat) so they can be transcribed.",
+  "latest_edition_seen": "7. Senarai Daftar IPTS 31 Julai 2026.pdf",
+  "retrieved": "2026-12-15",
+  "expected_count": 358,
+  "entries": [
+    {
+      "id": "my-pu-raffles-university",
+      "name": "Raffles University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-metropolitan-asia",
+      "name": "Universiti Metropolitan Asia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-islam-melaka",
+      "name": "Universiti Islam Melaka",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-mila-university",
+      "name": "MILA University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-antarabangsa-inti",
+      "name": "Universiti Antarabangsa INTI",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-nilai",
+      "name": "Universiti Nilai",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-kpj-healthcare",
+      "name": "Universiti KPJ Healthcare",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-enforcement-leadership-and-management-university",
+      "name": "Enforcement, Leadership and Management University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-asia-e-university",
+      "name": "Asia e University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-binary-university-of-management-and-entrepreneurship",
+      "name": "Binary University of Management and Entrepreneurship",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-city-university",
+      "name": "City University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-malaysia-university-of-science-and-technology",
+      "name": "Malaysia University of Science and Technology",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-misi",
+      "name": "Universiti MISI",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-management-and-science-university",
+      "name": "Management and Science University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-putra-business-school",
+      "name": "Putra Business School",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-sunway-university",
+      "name": "Sunway University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-unitar-international-university-tierra-crest-jalan-ss6-3-kel",
+      "name": "UNITAR International University Tierra Crest, Jalan SS6/3 Kelana",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-sains-dan-teknologi-kuala-lumpur",
+      "name": "Universiti Sains dan Teknologi Kuala Lumpur",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-islam-malaysia",
+      "name": "Universiti Islam Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-mahsa",
+      "name": "Universiti MAHSA",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-multimedia-kampus-cyberjaya",
+      "name": "Universiti Multimedia, Kampus Cyberjaya",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-segi",
+      "name": "Universiti SEGi",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-selangor-kampus-bestari-jaya",
+      "name": "Universiti Selangor Kampus Bestari Jaya",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-taylor-s",
+      "name": "Universiti Taylor’s",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-teknologi-kreatif-limkokwing",
+      "name": "Universiti Teknologi Kreatif Limkokwing",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-tenaga-nasional-kampus-putrajaya",
+      "name": "Universiti Tenaga Nasional Kampus Putrajaya",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-terbuka-malaysia",
+      "name": "Universiti Terbuka Malaysia (Open University Malaysia )",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-university-malaysia-of-computer-science-and-engineering",
+      "name": "University Malaysia of Computer Science and Engineering",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-cyberjaya",
+      "name": "Universiti Cyberjaya (University of Cyberjaya )",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-keusahawanan-koperasi-malaysia",
+      "name": "Universiti Keusahawanan Koperasi Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-islam-selangor",
+      "name": "Universiti Islam Selangor",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-university-of-wollongong-malaysia",
+      "name": "University of Wollongong Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-help-kampus-subang-2-no-2-jalan",
+      "name": "Universiti HELP Kampus Subang 2, No. 2, Jalan",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-al-madinah-international-university",
+      "name": "Al-Madinah International University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-asia-pacific-university-of-technology-and-innovation",
+      "name": "Asia Pacific University of Technology and Innovation",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-asia-school-of-business",
+      "name": "Asia School Of Business",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-inceif-university",
+      "name": "INCEIF University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-imu-university",
+      "name": "IMU University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-malaya-wales",
+      "name": "Universiti Malaya-Wales",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-meritus-university",
+      "name": "Meritus University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-perdana-university",
+      "name": "Perdana University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-kuala-lumpur",
+      "name": "Universiti Kuala Lumpur",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-tun-abdul-razak",
+      "name": "Universiti Tun Abdul Razak",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-ucsi",
+      "name": "Universiti UCSI",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-geomatika-malaysia",
+      "name": "Universiti Geomatika Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-tunku-abdul-rahman-university-of-management-and-technology",
+      "name": "Tunku Abdul Rahman University of Management and Technology",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-poly-tech-malaysia",
+      "name": "Universiti Poly-Tech Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-globalnxt-university",
+      "name": "GlobalNxt University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-antarabangsa-maiwp",
+      "name": "Universiti Antarabangsa MAIWP",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-islam-antarabangsa-sultan-abdul-halim-mu-adzam-sh",
+      "name": "Universiti Islam Antarabangsa Sultan Abdul Halim Mu’adzam Shah",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-aimst",
+      "name": "Universiti AIMST",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-antarabangsa-albukhary",
+      "name": "Universiti Antarabangsa Albukhary",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-sultan-azlan-shah",
+      "name": "Universiti Sultan Azlan Shah",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-teknologi-petronas",
+      "name": "Universiti Teknologi Petronas",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-quest-international-university",
+      "name": "Quest International University",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-tunku-abdul-rahman",
+      "name": "Universiti Tunku Abdul Rahman",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-muhammadiyah-malaysia",
+      "name": "Universiti Muhammadiyah Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-islam-antarabangsa-tuanku-syed-sirajuddin",
+      "name": "Universiti Islam Antarabangsa Tuanku Syed Sirajuddin",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-terbuka-wawasan",
+      "name": "Universiti Terbuka Wawasan",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-drb-hicom-university-of-automotive-malaysia",
+      "name": "DRB-HICOM University Of Automotive Malaysia",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-al-quran-al-sultan-abdullah-ahmad-shah-pahang",
+      "name": "Universiti Al-Quran Al-Sultan Abdullah Ahmad Shah Pahang",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-ucyp",
+      "name": "Universiti UCYP",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-ucsi-kampus-terengganu",
+      "name": "Universiti UCSI Kampus Terengganu",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-teknologi-sarawak",
+      "name": "Universiti Teknologi Sarawak",
+      "category": "private_university"
+    },
+    {
+      "id": "my-pu-universiti-ucsi-kampus-sarawak",
+      "name": "Universiti UCSI, Kampus Sarawak",
+      "category": "private_university"
+    },
+    {
+      "id": "my-bc-newcastle-university-medicine-malaysia",
+      "name": "Newcastle University Medicine Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-university-of-reading-malaysia-ptd-154972-persiaran-graduan",
+      "name": "University of Reading Malaysia PTD 154972, Persiaran Graduan",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-university-of-southampton-malaysia",
+      "name": "University of Southampton Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-monash-university-malaysia",
+      "name": "Monash University Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-university-of-nottingham-malaysia",
+      "name": "University of Nottingham Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-universiti-xiamen-malaysia",
+      "name": "Universiti Xiamen Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-university-of-tsukuba-malaysia",
+      "name": "University of Tsukuba, Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-heriot-watt-university-malaysia",
+      "name": "Heriot-Watt University Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-royal-college-of-surgeons-in-ireland-and-university-college-",
+      "name": "Royal College of Surgeons In Ireland and University College Dublin Malaysia Campus",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-swinburne-university-of-technology-sarawak-campus",
+      "name": "Swinburne University of Technology Sarawak Campus",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-bc-curtin-university-malaysia",
+      "name": "Curtin University, Malaysia",
+      "category": "foreign_branch_campus"
+    },
+    {
+      "id": "my-uc-kolej-universiti-selatan",
+      "name": "Kolej Universiti Selatan",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-netherlands-maritime-university-college",
+      "name": "Netherlands Maritime University College",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-islam-johor-sultan-ibrahim",
+      "name": "Kolej Universiti Islam Johor Sultan Ibrahim",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-yayasan-pelajaran-johor",
+      "name": "Kolej Universiti Yayasan Pelajaran Johor",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-manipal-malaysia-manipal-university-college",
+      "name": "Kolej Universiti Manipal Malaysia (Manipal University College Malaysia",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-agrosains-malaysia",
+      "name": "Kolej Universiti Agrosains Malaysia",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-putra-international-university-college",
+      "name": "Putra International University College",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-linton",
+      "name": "Kolej Universiti Linton",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-first-city-university-college",
+      "name": "First City University College",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-fairview",
+      "name": "Kolej Universiti Fairview",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-lincoln",
+      "name": "Kolej Universiti Lincoln",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-new-era",
+      "name": "Kolej Universiti New Era",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-saito",
+      "name": "Kolej Universiti Saito",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-genovasi",
+      "name": "Kolej Universiti Genovasi",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-alfa-university-college",
+      "name": "Alfa University College",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-penerbangan-dan-inovasi-malaysia",
+      "name": "Kolej Universiti Penerbangan dan Inovasi Malaysia",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-inovatif",
+      "name": "Kolej Universiti Inovatif",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-antarabangsa-spektrum",
+      "name": "Kolej Universiti Antarabangsa Spektrum",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-antarabangsa-pengurusan-dan-sukan",
+      "name": "Kolej Universiti Antarabangsa Pengurusan dan Sukan",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-vision",
+      "name": "Kolej Universiti Vision",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-iota",
+      "name": "Kolej Universiti IOTA",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-berjaya",
+      "name": "Kolej Universiti BERJAYA",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-unitar-kuala-lumpur",
+      "name": "Kolej Universiti UNITAR Kuala Lumpur",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-veritas",
+      "name": "Kolej Universiti Veritas",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-kings",
+      "name": "Kolej Universiti Kings",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-ijn",
+      "name": "Kolej Universiti IJN",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-uow-malaysia-kdu-penang-university-college-pmt-755-persiaran",
+      "name": "UOW Malaysia KDU Penang University College PMT 755, Persiaran Cassia Barat 3",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-asia-kepimpinan-wanita",
+      "name": "Kolej Universiti Asia Kepimpinan Wanita",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-teknologi-antarabangsa-twintech",
+      "name": "Kolej Universiti Teknologi Antarabangsa Twintech",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-komunikasi-han-chiang",
+      "name": "Kolej Universiti Komunikasi Han Chiang",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-islam-antarabangsa-sultan-ismail-petra",
+      "name": "Kolej Universiti Islam Antarabangsa Sultan Ismail Petra",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-widad",
+      "name": "Kolej Universiti Widad",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-bestari",
+      "name": "Kolej Universiti Bestari",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-tati-university-college-tati-kampus-tatiuc-",
+      "name": "Kolej Universiti TATI (University College TATI Kampus TATIUC, Teluk Kalong",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-borneo-utara",
+      "name": "Kolej Universiti Borneo Utara (North Borneo University College )",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-yayasan-sabah",
+      "name": "Kolej Universiti Yayasan Sabah (University College Sabah Foundation )",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-jesselton",
+      "name": "Kolej Universiti Jesselton",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-amc",
+      "name": "Kolej Universiti AMC",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-uc-kolej-universiti-i-cats",
+      "name": "Kolej Universiti i-CATS (i-CATS (University College )",
+      "category": "private_university_college"
+    },
+    {
+      "id": "my-pc-institut-akauntan-ktc-cawangan-johor-bahru",
+      "name": "Institut Akauntan KTC Cawangan Johor Bahru",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-omega",
+      "name": "Kolej Omega",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-sains-and-teknologi",
+      "name": "Institut Sains & Teknologi",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-teknologi-a-n-s-johor-bahru",
+      "name": "Institut Teknologi A.N.S Johor Bahru",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kpj-healthcare-johor-bahru",
+      "name": "Kolej KPJ Healthcare Johor Bahru",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-johor-bharu",
+      "name": "Kolej UNITAR Johor Bharu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-internasional-crescendo",
+      "name": "Kolej Internasional Crescendo",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-mdis-malaysia",
+      "name": "Kolej Antarabangsa MDIS Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-metropolitan",
+      "name": "Kolej Metropolitan",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-poly-tech-mara-batu-pahat",
+      "name": "Kolej Poly-Tech MARA Batu Pahat",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-veritas-johor-bahru",
+      "name": "Kolej Veritas Johor Bahru",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sunway-johor-bahru",
+      "name": "Kolej Sunway Johor Bahru",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-educity-educity-complex-1-south-block",
+      "name": "Kolej Antarabangsa EduCity Educity Complex 1, South Block",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-johor-bahru",
+      "name": "Kolej MSU Johor Bahru",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sunway-tes",
+      "name": "Kolej Sunway TES (Sunway TES College )",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-laut-malaysia",
+      "name": "Akademi Laut Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-dunia-melayu-dunia-islam",
+      "name": "Kolej Antarabangsa Dunia Melayu Dunia Islam",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-yayasan-melaka",
+      "name": "Kolej Antarabangsa Yayasan Melaka",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-melaka",
+      "name": "Kolej UNITAR Melaka",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kejururawatan-dan-sains-kesihatan-oriental-nilam",
+      "name": "Kolej Kejururawatan Dan Sains Kesihatan Oriental Nilam",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-perniagaan-kys",
+      "name": "Kolej Perniagaan KYS",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-imu-college-melaka",
+      "name": "IMU College Melaka",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-stamford-melaka",
+      "name": "Kolej Stamford Melaka",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-sains-dan-teknologi-melaka-melaka-interna",
+      "name": "Kolej Antarabangsa Sains dan Teknologi Melaka Melaka International College of Science & Technology",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-pengajian-global",
+      "name": "Institut Pengajian Global",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-murni",
+      "name": "Kolej Antarabangsa Murni",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-timur-barat",
+      "name": "Kolej Antarabangsa Timur Barat",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-unifield",
+      "name": "Kolej Antarabangsa Unifield",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-seremban",
+      "name": "Kolej MSU Seremban",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-negeri-kampus-chedang",
+      "name": "Kolej Negeri Kampus Chedang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-perkapalan-dan-penerbangan",
+      "name": "Kolej Perkapalan dan Penerbangan",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-tafe-seremban",
+      "name": "Kolej TAFE Seremban",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-uniti",
+      "name": "Kolej UNITI",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-meatech",
+      "name": "Kolej Antarabangsa Meatech",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-timur-mantin",
+      "name": "Kolej Teknologi Timur Mantin",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-profesional-dan-pengurusan-klia-laman-korporat-pnb",
+      "name": "Kolej Profesional dan Pengurusan KLIA Laman Korporat PNB",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-pertama-rekabentuk-komunikasi",
+      "name": "Akademi Pertama Rekabentuk Komunikasi",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-asia-perubatan-senaman",
+      "name": "Kolej Asia Perubatan Senaman",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-german-malaysian-institute",
+      "name": "German Malaysian Institute",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-eu",
+      "name": "Institut EU",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-makanan-malaysia",
+      "name": "Institut Makanan Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-nasional-sains-oftalmik",
+      "name": "Institut Nasional Sains Oftalmik",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-imperia",
+      "name": "Kolej Antarabangsa Imperia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-intec-education-college",
+      "name": "INTEC Education College",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-peninsula-shah-alam",
+      "name": "Kolej Peninsula Shah Alam",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-inti-subang",
+      "name": "Kolej Antarabangsa INTI Subang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-optima",
+      "name": "Kolej Antarabangsa Optima",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-restu",
+      "name": "Kolej Antarabangsa Restu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-asa",
+      "name": "Kolej ASA",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-pengajian-keselamatan-dan-penyiasatan-malaysia",
+      "name": "Kolej Pengajian Keselamatan dan Penyiasatan Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-consist-mzh-centre-lot-330-tingkat-bawah",
+      "name": "Kolej Consist MZH Centre, Lot 330 (Tingkat Bawah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-dar-al-hikmah",
+      "name": "Kolej Dar Al-Hikmah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-despark",
+      "name": "Kolej Antarabangsa Despark",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-dika",
+      "name": "Kolej Dika",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-doma",
+      "name": "Kolej DOMA",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-seni-kreatif-teknologi-international-coll",
+      "name": "Kolej Antarabangsa Seni Kreatif Teknologi International College of Creative Arts Technology",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-hafiz",
+      "name": "Kolej Hafiz",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-iact",
+      "name": "Kolej IACT",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-icoop",
+      "name": "Kolej iCOOP",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-i-cti",
+      "name": "Kolej i-CTI",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-islam-as-sofa",
+      "name": "Kolej Islam As-Sofa",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-uow-malaysia-kdu-college",
+      "name": "UOW Malaysia KDU College",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kejururawatan-tun-tan-cheng-lock",
+      "name": "Kolej Kejururawatan Tun Tan Cheng Lock",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-uow-malaysia-college",
+      "name": "UOW Malaysia College",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-life",
+      "name": "Kolej Life",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-college-mcs",
+      "name": "College MCS",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-shah-alam",
+      "name": "Kolej MSU Shah Alam",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-mutiara-a13-1-a13-2a-a13-2b-a13-3a-a13",
+      "name": "Kolej Mutiara A13-1, A13-2A, A13-2B, A13-3A, A13-",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-otomotif-toc",
+      "name": "Kolej Otomotif TOC",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-pendidikan-perdana",
+      "name": "Kolej Pendidikan Perdana",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-penerbangan-admal",
+      "name": "Kolej Penerbangan ADMAL",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-perdana",
+      "name": "Kolej Perdana",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-raudhah",
+      "name": "Kolej Raudhah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-perniagaan-bersepadu-malaysia",
+      "name": "Kolej Perniagaan Bersepadu Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-sekolah-pengurusan-inovatif",
+      "name": "Sekolah Pengurusan Inovatif",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-imu-college-subang-jaya",
+      "name": "IMU College Subang Jaya",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-point",
+      "name": "Kolej Point",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-poly-tech-mara-bangi",
+      "name": "Kolej Poly-Tech MARA Bangi",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-portman",
+      "name": "Kolej Portman",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-origin",
+      "name": "Kolej Antarabangsa Origin",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-aimst",
+      "name": "Kolej AIMST",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-segi-petaling-jaya",
+      "name": "Kolej SEGi Petaling Jaya",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-segi-subang-jaya",
+      "name": "Kolej SEGi Subang Jaya",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sunway",
+      "name": "Kolej Sunway",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-taj",
+      "name": "Kolej TAJ",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-asia",
+      "name": "Kolej Teknologi Asia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-darulnaim-cawangan-kuala-lumpur",
+      "name": "Kolej Teknologi Darulnaim Cawangan Kuala Lumpur",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar",
+      "name": "Kolej UNITAR",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-yayasan-uem",
+      "name": "Kolej Yayasan UEM",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-limkokwing-executive-leadership-college-inovasi-4-1-jalan-te",
+      "name": "Limkokwing Executive Leadership College Inovasi 4-1, Jalan Teknokrat 1/1, Cyberjaya, Selangor",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-les-copaque-animation-academy-mr2-01-04",
+      "name": "Les' Copaque Animation Academy MR2-01-04",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-taylor-s",
+      "name": "Kolej Taylor's",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-beyond-four",
+      "name": "Kolej Beyond Four",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-cyberjaya-central",
+      "name": "Kolej Cyberjaya Central",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-nippon-designers-school-malaysia",
+      "name": "Kolej Nippon Designers School Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-brickfields-asia",
+      "name": "Kolej Brickfields Asia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-terain",
+      "name": "Kolej Teknologi Terain",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-premier",
+      "name": "Kolej Premier",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-reliance-college",
+      "name": "Reliance College",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-mantissa",
+      "name": "Kolej Mantissa",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sri-i-g-1-blok-i-pusat-komersial-parklane-no-21-jalan-",
+      "name": "Kolej Sri I-G-1, Blok I, Pusat Komersial Parklane, No.21, Jalan SS7/26",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unikop",
+      "name": "Kolej UNIKOP",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-dan-inovasi-clazroom",
+      "name": "Kolej Teknologi dan Inovasi Clazroom",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-kejururawatan-tung-shin",
+      "name": "Akademi Kejururawatan Tung Shin",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-seni-lukis-dasein",
+      "name": "Akademi Seni Lukis Dasein",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-yes",
+      "name": "Kolej Antarabangsa Yes",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-help",
+      "name": "Akademi HELP",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-iimat",
+      "name": "Kolej IIMAT",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-profesional-axismatics",
+      "name": "Institut Profesional Axismatics",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-profesional-maiwp",
+      "name": "Kolej Profesional MAIWP",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-malaysian-institute-of-art",
+      "name": "Malaysian Institute of Art",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-teknologi-dsh",
+      "name": "Institut Teknologi DSH",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-teknologi-maklumat-asia-pasifik",
+      "name": "Institut Teknologi Maklumat Asia Pasifik",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-ucsi",
+      "name": "Kolej UCSI",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-lsbf",
+      "name": "Kolej LSBF",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-goon",
+      "name": "Kolej Antarabangsa Goon",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-greencity",
+      "name": "Kolej Antarabangsa Greencity",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-mahsa-avenue",
+      "name": "Kolej Antarabangsa MAHSA AVENUE",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-pengurusan-hotel-ytl",
+      "name": "Kolej Antarabangsa Pengurusan Hotel YTL",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-meridian-saito",
+      "name": "Kolej Meridian Saito",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-travex",
+      "name": "Kolej Antarabangsa Travex",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-windfield",
+      "name": "Kolej Antarabangsa Windfield",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-ypc",
+      "name": "Kolej Antarabangsa YPC",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-bersepadu-nasional",
+      "name": "Kolej Bersepadu Nasional",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-binary",
+      "name": "Kolej Binary",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-gemologi-malaysia",
+      "name": "Institut Gemologi Malaysia",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sentral-metropolitan",
+      "name": "Kolej Sentral Metropolitan",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-ican",
+      "name": "Kolej ICAN",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-islam-antarabangsa",
+      "name": "Kolej Islam Antarabangsa",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-oneworld-hanxin",
+      "name": "Kolej Oneworld Hanxin",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-methodist-kuala-lumpur-off-jalan-tun-sambanthan-4",
+      "name": "Kolej Methodist Kuala Lumpur Off Jalan Tun Sambanthan 4",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-mont-royale",
+      "name": "Kolej Antarabangsa Mont Royale",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-moname",
+      "name": "Kolej Antarabangsa Moname",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-muzik-antarabangsa",
+      "name": "Kolej Muzik Antarabangsa",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-advance-tertiary-college",
+      "name": "Advance Tertiary College",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-pengajian-tinggi-raffles",
+      "name": "Kolej Pengajian Tinggi Raffles",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-northern-kuala-lumpur",
+      "name": "Kolej Antarabangsa Northern Kuala Lumpur",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-queens",
+      "name": "Kolej Queens",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sains-geospatial-dan-teknologi",
+      "name": "Kolej Sains Geospatial dan Teknologi",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-segi-kuala-lumpur",
+      "name": "Kolej SEGi Kuala Lumpur",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-imperium",
+      "name": "Kolej Antarabangsa Imperium",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-seni-kreatif-snips",
+      "name": "Kolej Seni Kreatif Snips",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-seri-stamford",
+      "name": "Kolej Seri Stamford",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-space",
+      "name": "Kolej SPACE",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-newton",
+      "name": "Kolej Antarabangsa Newton",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-cybernetics",
+      "name": "Kolej Antarabangsa Cybernetics",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-antarabangsa-cybernetics",
+      "name": "Kolej Teknologi Antarabangsa Cybernetics",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-tmc",
+      "name": "Kolej TMC",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-wim",
+      "name": "Kolej WIM",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-ocean-institute-of-audio-technology",
+      "name": "Ocean Institute of Audio Technology",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-smart",
+      "name": "Kolej SMART",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-abricks",
+      "name": "Kolej Abricks",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-meritus",
+      "name": "Kolej Meritus",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-teknologi-ans",
+      "name": "Institut Teknologi ANS",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-sungai-petani",
+      "name": "Kolej UNITAR Sungai Petani",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-poly-tech-mara-alor-setar",
+      "name": "Kolej Poly-Tech MARA Alor Setar",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-sg-petani",
+      "name": "Kolej MSU Sg Petani",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-kompas",
+      "name": "Kolej Antarabangsa KOMPAS",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-taj",
+      "name": "Kolej Antarabangsa TAJ",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-ipoh",
+      "name": "Kolej UNITAR Ipoh",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-felcra",
+      "name": "Kolej FELCRA",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-keris",
+      "name": "Kolej Keris",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-lake-view",
+      "name": "Kolej Lake View",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-raudhah-bukit-merah",
+      "name": "Kolej Raudhah Bukit Merah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-pia",
+      "name": "Kolej PIA",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-poly-tech-mara-ipoh",
+      "name": "Kolej Poly-Tech Mara Ipoh",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sunway-ipoh",
+      "name": "Kolej Sunway Ipoh",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-sekolah-kejururawatan-hospital-fatimah",
+      "name": "Sekolah Kejururawatan Hospital Fatimah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-ipoh",
+      "name": "Kolej MSU Ipoh",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-pengajian-tinggi-islam-perlis",
+      "name": "Institut Pengajian Tinggi Islam Perlis",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-advance-tertiary-college-penang",
+      "name": "Advance Tertiary College Penang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kpj-healthcare-pulau-pinang",
+      "name": "Kolej KPJ Healthcare Pulau Pinang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-stradford",
+      "name": "Kolej Antarabangsa Stradford",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-metaverse-universal",
+      "name": "Kolej Metaverse Universal (Metaverse Universal College )",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-penang",
+      "name": "Kolej UNITAR Penang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-disted",
+      "name": "Kolej Disted",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-equator",
+      "name": "Kolej Equator",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-integrasi-perkembangan-kemahiran",
+      "name": "Kolej Integrasi Perkembangan Kemahiran",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-inti-antarabangsa-pulau-pinang",
+      "name": "Kolej INTI Antarabangsa Pulau Pinang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-islam-teknologi-antarabangsa",
+      "name": "Kolej Islam Teknologi Antarabangsa",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-peninsula-georgetown",
+      "name": "Kolej Peninsula Georgetown",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kejururawatan-dan-sains-kesihatan-adventist",
+      "name": "Kolej Kejururawatan dan Sains Kesihatan Adventist",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kejururawatan-lam-wah-ee",
+      "name": "Kolej Kejururawatan Lam Wah Ee",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-penang",
+      "name": "Kolej MSU Penang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-mahsa",
+      "name": "Kolej Antarabangsa MAHSA",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-segi-pulau-pinang",
+      "name": "Kolej SEGi Pulau Pinang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sentral-pulau-pinang",
+      "name": "Kolej Sentral Pulau Pinang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-futuretech-academy",
+      "name": "FutureTech Academy",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-one-academy-penang",
+      "name": "The One Academy Penang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-vitrox",
+      "name": "Kolej Vitrox",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-teknologi-a-n-s-kota-bharu",
+      "name": "Institut Teknologi A.N.S Kota Bharu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-kota-bharu",
+      "name": "Kolej UNITAR Kota Bharu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-uniti-kota-bharu-alamat-baru-lot-1911-jalan-pantai",
+      "name": "Kolej UNITI Kota Bharu Alamat baru : Lot 1911, Jalan Pantai",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-kota-bharu",
+      "name": "Kolej MSU Kota Bharu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-poly-tech-mara-kota-bharu",
+      "name": "Kolej Poly-Tech MARA Kota Bharu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-darulnaim",
+      "name": "Kolej Teknologi Darulnaim",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-kuantan",
+      "name": "Kolej UNITAR Kuantan",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-poly-tech-mara-cawangan-kuantan",
+      "name": "Kolej Poly-Tech MARA Cawangan Kuantan",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-widad",
+      "name": "Kolej Widad",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-yayasan-pahang",
+      "name": "Kolej Yayasan Pahang",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-al-quran-terengganu-kampus-padang-midin",
+      "name": "Kolej Al-Quran Terengganu Kampus Padang Midin",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-ketengah",
+      "name": "Kolej Ketengah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-kuala-terengganu",
+      "name": "Kolej UNITAR Kuala Terengganu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-tesdec",
+      "name": "Kolej TESDEC",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-terengganu",
+      "name": "Kolej MSU Terengganu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-ranaco-education-and-training-institute",
+      "name": "RANACO Education and Training Institute",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-yayasan-islam-terengganu-kampus-binjai-jalan-air-putih",
+      "name": "Kolej Yayasan Islam Terengganu Kampus Binjai, Jalan Air Putih",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-sains-dan-pengurusan-tb-900-jalan-chong-thien-vun",
+      "name": "Institut Sains dan Pengurusan TB 900, Jalan Chong Thien Vun",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-seni-sabah",
+      "name": "Institut Seni Sabah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-sinaran",
+      "name": "Institut Sinaran",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kinabalu-commercial-college",
+      "name": "Kinabalu Commercial College",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-almacrest",
+      "name": "Kolej Antarabangsa Almacrest",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-cyberjaya-kota-kinabalu",
+      "name": "Kolej Cyberjaya Kota Kinabalu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-ati",
+      "name": "Kolej ATI",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-kota-kinabalu",
+      "name": "Kolej UNITAR Kota Kinabalu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-geomatika-keningau-sabah",
+      "name": "Kolej Geomatika Keningau, Sabah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-inti-sabah",
+      "name": "Kolej INTI Sabah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-i-systems-kota-kinabalu",
+      "name": "Kolej I-Systems Kota Kinabalu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-kiara",
+      "name": "Kolej Kiara",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-mahsa-kampus-sabah",
+      "name": "Kolej MAHSA Kampus Sabah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-sabah",
+      "name": "Kolej MSU Sabah",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sidma",
+      "name": "Kolej SIDMA",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-yayasan-sabah-kampus-induk-sembulan-jalan-ib",
+      "name": "Kolej Teknologi Yayasan Sabah Kampus Induk Sembulan, Jalan Ibu",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-city",
+      "name": "Akademi City",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-akademi-maritim-sarawak",
+      "name": "Akademi Maritim Sarawak",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-methodist-pilley",
+      "name": "Institut Methodist Pilley",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-bandar-regal",
+      "name": "Kolej Bandar Regal",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-institut-teknologi-riam",
+      "name": "Institut Teknologi RIAM",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-fajar",
+      "name": "Kolej Antarabangsa Fajar",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-fame",
+      "name": "Kolej Antarabangsa FAME",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-antarabangsa-teknologi-lanjutan-sarawak",
+      "name": "Kolej Antarabangsa Teknologi Lanjutan Sarawak",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-cyberjaya-kuching",
+      "name": "Kolej Cyberjaya Kuching",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-unitar-kuching",
+      "name": "Kolej UNITAR Kuching",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-ibs",
+      "name": "Kolej IBS",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-i-systems-kuching",
+      "name": "Kolej I-Systems Kuching",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-laila-taib",
+      "name": "Kolej Laila Taib",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-msu-sarawak",
+      "name": "Kolej MSU Sarawak",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-satt",
+      "name": "Kolej SATT",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-segi-sarawak",
+      "name": "Kolej SEGi Sarawak",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sidma-sarawak",
+      "name": "Kolej SIDMA Sarawak",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-sunway-kuching",
+      "name": "Kolej Sunway Kuching",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-teknologi-sarawak",
+      "name": "Kolej Teknologi Sarawak",
+      "category": "private_college"
+    },
+    {
+      "id": "my-pc-kolej-yahos",
+      "name": "Kolej Yahos",
+      "category": "private_college"
+    }
+  ],
+  "status": "retrieved",
+  "blocker": null,
   "expected_by_status_2025": {
     "private_university": 65,
     "foreign_branch_campus": 11,
@@ -20,5 +1811,11 @@
     "title": "Statistik Pendidikan Tinggi 2025, Bab 3 IPTS, Jadual 3.1",
     "retrieved": "2026-12-15",
     "note": "MOHE groups branch campuses within university-status HEIs; 65 university-status HEIs reported separately from the 11 branch campuses in Table 3.1."
+  },
+  "expected_by_category_register_2026_07": {
+    "private_university": 65,
+    "foreign_branch_campus": 11,
+    "private_university_college": 39,
+    "private_college": 243
   }
 }
