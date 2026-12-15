@@ -421,6 +421,7 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
     @app.get('/api/staff/research/export.csv')
     def research_export(user=Depends(get_user)):
         from fastapi.responses import Response
+        audit.info('research_export staff_id=%s', user.id)
         return Response(research_admin.export_csv(), media_type='text/csv; charset=utf-8',
                         headers={'Content-Disposition': 'attachment; filename="unidex_research_institutions.csv"', 'Cache-Control': 'no-store'})
 

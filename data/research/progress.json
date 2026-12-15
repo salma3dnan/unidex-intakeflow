@@ -117,7 +117,7 @@
       "phase": "3",
       "task": "Official UNidex contact details (email, phone, WhatsApp) in footer, contact page, portal, floating button",
       "status": "done",
-      "note": "Footer, contact page and floating button done; student-portal contact panel still to add."
+      "note": "Footer, contact page, floating WhatsApp and student-portal coordinator panel all carry the official email, phone and WhatsApp."
     },
     {
       "id": "T9",
@@ -137,7 +137,8 @@
       "id": "T11",
       "phase": "6",
       "task": "Private document storage architecture, audit logs, backup requirements (synthetic data only)",
-      "status": "open"
+      "status": "done",
+      "note": "docs/M11_SECURITY_AND_DATA_PROTECTION.md: implemented controls with tests vs designed-not-built private document storage; audit gaps; backup facts for Neon Free (6-hour restore window, 1 manual snapshot) and requirements before real data. Guards: no upload routes, research files not web-served, no file inputs on public pages; research export audited."
     }
   ]
 }

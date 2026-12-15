@@ -60,3 +60,9 @@ def test_official_contact_details_on_public_pages(client):
         assert 'https://wa.me/601128861340?text=' in html and 'class="wa-float"' in html
     # prefilled message carries no personal data placeholders
     assert 'passport' not in client.get('/').text.split('wa.me/601128861340?text=')[1][:200].lower()
+
+
+def test_student_portal_has_contact_panel():
+    from pathlib import Path
+    html = (Path(__file__).resolve().parents[2] / 'frontend' / 'student.html').read_text(encoding='utf-8')
+    assert 'mailto:unidexadmissions@gmail.com' in html and 'tel:+601128861340' in html and 'https://wa.me/601128861340' in html
