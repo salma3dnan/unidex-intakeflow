@@ -8,6 +8,12 @@ def normalize_database_url(url: str) -> str:
     Hosting providers such as Render hand out ``postgres://`` or ``postgresql://``
     connection strings, which SQLAlchemy would map to the psycopg2 driver (not installed).
     """
+    url = (url or '').strip()
+    # tolerate a pasted "psql 'postgresql://...'" snippet or surrounding quotes (common when copying from a console)
+    if url.startswith('psql '):
+        url = url[5:].strip()
+    if len(url) > 1 and url[0] == url[-1] and url[0] in ('"', "'"):
+        url = url[1:-1].strip()
     for prefix in ('postgres://', 'postgresql://'):
         if url.startswith(prefix):
             return 'postgresql+psycopg://' + url[len(prefix):]

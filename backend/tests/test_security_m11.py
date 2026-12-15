@@ -43,3 +43,11 @@ def test_admin_setup_is_one_time_and_token_gated(tmp_path, monkeypatch):
     assert c.post('/api/setup/admin', json={**body, 'token': 'x' * 40, 'username': 'second'}).status_code == 404
     r = c.post('/api/auth/login', json={'username': 'owner.admin', 'password': 'Strong-Passw0rd-Here'})
     assert r.status_code == 200
+
+
+def test_database_url_normalisation_tolerates_pasted_snippets():
+    from intakeflow.db import normalize_database_url as n
+    want = 'postgresql+psycopg://u:p@h/db?sslmode=require'
+    for raw in ('postgresql://u:p@h/db?sslmode=require', " psql 'postgresql://u:p@h/db?sslmode=require' ", '"postgres://u:p@h/db?sslmode=require"\n'):
+        assert n(raw) == want
+    assert n('sqlite:///x.db') == 'sqlite:///x.db'
