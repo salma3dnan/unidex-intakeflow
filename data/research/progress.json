@@ -146,8 +146,8 @@
     {
       "id": "T13",
       "task": "Programme batches for the remaining 19 public universities (UTM field-level fees, UPM, UKM, USM, IIUM, UiTM...)",
-      "status": "open",
-      "note": "Use official fee pages/prospectuses; WebFetch works for public PDFs; built-in browser cannot read PDFs; never inject third-party scripts into sites."
+      "status": "in_progress",
+      "note": "Done: UM (fees cross-verified), UTM, USM, UMPSA. Next: UPM, UKM, IIUM (fees per kulliyyah only; needs programme list), UiTM, UUM, UTHM, UTeM, UniMAP, UMS (fees by field), UNIMAS, UPSI (2026 PDF moved to admission.upsi.edu.my), UMT, UniSZA, USIM, UMK, UPNM. Method: build_batch.py specs in data/research/batches. WebFetch summarises PDFs as JSON lines when asked for factual data points; built-in browser for HTML/DataTables."
     },
     {
       "id": "T14",
@@ -163,7 +163,14 @@
     {
       "id": "T16",
       "task": "Deploy upgrade/m11 to staging (needs owner approval; run alembic upgrade on Neon first)",
-      "status": "waiting_owner"
+      "status": "in_progress",
+      "note": "Neon project my-neon-project (account salma2004adnan, created 2026-12-15; NOT the M10 database account) branch m11-staging created (never expires). Render Blueprint form filled (service unidex-intakeflow-m11, branch upgrade/m11, render.m11-staging.yaml); waiting for the owner to paste DATABASE_URL (a credential). Migration rehearsal on PostgreSQL 16 passed (deploy/m11/REHEARSAL_RESULT.md)."
+    },
+    {
+      "id": "T17",
+      "task": "Student journey: profile -> recommendations (3-state) -> saved -> apply -> staff review/message -> tracking",
+      "status": "done",
+      "note": "Tested by API (test_student_journey.py) and browser (AR desktop, EN mobile); screenshots in screenshots/m11/."
     }
   ],
   "programme_batches": [
@@ -191,6 +198,30 @@
       ],
       "records": 5,
       "script": "scripts/research/batches/p03_utm.py"
+    },
+    {
+      "id": "P04",
+      "institutions": [
+        "my-ua-utm"
+      ],
+      "records": 44,
+      "spec": "data/research/batches/P04_utm.json"
+    },
+    {
+      "id": "P05",
+      "institutions": [
+        "my-ua-usm"
+      ],
+      "records": 60,
+      "spec": "data/research/batches/P05_usm.json"
+    },
+    {
+      "id": "P06",
+      "institutions": [
+        "my-ua-umpsa"
+      ],
+      "records": 41,
+      "spec": "data/research/batches/P06_umpsa.json"
     }
   ]
 }
