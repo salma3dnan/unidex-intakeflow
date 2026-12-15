@@ -31,7 +31,7 @@ const D = {
     wfPending: 'بانتظار الموافقة', wfHistory: 'سجل التحديثات', wfApprove: 'اعتماد', wfReject: 'رفض', wfNone: 'لا توجد اقتراحات.', wfBy: 'اقترحه', wfReviewed: 'راجعه',
     wfXlsx: 'تصدير Excel', wfImport: 'استيراد اقتراحات من Excel', wfImported: 'أُنشئ {n} اقتراحًا.', wfApprovedJson: 'تصدير المعتمد (JSON)', st_pending: 'بانتظار', st_approved: 'معتمد', st_rejected: 'مرفوض', st_applied: 'مطبّق',
     apKicker: 'طلبات الطلاب', apTitle: 'طلبات التقديم', apIntro: 'طلبات أرسلها الطلاب لبرامج محددة. راجع الأهلية والملف الأكاديمي، وغيّر الحالة، وراسل الطالب. لا تطلب مستندات عبر الرسائل.',
-    apNone: 'لا توجد طلبات.', apStudent: 'الطالب', apProfile: 'الملف الأكاديمي', apSetStatus: 'تغيير الحالة', apMsg: 'رسالة للطالب', apSend: 'إرسال', apElig: 'الأهلية',
+    apNone: 'لا توجد طلبات.', apStats: 'مؤشرات الطلبات', apTotal: 'إجمالي الطلبات', apOfferRate: 'نسبة العروض من القرارات', apWorkload: 'الطلبات المفتوحة لكل موظف', apStudent: 'الطالب', apProfile: 'الملف الأكاديمي', apSetStatus: 'تغيير الحالة', apMsg: 'رسالة للطالب', apSend: 'إرسال', apElig: 'الأهلية',
     as_submitted: 'أُرسل', as_under_review: 'قيد المراجعة', as_info_requested: 'مطلوب معلومات', as_sent_to_institution: 'أُرسل للمؤسسة', as_offer_received: 'وصل عرض', as_unsuccessful: 'غير ناجح', as_withdrawn: 'مسحوب',
     resSearch: 'بحث بالاسم', resExport: 'تصدير CSV', resMissing: 'ناقص', resUnv: 'غير مؤكد', resSources: 'المصادر', resChecked: 'آخر تحقق', resCount: '{n} سجل', resMore: 'عرض المزيد',
   },
@@ -63,7 +63,7 @@ const D = {
     wfPending: 'Awaiting approval', wfHistory: 'Update history', wfApprove: 'Approve', wfReject: 'Reject', wfNone: 'No proposals.', wfBy: 'Proposed by', wfReviewed: 'Reviewed by',
     wfXlsx: 'Export Excel', wfImport: 'Import proposals from Excel', wfImported: '{n} proposals created.', wfApprovedJson: 'Export approved (JSON)', st_pending: 'Pending', st_approved: 'Approved', st_rejected: 'Rejected', st_applied: 'Applied',
     apKicker: 'Student requests', apTitle: 'Applications', apIntro: 'Requests students sent for specific programmes. Review eligibility and the academic profile, change the status and message the student. Never ask for documents in messages.',
-    apNone: 'No applications.', apStudent: 'Student', apProfile: 'Academic profile', apSetStatus: 'Change status', apMsg: 'Message to the student', apSend: 'Send', apElig: 'Eligibility',
+    apNone: 'No applications.', apStats: 'Application indicators', apTotal: 'Total requests', apOfferRate: 'Offer rate of decided', apWorkload: 'Open requests per staff member', apStudent: 'Student', apProfile: 'Academic profile', apSetStatus: 'Change status', apMsg: 'Message to the student', apSend: 'Send', apElig: 'Eligibility',
     as_submitted: 'Submitted', as_under_review: 'Under review', as_info_requested: 'Information requested', as_sent_to_institution: 'Sent to institution', as_offer_received: 'Offer received', as_unsuccessful: 'Unsuccessful', as_withdrawn: 'Withdrawn',
     resSearch: 'Search by name', resExport: 'Export CSV', resMissing: 'Missing', resUnv: 'Unverified', resSources: 'Sources', resChecked: 'Last verified', resCount: '{n} records', resMore: 'Show more',
   },
@@ -269,7 +269,18 @@ async function renderApplications(root) {
         el('button', {type: 'button', class: 'btn-secondary', text: t('apSetStatus'), onclick: async () => { await call(`/api/staff/applications/${a.id}/status`, {method: 'POST', body: JSON.stringify({status: sel.value, message: msg.value.trim() || null})}); view.message = t('saved'); mount(); }}),
         el('button', {type: 'button', class: 'btn-secondary', text: t('apSend'), onclick: async () => { if (!msg.value.trim()) return; await call(`/api/staff/applications/${a.id}/messages`, {method: 'POST', body: JSON.stringify({body: msg.value.trim()})}); view.message = t('saved'); mount(); }})));
   });
-  root.replaceChildren(heading(t('apKicker'), t('apTitle'), t('apIntro')), tabs, ...(items.length ? items : [el('p', {class: 'res-meta', text: t('apNone')})]));
+  let stats = null;
+  if (ctx.user && ctx.user.role === 'admin') {
+    try {
+      const a = await call('/api/staff/analytics/journey');
+      stats = el('section', {class: 'res-section'}, el('h2', {text: t('apStats')}),
+        el('p', {class: 'res-meta', text: `${t('apTotal')}: ${a.applications_total}` + (a.offer_rate_of_decided != null ? ` · ${t('apOfferRate')}: ${a.offer_rate_of_decided}%` : '')}),
+        el('ul', {class: 'res-notes'}, a.top_institutions.map(i => el('li', {dir: 'auto', text: `${i.institution}: ${i.requests}`}))),
+        el('p', {class: 'res-meta', text: t('apWorkload') + ': ' + (a.staff_open_workload.map(w => `${w.staff} (${w.open})`).join(' · ') || '—')}),
+        el('p', {class: 'res-meta', text: a.privacy_note}));
+    } catch {}
+  }
+  root.replaceChildren(heading(t('apKicker'), t('apTitle'), t('apIntro')), ...(stats ? [stats] : []), tabs, ...(items.length ? items : [el('p', {class: 'res-meta', text: t('apNone')})]));
   flash(root);
 }
 

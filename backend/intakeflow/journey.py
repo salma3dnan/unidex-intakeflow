@@ -162,6 +162,12 @@ def register(app, get_session, get_user, check_csrf, student_auth, student_csrf)
         session.commit()
         return app_view(a, session)
 
+    @app.get('/api/staff/analytics/journey')
+    def journey_analytics(user=Depends(get_user), session=Depends(get_session)):
+        if user.role != 'admin':
+            raise HTTPException(403, 'Administrator permission required')
+        return analytics(session)
+
     # ---------------- staff side
     def staff_scope(q, user):
         return q if user.role == 'admin' else q.where((StudentApplication.assigned_staff_id == user.id) | (StudentApplication.assigned_staff_id.is_(None)))
@@ -206,3 +212,26 @@ def register(app, get_session, get_user, check_csrf, student_auth, student_csrf)
         notify(session, a)
         session.commit()
         return app_view(a, session, True)
+
+
+def analytics(session) -> dict:
+    """Aggregates only; counts below 3 are shown as '<3' so no single student can be singled out."""
+    from .models import Enquiry
+    def mask(n):
+        return n if n >= 3 or n == 0 else '<3'
+    status = dict(session.execute(select(StudentApplication.status, func.count()).group_by(StudentApplication.status)).all())
+    inst = session.execute(select(StudentApplication.institution_id, func.count()).group_by(StudentApplication.institution_id)
+                           .order_by(func.count().desc()).limit(10)).all()
+    quals = dict(session.execute(select(StudentProfile.qualification, func.count()).group_by(StudentProfile.qualification)).all())
+    load = session.execute(select(Staff.display_name, func.count()).select_from(StudentApplication).join(Staff, Staff.id == StudentApplication.assigned_staff_id)
+                           .where(StudentApplication.status.notin_(('withdrawn', 'unsuccessful', 'offer_received'))).group_by(Staff.display_name)).all()
+    enq = dict(session.execute(select(Enquiry.status, func.count()).group_by(Enquiry.status)).all())
+    total = sum(status.values())
+    decided = status.get('offer_received', 0) + status.get('unsuccessful', 0)
+    return {'applications_total': total, 'by_status': {k: mask(v) for k, v in status.items()},
+            'offer_rate_of_decided': (round(status.get('offer_received', 0) / decided * 100) if decided >= 3 else None),
+            'top_institutions': [{'institution': (directory.get(i) or {}).get('name', i), 'requests': mask(n)} for i, n in inst],
+            'profiles_by_qualification': {(k or 'not_set'): mask(v) for k, v in quals.items()},
+            'staff_open_workload': [{'staff': n, 'open': c} for n, c in load],
+            'enquiries_by_status': {k: mask(v) for k, v in enq.items()},
+            'privacy_note': 'Aggregates only. Counts below 3 are shown as <3.'}

@@ -59,3 +59,14 @@ def test_full_journey(client):
     assert client.post(f"/api/student/applications/{a['id']}/withdraw", headers=h).json()['status'] == 'withdrawn'
     client.cookies.clear(); ht = tlogin(client, 'demo.staff', 'Test-Staff-Only-2B')
     assert client.post(f"/api/staff/applications/{a['id']}/status", json={'status': 'under_review'}, headers=ht).status_code == 409
+
+
+def test_journey_analytics_admin_only_and_masked(client):
+    h = slogin(client, 'demo.student1', 'Test-Student-Only-3C')
+    pid = client.get('/api/public/programmes?limit=1').json()['items'][0]['id']
+    client.post('/api/student/applications', json={'programme_id': pid}, headers=h)
+    client.cookies.clear(); tlogin(client, 'demo.staff', 'Test-Staff-Only-2B')
+    assert client.get('/api/staff/analytics/journey').status_code == 403
+    client.cookies.clear(); tlogin(client, 'demo.admin', 'Test-Admin-Only-1A')
+    a = client.get('/api/staff/analytics/journey').json()
+    assert a['applications_total'] == 1 and a['by_status']['submitted'] == '<3' and a['top_institutions'][0]['requests'] == '<3'
