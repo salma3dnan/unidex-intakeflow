@@ -5,11 +5,15 @@
   "url": "https://mypolycc.edu.my/v2/kolej-komuniti/",
   "retrieved": "2026-12-15",
   "expected_count": 106,
-  "note": "UPUOnline 2026 FAQ states 106 community colleges; the JPPKK directory state pages list 104 entries (branches included). The 2-entry gap is unresolved.",
+  "note": "JPPKK directory pages list 104 entries; MOHE Statistik Pendidikan Tinggi 2025 Table 5.1 lists 104 including KK Langkawi (LTA) and KK Papar, but not KK Simpang Renggam or KK Sungai Siput Cawangan Lenggong. The union is 106, matching the UPUOnline 2026 count.",
   "corroborated_by": [
     {
       "url": "https://upu.mohe.gov.my/FAQ%20PERMOHONAN%20UPUONLINE%202026.pdf",
       "note": "106 Kolej Komuniti"
+    },
+    {
+      "url": "https://mohe.gov.my/en/download/statistics/2025-1-1/1847-bab-5-kk-2025-pdf/file",
+      "note": "Table 5.1 lists community colleges by state"
     }
   ],
   "entries": [
@@ -531,6 +535,16 @@
     {
       "id": "my-kk-kota-marudu",
       "name": "Kolej Komuniti Kota Marudu",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-langkawi",
+      "name": "Langkawi Tourism Academy @ Kolej Komuniti Langkawi",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-papar",
+      "name": "Kolej Komuniti Papar",
       "state": "sabah"
     }
   ]

@@ -10,7 +10,8 @@
         "36 polytechnics (MOHE/JPPKK)",
         "104 community colleges from the JPPKK directory (UPU says 106; gap of 2 recorded)",
         "358 private HEIs from the JPT register of 31 Jul 2026 (65 universities, 11 foreign branch campuses, 39 university colleges, 243 colleges)",
-        "KDN international-student approval lists (31 Jul 2026, updated 20 Aug 2026): 278 rows; 183 matched; 135 institutions with active approval"
+        "KDN international-student approval lists (31 Jul 2026, updated 20 Aug 2026): 278 rows; 183 matched; 135 institutions with active approval",
+        "community colleges reconciled: 106 = JPPKK directory 104 + KK Langkawi (LTA) and KK Papar from MOHE statistics 2025"
       ],
       "next": []
     },
@@ -58,10 +59,6 @@
     {
       "what": "Direct website checks from the build machine",
       "detail": "Outbound access to .edu.my sites is blocked here; websites are verified with the web-reading tool, one page at a time."
-    },
-    {
-      "what": "Community college count",
-      "detail": "JPPKK directory lists 104 entries; UPUOnline 2026 FAQ states 106. Two colleges not yet identified."
     },
     {
       "what": "Private HEI name review",

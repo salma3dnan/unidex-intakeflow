@@ -4762,6 +4762,90 @@
         "Address transcribed from the JPPKK directory with punctuation normalised."
       ],
       "phone": "088-663693"
+    },
+    {
+      "id": "my-kk-langkawi",
+      "name": "Langkawi Tourism Academy @ Kolej Komuniti Langkawi",
+      "abbr": null,
+      "names_alt": [
+        "Langkawi Tourism Academy (LTA) @ KK Langkawi"
+      ],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "names_alt"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "mohe_stats",
+          "url": "https://mohe.gov.my/en/download/statistics/2025-1-1/1847-bab-5-kk-2025-pdf/file",
+          "title": "Statistik Pendidikan Tinggi 2025, Bab 5 Kolej Komuniti, Jadual 5.1",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "names_alt"
+          ],
+          "evidence": "Listed in MOHE statistics 2025 (Table 5.1, row 23, Kedah); not on the JPPKK directory pages."
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Listed in MOHE statistics 2025 (Table 5.1, row 23, Kedah); not on the JPPKK directory pages.",
+        "Address and website not yet found in an official source."
+      ]
+    },
+    {
+      "id": "my-kk-papar",
+      "name": "Kolej Komuniti Papar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": null,
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "mohe_stats",
+          "url": "https://mohe.gov.my/en/download/statistics/2025-1-1/1847-bab-5-kk-2025-pdf/file",
+          "title": "Statistik Pendidikan Tinggi 2025, Bab 5 Kolej Komuniti, Jadual 5.1",
+          "publisher": "Kementerian Pendidikan Tinggi (MOHE)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state"
+          ],
+          "evidence": "Listed in MOHE statistics 2025 (Table 5.1, row 92, Sabah); not on the JPPKK directory pages."
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Listed in MOHE statistics 2025 (Table 5.1, row 92, Sabah); not on the JPPKK directory pages.",
+        "Address and website not yet found in an official source."
+      ]
     }
   ]
 }
