@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>UNidex — first administrator setup</title>
+<link rel="stylesheet" href="/assets/site/site.css">
+</head>
+<body>
+<main class="wrap" style="max-width:560px;padding:48px 20px">
+  <h1>First administrator setup · إعداد المسؤول الأول</h1>
+  <p id="setup-state" role="status">Checking…</p>
+  <form id="setup-form" class="filters" hidden style="display:grid;gap:12px">
+    <label>Setup token (from the hosting dashboard) · رمز الإعداد<input name="token" type="password" autocomplete="off" required minlength="20"></label>
+    <label>Username · اسم المستخدم<input name="username" required pattern="[a-z0-9._-]{3,60}" autocomplete="username"></label>
+    <label>Display name · الاسم الظاهر<input name="display_name" required minlength="2" maxlength="100"></label>
+    <label>Password (14+ chars, upper, lower, digit) · كلمة المرور<input name="password" type="password" required minlength="14" autocomplete="new-password"></label>
+    <button class="btn btn-primary" type="submit">Create administrator · إنشاء المسؤول</button>
+  </form>
+  <p id="setup-out" role="alert"></p>
+</main>
+<script src="/assets/site/setup.js" defer></script>
+</body>
+</html>

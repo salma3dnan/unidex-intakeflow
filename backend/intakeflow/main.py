@@ -680,12 +680,14 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
     register_m10_routes(app,settings,get_session,get_user,check_csrf,limiter)
     from . import documents as _documents
     _documents.register(app,settings,get_session,get_user,check_csrf,student_auth,student_csrf)
+    from . import admin_setup as _admin_setup
+    _admin_setup.register(app,get_session,limiter)
     from . import journey as _journey
     _journey.register(app,get_session,get_user,check_csrf,student_auth,student_csrf)
 
     # ---------------------------------------------------------------- M10 public website (static, whitelisted)
     FRONT=ROOT/'frontend'
-    PAGES={'/universities':'universities.html','/directory':'directory.html','/programmes':'programmes.html','/compare':'compare.html','/fees':'fees.html','/intakes':'intakes.html','/scholarships':'scholarships.html','/eligibility':'eligibility.html','/saved':'saved.html','/programs':'programs.html','/english':'english.html','/services':'services.html',
+    PAGES={'/setup':'setup.html','/universities':'universities.html','/directory':'directory.html','/programmes':'programmes.html','/compare':'compare.html','/fees':'fees.html','/intakes':'intakes.html','/scholarships':'scholarships.html','/eligibility':'eligibility.html','/saved':'saved.html','/programs':'programs.html','/english':'english.html','/services':'services.html',
            '/guide':'guide.html','/faq':'faq.html','/contact':'contact.html','/privacy':'privacy.html'}
     def page_route(path,file):
         def handler(): return FileResponse(FRONT/file,media_type='text/html')

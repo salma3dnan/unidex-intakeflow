@@ -23,3 +23,23 @@ def test_research_files_not_web_served(client):
 def test_public_pages_have_no_file_inputs():
     for html in (ROOT / 'frontend').glob('*.html'):
         assert 'type="file"' not in html.read_text(encoding='utf-8'), html.name
+
+
+def test_admin_setup_is_one_time_and_token_gated(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+    from conftest import migrate_test_sqlite
+    from intakeflow.main import create_app
+    url = f'sqlite:///{tmp_path}/setup.db'; migrate_test_sqlite(url)
+    c = TestClient(create_app(url, seed_demo=False))
+    assert c.get('/api/setup/status').json() == {'available': False}           # no token configured
+    monkeypatch.setenv('ADMIN_SETUP_TOKEN', 'x' * 40)
+    assert c.get('/api/setup/status').json() == {'available': True}
+    body = {'token': 'y' * 40, 'username': 'owner.admin', 'display_name': 'Owner', 'password': 'Strong-Passw0rd-Here'}
+    assert c.post('/api/setup/admin', json=body).status_code == 403            # wrong token
+    assert c.post('/api/setup/admin', json={**body, 'token': 'x' * 40, 'password': 'weakpassword'}).status_code == 422
+    assert c.post('/api/setup/admin', json={**body, 'token': 'x' * 40, 'password': 'alllowercase12345'}).status_code == 400
+    assert c.post('/api/setup/admin', json={**body, 'token': 'x' * 40}).status_code == 201
+    assert c.get('/api/setup/status').json() == {'available': False}           # closed for ever after
+    assert c.post('/api/setup/admin', json={**body, 'token': 'x' * 40, 'username': 'second'}).status_code == 404
+    r = c.post('/api/auth/login', json={'username': 'owner.admin', 'password': 'Strong-Passw0rd-Here'})
+    assert r.status_code == 200

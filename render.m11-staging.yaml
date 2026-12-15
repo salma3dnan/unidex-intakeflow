@@ -33,6 +33,8 @@ services:
       # ALLOWED_HOSTS and PUBLIC_BASE_URL default to Render's own *.onrender.com host name.
       - key: ASSISTANT_PROVIDER
         value: none            # set to "anthropic" only after ANTHROPIC_API_KEY is added as a Render secret
+      - key: ADMIN_SETUP_TOKEN
+        generateValue: true    # one-time first-admin setup at /setup; read it in the dashboard, delete it after use
       - key: DOCUMENT_UPLOADS_ENABLED
         value: "false"         # real student documents stay disabled
 # DATABASE_URL must point at the Neon branch "m11-staging" (a copy), never at the M10 primary branch.
