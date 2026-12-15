@@ -1,0 +1,3714 @@
+{
+ "institution_id": "my-ua-usm",
+ "batch": "P05",
+ "programmes": [
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-education-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Education with Honours",
+   "level": "bachelor",
+   "field_of_study": "education",
+   "campus": null,
+   "faculty": "School of Educational Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-education-tesol-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Education (TESOL) with Honours",
+   "level": "bachelor",
+   "field_of_study": "education",
+   "campus": null,
+   "faculty": "School of Educational Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-music-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Music with Honours",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of the Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-fine-arts-acting-and-directing-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Fine Arts (Acting and Directing) with Honours",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of the Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-fine-arts-in-graphics-communication-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Fine Arts in Graphics Communication with Honours",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of the Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-fine-arts-in-product-design-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Fine Arts in Product Design with Honours",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of the Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-interior-architecture-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Interior Architecture with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-quantity-surveying-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Quantity Surveying with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 3125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-architecture-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Architecture with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 3125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-urban-and-regional-planning-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Urban and Regional Planning (Honours)",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-in-building-surveying-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor in Building Surveying with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1928.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-construction-project-management-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Construction Project Management with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-building-engineering-technology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Building Engineering Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Housing, Building and Planning",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-arts-in-translation-and-interpretation-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Arts in Translation and Interpretation with Honours",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Humanities",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-arts-malay-linguistics-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Arts (Malay Linguistics) with Honours",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "School of Humanities",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-arts-in-english-language-literature-studies-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Arts in English Language & Literature Studies with Honours",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "School of Humanities",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-arts-in-english-for-professionals-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Arts in English for Professionals with Honours",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "School of Languages, Literacies and Translation",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-social-sciences-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Social Sciences with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1562.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-economics-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Economics with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-communication-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Communication with Honours",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "School of Communication",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2500.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-accounting-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Accounting with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Management",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-management-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Management with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Management",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2285.71,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-applied-biology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science (Applied Biology) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Biological Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-biology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science (Biology) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Biological Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-environmental-technology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Environmental Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Industrial Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-food-technology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Food Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Industrial Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-bioresource-technology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Bioresource Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Industrial Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-bioprocess-engineering-technology-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Bioprocess Engineering Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Industrial Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-physics-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Physics with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Physics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-in-geophysics-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science in Geophysics with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Physics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-in-medical-physics-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science in Medical Physics with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Physics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-in-analytical-chemistry-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science in Analytical Chemistry with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Chemical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-chemistry-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Chemistry with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Chemical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-in-industrial-chemistry-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science in Industrial Chemistry with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Chemical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-honours-mathematics-and-economics",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science (Honours) (Mathematics and Economics)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Mathematical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-honours-mathematics",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science (Honours) (Mathematics)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Mathematical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-applied-science-honours-applied-statistics",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Applied Science (Honours) (Applied Statistics)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Mathematical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1718.75,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-computer-science-with-honours-intelligent-computing-comput",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Computer Science with Honours (Intelligent Computing/Computing Infrastructure)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "School of Computer Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-software-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Software Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Computer Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 1875.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-mechanical-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Mechanical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Mechanical Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-manufacturing-engineering-with-management-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Manufacturing Engineering with Management with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Mechanical Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-electrical-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Electrical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Electrical & Electronic Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-mechatronics-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Mechatronics Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Electrical & Electronic Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-electronic-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Electronic Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Electrical & Electronic Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-chemical-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Chemical Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2812.5,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-mineral-resources-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Mineral Resources Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Materials & Mineral Resources Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-polymer-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Polymer Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Materials & Mineral Resources Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-materials-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Materials Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Materials & Mineral Resources Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-aerospace-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Aerospace Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Aerospace Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2750.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-civil-engineering-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Civil Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Civil Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-in-biomedical-science-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor in Biomedical Science with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Health Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-in-medical-radiation-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor in Medical Radiation with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Health Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-in-nutrition-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor in Nutrition with Honours",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Health Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-health-science-in-exercise-and-sport-science-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Health Science in Exercise and Sport Science with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Health Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-in-environmental-and-occupational-health-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor in Environmental and Occupational Health with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Health Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-science-in-forensic-science-with-honours",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Science in Forensic Science with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Health Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2125.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--doctor-of-medicine-md",
+   "institution_id": "my-ua-usm",
+   "title": "Doctor of Medicine (MD)",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Medical Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 13750.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--doctor-of-dental-surgery-dds",
+   "institution_id": "my-ua-usm",
+   "title": "Doctor of Dental Surgery (DDS)",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Dental Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 11250.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-computer-science-honours-usm-uowm-kdupg",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Computer Science (Honours) USM-UOWM KDUPG",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "School of Computer Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2500.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-usm--bachelor-of-management-with-honours-usm-international-recsam",
+   "institution_id": "my-ua-usm",
+   "title": "Bachelor of Management with Honours (USM International, RECSAM)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Management",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 2520.0,
+     "currency": "USD",
+     "basis": "per_semester",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p05-fees",
+     "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+     "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "Programme codes in the USM table are USM's own codes, not MQA references.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  }
+ ]
+}

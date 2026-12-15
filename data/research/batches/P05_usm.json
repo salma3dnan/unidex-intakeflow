@@ -1,0 +1,327 @@
+{
+ "batch": "P05",
+ "institution_id": "my-ua-usm",
+ "retrieved": "2026-12-15",
+ "sources": {
+  "fees": {
+   "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+   "title": "USM - Undergraduate international tuition fees per semester (non-citizen, USD)"
+  }
+ },
+ "defaults": {
+  "level": "bachelor",
+  "fee_basis": "per_semester",
+  "currency": "USD",
+  "academic_year": null,
+  "international_eligible": true,
+  "fee_note": "Non-citizen tuition per semester in USD as published; the document states no session and does not list inclusions."
+ },
+ "field_sources": {},
+ "notes": [
+  "Programme codes in the USM table are USM's own codes, not MQA references."
+ ],
+ "programmes": [
+  {
+   "title": "Bachelor of Science in Education with Honours",
+   "faculty": "School of Educational Studies",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Education (TESOL) with Honours",
+   "faculty": "School of Educational Studies",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Music with Honours",
+   "faculty": "School of the Arts",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Fine Arts (Acting and Directing) with Honours",
+   "faculty": "School of the Arts",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Fine Arts in Graphics Communication with Honours",
+   "faculty": "School of the Arts",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Fine Arts in Product Design with Honours",
+   "faculty": "School of the Arts",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Interior Architecture with Honours",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Science in Quantity Surveying with Honours",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 3125.0
+  },
+  {
+   "title": "Bachelor of Science in Architecture with Honours",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 3125.0
+  },
+  {
+   "title": "Bachelor of Urban and Regional Planning (Honours)",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor in Building Surveying with Honours",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 1928.5
+  },
+  {
+   "title": "Bachelor of Science in Construction Project Management with Honours",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Building Engineering Technology with Honours",
+   "faculty": "School of Housing, Building and Planning",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Arts in Translation and Interpretation with Honours",
+   "faculty": "School of Humanities",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Arts (Malay Linguistics) with Honours",
+   "faculty": "School of Humanities",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Arts in English Language & Literature Studies with Honours",
+   "faculty": "School of Humanities",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Arts in English for Professionals with Honours",
+   "faculty": "School of Languages, Literacies and Translation",
+   "intl": 2125.0
+  },
+  {
+   "title": "Bachelor of Social Sciences with Honours",
+   "faculty": "School of Social Sciences",
+   "intl": 1562.5
+  },
+  {
+   "title": "Bachelor of Economics with Honours",
+   "faculty": "School of Social Sciences",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Communication with Honours",
+   "faculty": "School of Communication",
+   "intl": 2500.0
+  },
+  {
+   "title": "Bachelor of Accounting with Honours",
+   "faculty": "School of Management",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Management with Honours",
+   "faculty": "School of Management",
+   "intl": 2285.71
+  },
+  {
+   "title": "Bachelor of Applied Science (Applied Biology) with Honours",
+   "faculty": "School of Biological Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Science (Biology) with Honours",
+   "faculty": "School of Biological Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Environmental Technology with Honours",
+   "faculty": "School of Industrial Technology",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Food Technology with Honours",
+   "faculty": "School of Industrial Technology",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Bioresource Technology with Honours",
+   "faculty": "School of Industrial Technology",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Bioprocess Engineering Technology with Honours",
+   "faculty": "School of Industrial Technology",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Science in Physics with Honours",
+   "faculty": "School of Physics",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Applied Science in Geophysics with Honours",
+   "faculty": "School of Physics",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Applied Science in Medical Physics with Honours",
+   "faculty": "School of Physics",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Applied Science in Analytical Chemistry with Honours",
+   "faculty": "School of Chemical Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Science in Chemistry with Honours",
+   "faculty": "School of Chemical Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Applied Science in Industrial Chemistry with Honours",
+   "faculty": "School of Chemical Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Applied Science (Honours) (Mathematics and Economics)",
+   "faculty": "School of Mathematical Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Science (Honours) (Mathematics)",
+   "faculty": "School of Mathematical Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Applied Science (Honours) (Applied Statistics)",
+   "faculty": "School of Mathematical Sciences",
+   "intl": 1718.75
+  },
+  {
+   "title": "Bachelor of Computer Science with Honours (Intelligent Computing/Computing Infrastructure)",
+   "faculty": "School of Computer Sciences",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Software Engineering with Honours",
+   "faculty": "School of Computer Sciences",
+   "intl": 1875.0
+  },
+  {
+   "title": "Bachelor of Mechanical Engineering with Honours",
+   "faculty": "School of Mechanical Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Manufacturing Engineering with Management with Honours",
+   "faculty": "School of Mechanical Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Electrical Engineering with Honours",
+   "faculty": "School of Electrical & Electronic Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Mechatronics Engineering with Honours",
+   "faculty": "School of Electrical & Electronic Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Electronic Engineering with Honours",
+   "faculty": "School of Electrical & Electronic Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "faculty": "School of Chemical Engineering",
+   "intl": 2812.5
+  },
+  {
+   "title": "Bachelor of Mineral Resources Engineering with Honours",
+   "faculty": "School of Materials & Mineral Resources Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Polymer Engineering with Honours",
+   "faculty": "School of Materials & Mineral Resources Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Materials Engineering with Honours",
+   "faculty": "School of Materials & Mineral Resources Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor of Aerospace Engineering with Honours",
+   "faculty": "School of Aerospace Engineering",
+   "intl": 2750.0
+  },
+  {
+   "title": "Bachelor of Civil Engineering with Honours",
+   "faculty": "School of Civil Engineering",
+   "intl": 2250.0
+  },
+  {
+   "title": "Bachelor in Biomedical Science with Honours",
+   "faculty": "School of Health Sciences",
+   "intl": 2125.0
+  },
+  {
+   "title": "Bachelor in Medical Radiation with Honours",
+   "faculty": "School of Health Sciences",
+   "intl": 2125.0
+  },
+  {
+   "title": "Bachelor in Nutrition with Honours",
+   "faculty": "School of Health Sciences",
+   "intl": 2125.0
+  },
+  {
+   "title": "Bachelor of Health Science in Exercise and Sport Science with Honours",
+   "faculty": "School of Health Sciences",
+   "intl": 2125.0
+  },
+  {
+   "title": "Bachelor in Environmental and Occupational Health with Honours",
+   "faculty": "School of Health Sciences",
+   "intl": 2125.0
+  },
+  {
+   "title": "Bachelor of Science in Forensic Science with Honours",
+   "faculty": "School of Health Sciences",
+   "intl": 2125.0
+  },
+  {
+   "title": "Doctor of Medicine (MD)",
+   "faculty": "School of Medical Sciences",
+   "intl": 13750.0,
+   "field": "medicine_health"
+  },
+  {
+   "title": "Doctor of Dental Surgery (DDS)",
+   "faculty": "School of Dental Sciences",
+   "intl": 11250.0,
+   "field": "medicine_health"
+  },
+  {
+   "title": "Bachelor of Computer Science (Honours) USM-UOWM KDUPG",
+   "faculty": "School of Computer Sciences",
+   "intl": 2500.0
+  },
+  {
+   "title": "Bachelor of Management with Honours (USM International, RECSAM)",
+   "faculty": "School of Management",
+   "intl": 2520.0
+  }
+ ]
+}

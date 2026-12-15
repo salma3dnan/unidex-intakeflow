@@ -53,6 +53,8 @@ def load() -> dict:
         p['_inst'] = i
         p['_hay'] = re.sub(r'\s+', ' ', ' '.join([p['title'], p.get('faculty') or '', i.get('name', ''), i.get('abbr') or '']).lower())
         p['_annual'] = {t: annual_fee(p, t) for t in STUDENT_TYPES}
+        # comparisons, budgets and RM filters only use ringgit amounts; other currencies are shown as published
+        p['_myr'] = {t: (a if a and a['currency'] == 'MYR' else None) for t, a in p['_annual'].items()}
     return data
 
 
@@ -117,7 +119,7 @@ def search(q='', level='', field='', institution='', category='', state='', stud
         if category and i.get('category') != category: continue
         if state and i.get('state') != state: continue
         if not all(t in p['_hay'] for t in terms): continue
-        fee = p['_annual'][st]
+        fee = p['_myr'][st]
         if (has_fee or max_fee is not None) and not fee: continue
         if max_fee is not None and fee['amount'] > max_fee: continue
         hits.append(p)
@@ -125,8 +127,7 @@ def search(q='', level='', field='', institution='', category='', state='', stud
         hits.sort(key=lambda p: (p['title'].lower(), p['institution_id']))
     else:
         big = 10 ** 12
-        hits.sort(key=lambda p: (p['_annual'][st] or {'amount': big})['amount'] * (1 if sort == 'fee_asc' else -1)
-                  if p['_annual'][st] else big)
+        hits.sort(key=lambda p: p['_myr'][st]['amount'] * (1 if sort == 'fee_asc' else -1) if p['_myr'][st] else big)
     limit = max(1, min(int(limit), MAX_LIMIT)); offset = max(0, int(offset))
     return {'count': len(hits), 'offset': offset, 'limit': limit, 'student_type': st, 'items': [public(p) for p in hits[offset:offset + limit]]}
 
@@ -162,7 +163,7 @@ def compare_institutions(ids: list[str]) -> list[dict]:
         if not inst:
             continue
         progs = [p for p in items if p['institution_id'] == iid]
-        fees = [p['_annual']['international']['amount'] for p in progs if p['_annual']['international']]
+        fees = [p['_myr']['international']['amount'] for p in progs if p['_myr']['international']]
         inst['programme_summary'] = {'programmes': len(progs), 'with_international_fee': len(fees),
                                      'international_annual_min': min(fees) if fees else None,
                                      'international_annual_max': max(fees) if fees else None,
@@ -181,11 +182,11 @@ def eligibility(qualification: str, student_type='international', field='', budg
             continue
         if student_type == 'international' and p.get('international_eligible') is not True:
             continue
-        fee = p['_annual'][student_type]
+        fee = p['_myr'][student_type]
         if budget is not None and (not fee or fee['amount'] > budget):
             continue
         hits.append(p)
-    hits.sort(key=lambda p: (levels.index(p['level']), (p['_annual'][student_type] or {'amount': 10 ** 12})['amount']))
+    hits.sort(key=lambda p: (levels.index(p['level']), (p['_myr'][student_type] or {'amount': 10 ** 12})['amount']))
     note = QUAL_NOTES.get(qualification)
     return {'qualification': qualification, 'levels': [_label(LEVELS, l) for l in levels], 'count': len(hits),
             'items': [public(p) for p in hits[:30]],
@@ -204,7 +205,7 @@ def recommend(field='', level='', student_type='international', budget=None, sta
         if level:
             if p['level'] != level: continue
             s += 2; reasons.append('level')
-        fee = p['_annual'][student_type]
+        fee = p['_myr'][student_type]
         if budget is not None:
             if fee and fee['amount'] <= budget:
                 s += 2; reasons.append('within_budget')
@@ -221,7 +222,7 @@ def recommend(field='', level='', student_type='international', budget=None, sta
         if fee:
             s += 0.5; reasons.append('verified_fee')
         scored.append((s, p, reasons))
-    scored.sort(key=lambda x: (-x[0], (x[1]['_annual'][student_type] or {'amount': 10 ** 12})['amount']))
+    scored.sort(key=lambda x: (-x[0], (x[1]['_myr'][student_type] or {'amount': 10 ** 12})['amount']))
     return {'count': len(scored), 'items': [{**public(p), 'score': s, 'reasons': r} for s, p, r in scored[:max(1, min(limit, 20))]],
             'method_ar': 'ترتيب شفاف: المجال (+3)، المستوى (+2)، ضمن الميزانية (+2)، الولاية المفضلة (+1)، مؤسسة مسموح لها بالطلاب الدوليين (+1)، رسوم مؤكدة (+0.5). ليس توصية قبول.',
             'method_en': 'Transparent ranking: field (+3), level (+2), within budget (+2), preferred state (+1), institution approved for international students (+1), verified fee (+0.5). Not an admission recommendation.'}
@@ -288,7 +289,7 @@ def assess(p: dict, profile: dict) -> dict:
         status = 'possible'
     else:
         status = 'insufficient_information'
-    fee = p['_annual'][profile.get('student_type') or 'international'] if '_annual' in p else None
+    fee = p['_myr'][profile.get('student_type') or 'international'] if '_myr' in p else None
     budget = profile.get('budget_myr')
     if budget is not None:
         reasons.append('fee_unknown' if not fee else ('within_budget' if fee['amount'] <= budget else 'over_budget'))
@@ -305,7 +306,7 @@ def personal_recommendations(profile: dict, limit: int = 20) -> dict:
         a = assess(p, profile)
         if a['status'] not in groups or 'over_budget' in a['reasons']: continue
         groups[a['status']].append((p, a))
-    key = lambda pa: ((pa[0]['_annual'][st] or {'amount': 10 ** 12})['amount'], pa[0]['title'])
+    key = lambda pa: ((pa[0]['_myr'][st] or {'amount': 10 ** 12})['amount'], pa[0]['title'])
     return {k: [{**public(p), 'assessment': a} for p, a in sorted(v, key=key)[:limit]] for k, v in groups.items()} | {
         'counts': {k: len(v) for k, v in groups.items()},
         'note_ar': 'تأكيد الأهلية يعني أن ملفك يطابق الحد الأدنى المنشور والمؤكد فقط، وليس قبولًا. القرار النهائي للمؤسسة.',

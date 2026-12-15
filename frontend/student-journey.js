@@ -48,7 +48,7 @@ function field(label, input) { return el('label', {class: 'sj-field'}, el('span'
 function card(p, onApply) {
   const a = p.annual_fee && p.annual_fee[p._st || 'international'];
   const c = el('article', {class: 'sj-card'}, el('h4', {text: p.title}), el('p', {class: 'minor', text: (p.institution && p.institution.name || '') + ' · ' + ((p.level_label && p.level_label[lang()]) || p.level)}),
-    el('p', {text: a ? 'RM ' + fmt(a.amount) + ' ' + t('yearly') : t('feeNone')}));
+    el('p', {text: a ? (a.currency === 'MYR' ? 'RM ' : a.currency + ' ') + fmt(a.amount) + ' ' + t('yearly') : t('feeNone')}));
   if (p.assessment) c.append(el('details', {}, el('summary', {text: t('reasons')}), el('ul', {}, p.assessment.reasons.map(r => el('li', {text: t('r_' + r)})))));
   if (onApply) { const b = el('button', {type: 'button', class: 'secondary-button', text: t('apply')}); b.addEventListener('click', async () => { b.disabled = true; try { await onApply(p.id); b.textContent = t('applied'); } catch (e) { b.disabled = false; b.textContent = t('error') + e.message; } }); c.append(b); }
   return c;

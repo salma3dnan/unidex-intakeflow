@@ -175,7 +175,7 @@ const store = {
 };
 const fmtNum = n => Number(n).toLocaleString('en-US', {maximumFractionDigits: 2});
 const durationText = d => d ? d.value + ' ' + t('u_' + d.unit) : '—';
-const annualText = a => a ? 'RM ' + fmtNum(a.amount) + (a.derived ? ' *' : '') : t('feeNone');
+const annualText = a => a ? (a.currency === 'MYR' ? 'RM ' : a.currency + ' ') + fmtNum(a.amount) + (a.derived ? ' *' : '') : t('feeNone');
 function feeList(fees) {
   if (!fees || !fees.length) return t('feeNone');
   return el('ul', {class: 'fee-list'}, fees.map(f => el('li', {}, el('span', {class: 'ltr', text: f.currency + ' ' + fmtNum(f.amount)}), ' ' + t('basis_' + f.basis) + ' · ' + t('st_' + f.student_type) + (f.academic_year ? ' · ' + f.academic_year : ''))));
