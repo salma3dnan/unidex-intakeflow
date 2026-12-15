@@ -1,20 +1,69 @@
 {
   "updated": "2026-12-15",
   "phases": [
-    {"id": "R1", "what": "Official reference lists", "status": "in_progress",
-     "done": ["20 public universities (MOHE)", "36 polytechnics (MOHE/JPPKK)"],
-     "next": ["106 community colleges (JPPKK)", "private HEI register (JPT, blocked - owner download)", "KDN-approved list for international students (JPT, blocked - owner download)"]},
-    {"id": "R2", "what": "Verify official website and state of every listed institution", "status": "in_progress",
-     "next": ["public universities", "polytechnics"]},
-    {"id": "R3", "what": "Programmes per institution (official programme pages, MQR references)", "status": "not_started"},
-    {"id": "R4", "what": "Fees, intakes, entry and English requirements per programme", "status": "not_started"},
-    {"id": "R5", "what": "Language centres and TVET providers", "status": "not_started"},
-    {"id": "R6", "what": "Import into the application database with staff approval queue", "status": "not_started"}
+    {
+      "id": "R1",
+      "what": "Official reference lists",
+      "status": "in_progress",
+      "done": [
+        "20 public universities (MOHE)",
+        "36 polytechnics (MOHE/JPPKK)"
+      ],
+      "next": [
+        "106 community colleges (JPPKK)",
+        "private HEI register (JPT, blocked - owner download)",
+        "KDN-approved list for international students (JPT, blocked - owner download)"
+      ]
+    },
+    {
+      "id": "R2",
+      "what": "Verify official website and state of every listed institution",
+      "status": "in_progress",
+      "next": [
+        "confirm state of UM, USM, UPM, UTM, UiTM, UMS, UNIMAS, UTeM from official contact pages",
+        "polytechnic websites (mypolycc.edu.my directory)"
+      ],
+      "done": [
+        "public universities: 20/20 official websites verified; 12/20 states verified from homepage addresses"
+      ]
+    },
+    {
+      "id": "R3",
+      "what": "Programmes per institution (official programme pages, MQR references)",
+      "status": "not_started"
+    },
+    {
+      "id": "R4",
+      "what": "Fees, intakes, entry and English requirements per programme",
+      "status": "not_started"
+    },
+    {
+      "id": "R5",
+      "what": "Language centres and TVET providers",
+      "status": "not_started"
+    },
+    {
+      "id": "R6",
+      "what": "Import into the application database with staff approval queue",
+      "status": "not_started"
+    }
   ],
   "blockers": [
-    {"what": "Private HEI register (Senarai Daftar IPTS, 31 Julai 2026)", "detail": "Hosted on Google Drive; robots.txt disallows automated fetching. Owner to download the PDF from the JPT page and add it to research_inputs/."},
-    {"what": "KDN approval list (IPTS allowed to enrol international students)", "detail": "Same Google Drive source; same owner action."},
-    {"what": "EMGS MyCAS institution directory", "detail": "mycas.educationmalaysia.gov.my/institutions.html currently returns no results; not usable as a source."},
-    {"what": "Direct website checks from the build machine", "detail": "Outbound access to .edu.my sites is blocked here; websites are verified with the web-reading tool, one page at a time."}
+    {
+      "what": "Private HEI register (Senarai Daftar IPTS, 31 Julai 2026)",
+      "detail": "Hosted on Google Drive; robots.txt disallows automated fetching. Owner to download the PDF from the JPT page and add it to research_inputs/."
+    },
+    {
+      "what": "KDN approval list (IPTS allowed to enrol international students)",
+      "detail": "Same Google Drive source; same owner action."
+    },
+    {
+      "what": "EMGS MyCAS institution directory",
+      "detail": "mycas.educationmalaysia.gov.my/institutions.html currently returns no results; not usable as a source."
+    },
+    {
+      "what": "Direct website checks from the build machine",
+      "detail": "Outbound access to .edu.my sites is blocked here; websites are verified with the web-reading tool, one page at a time."
+    }
   ]
 }

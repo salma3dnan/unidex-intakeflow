@@ -9,14 +9,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kuala-lumpur",
+      "city": "Kuala Lumpur",
+      "website": "https://www.iium.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -32,6 +35,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.iium.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"50728 Kuala Lumpur\" (postal address; main campus in Gombak)"
         }
       ],
       "last_verified": "2026-12-15",
@@ -44,14 +59,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "selangor",
+      "city": "Bangi",
+      "website": "https://www.ukm.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -67,6 +85,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.ukm.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage: main campus in Bangi, Selangor"
         }
       ],
       "last_verified": "2026-12-15",
@@ -79,16 +109,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kuala-lumpur",
+      "city": "Kuala Lumpur",
+      "website": "https://www.um.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -102,10 +136,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.um.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Welcome to Universiti Malaya\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-umk",
@@ -114,14 +160,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kelantan",
+      "city": "Bachok",
+      "website": "https://www.umk.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -137,6 +186,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.umk.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"16300 Bachok, Kelantan\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -151,15 +212,18 @@
       ],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "pahang",
+      "city": "Pekan",
+      "website": "https://umpsa.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
         "status",
-        "names_alt"
+        "names_alt",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -176,6 +240,18 @@
             "status",
             "names_alt"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://umpsa.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage: \"26600 Pekan\"; title \"Public University in Pahang\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -188,14 +264,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "perlis",
+      "city": "Arau",
+      "website": "https://www.unimap.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -211,6 +290,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.unimap.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"02600 Arau, Perlis, MALAYSIA\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -223,16 +314,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sabah",
+      "city": "Kota Kinabalu",
+      "website": "https://www.ums.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -246,10 +341,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.ums.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Home - Universiti Malaysia Sabah (UMS)\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-unimas",
@@ -258,16 +365,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "sarawak",
+      "city": "Kota Samarahan",
+      "website": "https://www.unimas.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -281,10 +392,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.unimas.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"UNIMAS Official Website\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-umt",
@@ -293,14 +416,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "terengganu",
+      "city": "Kuala Nerus",
+      "website": "https://www.umt.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -316,6 +442,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.umt.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"21030 Kuala Nerus Terengganu\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -328,14 +466,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "perak",
+      "city": "Tanjong Malim",
+      "website": "https://www.upsi.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -351,6 +492,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.upsi.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"35900 Tanjong Malim, Perak\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -363,14 +516,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kuala-lumpur",
+      "city": "Kuala Lumpur",
+      "website": "https://www.upnm.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -386,6 +542,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.upnm.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"57000 Kuala Lumpur\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -398,16 +566,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "selangor",
+      "city": "Serdang",
+      "website": "https://www.upm.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -421,10 +593,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.upm.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Universiti Putra Malaysia\"; address shows \"43400 UPM Serdang\" without a state"
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-usim",
@@ -433,14 +617,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "negeri-sembilan",
+      "city": "Nilai",
+      "website": "https://www.usim.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -456,6 +643,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.usim.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"71800, Nilai, Negeri Sembilan, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -468,16 +667,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "penang",
+      "city": "Gelugor",
+      "website": "https://www.usm.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -491,10 +694,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.usm.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Universiti Sains Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-unisza",
@@ -503,14 +718,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "terengganu",
+      "city": "Kuala Nerus",
+      "website": "https://www.unisza.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -526,6 +744,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.unisza.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"Gong Badak, 21300 Kuala Nerus, Terengganu Darul Iman, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -538,16 +768,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "melaka",
+      "city": "Durian Tunggal",
+      "website": "https://www.utem.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -561,10 +795,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.utem.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Universiti Teknikal Malaysia Melaka - UTeM\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-utm",
@@ -573,16 +819,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "johor",
+      "city": "Skudai",
+      "website": "https://www.utm.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -596,10 +846,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.utm.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Official Web Portal of Universiti Teknologi Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-uitm",
@@ -608,16 +870,20 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "selangor",
+      "city": "Shah Alam",
+      "website": "https://www.uitm.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website"
       ],
-      "unverified_fields": [],
+      "unverified_fields": [
+        "state",
+        "city"
+      ],
       "sources": [
         {
           "id": "ref",
@@ -631,10 +897,22 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.uitm.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website"
+          ],
+          "evidence": "Homepage title \"Universiti Teknologi MARA\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": []
+      "notes": [
+        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
+      ]
     },
     {
       "id": "my-ua-uthm",
@@ -643,14 +921,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "johor",
+      "city": "Parit Raja, Batu Pahat",
+      "website": "https://www.uthm.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -666,6 +947,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.uthm.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"86400 Parit Raja, Batu Pahat, Johor, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
@@ -678,14 +971,17 @@
       "names_alt": [],
       "category": "public_university",
       "status": "active",
-      "state": null,
-      "city": null,
-      "website": null,
+      "state": "kedah",
+      "city": "Sintok",
+      "website": "https://www.uum.edu.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
-        "status"
+        "status",
+        "website",
+        "state",
+        "city"
       ],
       "unverified_fields": [],
       "sources": [
@@ -701,6 +997,18 @@
             "category",
             "status"
           ]
+        },
+        {
+          "id": "homepage",
+          "url": "https://www.uum.edu.my",
+          "title": "Official website (homepage)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "website",
+            "state",
+            "city"
+          ],
+          "evidence": "Homepage address: \"06010 UUM Sintok, Kedah Darul Aman, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
