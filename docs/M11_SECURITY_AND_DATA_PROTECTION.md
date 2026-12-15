@@ -13,36 +13,41 @@ Status date: 2026-12-15. Scope: branch `upgrade/m11`. **The deployed staging sit
 | Public assistant: strict input model (3–300 chars, no extra fields), rate limit 30/hour per address, refuses questions with emails/phone/ID numbers, question text never stored or logged, no external AI call | `assistant.py` | `test_assistant.py` |
 | `ASSISTANT_PROVIDER` other than `none` stops the app at startup (no half-configured AI) | `assistant.provider()` | `test_assistant.py` |
 | Research files (`data/research`) are not web-served; only verified values are exported to the public directory | `export_directory.py`, routes | `test_directory.py`, `test_security_m11.py` |
-| No route accepts file uploads; public site has no file inputs | — | `test_security_m11.py` |
+| No `UploadFile` routes; document uploads are behind a disabled-by-default flag; public pages have no file inputs | `documents.py` | `test_security_m11.py`, `test_documents.py` |
 | Personal data in research inputs: chief-executive names dropped, only generic institutional emails kept | `import_jpt_register.py` | `test_research_dataset.py` |
 | Existing audit trail: case events, enquiry events, publication records, deletion log without personal data, auth/rate-limit log lines | M09/M10 models | existing suites |
 
-## 2. Private document storage — architecture (NOT built; no documents can be uploaded today)
+## 2. Private document storage — implemented and tested, **disabled by default**
 
-Student documents (passport, transcripts, offer letters) must not be handled until this is built, reviewed and
-approved, and never on the current free staging.
+`backend/intakeflow/documents.py` (tests: `test_documents.py`). Uploads stay off unless `DOCUMENT_UPLOADS_ENABLED=true`.
+Turning them on for real students still needs a private object-storage backend with backups and the owner's approval.
 
-- **Storage:** private object storage bucket (S3-compatible) with public access blocked at the bucket/account level,
-  server-side encryption, versioning, separate bucket per environment. Never `frontend/`, never the repo, never
-  the app container's disk.
-- **Keys:** object keys are random UUIDs, not names or passport numbers. Metadata (owner case, type, size, SHA-256,
-  uploader, created_at, retention_until) lives in PostgreSQL.
-- **Upload:** authenticated, CSRF-checked; server issues a short-lived (≤5 min) pre-signed PUT for one key with
-  size and content-type limits (PDF/JPEG/PNG, ≤10 MB); the server records the object only after verifying size,
-  type (magic bytes) and hash. Malware scanning before staff can open it.
-- **Download:** authorization on every request — a student only for objects linked to *their* account's case; staff
-  by role. Response is a ≤60 s pre-signed GET with `Content-Disposition: attachment`. Every view/download is an
-  audit event.
-- **Retention/deletion:** retention period approved by UNidex; deletion removes all object versions and writes a
-  `DeletionLog` entry without personal data.
-- **AI:** documents and student records are never sent to an external AI service.
-- **Free option:** none of the free tiers in use (Render Free, Neon Free) provide private object storage; a provider
-  must be chosen and approved by the owner before this is built.
+- **Refusals:** production refuses the local backend. A storage folder inside the repository or web root is refused.
+- **Encryption at rest:** Fernet (AES-128-CBC + HMAC-SHA256). The key is a server secret (`DOCUMENT_ENCRYPTION_KEY`). Files are stored under a random 128-bit name; the original filename is never stored.
+- **Accepted files:** PDF, JPEG or PNG only, checked by magic bytes, up to 10 MB. The SHA-256 of the plaintext is recorded.
+- **Access:**
+  - A student lists and downloads only their own documents. Another student's ID returns 404.
+  - Staff need to be an administrator or the staff member assigned to the student's case.
+  - Only an administrator can delete.
+- **Uploads** require the student CSRF token. Downloads are `attachment` with `no-store` and `nosniff`.
+- **Deletion** removes the ciphertext (crypto-shred), marks the row deleted and writes a `DeletionLog` entry without personal data.
+- **Audit:** every upload, download, denial and deletion writes an `audit_events` row with identifiers only.
+- **AI:** documents are never sent to an AI service. The assistant receives only the question and public verified records.
 
-## 3. Audit log requirements (gaps to close before real data)
+### Role-based access summary
+| Action | Student | Staff | Admin |
+|---|---|---|---|
+| Own documents | read/upload | — | — |
+| Student documents | — | only if the case is assigned to them | yes |
+| Delete document | — | — | yes (with reason) |
+| Research proposals | — | propose | propose + approve others' proposals |
+| Approved-changes export, audit log | — | — | yes |
 
-- Persist staff security events (login success/failure, role changes, exports, document access) in a table, not
-  only in process logs, with 12-month retention and admin-only read access.
+## 3. Audit log
+
+- Implemented: the `audit_events` table (migration `b81e4c2d9a10`) records sign-ins (success/failure), research exports, proposals and
+  approvals, Excel imports, and document access. Only an administrator can read it (`GET /api/staff/audit`).
+- Still to do before real data: a 12-month retention job for `audit_events`, and alerting on repeated denials.
 - Research data changes are audited through Git history (each batch is a commit on `upgrade/m11`).
 
 ## 4. Backups

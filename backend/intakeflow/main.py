@@ -678,6 +678,8 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
         return Response(buf.getvalue(),media_type='text/csv',headers={'Content-Disposition':'attachment; filename="intakeflow_synthetic_events.csv"','Cache-Control':'no-store'})
 
     register_m10_routes(app,settings,get_session,get_user,check_csrf,limiter)
+    from . import documents as _documents
+    _documents.register(app,settings,get_session,get_user,check_csrf,student_auth,student_csrf)
 
     # ---------------------------------------------------------------- M10 public website (static, whitelisted)
     FRONT=ROOT/'frontend'
