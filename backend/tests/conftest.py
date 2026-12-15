@@ -46,3 +46,8 @@ def signed_in(client):
     r=client.post('/api/auth/login',json={'username':'demo.admin','password':'Test-Admin-Only-1A'})
     assert r.status_code==200,r.text
     return client,r.json()['csrf']
+
+
+@pytest.fixture
+def db_url(tmp_path):
+    return f'sqlite:///{tmp_path / "test.db"}'

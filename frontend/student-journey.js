@@ -16,7 +16,9 @@ const D = {
     r_academic_met: 'المؤهل مقبول', r_qualification_not_listed: 'المؤهل غير مدرج', r_academic_requirements_not_verified: 'شروط القبول الأكاديمية غير مؤكدة بعد',
     r_english_met: 'تحقق شرط اللغة', r_english_below_minimum: 'درجة اللغة أقل من المطلوب (قد تحتاج برنامج لغة)', r_english_score_missing_or_test_not_listed: 'درجة اللغة غير متوفرة أو الاختبار غير مدرج',
     r_english_requirements_not_verified: 'شرط اللغة غير مؤكد بعد', r_within_budget: 'ضمن ميزانيتك', r_over_budget: 'أعلى من ميزانيتك', r_fee_unknown: 'الرسوم غير مؤكدة',
-    r_profile_missing_qualification: 'أضف مؤهلك', already: 'لديك طلب لهذا البرنامج بالفعل', b_per_year: 'سنويًا', b_per_semester: 'لكل فصل', b_total_programme: 'إجمالي البرنامج', b_per_credit: 'لكل ساعة', r_level_not_usual_next_step: 'المستوى ليس الخطوة المعتادة'},
+    r_profile_missing_qualification: 'أضف مؤهلك', acct: 'حسابي وخصوصيتي', verified: 'البريد مؤكد', notVerified: 'البريد غير مؤكد', sendVerify: 'أرسل رابط التأكيد', verifySent: 'أُنشئ رابط التأكيد.', mailOff: 'إرسال البريد غير مفعّل بعد على هذا الخادم؛ تواصل مع الفريق.',
+    cPrivacy: 'أوافق على سياسة الخصوصية', cTerms: 'أوافق على شروط الاستخدام', cEmail: 'أرغب في رسائل التحديثات عبر البريد', cSave: 'حفظ الموافقات', cSaved: 'حُفظت الموافقات.',
+    del: 'حذف حسابي', delHelp: 'يحذف حسابك وملفك وطلباتك ورسائلك في البوابة نهائيًا. اكتب DELETE وكلمة المرور للتأكيد.', delBtn: 'احذف نهائيًا', pw: 'كلمة المرور', already: 'لديك طلب لهذا البرنامج بالفعل', b_per_year: 'سنويًا', b_per_semester: 'لكل فصل', b_total_programme: 'إجمالي البرنامج', b_per_credit: 'لكل ساعة', r_level_not_usual_next_step: 'المستوى ليس الخطوة المعتادة'},
   en: {title: 'My study plan', profile: 'My academic profile', qual: 'Latest qualification', test: 'English test', score: 'Score', budget: 'Yearly tuition budget (RM)',
     field: 'Preferred field', level: 'Level wanted', stype: 'Student type', intl: 'International', local: 'Malaysian', any: 'Any', none: 'None', save: 'Save profile', saved: 'Saved.',
     recs: 'Programmes that fit your profile', confirmed: 'Confirmed eligibility (meets published minimums)', possible: 'Possible eligibility', insufficient_information: 'Not enough information to check',
@@ -30,7 +32,9 @@ const D = {
     r_academic_met: 'qualification accepted', r_qualification_not_listed: 'qualification not listed', r_academic_requirements_not_verified: 'academic entry requirements not verified yet',
     r_english_met: 'English requirement met', r_english_below_minimum: 'English score below the minimum (a language programme may be needed)', r_english_score_missing_or_test_not_listed: 'English score missing or test not listed',
     r_english_requirements_not_verified: 'English requirement not verified yet', r_within_budget: 'within your budget', r_over_budget: 'over your budget', r_fee_unknown: 'fee not verified',
-    r_profile_missing_qualification: 'add your qualification', already: 'You already have a request for this programme', b_per_year: 'per year', b_per_semester: 'per semester', b_total_programme: 'whole programme', b_per_credit: 'per credit', r_level_not_usual_next_step: 'level is not the usual next step'},
+    r_profile_missing_qualification: 'add your qualification', acct: 'My account and privacy', verified: 'Email confirmed', notVerified: 'Email not confirmed', sendVerify: 'Send confirmation link', verifySent: 'Confirmation link created.', mailOff: 'Email delivery is not enabled on this server yet; contact the team.',
+    cPrivacy: 'I agree to the privacy policy', cTerms: 'I agree to the terms of use', cEmail: 'I want update emails', cSave: 'Save consents', cSaved: 'Consents saved.',
+    del: 'Delete my account', delHelp: 'Permanently deletes your portal account, profile, requests and messages. Type DELETE and your password to confirm.', delBtn: 'Delete permanently', pw: 'Password', already: 'You already have a request for this programme', b_per_year: 'per year', b_per_semester: 'per semester', b_total_programme: 'whole programme', b_per_credit: 'per credit', r_level_not_usual_next_step: 'level is not the usual next step'},
 };
 const lang = () => (document.documentElement.lang === 'en' ? 'en' : 'ar');
 const t = k => D[lang()][k] ?? D.ar[k] ?? k;
@@ -109,7 +113,27 @@ async function render() {
         return box;
       }) : [el('p', {class: 'minor', text: t('noApps')})]));
   }
-  root.replaceChildren(el('h2', {text: t('title')}), el('section', {class: 'sj-profile'}, el('h3', {text: t('profile')}), form, status), recBox, savedBox, appBox);
+  const acctBox = el('section', {class: 'sj-account'});
+  async function drawAccount() {
+    const a = await api('/api/student/account');
+    const st = el('p', {class: 'minor', role: 'status'});
+    const verify = a.email_verified ? el('span', {class: 'sj-chip', text: t('verified')}) : el('button', {type: 'button', class: 'secondary-button', text: t('sendVerify'),
+      onclick: async () => { const r = await api('/api/student/verify-email/request', {method: 'POST'}); st.textContent = r.sent ? t('verifySent') : t('mailOff'); }});
+    const box = (name, label, on) => el('label', {class: 'sj-check'}, el('input', {type: 'checkbox', name, checked: on || null}), ' ' + label);
+    const c = a.consents || {};
+    const cf = el('form', {class: 'sj-consent'}, box('privacy_policy', t('cPrivacy'), c.privacy_policy && c.privacy_policy.granted), box('terms', t('cTerms'), c.terms && c.terms.granted),
+      box('email_updates', t('cEmail'), c.email_updates && c.email_updates.granted), el('button', {type: 'submit', class: 'secondary-button', text: t('cSave')}));
+    cf.addEventListener('submit', async e => { e.preventDefault(); await api('/api/student/consents', {method: 'POST', body: JSON.stringify({privacy_policy: cf.privacy_policy.checked, terms: cf.terms.checked, email_updates: cf.email_updates.checked})}); st.textContent = t('cSaved'); });
+    const pw = el('input', {type: 'password', autocomplete: 'current-password', 'aria-label': t('pw'), placeholder: t('pw')});
+    const cfm = el('input', {type: 'text', 'aria-label': 'DELETE', placeholder: 'DELETE', dir: 'ltr'});
+    const delBtn = el('button', {type: 'button', class: 'secondary-button', text: t('delBtn'), onclick: async () => {
+      try { await api('/api/student/account/delete', {method: 'POST', body: JSON.stringify({password: pw.value, confirm: cfm.value.trim()})}); location.href = '/'; }
+      catch (err) { st.textContent = t('error') + err.message; } }});
+    acctBox.replaceChildren(el('h3', {text: t('acct')}), el('p', {}, el('span', {class: 'sj-chip', text: a.email_verified ? t('verified') : t('notVerified')}), ' ', a.email_verified ? null : verify),
+      cf, el('details', {}, el('summary', {text: t('del')}), el('p', {class: 'minor', text: t('delHelp')}), pw, cfm, delBtn), st);
+  }
+  root.replaceChildren(el('h2', {text: t('title')}), el('section', {class: 'sj-profile'}, el('h3', {text: t('profile')}), form, status), recBox, savedBox, appBox, acctBox);
+  drawAccount().catch(() => {});
   await Promise.all([drawRecs(), drawSaved(), drawApps()]).catch(() => {});
 }
 function start() {

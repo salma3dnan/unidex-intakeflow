@@ -33,3 +33,6 @@ body{font-family:var(--font);background:var(--paper);color:var(--ink);font-size:
 .sj-msgs{list-style:none;padding:0;margin:8px 0}.sj-msgs li{padding:6px 0;border-bottom:1px dashed #E3E9F1;overflow-wrap:anywhere}
 .sj-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 .sj-app{margin:10px 0}
+.sj-account{margin-top:24px;border-top:1px solid #DCE4EE;padding-top:16px}
+.sj-consent{display:grid;gap:8px;margin:10px 0}.sj-check{display:flex;gap:8px;align-items:center}
+.sj-account details input{margin:6px 0;min-height:40px;padding:6px 10px;border:1px solid #C9D4E2;border-radius:8px;width:100%;max-width:320px;display:block}

@@ -94,6 +94,7 @@ def view(d: StudentDocument) -> dict:
 
 def register(app, settings, get_session, get_user, check_csrf, student_auth, student_csrf):
     store = storage_from_env(settings.is_production)
+    app.state.document_store = store
 
     def need():
         if store is None:

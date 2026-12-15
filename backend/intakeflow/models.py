@@ -405,3 +405,43 @@ class ApplicationMessage(Base):
     body: Mapped[str] = mapped_column(Text, nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
     __table_args__ = (CheckConstraint("sender_kind IN ('student','staff','system')", name='ck_message_sender'), Index('ix_messages_application', 'application_id', 'created_at'))
+
+
+class AccountToken(Base):
+    """M11: single-use, expiring token for email verification or password reset. Only a SHA-256 hash is stored."""
+    __tablename__ = 'account_tokens'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    kind: Mapped[str] = mapped_column(String(20), nullable=False)
+    student_account_id: Mapped[int] = mapped_column(ForeignKey('student_accounts.id', ondelete='CASCADE'), nullable=False)
+    token_hash: Mapped[str] = mapped_column(String(64), unique=True, nullable=False)
+    expires_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    used_at: Mapped[datetime | None] = mapped_column(DateTime)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (CheckConstraint("kind IN ('verify_email','reset_password')", name='ck_token_kind'),)
+
+
+class EmailOutbox(Base):
+    """M11: transactional email queue. Messages carry a reference and a link only - no case details or documents."""
+    __tablename__ = 'email_outbox'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    to_address: Mapped[str] = mapped_column(String(120), nullable=False)
+    template: Mapped[str] = mapped_column(String(40), nullable=False)
+    language: Mapped[str] = mapped_column(String(2), nullable=False, default='ar')
+    params: Mapped[str] = mapped_column(Text, nullable=False, default='{}')
+    status: Mapped[str] = mapped_column(String(10), nullable=False, default='queued')
+    attempts: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    sent_at: Mapped[datetime | None] = mapped_column(DateTime)
+    __table_args__ = (CheckConstraint("status IN ('queued','sent','failed','discarded')", name='ck_outbox_status'), Index('ix_outbox_status', 'status', 'created_at'))
+
+
+class ConsentRecord(Base):
+    """M11: append-only record of what a student agreed to, and when."""
+    __tablename__ = 'consent_records'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    student_account_id: Mapped[int | None] = mapped_column(ForeignKey('student_accounts.id', ondelete='SET NULL'))
+    kind: Mapped[str] = mapped_column(String(20), nullable=False)
+    version: Mapped[str] = mapped_column(String(20), nullable=False)
+    granted: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (CheckConstraint("kind IN ('privacy_policy','terms','email_updates')", name='ck_consent_kind'), Index('ix_consent_student', 'student_account_id', 'kind'))

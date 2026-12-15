@@ -9,7 +9,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import func, select
 from typing import Literal
 
-from . import audit_log, directory, programmes
+from . import accounts, audit_log, directory, programmes
 from .models import ApplicationMessage, StudentAccount, StudentApplication, StudentProfile, Staff, utc_now
 
 STATUSES = ('submitted', 'under_review', 'info_requested', 'sent_to_institution', 'offer_received', 'unsuccessful', 'withdrawn')
@@ -62,6 +62,14 @@ def app_view(a: StudentApplication, session, staff_view=False) -> dict:
         out['student'] = {'id': st.id, 'display_name': st.display_name, 'case_id': st.case_id} if st else None
         out['profile'] = profile_dict(session.scalar(select(StudentProfile).where(StudentProfile.student_account_id == a.student_account_id)))
     return out
+
+
+def notify(session, a: StudentApplication) -> None:
+    """Transactional notice to a verified address: reference + sign-in link only."""
+    st = session.get(StudentAccount, a.student_account_id)
+    if st and st.contact_verified:
+        base = (accounts.os.getenv('PUBLIC_BASE_URL') or accounts.os.getenv('RENDER_EXTERNAL_URL') or '').rstrip('/')
+        accounts.enqueue(session, st.username, 'application_update', {'reference': a.reference, 'link': f'{base}/student'})
 
 
 def register(app, get_session, get_user, check_csrf, student_auth, student_csrf):
@@ -184,6 +192,7 @@ def register(app, get_session, get_user, check_csrf, student_auth, student_csrf)
         if body.message:
             session.add(ApplicationMessage(application_id=a.id, sender_kind='staff', sender_id=user.id, body=body.message.strip(), created_at=utc_now()))
         audit_log.record(session, 'staff', user.id, 'application_status_' + body.status, 'student_application', a.reference, commit=False)
+        notify(session, a)
         session.commit()
         return app_view(a, session, True)
 
@@ -194,5 +203,6 @@ def register(app, get_session, get_user, check_csrf, student_auth, student_csrf)
         a.updated_at = utc_now()
         if a.assigned_staff_id is None:
             a.assigned_staff_id = user.id
+        notify(session, a)
         session.commit()
         return app_view(a, session, True)
