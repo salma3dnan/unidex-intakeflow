@@ -67,3 +67,10 @@ def test_staging_is_not_indexable(tmp_path, monkeypatch):
 def test_sitemap_excludes_private_pages(client):
     body = client.get('/sitemap.xml').text
     assert '/programmes<' in body and all(p + '<' not in body for p in ('/setup', '/reset-password', '/verify-email', '/saved', '/privacy'))
+
+
+def test_unknown_page_gets_branded_404_but_api_keeps_json(client):
+    page = client.get('/no-such-page', headers={'accept': 'text/html'})
+    assert page.status_code == 404 and 'text/html' in page.headers['content-type'] and 'lang=' in page.text
+    api = client.get('/api/no-such-endpoint', headers={'accept': 'text/html'})
+    assert api.status_code == 404 and api.headers['content-type'].startswith('application/json')

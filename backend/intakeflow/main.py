@@ -709,6 +709,18 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
             return FileResponse(FRONT/'not-found.html',status_code=404,media_type='text/html')
         return FileResponse(FRONT/'institution.html',media_type='text/html')
 
+    from starlette.exceptions import HTTPException as StarletteHTTPException
+    from fastapi.exception_handlers import http_exception_handler as _default_http_handler
+
+    @app.exception_handler(StarletteHTTPException)
+    async def html_not_found(request: Request, exc: StarletteHTTPException):
+        # Browsers asking for an unknown page get the branded bilingual 404; API and asset paths keep JSON.
+        path = request.url.path
+        if (exc.status_code == 404 and request.method == 'GET' and not path.startswith(('/api/', '/assets/'))
+                and 'text/html' in request.headers.get('accept', '')):
+            return FileResponse(FRONT/'not-found.html', status_code=404, media_type='text/html')
+        return await _default_http_handler(request, exc)
+
     STATIC_TYPES={'.css':'text/css','.js':'text/javascript','.woff2':'font/woff2','.webp':'image/webp','.jpg':'image/jpeg','.svg':'image/svg+xml','.json':'application/json','.txt':'text/plain'}
     def static_file(folder,name):
         if not re.fullmatch(r'[A-Za-z0-9._-]{1,120}',name) or name.startswith('.'): raise HTTPException(404,'Not found')

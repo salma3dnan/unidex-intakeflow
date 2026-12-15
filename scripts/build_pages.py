@@ -257,8 +257,8 @@ def hero(eyebrow, title, lead, keys):
 
 
 def st_select(idk):
-    return (f'<div><label for="{idk}">' + t("pgSt", "أنا طالب", "I am a") + f'</label><select id="{idk}" name="student_type"><option value="international">'
-            + s("stIntl", "دولي", "International student") + '</option><option value="local">' + s("stLocal", "ماليزي", "Malaysian student") + '</option></select></div>')
+    return (f'<div><label for="{idk}">' + t("pgSt", "أنا طالب", "I am a") + f'</label><select id="{idk}" name="student_type">'
+            + t("stIntl", "دولي", "International student", "option", 'value="international"') + t("stLocal", "ماليزي", "Malaysian student", "option", 'value="local"') + '</select></div>')
 
 
 def facet_select(idk, name, key, ar, en):
@@ -277,8 +277,8 @@ def build_programmes():
              + '<div><label for="p-inst">' + t("pgInst", "المؤسسة", "Institution") + '</label><select id="p-inst" name="institution" data-facet="institutions">' + t("fAny", "الكل", "Any", "option", 'value=""') + '</select></div>'
              + st_select("p-st")
              + '<div><label for="p-max">' + t("pgMax", "أقصى رسوم سنوية (رنغيت)", "Max yearly fee (RM)") + '</label><input id="p-max" name="max_fee" type="number" min="0" step="1000" inputmode="numeric"></div>'
-             + '<div><label for="p-sort">' + t("pgSort", "الترتيب", "Sort") + '</label><select id="p-sort" name="sort"><option value="title">' + s("sortTitle", "الاسم", "Name") + '</option><option value="fee_asc">'
-             + s("sortFeeAsc", "الأقل رسومًا", "Lowest fee") + '</option><option value="fee_desc">' + s("sortFeeDesc", "الأعلى رسومًا", "Highest fee") + '</option></select></div>'
+             + '<div><label for="p-sort">' + t("pgSort", "الترتيب", "Sort") + '</label><select id="p-sort" name="sort">' + t("sortTitle", "الاسم", "Name", "option", 'value="title"')
+             + t("sortFeeAsc", "الأقل رسومًا", "Lowest fee", "option", 'value="fee_asc"') + t("sortFeeDesc", "الأعلى رسومًا", "Highest fee", "option", 'value="fee_desc"') + '</select></div>'
              + '<div><button type="reset" class="btn btn-secondary btn-small reset">' + t("fReset", "مسح الفلاتر", "Clear filters") + '</button></div></form>'
              + results_shell("pgEmpty", "لا توجد برامج تطابق هذه الفلاتر.", "No programmes match these filters.")
              + '<p class="dir-more"><button type="button" class="btn btn-secondary" id="pg-more" hidden>' + t("dirMore2", "عرض المزيد", "Show more") + '</button></p></div></section>'
@@ -342,7 +342,7 @@ def build_eligibility():
                 ("أدخل مؤهلك وميزانيتك ومجال اهتمامك. نعرض لك المستويات المعتادة لمؤهلك والبرامج المناسبة من بياناتنا المؤكدة، مع سبب كل اقتراح. هذا ليس قرار قبول.",
                  "Enter your qualification, budget and interest. We show the usual levels for your qualification and matching programmes from our verified data, with the reason for each suggestion. This is not an admission decision."),
                 ("eEy", "eTitle", "eLead"))
-    opts = ''.join(f'<option value="{v}">' + s(k, a, e) + '</option>' for v, k, a, e in QUALS)
+    opts = ''.join(t(k, a, e, "option", f'value="{v}"') for v, k, a, e in QUALS)
     body += ('<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="elig-form"><div><label for="e-q">' + t("eQual", "آخر مؤهل لديك", "Your latest qualification")
              + '</label><select id="e-q" name="qualification" required>' + opts + '</select></div>' + st_select("e-st") + facet_select("e-field", "field", "pgField", "المجال", "Field")
              + '<div><label for="e-budget">' + t("eBudget", "ميزانيتك السنوية للرسوم (رنغيت)", "Yearly tuition budget (RM)") + '</label><input id="e-budget" name="budget" type="number" min="0" step="1000" inputmode="numeric"></div>'
@@ -666,7 +666,7 @@ def write_strings():
 def build_auth():
     login_body = '''<div class="auth-main"><div class="auth-aside"><span class="eyebrow" data-i18n="loginSideKicker">حساب واحد. مكان واضح للمتابعة.</span><h1 data-i18n="loginSideTitle">أهلًا بعودتك إلى UNidex.</h1><p data-i18n="loginSideDesc">سجّل الدخول للاطلاع على التحديثات المنشورة لك. ويستخدم فريق UNidex المسار نفسه للوصول إلى مساحة العمل.</p><div class="auth-aside-rule"><span aria-hidden="true">✓</span><span data-i18n="loginSideNote">الطلاب لا يرون الملاحظات الداخلية للموظفين.</span></div></div>
 <section class="auth-form-panel" aria-labelledby="login-title"><span class="eyebrow" data-i18n="loginKicker">دخول الحساب</span><h2 id="login-title" data-i18n="loginTitle">تسجيل الدخول</h2><p class="auth-caption" data-i18n="loginHelper">استخدم بريدك الإلكتروني، أو اسم المستخدم الخاص بالفريق.</p>
-<form id="unidex-login-form" novalidate><label for="login-identity" data-i18n="loginIdentity">البريد الإلكتروني أو اسم المستخدم</label><input id="login-identity" name="identity" dir="ltr" autocomplete="username" required maxlength="80"><label for="login-pass" data-i18n="password">كلمة المرور</label><input id="login-pass" type="password" autocomplete="current-password" required maxlength="200"><p class="form-error" id="login-error-unified" role="alert" tabindex="-1" hidden></p><button class="btn-primary full" type="submit" id="login-submit" data-i18n="loginButton">دخول</button></form>
+<form id="unidex-login-form" novalidate><label for="login-identity" data-i18n="loginIdentity">البريد الإلكتروني أو اسم المستخدم</label><input id="login-identity" name="identity" dir="ltr" autocomplete="username" required maxlength="80"><label for="login-pass" data-i18n="password">كلمة المرور</label><input id="login-pass" type="password" autocomplete="current-password" required maxlength="200"><p class="form-error" id="login-error-unified" role="alert" tabindex="-1" hidden></p><button class="btn-primary full" type="submit" id="login-submit" data-i18n="loginButton">دخول</button><p class="form-hint"><a href="/reset-password" data-i18n="forgotPw">نسيت كلمة المرور؟</a></p></form>
 <div class="under-form"><span data-i18n="noAccount">ليس لديك حساب؟</span> <a href="/contact" data-i18n="createNow">أرسل استفسارًا أولًا</a></div><p class="demo-credentials" id="demo-login-note" hidden data-i18n="demoLoginNote">بيئة عرض: كلمات مرور الحسابات التجريبية تُضبط في ملف ‎.env المحلي، أو تظهر في نافذة الخادم عند أول تشغيل.</p></section></div>'''
     page('/login', 'unidex-login.html', 'tLogin', 'UNidex | تسجيل الدخول', 'UNidex | Sign in', 'dLogin',
          'تسجيل الدخول إلى بوابة طلاب UNidex أو مساحة عمل الفريق.', 'Sign in to the UNidex student portal or team workspace.',
