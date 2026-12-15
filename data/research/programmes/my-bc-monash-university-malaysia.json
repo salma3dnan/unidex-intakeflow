@@ -1,0 +1,2536 @@
+{
+ "institution_id": "my-bc-monash-university-malaysia",
+ "batch": "P01",
+ "programmes": [
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-arts-and-social-sciences",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Arts and Social Sciences",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Arts and Social Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 44640,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 53280,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-digital-media-and-communication",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Digital Media and Communication",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Arts and Social Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 44640,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 53280,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-arts-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Arts (Honours)",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Arts and Social Sciences",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 44640,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 51360,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-business-and-commerce",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Business and Commerce",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Business",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 54240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-in-actuarial-analytics",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor in Actuarial Analytics",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Business",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 48480,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 57600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-digital-business",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Digital Business",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Business",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 54240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-business-and-commerce-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Business and Commerce (Honours)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Business",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 54240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-business-and-commerce-and-bachelor-of-computer-science-dou",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Business and Commerce and Bachelor of Computer Science (double degree)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Business",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 48480,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 57600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-business-and-commerce-and-bachelor-of-digital-media-and-co",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Business and Commerce and Bachelor of Digital Media and Communication (double degree)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Business",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 54240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-engineering-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Engineering (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Engineering",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 56160,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 68160,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-computer-science",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Computer Science",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Information Technology",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 48480,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 57600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-computer-science-in-artificial-intelligence",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Computer Science in Artificial Intelligence",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Information Technology",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 48480,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 57600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-computer-science-in-data-science",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Computer Science in Data Science",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Information Technology",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 48480,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 57600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-computer-science-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Computer Science (Honours)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Information Technology",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 48000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 57120,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-medical-science-and-doctor-of-medicine",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Medical Science and Doctor of Medicine",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 5,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 120960,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 148320,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-psychology",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Psychology",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 44640,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 53280,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-psychology-and-business",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Psychology and Business",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 54240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-human-nutrition",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Human Nutrition",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 63360,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-health-sciences-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Health Sciences (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 53760,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-medical-science-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Medical Science (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 51840,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 62880,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-psychology-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Psychology (Honours)",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Jeffrey Cheah School of Medicine and Health Sciences",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45600,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 53760,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-pharmacy-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Pharmacy (Honours)",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Pharmacy",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 62400,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 74400,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-pharmaceutical-science",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Pharmaceutical Science",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Pharmacy",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 63360,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-pharmaceutical-science-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Pharmaceutical Science (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Pharmacy",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 49440,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 58080,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-science",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Science",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Science",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 63360,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-applied-data-science",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Applied Data Science",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Science",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 63360,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-food-science-and-technology",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Food Science and Technology",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Science",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 63360,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-medical-bioscience",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Medical Bioscience",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Science",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 64800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--bachelor-of-science-honours",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Bachelor of Science (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Science",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52800,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 62400,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--diploma-in-business",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Diploma in Business",
+   "level": "diploma",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Other courses",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 36000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 42240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--monash-english-20-weeks",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Monash English (20 weeks)",
+   "level": "language",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Other courses",
+   "duration": {
+    "value": 20,
+    "unit": "weeks"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 12000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 12600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title.",
+    "Fee is for the whole 20/10-week course as listed."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-monash-university-malaysia--monash-english-10-weeks",
+   "institution_id": "my-bc-monash-university-malaysia",
+   "title": "Monash English (10 weeks)",
+   "level": "language",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Other courses",
+   "duration": {
+    "value": 10,
+    "unit": "weeks"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 7100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2027"
+    },
+    {
+     "amount": 8000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2027",
+     "note": "Page states 6% service tax applies to tuition and related fees for international students from 1 July 2025."
+    }
+   ],
+   "application_fee": {
+    "amount": 100,
+    "currency": "MYR",
+    "note": "Once-only; registration RM200 once-only; general amenities RM100 per semester"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "monash-ug-fees",
+     "url": "https://www.monash.edu.my/study/undergraduate/fees",
+     "title": "Monash University Malaysia - Undergraduate fees (2027 courses)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title.",
+    "Fee is for the whole 20/10-week course as listed."
+   ],
+   "last_verified": "2026-12-15"
+  }
+ ]
+}

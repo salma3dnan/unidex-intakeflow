@@ -1,0 +1,5897 @@
+{
+ "institution_id": "my-ua-um",
+ "batch": "P01",
+ "programmes": [
+  {
+   "id": "my-ua-um--bachelor-of-arabic-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arabic Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-japanese-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Japanese Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-chinese-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Chinese Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-english-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of English Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-french-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of French Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-german-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of German Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-spanish-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Spanish Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-italian-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Italian Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-tamil-language-and-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Tamil Language and Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Languages and Linguistics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-pharmacy-with-honours",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Pharmacy with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Faculty of Pharmacy",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 280100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-sports-management",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Sports Management",
+   "level": "bachelor",
+   "field_of_study": "sport",
+   "campus": null,
+   "faculty": "Faculty of Sports and Exercise Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 75100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-exercise-science",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Exercise Science",
+   "level": "bachelor",
+   "field_of_study": "sport",
+   "campus": null,
+   "faculty": "Faculty of Sports and Exercise Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 84700,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-architecture",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Architecture",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 103900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-building-surveying",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Building Surveying",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 85000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-quantity-surveying",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Quantity Surveying",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 92900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-real-estate",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Real Estate",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 90100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-urban-and-regional-planning",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Urban and Regional Planning",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 96100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-civil-engineering",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Civil Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 132100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-biomedical-engineering",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Biomedical Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 132100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-electrical-engineering",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Electrical Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 132100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-mechanical-engineering",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Mechanical Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 132100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-chemical-engineering",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Chemical Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Engineering",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 132100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-muamalat-management",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Muamalat Management",
+   "level": "bachelor",
+   "field_of_study": "islamic_studies",
+   "campus": null,
+   "faculty": "Academy of Islamic Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 69600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-shariah",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Shariah",
+   "level": "bachelor",
+   "field_of_study": "islamic_studies",
+   "campus": null,
+   "faculty": "Academy of Islamic Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-usuluddin",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Usuluddin",
+   "level": "bachelor",
+   "field_of_study": "islamic_studies",
+   "campus": null,
+   "faculty": "Academy of Islamic Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-al-quran-and-al-hadith",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Al-Quran and Al-Hadith",
+   "level": "bachelor",
+   "field_of_study": "islamic_studies",
+   "campus": null,
+   "faculty": "Academy of Islamic Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-shariah-and-law",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Shariah and Law",
+   "level": "bachelor",
+   "field_of_study": "islamic_studies",
+   "campus": null,
+   "faculty": "Academy of Islamic Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 82500,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-medicine-bachelor-of-surgery",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Medicine & Bachelor of Surgery",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Faculty of Medicine",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 673200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-biomedical-science",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Biomedical Science",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Faculty of Medicine",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 149200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-nursing-science",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Nursing Science",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Faculty of Medicine",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 149200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-malay-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Malay Studies",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Academy of Malay Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76300,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-professional-malay-language",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Professional Malay Language",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Academy of Malay Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76300,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-malay-linguistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Malay Linguistics",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Academy of Malay Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76300,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-malay-literature",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Malay Literature",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Academy of Malay Studies",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76300,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-economics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Economics",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Business and Economics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 77100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-in-accounting",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor in Accounting",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Business and Economics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 99100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-business-administration",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Business Administration",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Business and Economics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 77100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-finance",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Finance",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Business and Economics",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 84100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-dental-surgery",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Dental Surgery",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "Faculty of Dentistry",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 655000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-computer-science-artificial-intelligence",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Computer Science (Artificial Intelligence)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computer Science and Information Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 89200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-computer-science-software-engineering",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Computer Science (Software Engineering)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Computer Science and Information Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 89200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-computer-science-computer-system-and-network",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Computer Science (Computer System and Network)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computer Science and Information Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 89200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-computer-science-information-systems",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Computer Science (Information Systems)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computer Science and Information Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 89200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-computer-science-multimedia-computing",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Computer Science (Multimedia Computing)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computer Science and Information Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 89200,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-computer-science-data-science",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Computer Science (Data Science)",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computer Science and Information Technology",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": null,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-ecology-and-biodiversity",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Ecology and Biodiversity",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-biotechnology",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Biotechnology",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-environmental-management",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Environmental Management",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-actuarial-science",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Actuarial Science",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 78400,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-biochemistry",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Biochemistry",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-statistics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Statistics",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-chemistry",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Chemistry",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 78500,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-mathematics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Mathematics",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 78400,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-physics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Physics",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-applied-geology",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Applied Geology",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 78400,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-in-microbiology-and-molecular-genetics",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science in Microbiology and Molecular Genetics",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 70600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-science-with-education",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Science with Education",
+   "level": "bachelor",
+   "field_of_study": "education",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": null,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-anthropology-and-sociology",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts Anthropology and Sociology",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-geography",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Geography",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-english",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts English",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Creative Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-environmental-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Environmental Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 75900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-international-strategic-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts International & Strategic Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 65100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-chinese-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts Chinese Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-southeast-asian-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts Southeast Asian Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-social-administration",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Social Administration",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-media-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Media Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-east-asian-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of East Asian Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-history",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts History",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 61000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-arts-indian-studies",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Arts Indian Studies",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Arts and Social Sciences",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 60900,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-music",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Music",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "Faculty of Creative Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 64500,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-dance",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Dance",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "Faculty of Creative Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 62500,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-drama",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Drama",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "Faculty of Creative Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 62100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-performing-arts",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Performing Arts",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "Faculty of Creative Arts",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 62500,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-counselling",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Counselling",
+   "level": "bachelor",
+   "field_of_study": "education",
+   "campus": null,
+   "faculty": "Faculty of Education",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 69600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-education-teaching-english-as-a-second-language",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Education Teaching English as a Second Language",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "Faculty of Education",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 75100,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-early-childhood-education",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Early Childhood Education",
+   "level": "bachelor",
+   "field_of_study": "education",
+   "campus": null,
+   "faculty": "Faculty of Education",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 69600,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2025/2026",
+     "note": "Schedule states fees are based on the minimum or common period of study; accommodation not included; subject to change."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "fees",
+    "international_eligible"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    },
+    {
+     "id": "um-fee-ug-intl",
+     "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+     "title": "Universiti Malaya fee structure, bachelor programmes (international), academic session 2025/2026, updated 22 Oct 2025",
+     "retrieved": "2026-12-15",
+     "supports": []
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Fee read from the PDF text extraction, whose column layout is irregular; confirm the row against the PDF before quoting it."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-um--bachelor-of-laws",
+   "institution_id": "my-ua-um",
+   "title": "Bachelor of Laws",
+   "level": "bachelor",
+   "field_of_study": "law",
+   "campus": null,
+   "faculty": "Faculty of Law",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": null,
+   "scholarships": [],
+   "application_url": "https://study.um.edu.my/programmes",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "um-brochure-ug",
+     "url": "https://study.um.edu.my/doc/brochures/brochure-undergraduate-2026.pdf",
+     "title": "Universiti Malaya undergraduate brochure 2026 (programme list by faculty)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty"
+     ]
+    },
+    {
+     "id": "um-programmes",
+     "url": "https://study.um.edu.my/programmes",
+     "title": "UM programmes and how to apply",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_url"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title, not an official value.",
+    "Listed in the 2026 brochure; no international fee row found in the 2025/2026 international fee schedule."
+   ],
+   "last_verified": "2026-12-15"
+  }
+ ]
+}

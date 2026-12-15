@@ -87,7 +87,8 @@
       "id": "T4",
       "phase": "2",
       "task": "Programmes: MQR bulk extraction needs owner decision (MQA robots.txt disallows /MQR/); alternatives: per-institution official programme pages, or ask MQA for a data export",
-      "status": "blocked"
+      "status": "in_progress",
+      "note": "Owner authorised official-site research (2026-12-15). Batches P01 (UM 77 bachelor titles + international fee schedule; Heriot-Watt Malaysia 38 with local/international fees) and P02 (Monash Malaysia 32, 2027 fees). MQA export request drafted: docs/MQA_DATA_REQUEST.md. Next: remaining public universities (UTM, UPM, UKM, USM, IIUM...), then private universities with HTML fee tables. Note: UM fee PDF layout is irregular; only cross-checked rows are marked verified."
     },
     {
       "id": "T5",
@@ -140,6 +141,25 @@
       "task": "Confirm the remaining private-HEI websites (118 candidates from register email domains; many sites show bot-protection pages that are not bypassed) and polytechnic/community-college gaps",
       "status": "open",
       "note": "28 private websites confirmed by visiting homepages on 2026-12-15; see review/website_checks.json"
+    }
+  ],
+  "programme_batches": [
+    {
+      "id": "P01",
+      "institutions": [
+        "my-ua-um",
+        "my-bc-heriot-watt-university-malaysia"
+      ],
+      "records": 115,
+      "script": "scripts/research/batches/p01_um_hw.py"
+    },
+    {
+      "id": "P02",
+      "institutions": [
+        "my-bc-monash-university-malaysia"
+      ],
+      "records": 32,
+      "script": "scripts/research/batches/p02_monash.py"
     }
   ]
 }

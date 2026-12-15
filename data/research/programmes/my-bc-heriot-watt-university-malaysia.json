@@ -1,0 +1,2628 @@
+{
+ "institution_id": "my-bc-heriot-watt-university-malaysia",
+ "batch": "P01",
+ "programmes": [
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--foundation-in-science",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "Foundation in Science",
+   "level": "foundation",
+   "field_of_study": "science",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 29370,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 39718.2,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--foundation-in-business",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "Foundation in Business",
+   "level": "foundation",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 26490,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 36252,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-actuarial-science",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Actuarial Science",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 55035.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--ma-hons-accounting-and-business-finance",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MA (Hons) Accounting and Business Finance",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bba-hons-business-administration",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BBA (Hons) Business Administration",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--ma-hons-business-and-finance",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MA (Hons) Business and Finance",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--ma-hons-finance-with-data-analytics",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MA (Hons) Finance with Data Analytics",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--ma-hons-international-business-management",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MA (Hons) International Business Management",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--ma-hons-international-business-management-with-marketing",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MA (Hons) International Business Management with Marketing",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 49046.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-information-systems-with-data-analytics",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Information Systems with Data Analytics",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 41160,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51304,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--meng-hons-civil-engineering",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MEng (Hons) Civil Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 46350,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 59529.6,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-computing-science",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Computing Science",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 41160,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51304,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--meng-hons-chemical-engineering",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MEng (Hons) Chemical Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 46350,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 59529.6,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--meng-hons-electrical-and-electronic-engineering",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MEng (Hons) Electrical and Electronic Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 46350,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 59529.6,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--meng-hons-mechanical-engineering",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MEng (Hons) Mechanical Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 46350,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 59529.6,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--meng-hons-robotic-and-mechatronic-engineering",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MEng (Hons) Robotic and Mechatronic Engineering",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 46350,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 59529.6,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-psychology",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Psychology",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-psychology-with-management",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Psychology with Management",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-psychology-with-marketing",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Psychology with Marketing",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-quantity-surveying",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Quantity Surveying",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 39300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 51007.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--bsc-hons-statistical-data-science",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "BSc (Hons) Statistical Data Science",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45240,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 55035.2,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--msc-business-strategy-leadership-and-change",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MSc Business Strategy, Leadership and Change",
+   "level": "master",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 51110,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 63875.6,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--master-of-business-administration",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "Master of Business Administration",
+   "level": "master",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 62820,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 73935,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--master-of-business-administration-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "Master of Business Administration (Part-Time)",
+   "level": "master",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 62820,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 73935,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--msc-international-business-management",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MSc International Business Management",
+   "level": "master",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 51110,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 63875.6,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--msc-petroleum-engineering",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "MSc Petroleum Engineering",
+   "level": "master",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 51110,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 63875.6,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-business-and-administration-full-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Business and Administration (full-time)",
+   "level": "doctorate",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 36500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 42612,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-business-and-administration-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Business and Administration (part-time)",
+   "level": "doctorate",
+   "field_of_study": "business",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 18250,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 21306,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-building-full-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Building (full-time)",
+   "level": "doctorate",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 40200,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 47276,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-building-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Building (part-time)",
+   "level": "doctorate",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 20100,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 23638,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-computer-science-full-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Computer Science (full-time)",
+   "level": "doctorate",
+   "field_of_study": "computing",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 36500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 42612,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-computer-science-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Computer Science (part-time)",
+   "level": "doctorate",
+   "field_of_study": "computing",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 18250,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 21306,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-statistics-full-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Statistics (full-time)",
+   "level": "doctorate",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 36500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 42612,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-statistics-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Statistics (part-time)",
+   "level": "doctorate",
+   "field_of_study": null,
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 18250,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 21306,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-engineering-and-engineering-trades-full-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Engineering and Engineering Trades (full-time)",
+   "level": "doctorate",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 40200,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 47276,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-engineering-and-engineering-trades-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Engineering and Engineering Trades (part-time)",
+   "level": "doctorate",
+   "field_of_study": "engineering",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 20100,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 23638,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-social-and-behavioural-science-full-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Social and Behavioural Science (full-time)",
+   "level": "doctorate",
+   "field_of_study": "science",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 36500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 42612,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-heriot-watt-university-malaysia--phd-social-and-behavioural-science-part-time",
+   "institution_id": "my-bc-heriot-watt-university-malaysia",
+   "title": "PhD Social and Behavioural Science (part-time)",
+   "level": "doctorate",
+   "field_of_study": "science",
+   "campus": "Putrajaya",
+   "faculty": null,
+   "duration": null,
+   "study_mode": "part_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 18250,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "local",
+     "academic_year": "2026/2027"
+    },
+    {
+     "amount": 21306,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026/2027",
+     "note": "International figure includes 6% service tax for non-Malaysian students (expanded SST from 1 July 2025), per the fees page."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "fees",
+    "international_eligible",
+    "study_mode"
+   ],
+   "unverified_fields": [
+    "field_of_study",
+    "campus"
+   ],
+   "sources": [
+    {
+     "id": "hw-fees",
+     "url": "https://www.hw.ac.uk/malaysia/study/fees-and-funding/tuition-fees",
+     "title": "Heriot-Watt University Malaysia - Tuition fees 2026/2027",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "fees",
+      "international_eligible",
+      "study_mode"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification; campus from the institution register address (Putrajaya), not the fees page."
+   ],
+   "last_verified": "2026-12-15"
+  }
+ ]
+}
