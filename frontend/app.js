@@ -60,7 +60,7 @@ async function refresh(){
   }catch(e){showError(e.message);}
 }
 function navigate(route){
-  if(!['briefing','cases','analytics','enquiries','accounts'].includes(route))return;
+  if(!['briefing','cases','analytics','enquiries','accounts','research'].includes(route))return;
   if(route==='accounts'&&state.user?.role!=='admin')return;
   state.route=route;clearErrors();render();$('#main').focus();
 }
@@ -75,7 +75,7 @@ function render(){
     if(current)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
   });
   if(state.route==='publication'){ $('#page-content').innerHTML=PublicationDesk.render();PublicationDesk.mount();return;}
-  if(state.route==='enquiries'||state.route==='accounts'){window.StaffInbox.mount($('#page-content'),state.route,{request,user:state.user,navigate});return;}
+  if(state.route==='enquiries'||state.route==='accounts'||state.route==='research'){window.StaffInbox.mount($('#page-content'),state.route,{request,user:state.user,navigate});return;}
   $('#page-content').innerHTML=state.route==='briefing'?renderBriefing():state.route==='cases'?renderCasebook():renderAnalytics();
   if(state.route==='cases'){
     $('#search-cases').addEventListener('input',filterCases);
@@ -262,6 +262,6 @@ document.addEventListener('submit',async event=>{
     catch(error){if(button.isConnected)button.disabled=false;showError(error.message);}
   }
 });
-window.addEventListener('hashchange',()=>{const route=location.hash.slice(1);if(['briefing','cases','analytics','enquiries','accounts'].includes(route)&&state.user)navigate(route);});
+window.addEventListener('hashchange',()=>{const route=location.hash.slice(1);if(['briefing','cases','analytics','enquiries','accounts','research'].includes(route)&&state.user)navigate(route);});
 PublicationDesk.configure({request,redraw:render});
 boot();

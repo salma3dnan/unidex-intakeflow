@@ -21,6 +21,12 @@ const D = {
     adminOnly: 'هذه الصفحة للمسؤولين فقط.', contactUnverified: 'البريد غير مؤكد', svc_university: 'الجامعات', svc_english: 'اللغة الإنجليزية', svc_summer: 'برامج صيفية',
     svc_application: 'تجهيز الطلب', svc_visa: 'التأشيرة', svc_arrival: 'الاستقبال والسكن', svc_accommodation: 'السكن', svc_other: 'أخرى', newEnquiries: 'استفسارات جديدة',
     error: 'تعذّر تنفيذ الطلب: {m}', required: 'أكمل الحقول المطلوبة.', createdBy: 'أصدرها',
+    resKicker: 'بيانات التعليم', resTitle: 'لوحة البحث', resIntro: 'تغطية بيانات المؤسسات مقارنة بالقوائم الرسمية، والحقول غير المؤكدة أو الناقصة، ومصدر كل قيمة. هذه البيانات للقراءة؛ التعديل يتم عبر ملفات البحث المراجَعة في GitHub.',
+    resTotal: 'المؤسسات', resWebsite: 'مواقع مؤكدة', resState: 'ولايات مؤكدة', resUnverified: 'بها حقول غير مؤكدة', resDup: 'احتمال تكرار', resIntl: 'موافقة الطلاب الدوليين',
+    resCoverage: 'التغطية مقابل القوائم الرسمية', resList: 'القائمة', resExpected: 'المتوقع', resInData: 'في البيانات', resBlockers: 'عوائق مفتوحة', resQueue: 'قائمة المهام',
+    resFilter: 'عرض', f_all: 'الكل', f_unverified: 'حقول غير مؤكدة', f_review_name: 'أسماء للمراجعة', f_missing_website: 'بلا موقع مؤكد', f_missing_state: 'بلا ولاية مؤكدة',
+    f_missing_address: 'بلا عنوان مؤكد', f_expired: 'انتهى تسجيلها', f_intl_approved: 'موافقة دولية', f_duplicates: 'احتمال تكرار',
+    resSearch: 'بحث بالاسم', resExport: 'تصدير CSV', resMissing: 'ناقص', resUnv: 'غير مؤكد', resSources: 'المصادر', resChecked: 'آخر تحقق', resCount: '{n} سجل', resMore: 'عرض المزيد',
   },
   en: {
     enqKicker: 'Incoming enquiries', enqTitle: 'Student enquiries', enqIntro: 'Enquiries from the public website. Start with new, unassigned ones and record every contact.',
@@ -40,6 +46,12 @@ const D = {
     adminOnly: 'This page is for administrators only.', contactUnverified: 'Email not verified', svc_university: 'Universities', svc_english: 'English', svc_summer: 'Summer programmes',
     svc_application: 'Application', svc_visa: 'Visa', svc_arrival: 'Arrival & accommodation', svc_accommodation: 'Accommodation', svc_other: 'Other', newEnquiries: 'New enquiries',
     error: 'Request failed: {m}', required: 'Complete the required fields.', createdBy: 'Issued by',
+    resKicker: 'Education data', resTitle: 'Research dashboard', resIntro: 'Institution data coverage against the official lists, unverified or missing fields, and the source of every value. Read-only here; changes go through reviewed research files in GitHub.',
+    resTotal: 'Institutions', resWebsite: 'Verified websites', resState: 'Verified states', resUnverified: 'With unverified fields', resDup: 'Possible duplicates', resIntl: 'International approval',
+    resCoverage: 'Coverage against official lists', resList: 'List', resExpected: 'Expected', resInData: 'In dataset', resBlockers: 'Open blockers', resQueue: 'Task queue',
+    resFilter: 'Show', f_all: 'All', f_unverified: 'Unverified fields', f_review_name: 'Names to review', f_missing_website: 'No verified website', f_missing_state: 'No verified state',
+    f_missing_address: 'No verified address', f_expired: 'Registration expired', f_intl_approved: 'International approval', f_duplicates: 'Possible duplicates',
+    resSearch: 'Search by name', resExport: 'Export CSV', resMissing: 'Missing', resUnv: 'Unverified', resSources: 'Sources', resChecked: 'Last verified', resCount: '{n} records', resMore: 'Show more',
   },
 };
 let ctx = null, view = {route: null, filter: '', detail: null, invite: null, message: ''};
@@ -179,10 +191,56 @@ async function renderAccounts(root) {
   flash(root);
 }
 
+/* ---------------- research dashboard ---------------- */
+const FILTERS = ['all', 'unverified', 'review_name', 'missing_website', 'missing_state', 'missing_address', 'expired', 'intl_approved', 'duplicates'];
+async function renderResearch(root) {
+  const sum = await call('/api/staff/research/summary');
+  const metric = (k, v) => el('div', {class: 'metric'}, el('div', {class: 'metric-label', text: t(k)}), el('div', {class: 'metric-number', text: String(v)}));
+  const cov = el('table', {class: 'res-table'}, el('thead', {}, el('tr', {}, ...['resList', 'resExpected', 'resInData'].map(k => el('th', {scope: 'col', text: t(k)})))),
+    el('tbody', {}, sum.coverage.map(c => el('tr', {}, el('td', {}, c.url ? el('a', {href: c.url, target: '_blank', rel: 'noopener', text: c.list}) : c.list),
+      el('td', {text: c.expected == null ? '—' : String(c.expected)}), el('td', {text: String(c.in_dataset)})))));
+  const blockers = el('ul', {class: 'res-notes'}, sum.blockers.map(b => el('li', {}, el('strong', {text: b.what + ': '}), b.detail)));
+  const queue = el('ul', {class: 'res-notes'}, sum.task_queue.map(q => el('li', {}, el('span', {class: 'res-chip ' + (q.status === 'done' ? 'ok' : q.status === 'blocked' ? 'bad' : ''), text: q.status}), ' ', q.id + ' · ' + q.task)));
+  const sel = el('select', {id: 'res-filter'}, FILTERS.map(f => el('option', {value: f, text: t('f_' + f)})));
+  sel.value = view.filter || 'all';
+  const q = el('input', {id: 'res-q', type: 'search', maxlength: '80', placeholder: t('resSearch')});
+  const list = el('div', {class: 'res-list', 'aria-live': 'polite'}), count = el('p', {class: 'res-count', role: 'status'});
+  const more = el('button', {type: 'button', class: 'btn-secondary', text: t('resMore'), hidden: true});
+  let items = [], total = 0, timer = null;
+  const rec = r => el('article', {class: 'res-rec'},
+    el('h3', {text: r.name}), el('p', {class: 'res-meta ltr', text: [r.id, r.category, r.state || '—', r.status || ''].join(' · ')}),
+    el('p', {}, ...r.missing.map(f => el('span', {class: 'res-chip bad', text: t('resMissing') + ': ' + f})), ...r.unverified_fields.map(f => el('span', {class: 'res-chip warn', text: t('resUnv') + ': ' + f})),
+      r.possible_duplicate ? el('span', {class: 'res-chip warn', text: t('f_duplicates')}) : null),
+    r.notes.length ? el('ul', {class: 'res-notes'}, r.notes.map(n => el('li', {text: n}))) : null,
+    el('details', {}, el('summary', {text: t('resSources') + ' (' + r.sources.length + ')'}),
+      el('ul', {}, r.sources.map(s => el('li', {}, el('a', {href: s.url, target: '_blank', rel: 'noopener', text: s.title || s.url}), ' — ' + s.retrieved + ' — ' + s.supports.join(', '))))),
+    el('p', {class: 'res-meta', text: t('resChecked') + ': ' + (r.last_verified || '—')}));
+  async function load(reset) {
+    view.filter = sel.value;
+    const p = new URLSearchParams({filter: sel.value, q: q.value.trim(), limit: '50', offset: reset ? '0' : String(items.length)});
+    const data = await call('/api/staff/research/records?' + p);
+    total = data.count; items = reset ? data.items : items.concat(data.items);
+    list.replaceChildren(...items.map(rec)); count.textContent = t('resCount', {n: total}); more.hidden = items.length >= total;
+  }
+  sel.addEventListener('change', () => load(true).catch(() => {}));
+  q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => load(true).catch(() => {}), 300); });
+  more.addEventListener('click', () => load(false).catch(() => {}));
+  root.replaceChildren(
+    heading(t('resKicker'), t('resTitle'), t('resIntro')),
+    el('div', {class: 'briefing-overview'}, metric('resTotal', sum.total), metric('resWebsite', sum.verified.website), metric('resState', sum.verified.state),
+      metric('resUnverified', sum.with_unverified_fields), metric('resIntl', sum.international_approved), metric('resDup', sum.possible_duplicates)),
+    el('section', {class: 'res-section'}, el('h2', {text: t('resCoverage')}), cov),
+    el('section', {class: 'res-section'}, el('h2', {text: t('resBlockers')}), blockers),
+    el('section', {class: 'res-section'}, el('h2', {text: t('resQueue')}), queue),
+    el('section', {class: 'res-section'}, el('div', {class: 'res-tools'}, el('label', {for: 'res-filter', text: t('resFilter')}), sel, q,
+      el('a', {class: 'btn-secondary', href: '/api/staff/research/export.csv', text: t('resExport')})), count, list, more));
+  await load(true);
+}
+
 async function mount() {
   if (!ctx) return;
   const root = ctx.root;
-  try { if (view.route === 'enquiries') await renderEnquiries(root); else await renderAccounts(root); }
+  try { if (view.route === 'enquiries') await renderEnquiries(root); else if (view.route === 'research') await renderResearch(root); else await renderAccounts(root); }
   catch { root.replaceChildren(el('p', {class: 'error-banner', role: 'alert', text: view.message || t('error', {m: ''})})); view.message = ''; }
 }
 function relabel() { document.querySelectorAll('[data-inbox-label]').forEach(n => { n.textContent = t(n.dataset.inboxLabel); }); }

@@ -123,7 +123,8 @@
       "id": "T9",
       "phase": "4",
       "task": "Staff research dashboard: coverage, unverified/missing fields, sources, duplicates, approval queue, CSV/XLSX import/export, history",
-      "status": "open"
+      "status": "done",
+      "note": "Staff route 06 \"research\": coverage vs official lists, verified/unverified/missing filters, sources with retrieval dates, possible-duplicate flags (same normalised name or same website), blockers and task queue, CSV export (UTF-8 BOM, formula-injection guarded). Read-only by design: approval workflow = reviewed research-file changes in GitHub (pull request) + validator; no in-app editing yet. XLSX export not built (no library in the image); CSV opens in Excel. Import is via the scripts in scripts/research."
     },
     {
       "id": "T10",

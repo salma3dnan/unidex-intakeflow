@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import func, select
 from sqlalchemy.orm import selectinload
 
-from . import catalog, directory
+from . import catalog, directory, research_admin
 import json
 
 from .models import (Case, CaseEvent, DeletionLog, Enquiry, EnquiryEvent, Stage, Staff, StudentAccount, StudentInvitation,
@@ -388,6 +388,25 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
     def team(user=Depends(get_user), session=Depends(get_session)):
         return {'staff': [{'id': s.id, 'display_name': s.display_name, 'role': s.role}
                           for s in session.scalars(select(Staff).order_by(Staff.display_name))]}
+
+    # ------------------------------------------------------------------ staff: research dashboard (read-only)
+    @app.get('/api/staff/research/summary')
+    def research_summary(user=Depends(get_user)):
+        return research_admin.summary()
+
+    @app.get('/api/staff/research/records')
+    def research_records(user=Depends(get_user), filter: str = Query('all', max_length=30), category: str = Query('', max_length=40),
+                         q: str = Query('', max_length=80), limit: int = Query(50, ge=1, le=200), offset: int = Query(0, ge=0, le=100000)):
+        try:
+            return research_admin.records(filter, category, q, limit, offset)
+        except ValueError as exc:
+            raise HTTPException(400, str(exc))
+
+    @app.get('/api/staff/research/export.csv')
+    def research_export(user=Depends(get_user)):
+        from fastapi.responses import Response
+        return Response(research_admin.export_csv(), media_type='text/csv; charset=utf-8',
+                        headers={'Content-Disposition': 'attachment; filename="unidex_research_institutions.csv"', 'Cache-Control': 'no-store'})
 
     # ------------------------------------------------------------------ admin: personal invitations
     @app.post('/api/staff/invitations', status_code=201)

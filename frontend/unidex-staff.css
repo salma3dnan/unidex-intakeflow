@@ -52,3 +52,19 @@ html[dir=rtl] .inbox-table tr.is-new td:first-child{box-shadow:inset -4px 0 0 #E
 .invite-reveal{border:2px solid #00468B;background:#F0F7FF;padding:18px;margin:10px 0 0}
 .invite-code{font:700 1.4rem 'Alexandria',monospace;letter-spacing:.06em;color:#00468B;margin:6px 0}
 @media(max-width:860px){.enq-layout,.acc-list>li{grid-template-columns:1fr}.enq-facts{grid-template-columns:1fr}.enq-facts dt{border-bottom:0;padding-bottom:0}}
+/* research dashboard */
+.res-section{margin:22px 0}
+.res-section h2{font-size:1.1rem;margin:0 0 10px}
+.res-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.res-table th,.res-table td{border-bottom:1px solid #DCE4EE;padding:8px;text-align:start;vertical-align:top}
+.res-notes{margin:6px 0;padding-inline-start:18px;font-size:.88rem}
+.res-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.res-tools input,.res-tools select{min-height:40px;padding:6px 10px;border:1px solid #DCE4EE;border-radius:8px}
+.res-rec{border:1px solid #DCE4EE;border-radius:12px;padding:12px 14px;margin:10px 0;background:#fff}
+.res-rec h3{margin:0 0 4px;font-size:1rem}
+.res-meta{color:#566578;font-size:.82rem;margin:2px 0;overflow-wrap:anywhere}
+.res-chip{display:inline-block;border-radius:999px;padding:2px 8px;margin:2px;font-size:.78rem;background:#F5F8FC;border:1px solid #DCE4EE}
+.res-chip.bad{background:#FDECEC;border-color:#F3C2C2;color:#8A1C1C}
+.res-chip.warn{background:#FFF6E0;border-color:#F0D58A;color:#6B4B00}
+.res-chip.ok{background:#E8F5EE;border-color:#B9DEC8;color:#1E6B43}
+.res-rec details a{overflow-wrap:anywhere}
