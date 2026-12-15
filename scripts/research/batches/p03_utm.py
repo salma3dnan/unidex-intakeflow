@@ -1,3 +1,4 @@
+# SUPERSEDED by data/research/batches/P04_utm.json (do not rerun; kept for history).
 """Programme batch P03 (2026-12-15): UTM international undergraduate fees page - MJIIT programmes (named rows).
 Field-level fee bands on the same page are not attached to individual programmes (no programme list there)."""
 import sys

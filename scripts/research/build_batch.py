@@ -70,8 +70,9 @@ def build(spec_path):
             if p.get(fld) not in (None, [], ''):
                 p['verified_fields'].append(fld)
         supports = {}
+        rfs = {**fs, **r.get('field_sources', {})}
         for fld in p['verified_fields']:
-            supports.setdefault(fs.get(fld, r.get('source', 'main' if 'main' in srcs else next(iter(srcs)))), []).append(fld)
+            supports.setdefault(rfs.get(fld, r.get('source', 'main' if 'main' in srcs else next(iter(srcs)))), []).append(fld)
         for k, flds in supports.items():
             p['sources'].append({**srcs[k], 'supports': flds})
         out.append(p)

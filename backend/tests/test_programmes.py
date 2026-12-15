@@ -35,7 +35,7 @@ def test_search_filters_sort_and_validation(client):
 
 
 def test_annual_fee_is_derived_only_from_published_fee():
-    p = programmes.get('my-ua-utm--bachelor-in-software-engineering-with-honours')
+    p = programmes.get('my-ua-utm--mjiit-bachelor-in-software-engineering-with-honours')
     a = p['annual_fee']['international']
     assert a['derived'] and a['amount'] == round(82256 / 4)
     assert p['annual_fee']['local'] is None  # no local fee published -> none shown
@@ -61,6 +61,6 @@ def test_eligibility_and_recommendations(client):
 def test_scholarships_and_intakes_and_pages(client):
     s = client.get('/api/public/scholarships').json()
     assert s['count'] >= 1 and all(x['official_url'].startswith('https://') for x in s['items'])
-    assert client.get('/api/public/intakes').json()['count'] == 0  # none verified yet; page shows an honest empty state
+    assert client.get('/api/public/intakes').json()['count'] > 0  # verified intakes only (UTM so far)
     for path in ('/programmes', '/compare', '/fees', '/intakes', '/scholarships', '/eligibility', '/saved'):
         assert client.get(path).status_code == 200

@@ -36,6 +36,31 @@ st = Counter(r['state'] for r in records if 'state' in r.get('verified_fields', 
 for k, v in sorted(st.items()):
     lines.append(f'| {k} | {v} |')
 lines.append(f'| (state not yet verified) | {sum(1 for r in records if "state" not in r.get("verified_fields", []))} |')
+# ---- programme field coverage (verified values only), per institution and overall
+PF = ['fees_international', 'fees_local', 'duration', 'intakes', 'application_deadlines', 'entry_requirements', 'english_requirements',
+      'application_fee', 'scholarships', 'accreditation_status', 'application_url']
+progs = []
+for pth in sorted((DATA / 'programmes').glob('*.json')):
+    progs += json.loads(pth.read_text(encoding='utf-8'))['programmes']
+def has(p, f):
+    v = set(p.get('verified_fields', []))
+    if f.startswith('fees_'):
+        return 'fees' in v and any(x['student_type'] == f[5:] for x in p.get('fees', []))
+    return f in v
+names = {r['id']: r['name'] for r in records}
+lines += ['', '## Programme data coverage (verified values only)', '',
+          f'Programmes: **{len(progs)}** across **{len({p["institution_id"] for p in progs})}** institutions '
+          f'(of {len(records)} institutions; {sum(1 for r in records if r["category"] == "public_university")} public universities).', '',
+          '| Field | Programmes with a verified value | % |', '|---|---|---|']
+for f in PF:
+    n = sum(1 for p in progs if has(p, f))
+    lines.append(f'| {f} | {n} | {n / len(progs) * 100:.0f}% |' if progs else f'| {f} | 0 | - |')
+lines += ['', '| Institution | Programmes | ' + ' | '.join(PF) + ' |', '|---|---|' + '---|' * len(PF)]
+for iid in sorted({p['institution_id'] for p in progs}):
+    ps = [p for p in progs if p['institution_id'] == iid]
+    lines.append(f'| {names.get(iid, iid)} | {len(ps)} | ' + ' | '.join(str(sum(1 for p in ps if has(p, f))) for f in PF) + ' |')
+pub = [r for r in records if r['category'] == 'public_university']
+lines += ['', f'Public universities with programme data: **{sum(1 for r in pub if any(p["institution_id"] == r["id"] for p in progs))} / {len(pub)}**', '']
 lines += ['', '## Known gaps and blockers', '']
 for item in progress.get('blockers', []):
     lines.append(f'- **{item["what"]}**: {item["detail"]}')

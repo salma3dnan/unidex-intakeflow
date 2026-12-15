@@ -1,279 +1,7 @@
 {
  "institution_id": "my-ua-utm",
- "batch": "P01",
+ "batch": "P04",
  "programmes": [
-  {
-   "id": "my-ua-utm--bachelor-of-electronic-systems-engineering-with-honours",
-   "institution_id": "my-ua-utm",
-   "title": "Bachelor of Electronic Systems Engineering with Honours",
-   "level": "bachelor",
-   "field_of_study": "engineering",
-   "campus": null,
-   "faculty": "Malaysia-Japan International Institute of Technology (MJIIT)",
-   "duration": {
-    "value": 8,
-    "unit": "semesters"
-   },
-   "study_mode": null,
-   "language_of_instruction": null,
-   "accreditation_status": null,
-   "mqa_ref": null,
-   "fees": [
-    {
-     "amount": 81196,
-     "currency": "MYR",
-     "basis": "total_programme",
-     "student_type": "international",
-     "academic_year": null,
-     "note": "Total tuition for 8 semesters incl. 6% SST, for students exempted from the bridging programme; registration RM6,152 and service RM1,090 per normal semester listed separately; refundable personal bond required."
-    }
-   ],
-   "application_fee": null,
-   "intakes": [],
-   "application_deadlines": [],
-   "entry_requirements": null,
-   "english_requirements": null,
-   "international_eligible": true,
-   "scholarships": [],
-   "application_url": "https://admission.utm.my",
-   "verified_fields": [
-    "title",
-    "level",
-    "faculty",
-    "duration",
-    "fees",
-    "international_eligible",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study"
-   ],
-   "sources": [
-    {
-     "id": "utm-ug-intl-fees",
-     "url": "https://admission.utm.my/programme-fees-ug-international/",
-     "title": "UTM - International Undergraduate Fees",
-     "retrieved": "2026-12-15",
-     "supports": [
-      "title",
-      "level",
-      "faculty",
-      "duration",
-      "fees",
-      "international_eligible",
-      "application_url"
-     ]
-    }
-   ],
-   "notes": [
-    "field_of_study is a UNidex classification of the title."
-   ],
-   "last_verified": "2026-12-15"
-  },
-  {
-   "id": "my-ua-utm--bachelor-of-mechanical-precision-engineering-with-honours",
-   "institution_id": "my-ua-utm",
-   "title": "Bachelor of Mechanical Precision Engineering with Honours",
-   "level": "bachelor",
-   "field_of_study": "engineering",
-   "campus": null,
-   "faculty": "Malaysia-Japan International Institute of Technology (MJIIT)",
-   "duration": {
-    "value": 8,
-    "unit": "semesters"
-   },
-   "study_mode": null,
-   "language_of_instruction": null,
-   "accreditation_status": null,
-   "mqa_ref": null,
-   "fees": [
-    {
-     "amount": 81196,
-     "currency": "MYR",
-     "basis": "total_programme",
-     "student_type": "international",
-     "academic_year": null,
-     "note": "Total tuition for 8 semesters incl. 6% SST, for students exempted from the bridging programme; registration RM6,152 and service RM1,090 per normal semester listed separately; refundable personal bond required."
-    }
-   ],
-   "application_fee": null,
-   "intakes": [],
-   "application_deadlines": [],
-   "entry_requirements": null,
-   "english_requirements": null,
-   "international_eligible": true,
-   "scholarships": [],
-   "application_url": "https://admission.utm.my",
-   "verified_fields": [
-    "title",
-    "level",
-    "faculty",
-    "duration",
-    "fees",
-    "international_eligible",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study"
-   ],
-   "sources": [
-    {
-     "id": "utm-ug-intl-fees",
-     "url": "https://admission.utm.my/programme-fees-ug-international/",
-     "title": "UTM - International Undergraduate Fees",
-     "retrieved": "2026-12-15",
-     "supports": [
-      "title",
-      "level",
-      "faculty",
-      "duration",
-      "fees",
-      "international_eligible",
-      "application_url"
-     ]
-    }
-   ],
-   "notes": [
-    "field_of_study is a UNidex classification of the title."
-   ],
-   "last_verified": "2026-12-15"
-  },
-  {
-   "id": "my-ua-utm--bachelor-of-chemical-process-engineering-with-honours",
-   "institution_id": "my-ua-utm",
-   "title": "Bachelor of Chemical Process Engineering with Honours",
-   "level": "bachelor",
-   "field_of_study": "engineering",
-   "campus": null,
-   "faculty": "Malaysia-Japan International Institute of Technology (MJIIT)",
-   "duration": {
-    "value": 8,
-    "unit": "semesters"
-   },
-   "study_mode": null,
-   "language_of_instruction": null,
-   "accreditation_status": null,
-   "mqa_ref": null,
-   "fees": [
-    {
-     "amount": 81196,
-     "currency": "MYR",
-     "basis": "total_programme",
-     "student_type": "international",
-     "academic_year": null,
-     "note": "Total tuition for 8 semesters incl. 6% SST, for students exempted from the bridging programme; registration RM6,152 and service RM1,090 per normal semester listed separately; refundable personal bond required."
-    }
-   ],
-   "application_fee": null,
-   "intakes": [],
-   "application_deadlines": [],
-   "entry_requirements": null,
-   "english_requirements": null,
-   "international_eligible": true,
-   "scholarships": [],
-   "application_url": "https://admission.utm.my",
-   "verified_fields": [
-    "title",
-    "level",
-    "faculty",
-    "duration",
-    "fees",
-    "international_eligible",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study"
-   ],
-   "sources": [
-    {
-     "id": "utm-ug-intl-fees",
-     "url": "https://admission.utm.my/programme-fees-ug-international/",
-     "title": "UTM - International Undergraduate Fees",
-     "retrieved": "2026-12-15",
-     "supports": [
-      "title",
-      "level",
-      "faculty",
-      "duration",
-      "fees",
-      "international_eligible",
-      "application_url"
-     ]
-    }
-   ],
-   "notes": [
-    "field_of_study is a UNidex classification of the title."
-   ],
-   "last_verified": "2026-12-15"
-  },
-  {
-   "id": "my-ua-utm--bachelor-in-software-engineering-with-honours",
-   "institution_id": "my-ua-utm",
-   "title": "Bachelor in Software Engineering with Honours",
-   "level": "bachelor",
-   "field_of_study": "engineering",
-   "campus": null,
-   "faculty": "Malaysia-Japan International Institute of Technology (MJIIT)",
-   "duration": {
-    "value": 8,
-    "unit": "semesters"
-   },
-   "study_mode": null,
-   "language_of_instruction": null,
-   "accreditation_status": null,
-   "mqa_ref": null,
-   "fees": [
-    {
-     "amount": 82256,
-     "currency": "MYR",
-     "basis": "total_programme",
-     "student_type": "international",
-     "academic_year": null,
-     "note": "Total tuition for 8 semesters incl. 6% SST, for students exempted from the bridging programme; registration RM6,152 and service RM1,090 per normal semester listed separately; refundable personal bond required."
-    }
-   ],
-   "application_fee": null,
-   "intakes": [],
-   "application_deadlines": [],
-   "entry_requirements": null,
-   "english_requirements": null,
-   "international_eligible": true,
-   "scholarships": [],
-   "application_url": "https://admission.utm.my",
-   "verified_fields": [
-    "title",
-    "level",
-    "faculty",
-    "duration",
-    "fees",
-    "international_eligible",
-    "application_url"
-   ],
-   "unverified_fields": [
-    "field_of_study"
-   ],
-   "sources": [
-    {
-     "id": "utm-ug-intl-fees",
-     "url": "https://admission.utm.my/programme-fees-ug-international/",
-     "title": "UTM - International Undergraduate Fees",
-     "retrieved": "2026-12-15",
-     "supports": [
-      "title",
-      "level",
-      "faculty",
-      "duration",
-      "fees",
-      "international_eligible",
-      "application_url"
-     ]
-    }
-   ],
-   "notes": [
-    "field_of_study is a UNidex classification of the title."
-   ],
-   "last_verified": "2026-12-15"
-  },
   {
    "id": "my-ua-utm--bachelor-of-science-industrial-mathematics-with-honours",
    "institution_id": "my-ua-utm",
@@ -338,6 +66,5157 @@
     }
    ],
    "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-biomedical-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Biomedical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Electrical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-chemical-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-nuclear-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Nuclear Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-chemical-engineering-bioprocess-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Chemical Engineering (Bioprocess) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-chemical-engineering-gas-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Chemical Engineering (Gas) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-petroleum-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Petroleum Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-civil-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Civil Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Civil Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "application_deadlines",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_deadlines",
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-in-software-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor in Software Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Computing",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76956,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-computer-science-computer-networks-and-security-with-honou",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Computer Science (Computer Networks and Security) with Honours",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computing",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76956,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-computer-science-graphics-and-multimedia-software-with-hon",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Computer Science (Graphics and Multimedia Software) with Honours",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Computing",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 76956,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-electronic-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Electronic Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Electrical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-electrical-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Electrical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Electrical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-engineering-electrical-mechatronics-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Engineering (Electrical - Mechatronics) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Electrical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-mechanical-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Mechanical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Mechanical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-mechanical-engineering-manufacturing-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Mechanical Engineering (Manufacturing) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Mechanical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-engineering-naval-architecture-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Engineering (Naval Architecture) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Mechanical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-aeronautical-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Aeronautical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Mechanical Engineering",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-in-accounting-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor in Accounting with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Management",
+   "duration": {
+    "value": 7,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 61850,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-in-digital-marketing-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor in Digital Marketing with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Management",
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52428,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-management-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Management with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "Faculty of Management",
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 52428,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-in-architecture-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science in Architecture with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 56275,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-quantity-surveying-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Quantity Surveying with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68391,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-in-construction-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science in Construction with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-urban-and-regional-planning-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Urban and Regional Planning with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-landscape-architecture-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Landscape Architecture with Honours",
+   "level": "bachelor",
+   "field_of_study": "built_environment",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68391,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-geomatics-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Geomatics Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-in-geoinformatics-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science in Geoinformatics with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68391,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-in-land-administration-and-development-with-honour",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science in Land Administration and Development with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-real-estate-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Real Estate with Honours",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Faculty of Built Environment and Surveying",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68391,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-in-artificial-intelligence-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor in Artificial Intelligence with Honours",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "Faculty of Artificial Intelligence",
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 63494,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-physics-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science (Physics) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-industrial-physics-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science (Industrial Physics) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-chemistry-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science (Chemistry) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-industrial-chemistry-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science (Industrial Chemistry) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-mathematics-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science (Mathematics) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-biology-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science Biology with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-in-biotechnology-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science in Biotechnology with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Science",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 68264,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-human-resource-development-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science (Human Resource Development) with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "Faculty of Social Sciences and Humanities",
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 55436,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-psychology-with-human-resource-development-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Psychology with Human Resource Development with Honours",
+   "level": "bachelor",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "Faculty of Social Sciences and Humanities",
+   "duration": null,
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-science-with-honours-industrial-design",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Science with Honours (Industrial Design)",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "Faculty of Artificial Intelligence",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 72860,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-electronic-systems-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Electronic Systems Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "application_deadlines",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_deadlines",
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-mechanical-precision-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Mechanical Precision Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "application_deadlines",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_deadlines",
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--bachelor-of-chemical-process-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor of Chemical Process Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 81196,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "intakes",
+    "application_deadlines",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-list",
+     "url": "https://admission.utm.my/offered-allcourses-international/",
+     "title": "UTM - Undergraduate programmes offered to international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "intakes",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "duration",
+      "fees"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "application_deadlines",
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-utm--mjiit-bachelor-in-software-engineering-with-honours",
+   "institution_id": "my-ua-utm",
+   "title": "Bachelor in Software Engineering with Honours (MJIIT)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 82256,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": {
+    "accepted_qualifications": [
+     "secondary_gcc",
+     "a_level",
+     "ib",
+     "stpm",
+     "foundation"
+    ],
+    "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+    "general_minimum_only": true
+   },
+   "english_requirements": {
+    "ielts": 5.5,
+    "toefl_ibt": 46,
+    "pte": 51,
+    "muet": 4.0,
+    "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+   },
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": "https://admission.utm.my/apply-now/",
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "fees",
+    "entry_requirements",
+    "english_requirements",
+    "international_eligible",
+    "application_url"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p04-fees",
+     "url": "https://admission.utm.my/programme-fees-ug-international/",
+     "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    },
+    {
+     "id": "p04-adm",
+     "url": "https://admission.utm.my/undergraduate-international/",
+     "title": "UTM - Undergraduate admission for international students",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "entry_requirements",
+      "application_url"
+     ]
+    },
+    {
+     "id": "p04-eng",
+     "url": "https://admission.utm.my/english-language-requirements-3/",
+     "title": "UTM - English Language Requirements",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "english_requirements"
+     ]
+    }
+   ],
+   "notes": [
+    "Listed on the fees page under MJIIT; not in the international programme list table.",
     "field_of_study is a UNidex classification of the title."
    ],
    "last_verified": "2026-12-15"

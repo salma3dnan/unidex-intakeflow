@@ -1,0 +1,763 @@
+{
+ "batch": "P04",
+ "institution_id": "my-ua-utm",
+ "retrieved": "2026-12-15",
+ "sources": {
+  "list": {
+   "url": "https://admission.utm.my/offered-allcourses-international/",
+   "title": "UTM - Undergraduate programmes offered to international students"
+  },
+  "fees": {
+   "url": "https://admission.utm.my/programme-fees-ug-international/",
+   "title": "UTM - International Undergraduate Fees (field-level, incl. 6% SST)"
+  },
+  "eng": {
+   "url": "https://admission.utm.my/english-language-requirements-3/",
+   "title": "UTM - English Language Requirements"
+  },
+  "adm": {
+   "url": "https://admission.utm.my/undergraduate-international/",
+   "title": "UTM - Undergraduate admission for international students"
+  }
+ },
+ "defaults": {
+  "level": "bachelor",
+  "fee_basis": "total_programme",
+  "academic_year": null,
+  "fee_note": "Total tuition for the listed semesters incl. 6% SST; registration RM6,152 and service RM1,090 per normal semester, refundable personal bond and RM220 graduation fee listed separately; accommodation excluded.",
+  "english_requirements": {
+   "ielts": 5.5,
+   "toefl_ibt": 46,
+   "pte": 51,
+   "muet": 4.0,
+   "text": "All programmes except TESL: MUET Band 4.0, IELTS 5.5, TOEFL iBT 46, PTE Academic 51, Cambridge English 160, or ELS CIEP level 108. Results valid for 2 years. Applicants below the requirement can take UTM's Intensive English Programme or ELS CIEP."
+  },
+  "entry_requirements": {
+   "accepted_qualifications": [
+    "secondary_gcc",
+    "a_level",
+    "ib",
+    "stpm",
+    "foundation"
+   ],
+   "text": "A Senior High School Certificate or equivalent pre-university qualification; pass the English requirement; faculty interview if applicable. Country-specific grade requirements are on UTM's 'Entry requirements based on country' page. A-Level, IB, SAT2, American Diploma and Australian Matriculation leavers are exempt from the bridging programme.",
+   "general_minimum_only": true
+  },
+  "international_eligible": true,
+  "application_url": "https://admission.utm.my/apply-now/"
+ },
+ "field_sources": {
+  "title": "list",
+  "level": "list",
+  "faculty": "list",
+  "intakes": "list",
+  "international_eligible": "list",
+  "fees": "fees",
+  "duration": "fees",
+  "english_requirements": "eng",
+  "entry_requirements": "adm",
+  "application_deadlines": "adm",
+  "application_url": "adm"
+ },
+ "programmes": [
+  {
+   "title": "Bachelor of Biomedical Engineering with Honours",
+   "faculty": "Faculty of Electrical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Nuclear Engineering with Honours",
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Chemical Engineering (Bioprocess) with Honours",
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Chemical Engineering (Gas) with Honours",
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Petroleum Engineering with Honours",
+   "faculty": "Faculty of Chemical and Energy Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Civil Engineering with Honours",
+   "faculty": "Faculty of Civil Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor in Software Engineering with Honours",
+   "faculty": "Faculty of Computing",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 76956,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Computer Science (Computer Networks and Security) with Honours",
+   "faculty": "Faculty of Computing",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 76956,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Computer Science (Graphics and Multimedia Software) with Honours",
+   "faculty": "Faculty of Computing",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 76956,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Electronic Engineering with Honours",
+   "faculty": "Faculty of Electrical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Electrical Engineering with Honours",
+   "faculty": "Faculty of Electrical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Engineering (Electrical - Mechatronics) with Honours",
+   "faculty": "Faculty of Electrical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Mechanical Engineering with Honours",
+   "faculty": "Faculty of Mechanical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Mechanical Engineering (Manufacturing) with Honours",
+   "faculty": "Faculty of Mechanical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Engineering (Naval Architecture) with Honours",
+   "faculty": "Faculty of Mechanical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Aeronautical Engineering with Honours",
+   "faculty": "Faculty of Mechanical Engineering",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor in Accounting with Honours",
+   "faculty": "Faculty of Management",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 61850,
+   "duration": {
+    "value": 7,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor in Digital Marketing with Honours",
+   "faculty": "Faculty of Management",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 52428,
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Management with Honours",
+   "faculty": "Faculty of Management",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 52428,
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science in Architecture with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 56275,
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Quantity Surveying with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68391,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science in Construction with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached."
+   ]
+  },
+  {
+   "title": "Bachelor of Urban and Regional Planning with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached."
+   ]
+  },
+  {
+   "title": "Bachelor of Landscape Architecture with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68391,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Geomatics Engineering with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached."
+   ]
+  },
+  {
+   "title": "Bachelor of Science in Geoinformatics with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68391,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science in Land Administration and Development with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached."
+   ]
+  },
+  {
+   "title": "Bachelor of Real Estate with Honours",
+   "faculty": "Faculty of Built Environment and Surveying",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68391,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor in Artificial Intelligence with Honours",
+   "faculty": "Faculty of Artificial Intelligence",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 63494,
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science (Physics) with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science (Industrial Physics) with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science (Chemistry) with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science (Industrial Chemistry) with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science (Mathematics) with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science Biology with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science in Biotechnology with Honours",
+   "faculty": "Faculty of Science",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 68264,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Science (Human Resource Development) with Honours",
+   "faculty": "Faculty of Social Sciences and Humanities",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 55436,
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Psychology with Human Resource Development with Honours",
+   "faculty": "Faculty of Social Sciences and Humanities",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "notes": [
+    "The fees page groups fees by field; this programme's field is not clearly named there, so no fee is attached."
+   ]
+  },
+  {
+   "title": "Bachelor of Science with Honours (Industrial Design)",
+   "faculty": "Faculty of Artificial Intelligence",
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    }
+   ],
+   "intl": 72860,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   }
+  },
+  {
+   "title": "Bachelor of Electronic Systems Engineering with Honours",
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "title": "Bachelor of Mechanical Precision Engineering with Honours",
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "title": "Bachelor of Chemical Process Engineering with Honours",
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "intl": 81196,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "intakes": [
+    {
+     "month": "September",
+     "note": "semester listed as available"
+    },
+    {
+     "month": "February",
+     "note": "semester listed as available"
+    }
+   ],
+   "application_deadlines": [
+    {
+     "intake": "February 2027",
+     "opens": "2026-11-01",
+     "closes": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "title": "Bachelor in Software Engineering with Honours (MJIIT)",
+   "id_suffix": "mjiit-bachelor-in-software-engineering-with-honours",
+   "faculty": "Malaysia-Japan International Institute of Technology",
+   "intl": 82256,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "source": "fees",
+   "notes": [
+    "Listed on the fees page under MJIIT; not in the international programme list table."
+   ],
+   "field_sources": {
+    "title": "fees",
+    "level": "fees",
+    "faculty": "fees",
+    "international_eligible": "fees"
+   }
+  }
+ ]
+}
