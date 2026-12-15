@@ -267,7 +267,7 @@ fieldset{border:0;padding:0;margin:0 0 16px}
  .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
  .filters .search{grid-column:1/-1}
 }
-@media (max-width:1180px){
+@media (max-width:1400px){
  .menu-btn{display:inline-flex;align-items:center}
  .main-nav{position:absolute;top:100%;inset-inline:0;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);display:none;padding:8px var(--gut) 16px}
  .main-nav.open{display:block}

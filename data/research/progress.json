@@ -106,7 +106,8 @@
       "id": "T7",
       "phase": "3",
       "task": "Programme search, tuition comparison, intake calendar (needs programme data)",
-      "status": "waiting_on_T5"
+      "status": "done",
+      "note": "Pages /programmes /compare /fees /intakes /scholarships /eligibility /saved with APIs; intake calendar shows an honest empty state until intake dates are verified."
     },
     {
       "id": "T8",
@@ -141,6 +142,28 @@
       "task": "Confirm the remaining private-HEI websites (118 candidates from register email domains; many sites show bot-protection pages that are not bypassed) and polytechnic/community-college gaps",
       "status": "open",
       "note": "28 private websites confirmed by visiting homepages on 2026-12-15; see review/website_checks.json"
+    },
+    {
+      "id": "T13",
+      "task": "Programme batches for the remaining 19 public universities (UTM field-level fees, UPM, UKM, USM, IIUM, UiTM...)",
+      "status": "open",
+      "note": "Use official fee pages/prospectuses; WebFetch works for public PDFs; built-in browser cannot read PDFs; never inject third-party scripts into sites."
+    },
+    {
+      "id": "T14",
+      "task": "Collect intakes, entry and English requirements for programmes already in the dataset",
+      "status": "open",
+      "note": "Schema fields exist; UI shows them once verified."
+    },
+    {
+      "id": "T15",
+      "task": "Owner: send docs/MQA_DATA_REQUEST.md; ask GitHub Support to purge cached commit 00eedd28 (docs/HISTORY_CLEANUP_2026-12-15.md)",
+      "status": "waiting_owner"
+    },
+    {
+      "id": "T16",
+      "task": "Deploy upgrade/m11 to staging (needs owner approval; run alembic upgrade on Neon first)",
+      "status": "waiting_owner"
     }
   ],
   "programme_batches": [
@@ -160,6 +183,14 @@
       ],
       "records": 32,
       "script": "scripts/research/batches/p02_monash.py"
+    },
+    {
+      "id": "P03",
+      "institutions": [
+        "my-ua-utm"
+      ],
+      "records": 5,
+      "script": "scripts/research/batches/p03_utm.py"
     }
   ]
 }

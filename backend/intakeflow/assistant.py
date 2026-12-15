@@ -44,7 +44,8 @@ INTENTS = {
 AR_ALIASES = {
     'مالايا': 'um', 'التكنولوجيا الماليزية': 'utm', 'بوترا': 'upm', 'الوطنية الماليزية': 'ukm', 'العلوم الماليزية': 'usm',
     'الإسلامية العالمية': 'uiam', 'الاسلامية العالمية': 'uiam', 'العلوم الإسلامية': 'usim', 'شمال ماليزيا': 'uum',
-    'تكنولوجيا مارا': 'uitm', 'تايلورز': 'taylor', 'تايلور': 'taylor', 'ملتيميديا': 'multimedia',
+    'تكنولوجيا مارا': 'uitm', 'تايلورز': 'taylor', 'تايلور': 'taylor', 'ملتيميديا': 'multimedia', 'موناش': 'monash', 'هيريوت': 'heriot', 'كيرتن': 'curtin',
+    'علوم الحاسب': 'computer science', 'الحاسب': 'computer', 'الطب': 'medicine', 'الهندسة': 'engineering', 'المحاسبة': 'accounting',
 }
 
 
@@ -90,6 +91,8 @@ def _state(tokens: list[str]) -> str | None:
 
 def _match(tokens: list[str], qtext: str = '') -> list[dict]:
     terms = [t for t in tokens if t not in STOP]
+    latin = [t for t in terms if re.match(r'[0-9a-z]', t)]
+    terms = latin or terms  # names are stored in Latin script; Arabic words were mapped through AR_ALIASES
     if not terms:
         return []
     scored = []
