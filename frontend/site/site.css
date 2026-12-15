@@ -322,3 +322,15 @@ fieldset{border:0;padding:0;margin:0 0 16px}
 .dir-sources ul{margin:.3rem 0 0;padding-inline-start:1.1rem}
 .dir-sources a{overflow-wrap:anywhere}
 .dir-more{text-align:center;margin-top:1rem}
+
+/* official contact */
+.contact-list{list-style:none;margin:.4rem 0;padding:0;display:grid;gap:.35rem}
+.contact-list .k{display:inline-block;min-width:5.5rem;color:var(--muted,#566578);font-size:.85rem}
+.contact-list a{overflow-wrap:anywhere}
+.site-footer .contact-list .k{color:inherit;opacity:.75}
+.wa-float{position:fixed;inset-inline-end:16px;bottom:16px;z-index:40;display:inline-flex;align-items:center;gap:.4rem;background:#1d6b3a;color:#fff;border-radius:999px;padding:.65rem 1rem;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.18);text-decoration:none;min-height:44px}
+.wa-float:hover,.wa-float:focus-visible{background:#155a30;color:#fff}
+.wa-float:focus-visible{outline:3px solid #EBB000;outline-offset:2px}
+@media (max-width:560px){.wa-float .wa-text{display:none}.wa-float{padding:.7rem}}
+@media print{.wa-float{display:none}}
+@media (max-width:560px){body{padding-bottom:76px}}

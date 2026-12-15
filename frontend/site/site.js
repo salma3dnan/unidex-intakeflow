@@ -63,6 +63,8 @@ function initShell() {
   fetch('/api/health', {credentials: 'same-origin'}).then(r => r.ok ? r.json() : null).then(h => {
     if (h && (h.demo_mode || h.staging_notice)) { const b = $('#env-banner'); if (b) b.hidden = false; }
   }).catch(() => {});
+  const wa = () => $$('[data-wa]').forEach(a => { const u = new URL(a.href); u.searchParams.set('text', t('waMsg')); a.href = u.toString(); });
+  wa(); rerenders.push(wa);
   loadPhotos();
 }
 

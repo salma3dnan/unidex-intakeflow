@@ -50,3 +50,13 @@ def test_exported_directory_has_only_verified_public_values():
                 assert field in src['verified_fields'], (item['id'], field)
         assert 'unverified_fields' not in item and 'notes' not in item
         assert not any(k in item for k in ('ceo', 'chief_executive'))
+
+
+def test_official_contact_details_on_public_pages(client):
+    for path in ('/', '/contact', '/directory', '/universities'):
+        html = client.get(path).text
+        assert 'mailto:unidexadmissions@gmail.com' in html
+        assert 'tel:+601128861340' in html
+        assert 'https://wa.me/601128861340?text=' in html and 'class="wa-float"' in html
+    # prefilled message carries no personal data placeholders
+    assert 'passport' not in client.get('/').text.split('wa.me/601128861340?text=')[1][:200].lower()

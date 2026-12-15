@@ -58,12 +58,35 @@ def header(active: str) -> str:
 </div></header>'''
 
 
+CONTACT_EMAIL = 'unidexadmissions@gmail.com'
+CONTACT_PHONE = '+60 11-2886 1340'
+CONTACT_TEL = '+601128861340'
+WA_BASE = 'https://wa.me/601128861340'
+WA_AR = 'مرحبًا UNidex، أود الاستفسار عن الدراسة في ماليزيا.'
+WA_EN = "Hello UNidex, I'd like to ask about studying in Malaysia."
+WA_ICON = '<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>'
+
+
+def wa_link(cls: str, inner: str, label_key: str, label_ar: str, label_en: str) -> str:
+    from urllib.parse import quote
+    return (f'<a class="{cls}" data-wa href="{WA_BASE}?text={quote(WA_AR)}" target="_blank" rel="noopener" '
+            f'aria-label="{s(label_key, label_ar, label_en)}" data-i18n-attr="aria-label:{label_key}">{inner}</a>')
+
+
+def contact_list() -> str:
+    return (f'<ul class="contact-list">'
+            f'<li><span class="k">{t("cEmailL", "البريد الإلكتروني", "Email")}</span> <a class="ltr" href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></li>'
+            f'<li><span class="k">{t("cPhoneL", "الهاتف", "Phone")}</span> <a class="ltr" href="tel:{CONTACT_TEL}">{CONTACT_PHONE}</a></li>'
+            f'<li><span class="k">{t("cWaL", "واتساب", "WhatsApp")}</span> {wa_link("wa-inline ltr", CONTACT_PHONE, "waAria", "راسل فريق القبول في UNidex عبر واتساب", "Message the UNidex admissions team on WhatsApp")}</li></ul>')
+
+
 def footer() -> str:
     col = lambda key, ar, en, links: f'<div><h2>{t(key, ar, en)}</h2><ul>' + ''.join(f'<li><a href="{h}">{t(k, a, e)}</a></li>' for h, k, a, e in links) + '</ul></div>'
     return f'''<footer class="site-footer"><div class="wrap"><div class="foot-grid">
 <div class="foot-brand"><img src="{LOGO}" alt="UNidex" width="828" height="478" loading="lazy">{t("footAbout", "UNidex استشارات تعليمية للطلاب من السعودية ودول الخليج الراغبين في الدراسة في ماليزيا.", "UNidex is an education consultancy for students from Saudi Arabia and the Gulf who want to study in Malaysia.", "p")}</div>
 {col("footExplore", "استكشف", "Explore", [("/directory", "fDirectory", "دليل المؤسسات", "Institution directory"), ("/universities", "fUni", "الجامعات", "Universities"), ("/programs", "fPrograms", "التخصصات", "Study options"), ("/english", "fEnglish", "معاهد اللغة الإنجليزية", "English courses")])}
 {col("footHelp", "المساعدة", "Help", [("/services", "fServices", "خدماتنا", "Our services"), ("/guide", "fGuide", "دليل الدراسة في ماليزيا", "Study in Malaysia guide"), ("/faq", "fFaq", "الأسئلة الشائعة", "FAQ"), ("/contact", "fContact", "أرسل استفسارًا", "Send an enquiry")])}
+<div><h2>{t("footContact", "تواصل معنا", "Contact us")}</h2>{contact_list()}</div>
 {col("footAccount", "حسابك", "Your account", [("/login", "fLogin", "تسجيل الدخول", "Sign in"), ("/register", "fRegister", "إنشاء حساب بدعوة", "Create an account (by invitation)"), ("/privacy", "fPrivacy", "إشعار الخصوصية", "Privacy notice")])}
 </div><div class="foot-legal">{t("footDisclaimer", "UNidex تقدم الإرشاد. قرارات القبول تتخذها المؤسسات التعليمية، وقرارات التأشيرة تتخذها الجهات الماليزية المختصة.", "UNidex provides guidance. Admission decisions are made by institutions; visa decisions are made by the Malaysian authorities.")}<span>© <span data-year>2026</span> UNidex</span></div></div></footer>'''
 
@@ -96,6 +119,7 @@ def page(path: str, file: str, title_key: str, title_ar: str, title_en: str, des
 {body}
 </main>
 {footer()}
+{wa_link("wa-float", WA_ICON + '<span class="wa-text">' + t("waFloat", "واتساب", "WhatsApp") + '</span>', "waAria", "راسل فريق القبول في UNidex عبر واتساب", "Message the UNidex admissions team on WhatsApp")}
 </body>
 </html>
 '''
@@ -399,7 +423,7 @@ def build_contact():
 </form></div>
 <div class="success-panel" id="enquiry-success" role="status" tabindex="-1" hidden>{t("okTitle", "تم استلام استفسارك", "Your enquiry has been received", "h2")}{t("okRef", "رقمك المرجعي:", "Your reference:", "p")}<p class="ref" id="enquiry-ref"></p>{t("okNext", "سيتواصل معك فريق UNidex عبر البريد الإلكتروني. احتفظ بالرقم المرجعي لتذكره عند المراسلة.", "The UNidex team will contact you by email. Keep this reference to quote when you write to us.", "p")}<a class="btn btn-secondary" href="/guide">{t("okGuide", "اقرأ دليل الدراسة أثناء الانتظار", "Read the study guide while you wait")}</a></div>
 </div>
-<aside><div class="note blue">{t("nextT", "ماذا يحدث بعد الإرسال؟", "What happens next?", "h3")}<ol style="margin:0;padding-inline-start:20px">{t("next1", "يصل استفسارك إلى فريق UNidex ويُراجَع.", "Your enquiry reaches the UNidex team for review.", "li")}{t("next2", "يتواصل معك أحد أعضاء الفريق عبر البريد الإلكتروني.", "A team member contacts you by email.", "li")}{t("next3", "إذا اتفقنا على متابعة ملفك، نرسل لك دعوة شخصية لبوابة الطالب.", "If we agree to follow your file, we send you a personal student-portal invitation.", "li")}</ol></div>
+<aside><div class="note" style="margin-bottom:16px">{t("directT", "تواصل مباشر مع فريق القبول", "Contact the admissions team directly", "h3")}{contact_list()}{t("directNote", "لا ترسل أرقام جوازات أو مستندات عبر واتساب أو البريد قبل أن يطلب الفريق ذلك بطريقة آمنة.", "Do not send passport numbers or documents by WhatsApp or email unless the team asks for them through a secure channel.", "p")}</div><div class="note blue">{t("nextT", "ماذا يحدث بعد الإرسال؟", "What happens next?", "h3")}<ol style="margin:0;padding-inline-start:20px">{t("next1", "يصل استفسارك إلى فريق UNidex ويُراجَع.", "Your enquiry reaches the UNidex team for review.", "li")}{t("next2", "يتواصل معك أحد أعضاء الفريق عبر البريد الإلكتروني.", "A team member contacts you by email.", "li")}{t("next3", "إذا اتفقنا على متابعة ملفك، نرسل لك دعوة شخصية لبوابة الطالب.", "If we agree to follow your file, we send you a personal student-portal invitation.", "li")}</ol></div>
 <div class="note" style="margin-top:16px">{t("noDocsT", "حماية بياناتك", "Protecting your data", "h3")}{t("noDocsD", "لا يطلب هذا النموذج أي مستندات. لا ترسل صور جوازات أو شهادات عبره.", "This form never asks for documents. Do not send passport or certificate images through it.", "p")}</div></aside>
 </div></section>'''
     s('errName', 'اكتب اسمك الكامل.', 'Enter your full name.')
@@ -464,6 +488,7 @@ DYNAMIC = {  # strings used only by site.js when rendering results
     'dirExpired': ('انتهت فترة التسجيل في سجل يوليو 2026', 'Registration period ended in the July 2026 register'),
     'dirShowing': ('عرض {a} من {n}', 'Showing {a} of {n}'), 'dirMore': ('عرض المزيد', 'Show more'),
     'dirIntlPeriod': ('فترة الموافقة', 'Approval period'),
+    'waMsg': ('مرحبًا UNidex، أود الاستفسار عن الدراسة في ماليزيا.', "Hello UNidex, I'd like to ask about studying in Malaysia."),
     'viewProfile': ('عرض الملف', 'View profile'), 'ask': ('اسأل UNidex', 'Ask UNidex'), 'compare': ('قارن', 'Compare'),
     'levelsLabel': ('المستويات', 'Study levels'), 'areasLabel': ('أمثلة على مجالات الدراسة', 'Example study areas'),
     'moreN': ('+{n} أخرى', '+{n} more'), 'officialSite': ('الموقع الرسمي', 'Official website'),
