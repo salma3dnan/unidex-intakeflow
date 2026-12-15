@@ -680,6 +680,8 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
     register_m10_routes(app,settings,get_session,get_user,check_csrf,limiter)
     from . import documents as _documents
     _documents.register(app,settings,get_session,get_user,check_csrf,student_auth,student_csrf)
+    from . import journey as _journey
+    _journey.register(app,get_session,get_user,check_csrf,student_auth,student_csrf)
 
     # ---------------------------------------------------------------- M10 public website (static, whitelisted)
     FRONT=ROOT/'frontend'
@@ -781,6 +783,8 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
     def student_i18n_js(): return FileResponse(ROOT/'frontend'/'student-i18n.js',media_type='text/javascript')
     @app.get('/assets/student.js')
     def student_js(): return FileResponse(ROOT/'frontend'/'student.js',media_type='text/javascript')
+    @app.get('/assets/student-journey.js')
+    def student_journey_js(): return FileResponse(ROOT/'frontend'/'student-journey.js',media_type='text/javascript')
     @app.get('/')
     def index(): return FileResponse(ROOT/'frontend'/'unidex-welcome.html',headers={'Cache-Control':'no-store'})
     @app.get('/assets/styles.css')

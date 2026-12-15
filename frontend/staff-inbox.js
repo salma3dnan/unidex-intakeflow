@@ -30,6 +30,9 @@ const D = {
     wfKind: 'النوع', wfId: 'معرّف السجل', wfField: 'الحقل', wfValue: 'القيمة الجديدة (نص أو JSON)', wfUrl: 'رابط المصدر (https)', wfNote: 'ملاحظة', wfSubmit: 'إرسال الاقتراح', wfSent: 'أُرسل الاقتراح للمراجعة.',
     wfPending: 'بانتظار الموافقة', wfHistory: 'سجل التحديثات', wfApprove: 'اعتماد', wfReject: 'رفض', wfNone: 'لا توجد اقتراحات.', wfBy: 'اقترحه', wfReviewed: 'راجعه',
     wfXlsx: 'تصدير Excel', wfImport: 'استيراد اقتراحات من Excel', wfImported: 'أُنشئ {n} اقتراحًا.', wfApprovedJson: 'تصدير المعتمد (JSON)', st_pending: 'بانتظار', st_approved: 'معتمد', st_rejected: 'مرفوض', st_applied: 'مطبّق',
+    apKicker: 'طلبات الطلاب', apTitle: 'طلبات التقديم', apIntro: 'طلبات أرسلها الطلاب لبرامج محددة. راجع الأهلية والملف الأكاديمي، وغيّر الحالة، وراسل الطالب. لا تطلب مستندات عبر الرسائل.',
+    apNone: 'لا توجد طلبات.', apStudent: 'الطالب', apProfile: 'الملف الأكاديمي', apSetStatus: 'تغيير الحالة', apMsg: 'رسالة للطالب', apSend: 'إرسال', apElig: 'الأهلية',
+    as_submitted: 'أُرسل', as_under_review: 'قيد المراجعة', as_info_requested: 'مطلوب معلومات', as_sent_to_institution: 'أُرسل للمؤسسة', as_offer_received: 'وصل عرض', as_unsuccessful: 'غير ناجح', as_withdrawn: 'مسحوب',
     resSearch: 'بحث بالاسم', resExport: 'تصدير CSV', resMissing: 'ناقص', resUnv: 'غير مؤكد', resSources: 'المصادر', resChecked: 'آخر تحقق', resCount: '{n} سجل', resMore: 'عرض المزيد',
   },
   en: {
@@ -59,6 +62,9 @@ const D = {
     wfKind: 'Kind', wfId: 'Record id', wfField: 'Field', wfValue: 'New value (text or JSON)', wfUrl: 'Source URL (https)', wfNote: 'Note', wfSubmit: 'Submit proposal', wfSent: 'Proposal sent for review.',
     wfPending: 'Awaiting approval', wfHistory: 'Update history', wfApprove: 'Approve', wfReject: 'Reject', wfNone: 'No proposals.', wfBy: 'Proposed by', wfReviewed: 'Reviewed by',
     wfXlsx: 'Export Excel', wfImport: 'Import proposals from Excel', wfImported: '{n} proposals created.', wfApprovedJson: 'Export approved (JSON)', st_pending: 'Pending', st_approved: 'Approved', st_rejected: 'Rejected', st_applied: 'Applied',
+    apKicker: 'Student requests', apTitle: 'Applications', apIntro: 'Requests students sent for specific programmes. Review eligibility and the academic profile, change the status and message the student. Never ask for documents in messages.',
+    apNone: 'No applications.', apStudent: 'Student', apProfile: 'Academic profile', apSetStatus: 'Change status', apMsg: 'Message to the student', apSend: 'Send', apElig: 'Eligibility',
+    as_submitted: 'Submitted', as_under_review: 'Under review', as_info_requested: 'Information requested', as_sent_to_institution: 'Sent to institution', as_offer_received: 'Offer received', as_unsuccessful: 'Unsuccessful', as_withdrawn: 'Withdrawn',
     resSearch: 'Search by name', resExport: 'Export CSV', resMissing: 'Missing', resUnv: 'Unverified', resSources: 'Sources', resChecked: 'Last verified', resCount: '{n} records', resMore: 'Show more',
   },
 };
@@ -246,6 +252,27 @@ async function renderResearch(root) {
   root.append(await workflowSection());
 }
 
+async function renderApplications(root) {
+  const data = await call('/api/staff/applications' + (view.filter ? '?status=' + view.filter : ''));
+  const tabs = el('div', {class: 'res-tools'}, ['', ...Object.keys(data.counts)].map(st => el('button', {type: 'button', class: 'btn-secondary' + (view.filter === st ? ' active' : ''),
+    text: (st ? t('as_' + st) : t('all')) + (st ? ` (${data.counts[st]})` : ''), onclick: () => { view.filter = st; mount(); }})));
+  const items = data.items.map(a => {
+    const sel = el('select', {'aria-label': t('apSetStatus')}, ['under_review', 'info_requested', 'sent_to_institution', 'offer_received', 'unsuccessful'].map(s => el('option', {value: s, text: t('as_' + s)})));
+    const msg = el('textarea', {rows: '2', maxlength: '2000', 'aria-label': t('apMsg'), placeholder: t('apMsg')});
+    const p = a.profile || {};
+    return el('article', {class: 'res-rec'}, el('h3', {text: `${a.reference} · ${a.programme_title}`}),
+      el('p', {class: 'res-meta', text: `${a.institution_name || a.institution_id} · ${t('apStudent')}: ${a.student ? a.student.display_name : '—'}`}),
+      el('p', {}, el('span', {class: 'res-chip', text: t('as_' + a.status)}), ' ', el('span', {class: 'res-chip ' + (a.eligibility === 'confirmed' ? 'ok' : a.eligibility === 'possible' ? 'warn' : ''), text: t('apElig') + ': ' + a.eligibility})),
+      el('p', {class: 'res-meta ltr', text: `${t('apProfile')}: ${p.qualification || '—'} · ${p.english_test || '—'} ${p.english_score ?? ''} · RM ${p.budget_myr ?? '—'} · ${p.student_type || ''}`}),
+      el('ul', {class: 'res-notes'}, a.messages.map(m => el('li', {dir: 'auto', text: `${m.from}: ${m.body}`}))),
+      a.status === 'withdrawn' ? null : el('div', {class: 'res-tools'}, sel, msg,
+        el('button', {type: 'button', class: 'btn-secondary', text: t('apSetStatus'), onclick: async () => { await call(`/api/staff/applications/${a.id}/status`, {method: 'POST', body: JSON.stringify({status: sel.value, message: msg.value.trim() || null})}); view.message = t('saved'); mount(); }}),
+        el('button', {type: 'button', class: 'btn-secondary', text: t('apSend'), onclick: async () => { if (!msg.value.trim()) return; await call(`/api/staff/applications/${a.id}/messages`, {method: 'POST', body: JSON.stringify({body: msg.value.trim()})}); view.message = t('saved'); mount(); }})));
+  });
+  root.replaceChildren(heading(t('apKicker'), t('apTitle'), t('apIntro')), tabs, ...(items.length ? items : [el('p', {class: 'res-meta', text: t('apNone')})]));
+  flash(root);
+}
+
 async function workflowSection() {
   const sec = el('section', {class: 'res-section', id: 'res-workflow'}, el('h2', {text: t('wfTitle')}), el('p', {class: 'res-meta', text: t('wfIntro')}));
   const f = el('form', {class: 'res-form'});
@@ -306,7 +333,7 @@ async function workflowSection() {
 async function mount() {
   if (!ctx) return;
   const root = ctx.root;
-  try { if (view.route === 'enquiries') await renderEnquiries(root); else if (view.route === 'research') await renderResearch(root); else await renderAccounts(root); }
+  try { if (view.route === 'enquiries') await renderEnquiries(root); else if (view.route === 'research') await renderResearch(root); else if (view.route === 'applications') await renderApplications(root); else await renderAccounts(root); }
   catch { root.replaceChildren(el('p', {class: 'error-banner', role: 'alert', text: view.message || t('error', {m: ''})})); view.message = ''; }
 }
 function relabel() { document.querySelectorAll('[data-inbox-label]').forEach(n => { n.textContent = t(n.dataset.inboxLabel); }); }

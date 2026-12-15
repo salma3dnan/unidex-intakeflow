@@ -27,7 +27,7 @@ def test_restart_on_a_database_already_at_m10_head_is_allowed(tmp_path):
     migrate(db)
     result = run_preflight(db)                         # second start: used to be BLOCKED
     assert result.returncode == 0, result.stderr
-    assert 'revision: b81e4c2d9a10' in result.stdout  # current head (M11)
+    assert 'revision: c93f1a7e5b22' in result.stdout  # current head (M11)
 
 
 def test_unknown_revision_is_still_blocked(tmp_path):

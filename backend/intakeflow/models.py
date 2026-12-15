@@ -353,3 +353,55 @@ class StudentDocument(Base):
         CheckConstraint("uploaded_by_kind IN ('staff','student')", name='ck_document_uploader'),
         Index('ix_student_documents_owner', 'student_account_id', 'status'),
     )
+
+
+class StudentProfile(Base):
+    """M11: the student's own academic profile used for recommendations and eligibility checks."""
+    __tablename__ = 'student_profiles'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    student_account_id: Mapped[int] = mapped_column(ForeignKey('student_accounts.id', ondelete='CASCADE'), unique=True, nullable=False)
+    qualification: Mapped[str | None] = mapped_column(String(20))
+    english_test: Mapped[str | None] = mapped_column(String(10))
+    english_score: Mapped[float | None] = mapped_column()
+    budget_myr: Mapped[int | None] = mapped_column(Integer)
+    preferred_field: Mapped[str | None] = mapped_column(String(30))
+    preferred_level: Mapped[str | None] = mapped_column(String(30))
+    preferred_state: Mapped[str | None] = mapped_column(String(30))
+    student_type: Mapped[str] = mapped_column(String(15), nullable=False, default='international')
+    updated_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (CheckConstraint("english_test IN ('ielts','toefl_ibt','pte','muet','none') OR english_test IS NULL", name='ck_profile_english_test'),
+                      CheckConstraint("student_type IN ('international','local')", name='ck_profile_student_type'))
+
+
+class StudentApplication(Base):
+    """M11: an application request a student submits for a programme; UNidex staff review it before anything is sent
+    to an institution. Not an institutional application or admission decision."""
+    __tablename__ = 'student_applications'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    reference: Mapped[str] = mapped_column(String(16), unique=True, nullable=False)
+    student_account_id: Mapped[int] = mapped_column(ForeignKey('student_accounts.id', ondelete='CASCADE'), nullable=False)
+    programme_id: Mapped[str] = mapped_column(String(180), nullable=False)
+    institution_id: Mapped[str] = mapped_column(String(100), nullable=False)
+    programme_title: Mapped[str] = mapped_column(String(250), nullable=False)
+    status: Mapped[str] = mapped_column(String(24), nullable=False, default='submitted')
+    eligibility: Mapped[str] = mapped_column(String(24), nullable=False)
+    assigned_staff_id: Mapped[int | None] = mapped_column(ForeignKey('staff.id', ondelete='SET NULL'))
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    updated_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (
+        CheckConstraint("status IN ('submitted','under_review','info_requested','sent_to_institution','offer_received','unsuccessful','withdrawn')", name='ck_application_status'),
+        CheckConstraint("eligibility IN ('confirmed','possible','insufficient_information','not_typical_pathway')", name='ck_application_eligibility'),
+        UniqueConstraint('student_account_id', 'programme_id', name='uq_application_student_programme'),
+        Index('ix_applications_status', 'status', 'updated_at'),
+    )
+
+
+class ApplicationMessage(Base):
+    __tablename__ = 'application_messages'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    application_id: Mapped[int] = mapped_column(ForeignKey('student_applications.id', ondelete='CASCADE'), nullable=False)
+    sender_kind: Mapped[str] = mapped_column(String(10), nullable=False)
+    sender_id: Mapped[int] = mapped_column(Integer, nullable=False)
+    body: Mapped[str] = mapped_column(Text, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, default=utc_now)
+    __table_args__ = (CheckConstraint("sender_kind IN ('student','staff','system')", name='ck_message_sender'), Index('ix_messages_application', 'application_id', 'created_at'))

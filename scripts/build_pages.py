@@ -631,7 +631,7 @@ DYNAMIC = {  # strings used only by site.js when rendering results
     'r_institution_international': ('المؤسسة مسموح لها بالطلاب الدوليين', 'institution approved for international students'), 'r_verified_fee': ('رسوم منشورة مؤكدة', 'verified published fee'),
     'schWho': ('مؤهل', 'Open to'), 'nat_malaysian_or_international': ('الماليزيين والدوليين', 'Malaysian and international students'),
     'schValidity': ('الصلاحية', 'Validity'), 'schOfficial': ('التفاصيل الرسمية', 'Official details'), 'noFeeData': ('لا توجد رسوم مؤكدة لهذه الفلاتر.', 'No verified fees for these filters.'),
-    'saveInst': ('احفظ الجامعة', 'Save university'),
+    'saveInst': ('احفظ الجامعة', 'Save university'), 'applyVia': ('قدّم عبر UNidex', 'Apply via UNidex'),
     'askSources': ('المصادر', 'Sources'), 'askError': ('تعذّر الحصول على إجابة الآن. حاول لاحقًا أو تواصل معنا.', 'Could not get an answer right now. Try later or contact us.'),
     'askBusy': ('جارٍ البحث…', 'Searching…'),
     'dirShowing': ('عرض {a} من {n}', 'Showing {a} of {n}'), 'dirMore': ('عرض المزيد', 'Show more'),

@@ -242,3 +242,71 @@ def scholarships() -> dict:
     for s in data['items']:
         s['institution_name'] = names.get(s['institution_id'])
     return data
+
+
+# ------------------------------------------------------------------ three-state eligibility (M11 student journey)
+ENGLISH_TESTS = {'ielts', 'toefl_ibt', 'pte', 'muet'}
+
+
+def assess(p: dict, profile: dict) -> dict:
+    """Compare a student profile with a programme's *verified* published minimums.
+
+    confirmed                - verified academic and English minimums exist and the profile meets both
+    possible                 - the usual pathway fits and what is verified is met (or English is below and a
+                               language pathway may be needed), but not everything can be checked
+    insufficient_information - the profile or the programme lacks the data needed to check anything
+    not_typical_pathway      - the programme level is not a usual next step for the stated qualification
+    Never an admission decision: the institution decides.
+    """
+    reasons, qual = [], profile.get('qualification')
+    if not qual or qual not in QUALIFICATIONS:
+        return {'status': 'insufficient_information', 'reasons': ['profile_missing_qualification']}
+    if p['level'] not in QUALIFICATIONS[qual] and p['level'] not in ('language',):
+        return {'status': 'not_typical_pathway', 'reasons': ['level_not_usual_next_step']}
+    academic = english = None
+    er = p.get('entry_requirements') if isinstance(p.get('entry_requirements'), dict) else None
+    if er and er.get('accepted_qualifications'):
+        academic = qual in er['accepted_qualifications']
+        reasons.append('academic_met' if academic else 'qualification_not_listed')
+    else:
+        reasons.append('academic_requirements_not_verified')
+    en = p.get('english_requirements') if isinstance(p.get('english_requirements'), dict) else None
+    test, score = profile.get('english_test'), profile.get('english_score')
+    if en and any(k in en for k in ENGLISH_TESTS):
+        if test in ENGLISH_TESTS and test in en and score is not None:
+            english = float(score) >= float(en[test])
+            reasons.append('english_met' if english else 'english_below_minimum')
+        else:
+            reasons.append('english_score_missing_or_test_not_listed')
+    else:
+        reasons.append('english_requirements_not_verified')
+    if academic is False:
+        status = 'not_typical_pathway'
+    elif academic and english:
+        status = 'confirmed'
+    elif academic or english is not None:
+        status = 'possible'
+    else:
+        status = 'insufficient_information'
+    fee = p['_annual'][profile.get('student_type') or 'international'] if '_annual' in p else None
+    budget = profile.get('budget_myr')
+    if budget is not None:
+        reasons.append('fee_unknown' if not fee else ('within_budget' if fee['amount'] <= budget else 'over_budget'))
+    return {'status': status, 'reasons': reasons}
+
+
+def personal_recommendations(profile: dict, limit: int = 20) -> dict:
+    st = profile.get('student_type') or 'international'
+    groups = {'confirmed': [], 'possible': [], 'insufficient_information': []}
+    for p in load()['items']:
+        if profile.get('preferred_field') and p.get('field_of_study') != profile['preferred_field']: continue
+        if profile.get('preferred_level') and p['level'] != profile['preferred_level']: continue
+        if st == 'international' and p.get('international_eligible') is not True: continue
+        a = assess(p, profile)
+        if a['status'] not in groups or 'over_budget' in a['reasons']: continue
+        groups[a['status']].append((p, a))
+    key = lambda pa: ((pa[0]['_annual'][st] or {'amount': 10 ** 12})['amount'], pa[0]['title'])
+    return {k: [{**public(p), 'assessment': a} for p, a in sorted(v, key=key)[:limit]] for k, v in groups.items()} | {
+        'counts': {k: len(v) for k, v in groups.items()},
+        'note_ar': 'تأكيد الأهلية يعني أن ملفك يطابق الحد الأدنى المنشور والمؤكد فقط، وليس قبولًا. القرار النهائي للمؤسسة.',
+        'note_en': 'Confirmed means your profile meets the verified published minimums only; it is not an offer. The institution decides.'}

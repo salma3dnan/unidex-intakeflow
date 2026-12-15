@@ -19,3 +19,17 @@ body{font-family:var(--font);background:var(--paper);color:var(--ink);font-size:
 .student-contact h2{font-size:1.05rem;margin:0 0 8px}
 .student-contact ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px}
 .student-contact a{font-weight:700;overflow-wrap:anywhere}
+/* M11 student journey */
+.student-journey{margin-top:28px;border-top:1px solid #DCE4EE;padding-top:20px}
+.sj-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;align-items:end}
+.sj-field{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.9rem}
+.sj-field input,.sj-field select,.student-journey textarea{min-height:42px;padding:6px 10px;border:1px solid #C9D4E2;border-radius:8px;font:inherit;width:100%;box-sizing:border-box}
+.sj-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.sj-card,.sj-app{border:1px solid #DCE4EE;border-radius:12px;padding:12px 14px;background:#fff}
+.sj-card h4,.sj-app h4{margin:0 0 4px;font-size:1rem;overflow-wrap:anywhere}
+.sj-group{margin:14px 0}
+.sj-confirmed h4:first-child{color:#1E6B43}.sj-possible h4:first-child{color:#6B4B00}
+.sj-chip{display:inline-block;border:1px solid #DCE4EE;border-radius:999px;padding:2px 10px;font-size:.82rem;background:#F5F8FC}
+.sj-msgs{list-style:none;padding:0;margin:8px 0}.sj-msgs li{padding:6px 0;border-bottom:1px dashed #E3E9F1;overflow-wrap:anywhere}
+.sj-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.sj-app{margin:10px 0}

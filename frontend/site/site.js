@@ -209,7 +209,8 @@ function programmeCard(p, st) {
   box.append(dl, el('details', {class: 'dir-sources'}, el('summary', {text: t('dirSources')}), sourceList(p.sources)));
   box.append(el('div', {class: 'card-actions'}, toggleBtn('saved', 'programmes', p.id, () => t('saved'), () => t('save')),
     toggleBtn('compare', 'programmes', p.id, () => t('inCompare'), () => t('addCompare'), 4),
-    el('a', {class: 'btn btn-primary btn-small', href: '/contact?service=university&institution=' + encodeURIComponent(p.institution_id), text: t('ask')})));
+    (() => { const a = el('a', {class: 'btn btn-primary btn-small', href: '/student', text: t('applyVia')}); a.addEventListener('click', () => { if (!store.has('saved', 'programmes', p.id)) store.toggle('saved', 'programmes', p.id); }); return a; })(),
+    el('a', {class: 'btn btn-secondary btn-small', href: '/contact?service=university&institution=' + encodeURIComponent(p.institution_id), text: t('ask')})));
   return box;
 }
 function compareTable(items, rows, head) {
