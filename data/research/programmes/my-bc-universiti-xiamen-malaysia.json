@@ -1,0 +1,3382 @@
+{
+ "institution_id": "my-bc-universiti-xiamen-malaysia",
+ "batch": "P07",
+ "programmes": [
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--foundation-in-science",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Foundation in Science",
+   "level": "foundation",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Foundation Studies",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0011/3/0224] 12/30 [MQA/FA8153]",
+   "fees": [
+    {
+     "amount": 20000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--foundation-in-information-technology",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Foundation in Information Technology",
+   "level": "foundation",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "School of Foundation Studies",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0611/3/0018] 06/29 [MQA/FA17406]",
+   "fees": [
+    {
+     "amount": 19000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--foundation-in-arts-and-social-science",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Foundation in Arts and Social Science",
+   "level": "foundation",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Foundation Studies",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0011/3/0225] 03/31 [MQA/FA8154]",
+   "fees": [
+    {
+     "amount": 18000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-management-in-accounting-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Management in Accounting (Honours)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Economics and Management",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0411/6/0017] 11/30 [MQA/FA5670]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-economics-in-finance-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Economics in Finance (Honours)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Economics and Management",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0412/6/0057] 12/30 [MQA/FA5486]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-management-in-international-business-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Management in International Business (Honours)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Economics and Management",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0414/6/0065] 05/30 [MQA/FA5302]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-management-in-e-commerce-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Management in E-Commerce (Honours)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Economics and Management",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0414/6/0376] 07/26 [MQA/FA14714]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-management-in-hospitality-management-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Management in Hospitality Management (Honours)",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Economics and Management",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0414/6/0379] 07/30 [MQA/PA18226]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-economics-in-finance",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Economics in Finance",
+   "level": "master",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "School of Economics and Management",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0412/7/0005] 11/30 [MQA/PA16936]",
+   "fees": [
+    {
+     "amount": 26500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-business-administration",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Business Administration",
+   "level": "master",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": "MBA Centre",
+   "duration": {
+    "value": 16,
+    "unit": "months"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0414/7/1078] 06/28 [MQA/FA9723]",
+   "fees": [
+    {
+     "amount": 45000,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-intellectual-property",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Intellectual Property",
+   "level": "master",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "Intellectual Property and Innovation Research Centre",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0488/7/0004] 08/32 [MQA/PA18158]",
+   "fees": [
+    {
+     "amount": 27500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-arts-in-chinese-studies-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Arts in Chinese Studies (Honours)",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Arts and Social Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0232/6/0003] 07/30 [MQA/FA5303]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-arts-honours-in-english-language-and-literature",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Arts (Honours) in English Language and Literature",
+   "level": "bachelor",
+   "field_of_study": "languages",
+   "campus": null,
+   "faculty": "School of Arts and Social Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0231/6/0005] 05/30 [MQA/FA13374]",
+   "fees": [
+    {
+     "amount": 27000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-arts-in-chinese-studies",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Arts in Chinese Studies",
+   "level": "master",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Arts and Social Sciences",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0232/7/0007] 07/29 [MQA/FA11397]",
+   "fees": [
+    {
+     "amount": 13200,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--doctor-of-philosophy-in-chinese-studies",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Doctor of Philosophy in Chinese Studies",
+   "level": "doctorate",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "School of Arts and Social Sciences",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0232/8/0003] 05/28 [MQA/PA14546]",
+   "fees": [
+    {
+     "amount": 13200,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-arts-in-journalism-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Arts in Journalism (Honours)",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Communication",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R2/0321/6/0007] 08/30 [MQA/FA5669]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-arts-in-advertising-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Arts in Advertising (Honours)",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Communication",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0415/6/1078] 07/28 [MQA/FA9807]",
+   "fees": [
+    {
+     "amount": 29000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-arts-in-communication-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Arts in Communication (Honours)",
+   "level": "bachelor",
+   "field_of_study": "arts_design",
+   "campus": null,
+   "faculty": "School of Communication",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0323/6/0004] 06/28 [MQA/PA16490]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-communication-and-culture",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Communication and Culture",
+   "level": "master",
+   "field_of_study": "social_sciences",
+   "campus": null,
+   "faculty": "School of Communication",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0323/7/0018] 10/26 [MQA/FA14653]",
+   "fees": [
+    {
+     "amount": 22500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-computer-science-and-technology-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in Computer Science and Technology (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0613/6/0037] 11/27 [MQA/FA5711]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-software-engineering-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in Software Engineering (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0612/6/0009] 11/27 [MQA/FA5712]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-digital-media-technology-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in Digital Media Technology (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0613/6/0036] 11/27 [MQA/FA5487]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-cyber-security-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in Cyber Security (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0613/6/0120] 07/28 [MQA/PA14639]",
+   "fees": [
+    {
+     "amount": 32000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-data-science-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in Data Science (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0613/6/0121] 07/28 [MQA/PA14640]",
+   "fees": [
+    {
+     "amount": 32000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-science-in-computer-science-and-technology",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Science in Computer Science and Technology",
+   "level": "master",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0613/7/0029] 06/29 [MQA/PA17215]",
+   "fees": [
+    {
+     "amount": 20000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--doctor-of-philosophy-in-computer-science-and-technology",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Doctor of Philosophy in Computer Science and Technology",
+   "level": "doctorate",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": "School of Computing and Data Science",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0613/8/0005] 06/29 [MQA/PA17216]",
+   "fees": [
+    {
+     "amount": 22000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-electrical-and-electronics-engineering-hons",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Electrical and Electronics Engineering (Hons)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0713/6/0007] 02/29 [MQA/FA5671]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-artificial-intelligence-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in Artificial Intelligence (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0613/6/0088] 07/27 [MQA/FA13687]",
+   "fees": [
+    {
+     "amount": 32000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-robotics-and-automation-engineering-with-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Robotics and Automation Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0713/6/0054] 01/32 [MQA/PA17916]",
+   "fees": [
+    {
+     "amount": 32000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-sciences-in-electrical-and-electronic-engineering",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Sciences in Electrical and Electronic Engineering",
+   "level": "master",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0713/7/0013] 04/29 [MQA/PA15031]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-engineering-in-new-energy-science-and-engineering-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Engineering in New Energy Science and Engineering (Honours)",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Energy and Chemical Engineering",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0712/6/0004] 08/27 [MQA/FA5668]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-chemical-engineering-with-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Energy and Chemical Engineering",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0711/6/0019] 05/28 [MQA/FA5713]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-in-new-energy-science-and-engineering",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master in New Energy Science and Engineering",
+   "level": "master",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": "School of Energy and Chemical Engineering",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0712/7/0008] 08/30 [MQA/FA13686]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-science-in-mathematics-and-applied-mathematics-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Science in Mathematics and Applied Mathematics (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0541/6/0006] 03/28 [MQA/FA9536]",
+   "fees": [
+    {
+     "amount": 28000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-science-in-physics-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Science in Physics (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0533/6/0001] 03/27 [MQA/FA12947]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-science-in-mathematics-and-applied-mathematics",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Science in Mathematics and Applied Mathematics",
+   "level": "master",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0541/7/0002] 03/30 [MQA/FA12013]",
+   "fees": [
+    {
+     "amount": 14300,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-science-in-physics",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Science in Physics",
+   "level": "master",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0533/7/0001] 06/30 [MQA/PA16346]",
+   "fees": [
+    {
+     "amount": 16500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-in-semiconductor-technology",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master in Semiconductor Technology",
+   "level": "master",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 1.5,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0533/7/0002] 06/30 [MQA/PA18101]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--doctor-of-philosophy-in-mathematics",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Doctor of Philosophy in Mathematics",
+   "level": "doctorate",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 3.5,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0541/8/0001] 03/27 [MQA/PA12946]",
+   "fees": [
+    {
+     "amount": 13200,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--doctor-of-philosophy-in-physics",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Doctor of Philosophy in Physics",
+   "level": "doctorate",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": "School of Mathematics and Physics",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[N/0533/8/0002] 11/30 [MQA/PA16345]",
+   "fees": [
+    {
+     "amount": 16500,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-science-in-marine-biotechnology-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Science in Marine Biotechnology (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "China-ASEAN College and Marine Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0512/6/0004] 03/28 [MQA/FA5672]",
+   "fees": [
+    {
+     "amount": 31000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-science-in-marine-environmental-chemistry-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Science in Marine Environmental Chemistry (Honours)",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "China-ASEAN College and Marine Science",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0532/6/0003] 12/32 [MQA/FA9533]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--master-of-science-in-marine-biotechnology",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Master of Science in Marine Biotechnology",
+   "level": "master",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": "China-ASEAN College and Marine Science",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0512/7/0011] 03/30 [MQA/FA11892]",
+   "fees": [
+    {
+     "amount": 27000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-bc-universiti-xiamen-malaysia--bachelor-of-medicine-in-traditional-chinese-medicine-honours",
+   "institution_id": "my-bc-universiti-xiamen-malaysia",
+   "title": "Bachelor of Medicine in Traditional Chinese Medicine (Honours)",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": "School of Traditional Chinese Medicine",
+   "duration": {
+    "value": 5,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": "[R/0917/6/0003] 08/27 [MQA/FA5710]",
+   "fees": [
+    {
+     "amount": 30000,
+     "currency": "MYR",
+     "basis": "per_year",
+     "student_type": "international",
+     "academic_year": "2026",
+     "note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+    }
+   ],
+   "application_fee": {
+    "amount": 318,
+    "currency": "MYR",
+    "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+   },
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "faculty",
+    "duration",
+    "study_mode",
+    "mqa_ref",
+    "fees",
+    "application_fee",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p07-fees",
+     "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+     "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "faculty",
+      "duration",
+      "study_mode",
+      "mqa_ref",
+      "fees",
+      "application_fee",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  }
+ ]
+}

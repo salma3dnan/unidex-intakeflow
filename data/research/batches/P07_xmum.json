@@ -1,0 +1,556 @@
+{
+ "batch": "P07",
+ "institution_id": "my-bc-universiti-xiamen-malaysia",
+ "retrieved": "2026-12-15",
+ "sources": {
+  "fees": {
+   "url": "https://www.xmu.edu.my/sites/default/files/2025-11/International%20Tuition%20Fees%202026_0.pdf",
+   "title": "Xiamen University Malaysia - International tuition fees, academic year 2026 (as of Nov 2025)"
+  }
+ },
+ "defaults": {
+  "fee_basis": "per_year",
+  "academic_year": "2026",
+  "international_eligible": true,
+  "application_fee": {
+   "amount": 318,
+   "currency": "MYR",
+   "note": "Application and registration fee (non-refundable); international student fee RM2,650/year (admin, EMGS, visa, insurance); security deposit RM1,000 refundable"
+  },
+  "fee_note": "Full-time tuition per year for international students, academic year 2026; 6% SST applies to non-Malaysian students. Part-time rates are on the source document."
+ },
+ "notes": [
+  "mqa_ref is the programme code and MQA reference as printed by XMUM; 'FA' and 'PA' references are full/provisional accreditation references - confirm the current status on the MQR."
+ ],
+ "programmes": [
+  {
+   "title": "Foundation in Science",
+   "level": "foundation",
+   "faculty": "School of Foundation Studies",
+   "mqa_ref": "[R2/0011/3/0224] 12/30 [MQA/FA8153]",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 20000
+  },
+  {
+   "title": "Foundation in Information Technology",
+   "level": "foundation",
+   "faculty": "School of Foundation Studies",
+   "mqa_ref": "[N/0611/3/0018] 06/29 [MQA/FA17406]",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 19000
+  },
+  {
+   "title": "Foundation in Arts and Social Science",
+   "level": "foundation",
+   "faculty": "School of Foundation Studies",
+   "mqa_ref": "[R2/0011/3/0225] 03/31 [MQA/FA8154]",
+   "duration": {
+    "value": 1,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 18000
+  },
+  {
+   "title": "Bachelor of Management in Accounting (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Economics and Management",
+   "mqa_ref": "[R2/0411/6/0017] 11/30 [MQA/FA5670]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Economics in Finance (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Economics and Management",
+   "mqa_ref": "[R2/0412/6/0057] 12/30 [MQA/FA5486]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Management in International Business (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Economics and Management",
+   "mqa_ref": "[R2/0414/6/0065] 05/30 [MQA/FA5302]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Management in E-Commerce (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Economics and Management",
+   "mqa_ref": "[N/0414/6/0376] 07/26 [MQA/FA14714]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Management in Hospitality Management (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Economics and Management",
+   "mqa_ref": "[N/0414/6/0379] 07/30 [MQA/PA18226]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Master of Economics in Finance",
+   "level": "master",
+   "faculty": "School of Economics and Management",
+   "mqa_ref": "[N/0412/7/0005] 11/30 [MQA/PA16936]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 26500
+  },
+  {
+   "title": "Master of Business Administration",
+   "level": "master",
+   "faculty": "MBA Centre",
+   "mqa_ref": "[R/0414/7/1078] 06/28 [MQA/FA9723]",
+   "duration": {
+    "value": 16,
+    "unit": "months"
+   },
+   "study_mode": "full_time",
+   "intl": 45000,
+   "fee_basis": "total_programme"
+  },
+  {
+   "title": "Master of Intellectual Property",
+   "level": "master",
+   "faculty": "Intellectual Property and Innovation Research Centre",
+   "mqa_ref": "[N/0488/7/0004] 08/32 [MQA/PA18158]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 27500
+  },
+  {
+   "title": "Bachelor of Arts in Chinese Studies (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Arts and Social Sciences",
+   "mqa_ref": "[R2/0232/6/0003] 07/30 [MQA/FA5303]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Arts (Honours) in English Language and Literature",
+   "level": "bachelor",
+   "faculty": "School of Arts and Social Sciences",
+   "mqa_ref": "[R/0231/6/0005] 05/30 [MQA/FA13374]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 27000
+  },
+  {
+   "title": "Master of Arts in Chinese Studies",
+   "level": "master",
+   "faculty": "School of Arts and Social Sciences",
+   "mqa_ref": "[R/0232/7/0007] 07/29 [MQA/FA11397]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 13200
+  },
+  {
+   "title": "Doctor of Philosophy in Chinese Studies",
+   "level": "doctorate",
+   "faculty": "School of Arts and Social Sciences",
+   "mqa_ref": "[N/0232/8/0003] 05/28 [MQA/PA14546]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 13200
+  },
+  {
+   "title": "Bachelor of Arts in Journalism (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Communication",
+   "mqa_ref": "[R2/0321/6/0007] 08/30 [MQA/FA5669]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Arts in Advertising (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Communication",
+   "mqa_ref": "[R/0415/6/1078] 07/28 [MQA/FA9807]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 29000
+  },
+  {
+   "title": "Bachelor of Arts in Communication (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Communication",
+   "mqa_ref": "[N/0323/6/0004] 06/28 [MQA/PA16490]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  },
+  {
+   "title": "Master of Communication and Culture",
+   "level": "master",
+   "faculty": "School of Communication",
+   "mqa_ref": "[N/0323/7/0018] 10/26 [MQA/FA14653]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 22500
+  },
+  {
+   "title": "Bachelor of Engineering in Computer Science and Technology (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[R/0613/6/0037] 11/27 [MQA/FA5711]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Bachelor of Engineering in Software Engineering (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[R/0612/6/0009] 11/27 [MQA/FA5712]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Bachelor of Engineering in Digital Media Technology (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[R/0613/6/0036] 11/27 [MQA/FA5487]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Bachelor of Engineering in Cyber Security (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[N/0613/6/0120] 07/28 [MQA/PA14639]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 32000
+  },
+  {
+   "title": "Bachelor of Engineering in Data Science (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[N/0613/6/0121] 07/28 [MQA/PA14640]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 32000
+  },
+  {
+   "title": "Master of Science in Computer Science and Technology",
+   "level": "master",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[N/0613/7/0029] 06/29 [MQA/PA17215]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 20000
+  },
+  {
+   "title": "Doctor of Philosophy in Computer Science and Technology",
+   "level": "doctorate",
+   "faculty": "School of Computing and Data Science",
+   "mqa_ref": "[N/0613/8/0005] 06/29 [MQA/PA17216]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 22000
+  },
+  {
+   "title": "Bachelor of Electrical and Electronics Engineering (Hons)",
+   "level": "bachelor",
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "mqa_ref": "[R/0713/6/0007] 02/29 [MQA/FA5671]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Bachelor of Engineering in Artificial Intelligence (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "mqa_ref": "[N/0613/6/0088] 07/27 [MQA/FA13687]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 32000
+  },
+  {
+   "title": "Bachelor of Robotics and Automation Engineering with Honours",
+   "level": "bachelor",
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "mqa_ref": "[N/0713/6/0054] 01/32 [MQA/PA17916]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 32000
+  },
+  {
+   "title": "Master of Sciences in Electrical and Electronic Engineering",
+   "level": "master",
+   "faculty": "School of Artificial Intelligence and Robotics",
+   "mqa_ref": "[N/0713/7/0013] 04/29 [MQA/PA15031]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  },
+  {
+   "title": "Bachelor of Engineering in New Energy Science and Engineering (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Energy and Chemical Engineering",
+   "mqa_ref": "[R/0712/6/0004] 08/27 [MQA/FA5668]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "level": "bachelor",
+   "faculty": "School of Energy and Chemical Engineering",
+   "mqa_ref": "[R/0711/6/0019] 05/28 [MQA/FA5713]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  },
+  {
+   "title": "Master in New Energy Science and Engineering",
+   "level": "master",
+   "faculty": "School of Energy and Chemical Engineering",
+   "mqa_ref": "[R/0712/7/0008] 08/30 [MQA/FA13686]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  },
+  {
+   "title": "Bachelor of Science in Mathematics and Applied Mathematics (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[R/0541/6/0006] 03/28 [MQA/FA9536]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 28000
+  },
+  {
+   "title": "Bachelor of Science in Physics (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[N/0533/6/0001] 03/27 [MQA/FA12947]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Master of Science in Mathematics and Applied Mathematics",
+   "level": "master",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[R/0541/7/0002] 03/30 [MQA/FA12013]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 14300
+  },
+  {
+   "title": "Master of Science in Physics",
+   "level": "master",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[N/0533/7/0001] 06/30 [MQA/PA16346]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 16500
+  },
+  {
+   "title": "Master in Semiconductor Technology",
+   "level": "master",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[N/0533/7/0002] 06/30 [MQA/PA18101]",
+   "duration": {
+    "value": 1.5,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  },
+  {
+   "title": "Doctor of Philosophy in Mathematics",
+   "level": "doctorate",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[N/0541/8/0001] 03/27 [MQA/PA12946]",
+   "duration": {
+    "value": 3.5,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 13200
+  },
+  {
+   "title": "Doctor of Philosophy in Physics",
+   "level": "doctorate",
+   "faculty": "School of Mathematics and Physics",
+   "mqa_ref": "[N/0533/8/0002] 11/30 [MQA/PA16345]",
+   "duration": {
+    "value": 3,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 16500
+  },
+  {
+   "title": "Bachelor of Science in Marine Biotechnology (Honours)",
+   "level": "bachelor",
+   "faculty": "China-ASEAN College and Marine Science",
+   "mqa_ref": "[R/0512/6/0004] 03/28 [MQA/FA5672]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 31000
+  },
+  {
+   "title": "Bachelor of Science in Marine Environmental Chemistry (Honours)",
+   "level": "bachelor",
+   "faculty": "China-ASEAN College and Marine Science",
+   "mqa_ref": "[R/0532/6/0003] 12/32 [MQA/FA9533]",
+   "duration": {
+    "value": 4,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  },
+  {
+   "title": "Master of Science in Marine Biotechnology",
+   "level": "master",
+   "faculty": "China-ASEAN College and Marine Science",
+   "mqa_ref": "[R/0512/7/0011] 03/30 [MQA/FA11892]",
+   "duration": {
+    "value": 2,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 27000
+  },
+  {
+   "title": "Bachelor of Medicine in Traditional Chinese Medicine (Honours)",
+   "level": "bachelor",
+   "faculty": "School of Traditional Chinese Medicine",
+   "mqa_ref": "[R/0917/6/0003] 08/27 [MQA/FA5710]",
+   "duration": {
+    "value": 5,
+    "unit": "years"
+   },
+   "study_mode": "full_time",
+   "intl": 30000
+  }
+ ]
+}
