@@ -130,7 +130,8 @@
       "id": "T10",
       "phase": "5",
       "task": "AI assistant: provider abstraction, retrieval from directory with sources, non-AI fallback, rate limits; key from owner later",
-      "status": "open"
+      "status": "done",
+      "note": "POST /api/public/assistant + \"Ask about an institution\" box on /directory. Retrieval over verified directory values only, sources and verification dates returned, refuses questions containing emails/phone/ID numbers (nothing stored or logged), states plainly that fees/programmes/intakes/requirements are not in verified data yet, rate limit 30/hour per address. Provider abstraction ASSISTANT_PROVIDER: only \"none\" implemented; any other value fails at startup. No model API is called and no key is needed. Next: extend retrieval to programmes once Phase 2 data exists; add a server-side model provider only after owner approval of a provider and its data terms."
     },
     {
       "id": "T11",

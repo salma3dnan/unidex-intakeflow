@@ -10,11 +10,11 @@ from datetime import timedelta
 from typing import Literal
 
 from fastapi import Depends, HTTPException, Query, Request
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 from sqlalchemy import func, select
 from sqlalchemy.orm import selectinload
 
-from . import catalog, directory, research_admin
+from . import assistant, catalog, directory, research_admin
 import json
 
 from .models import (Case, CaseEvent, DeletionLog, Enquiry, EnquiryEvent, Stage, Staff, StudentAccount, StudentInvitation,
@@ -40,6 +40,12 @@ def normalise_email(value: str) -> str:
     if len(value) > 120 or not EMAIL_RE.fullmatch(value):
         raise ValueError('A valid email address is required')
     return value
+
+
+class AssistantIn(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    question: str = Field(min_length=3, max_length=300)
+    lang: Literal['ar', 'en'] = 'ar'
 
 
 class EnquiryIn(BaseModel):
@@ -192,6 +198,7 @@ def invitation_view(inv: StudentInvitation, now) -> dict:
 
 
 def register_m10_routes(app, settings, get_session, get_user, check_csrf, limiter):
+    assistant.provider()  # fail closed at startup on an unimplemented ASSISTANT_PROVIDER
     # ------------------------------------------------------------------ public catalogue
     @app.get('/api/public/catalog/facets')
     def catalog_facets():
@@ -246,6 +253,15 @@ def register_m10_routes(app, settings, get_session, get_user, check_csrf, limite
         if not item:
             raise HTTPException(404, 'Institution not found')
         return item
+
+    # ------------------------------------------------------------------ public assistant (grounded retrieval, no model)
+    @app.post('/api/public/assistant')
+    def ask_assistant(body: AssistantIn, request: Request, session=Depends(get_session)):
+        limiter.consume(session, 'assistant_ip', client_ip(request), 'Too many questions from this connection. Try again later')
+        try:
+            return assistant.ask(body.question, body.lang)
+        except ValueError:
+            raise HTTPException(400, 'Question must be 3 to 300 characters')
 
     # ------------------------------------------------------------------ public enquiries
     @app.post('/api/public/enquiries', status_code=201)

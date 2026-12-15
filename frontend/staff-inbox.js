@@ -199,8 +199,8 @@ async function renderResearch(root) {
   const cov = el('table', {class: 'res-table'}, el('thead', {}, el('tr', {}, ...['resList', 'resExpected', 'resInData'].map(k => el('th', {scope: 'col', text: t(k)})))),
     el('tbody', {}, sum.coverage.map(c => el('tr', {}, el('td', {}, c.url ? el('a', {href: c.url, target: '_blank', rel: 'noopener', text: c.list}) : c.list),
       el('td', {text: c.expected == null ? '—' : String(c.expected)}), el('td', {text: String(c.in_dataset)})))));
-  const blockers = el('ul', {class: 'res-notes'}, sum.blockers.map(b => el('li', {}, el('strong', {text: b.what + ': '}), b.detail)));
-  const queue = el('ul', {class: 'res-notes'}, sum.task_queue.map(q => el('li', {}, el('span', {class: 'res-chip ' + (q.status === 'done' ? 'ok' : q.status === 'blocked' ? 'bad' : ''), text: q.status}), ' ', q.id + ' · ' + q.task)));
+  const blockers = el('ul', {class: 'res-notes'}, sum.blockers.map(b => el('li', {dir: 'auto'}, el('strong', {text: b.what + ': '}), b.detail)));
+  const queue = el('ul', {class: 'res-notes'}, sum.task_queue.map(q => el('li', {dir: 'auto'}, el('span', {class: 'res-chip ' + (q.status === 'done' ? 'ok' : q.status === 'blocked' ? 'bad' : ''), text: q.status}), ' ', q.id + ' · ' + q.task)));
   const sel = el('select', {id: 'res-filter'}, FILTERS.map(f => el('option', {value: f, text: t('f_' + f)})));
   sel.value = view.filter || 'all';
   const q = el('input', {id: 'res-q', type: 'search', maxlength: '80', placeholder: t('resSearch')});
@@ -211,7 +211,7 @@ async function renderResearch(root) {
     el('h3', {text: r.name}), el('p', {class: 'res-meta ltr', text: [r.id, r.category, r.state || '—', r.status || ''].join(' · ')}),
     el('p', {}, ...r.missing.map(f => el('span', {class: 'res-chip bad', text: t('resMissing') + ': ' + f})), ...r.unverified_fields.map(f => el('span', {class: 'res-chip warn', text: t('resUnv') + ': ' + f})),
       r.possible_duplicate ? el('span', {class: 'res-chip warn', text: t('f_duplicates')}) : null),
-    r.notes.length ? el('ul', {class: 'res-notes'}, r.notes.map(n => el('li', {text: n}))) : null,
+    r.notes.length ? el('ul', {class: 'res-notes'}, r.notes.map(n => el('li', {dir: 'auto', text: n}))) : null,
     el('details', {}, el('summary', {text: t('resSources') + ' (' + r.sources.length + ')'}),
       el('ul', {}, r.sources.map(s => el('li', {}, el('a', {href: s.url, target: '_blank', rel: 'noopener', text: s.title || s.url}), ' — ' + s.retrieved + ' — ' + s.supports.join(', '))))),
     el('p', {class: 'res-meta', text: t('resChecked') + ': ' + (r.last_verified || '—')}));

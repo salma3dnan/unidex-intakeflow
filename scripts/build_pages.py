@@ -220,7 +220,11 @@ def build_universities():
 
 def build_directory():
     body = f'''<section class="page-hero"><div class="wrap">{t("dEyebrow", "دليل رسمي", "Official directory", "span", 'class="eyebrow"')}{t("dTitle", "دليل مؤسسات التعليم العالي في ماليزيا", "Directory of Malaysian higher-education institutions", "h1")}{t("dLead", "الجامعات الحكومية والخاصة وفروع الجامعات الأجنبية والكليات والبوليتكنك وكليات المجتمع، من القوائم الرسمية مع مصدر وتاريخ تحقق لكل مؤسسة.", "Public and private universities, foreign branch campuses, colleges, polytechnics and community colleges, taken from official lists with a source and verification date for every institution.", "p", 'class="lead"')}</div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="filters" role="search" aria-label="{s("fLabel", "تصفية النتائج", "Filter results")}" data-i18n-attr="aria-label:fLabel">
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="ask-box" id="ask-box">{t("askT", "اسأل عن مؤسسة", "Ask about an institution", "h2")}{t("askD", "مساعد يجيب فقط من البيانات المؤكدة في هذا الدليل، مع المصادر. لا تكتب بيانات شخصية.", "An assistant that answers only from the verified data in this directory, with sources. Do not include personal details.", "p", 'class="meta"')}
+<form id="ask-form" class="ask-form"><label for="ask-q" class="visually-hidden">{t("askLabel", "سؤالك", "Your question")}</label><input id="ask-q" name="q" type="text" minlength="3" maxlength="300" required autocomplete="off" placeholder="{s("askPh", "مثال: ما الموقع الرسمي لجامعة UTM؟", "e.g. What is UTM's official website?")}" data-i18n-attr="placeholder:askPh"><button type="submit" class="btn btn-primary btn-small">{t("askBtn", "اسأل", "Ask")}</button></form>
+<div id="ask-out" aria-live="polite"></div></div>
+<form class="filters" id="filters" role="search" aria-label="{s("fLabel", "تصفية النتائج", "Filter results")}" data-i18n-attr="aria-label:fLabel">
 <div class="search"><label for="d-q">{t("fSearch", "بحث", "Search")}</label><input id="d-q" name="q" type="search" maxlength="80" autocomplete="off" placeholder="{s("dSearchPh", "اسم المؤسسة أو المدينة", "Institution or city name")}" data-i18n-attr="placeholder:dSearchPh"></div>
 <div><label for="d-category">{t("dCategory", "نوع المؤسسة", "Institution type")}</label><select id="d-category" name="category" data-facet="categories">{t("fAny", "الكل", "Any", "option", 'value=""')}</select></div>
 <div><label for="d-state">{t("dState", "الولاية", "State")}</label><select id="d-state" name="state" data-facet="states">{t("fAny", "الكل", "Any", "option", 'value=""')}</select></div>
@@ -486,6 +490,8 @@ DYNAMIC = {  # strings used only by site.js when rendering results
     'dirRegistration': ('فترة التسجيل لدى وزارة التعليم العالي', 'MOHE registration period'), 'dirPhone': ('الهاتف', 'Phone'),
     'dirEmail': ('البريد', 'Email'), 'dirAddress': ('العنوان', 'Address'), 'dirReview': ('بعض البيانات قيد المراجعة', 'Some details are under review'),
     'dirExpired': ('انتهت فترة التسجيل في سجل يوليو 2026', 'Registration period ended in the July 2026 register'),
+    'askSources': ('المصادر', 'Sources'), 'askError': ('تعذّر الحصول على إجابة الآن. حاول لاحقًا أو تواصل معنا.', 'Could not get an answer right now. Try later or contact us.'),
+    'askBusy': ('جارٍ البحث…', 'Searching…'),
     'dirShowing': ('عرض {a} من {n}', 'Showing {a} of {n}'), 'dirMore': ('عرض المزيد', 'Show more'),
     'dirIntlPeriod': ('فترة الموافقة', 'Approval period'),
     'waMsg': ('مرحبًا UNidex، أود الاستفسار عن الدراسة في ماليزيا.', "Hello UNidex, I'd like to ask about studying in Malaysia."),

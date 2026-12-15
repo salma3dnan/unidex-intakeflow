@@ -26,7 +26,11 @@
 </div></header>
 <main id="main" tabindex="-1">
 <section class="page-hero"><div class="wrap"><span data-i18n="dEyebrow" class="eyebrow">دليل رسمي</span><h1 data-i18n="dTitle">دليل مؤسسات التعليم العالي في ماليزيا</h1><p data-i18n="dLead" class="lead">الجامعات الحكومية والخاصة وفروع الجامعات الأجنبية والكليات والبوليتكنك وكليات المجتمع، من القوائم الرسمية مع مصدر وتاريخ تحقق لكل مؤسسة.</p></div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><form class="filters" id="filters" role="search" aria-label="تصفية النتائج" data-i18n-attr="aria-label:fLabel">
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="ask-box" id="ask-box"><h2 data-i18n="askT">اسأل عن مؤسسة</h2><p data-i18n="askD" class="meta">مساعد يجيب فقط من البيانات المؤكدة في هذا الدليل، مع المصادر. لا تكتب بيانات شخصية.</p>
+<form id="ask-form" class="ask-form"><label for="ask-q" class="visually-hidden"><span data-i18n="askLabel">سؤالك</span></label><input id="ask-q" name="q" type="text" minlength="3" maxlength="300" required autocomplete="off" placeholder="مثال: ما الموقع الرسمي لجامعة UTM؟" data-i18n-attr="placeholder:askPh"><button type="submit" class="btn btn-primary btn-small"><span data-i18n="askBtn">اسأل</span></button></form>
+<div id="ask-out" aria-live="polite"></div></div>
+<form class="filters" id="filters" role="search" aria-label="تصفية النتائج" data-i18n-attr="aria-label:fLabel">
 <div class="search"><label for="d-q"><span data-i18n="fSearch">بحث</span></label><input id="d-q" name="q" type="search" maxlength="80" autocomplete="off" placeholder="اسم المؤسسة أو المدينة" data-i18n-attr="placeholder:dSearchPh"></div>
 <div><label for="d-category"><span data-i18n="dCategory">نوع المؤسسة</span></label><select id="d-category" name="category" data-facet="categories"><option data-i18n="fAny" value="">الكل</option></select></div>
 <div><label for="d-state"><span data-i18n="dState">الولاية</span></label><select id="d-state" name="state" data-facet="states"><option data-i18n="fAny" value="">الكل</option></select></div>

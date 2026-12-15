@@ -22,6 +22,7 @@ LIMITS = {
     'login_ip': (40, 15 * 60),        # failed sign-ins per client address
     'register_ip': (8, 5 * 60),       # registration attempts per client address
     'enquiry_ip': (6, 60 * 60),       # public enquiries per client address
+    'assistant_ip': (30, 60 * 60),    # public assistant questions per client address
     'enquiry_email': (3, 24 * 60 * 60),  # public enquiries per email address
 }
 

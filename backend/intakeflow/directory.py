@@ -78,6 +78,10 @@ def get(item_id: str) -> dict | None:
     return None
 
 
+def load_item(item_id: str) -> dict | None:
+    return next((i for i in load()['items'] if i['id'] == item_id), None)
+
+
 def facets() -> dict:
     items = load()['items']
     by_cat = {}

@@ -334,3 +334,11 @@ fieldset{border:0;padding:0;margin:0 0 16px}
 @media (max-width:560px){.wa-float .wa-text{display:none}.wa-float{padding:.7rem}}
 @media print{.wa-float{display:none}}
 @media (max-width:560px){body{padding-bottom:76px}}
+/* assistant (M11) */
+.ask-box{border:1px solid var(--line,#DCE4EE);border-radius:16px;padding:18px 20px;margin:0 0 24px;background:#F7FAFD}
+.ask-box h2{font-size:1.15rem;margin:0 0 4px}
+.ask-form{display:flex;gap:10px;margin-top:10px}
+.ask-form input{flex:1;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--line,#DCE4EE);border-radius:10px;font:inherit}
+.ask-answer{margin-top:14px;background:#fff;border:1px solid var(--line,#DCE4EE);border-radius:12px;padding:12px 14px}
+.ask-text{white-space:pre-line;margin:0 0 8px;overflow-wrap:anywhere}
+.ask-answer a{overflow-wrap:anywhere}

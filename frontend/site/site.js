@@ -170,6 +170,22 @@ const pages = {
   },
 
   directory() {
+    const askForm = $('#ask-form'), askOut = $('#ask-out');
+    if (askForm) askForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      const q = $('#ask-q').value.trim(); if (q.length < 3) return;
+      askOut.replaceChildren(el('p', {class: 'meta', text: t('askBusy')}));
+      try {
+        const r = await fetch('/api/public/assistant', {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify({question: q, lang})});
+        if (!r.ok) throw new Error(String(r.status));
+        const a = await r.json();
+        const box = el('div', {class: 'ask-answer'}, el('p', {class: 'ask-text', text: a.answer}));
+        if (a.sources && a.sources.length) box.append(el('details', {}, el('summary', {text: t('askSources') + ' (' + a.sources.length + ')'}),
+          el('ul', {}, a.sources.map(s => el('li', {}, el('a', {href: s.url, target: '_blank', rel: 'noopener', text: s.title || s.url}), el('span', {class: 'ltr', text: ' — ' + s.retrieved}))))));
+        if (a.disclaimer) box.append(el('p', {class: 'meta', text: a.disclaimer}));
+        askOut.replaceChildren(box);
+      } catch { askOut.replaceChildren(el('p', {class: 'meta', role: 'alert', text: t('askError')})); }
+    });
     const form = $('#filters'); restoreForm(form);
     const results = $('#results'), count = $('#result-count'), more = $('#dir-more');
     let items = [], total = 0, seq = 0, timer = null;
