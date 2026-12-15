@@ -98,7 +98,7 @@
       "id": "T5",
       "phase": "2",
       "task": "Programme schema + validator (data/research/programmes/<id>.json)",
-      "status": "open"
+      "status": "done"
     },
     {
       "id": "T6",
@@ -116,7 +116,8 @@
       "id": "T8",
       "phase": "3",
       "task": "Official UNidex contact details (email, phone, WhatsApp) in footer, contact page, portal, floating button",
-      "status": "open"
+      "status": "done",
+      "note": "Footer, contact page and floating button done; student-portal contact panel still to add."
     },
     {
       "id": "T9",

@@ -88,3 +88,57 @@ def validate_all():
             seen_names[key] = rid
             records.append(rec)
     return records, errors
+
+
+# ---------------------------------------------------------------- programmes
+LEVELS = {'foundation', 'certificate', 'diploma', 'advanced_diploma', 'bachelor', 'postgraduate_certificate',
+          'postgraduate_diploma', 'master', 'doctorate', 'professional', 'language', 'short_course', 'tvet'}
+FEE_BASIS = {'per_year', 'per_semester', 'per_credit', 'total_programme'}
+STUDENT_TYPES = {'local', 'international'}
+PROGRAMME_FIELDS = ('title', 'level', 'field_of_study', 'campus', 'faculty', 'duration', 'study_mode', 'language_of_instruction',
+                    'accreditation_status', 'mqa_ref', 'fees', 'application_fee', 'intakes', 'application_deadlines',
+                    'entry_requirements', 'english_requirements', 'international_eligible', 'scholarships', 'application_url')
+
+
+def validate_programme(p: dict, institution_ids: set) -> list[str]:
+    pid = p.get('id', '?'); errs = []
+    if not re.fullmatch(r'my-[a-z0-9-]+--[a-z0-9-]+', p.get('id', '')):
+        errs.append(f'{pid}: id must look like <institution-id>--<slug>')
+    if p.get('institution_id') not in institution_ids:
+        errs.append(f'{pid}: unknown institution_id {p.get("institution_id")!r}')
+    if p.get('level') not in LEVELS:
+        errs.append(f'{pid}: unknown level {p.get("level")!r}')
+    for fee in p.get('fees') or []:
+        if fee.get('basis') not in FEE_BASIS:
+            errs.append(f'{pid}: fee basis must be one of {sorted(FEE_BASIS)} (never guess annual vs total)')
+        if fee.get('student_type') not in STUDENT_TYPES:
+            errs.append(f'{pid}: fee student_type must be local or international')
+        if not isinstance(fee.get('amount'), (int, float)) or fee['amount'] <= 0 or not fee.get('currency'):
+            errs.append(f'{pid}: fee needs a positive amount and a currency')
+    d = p.get('duration')
+    if d is not None and (not isinstance(d, dict) or d.get('unit') not in ('years', 'semesters', 'months', 'weeks')):
+        errs.append(f'{pid}: duration must be {{"value": n, "unit": years|semesters|months|weeks}}')
+    sources = {s.get('id'): s for s in p.get('sources', [])}
+    if not sources:
+        errs.append(f'{pid}: at least one source is required')
+    verified, unverified = set(p.get('verified_fields', [])), set(p.get('unverified_fields', []))
+    for f in PROGRAMME_FIELDS:
+        if p.get(f) not in (None, [], '') and f not in verified | unverified:
+            errs.append(f'{pid}: field {f} has a value but is neither verified nor unverified')
+    for f in verified:
+        if not any(f in s.get('supports', []) for s in sources.values()):
+            errs.append(f'{pid}: verified field {f} is not supported by any source')
+    return errs
+
+
+def validate_programmes(institution_ids: set):
+    errors, seen, count = [], set(), 0
+    for path in sorted((DATA / 'programmes').glob('*.json')):
+        doc = json.loads(path.read_text(encoding='utf-8'))
+        for p in doc.get('programmes', []):
+            count += 1
+            errors += [f'{path.name}: {e}' for e in validate_programme(p, institution_ids)]
+            if p.get('id') in seen:
+                errors.append(f'{path.name}: duplicate programme id {p.get("id")}')
+            seen.add(p.get('id'))
+    return count, errors

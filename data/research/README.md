@@ -38,3 +38,20 @@ git add data/research docs/DATA_COVERAGE_REPORT.md && git commit -m "research: <
 ```
 
 Commit after every batch (for example every 10-20 institutions) so no research is lost.
+
+## Programme records (`programmes/<institution-id>.json`)
+
+```json
+{"institution_id": "my-ua-um", "programmes": [{
+  "id": "my-ua-um--bachelor-of-computer-science", "institution_id": "my-ua-um",
+  "title": "...", "level": "bachelor", "field_of_study": "...", "campus": "...", "faculty": "...",
+  "duration": {"value": 4, "unit": "years"}, "study_mode": "full_time", "language_of_instruction": "English",
+  "accreditation_status": "full", "mqa_ref": "MQA/FA1234",
+  "fees": [{"amount": 0, "currency": "MYR", "basis": "per_year|per_semester|per_credit|total_programme",
+            "student_type": "local|international", "academic_year": "2026/2027"}],
+  "application_fee": null, "intakes": [], "application_deadlines": [], "entry_requirements": null,
+  "english_requirements": null, "international_eligible": null, "scholarships": [], "application_url": null,
+  "verified_fields": [], "unverified_fields": [], "sources": [{"id": "", "url": "https://", "retrieved": "YYYY-MM-DD", "supports": []}]}]}
+```
+Levels: foundation, certificate, diploma, advanced_diploma, bachelor, postgraduate_certificate, postgraduate_diploma,
+master, doctorate, professional, language, short_course, tvet. `validate.py` rejects fees without a basis or student type.

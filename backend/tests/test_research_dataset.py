@@ -39,3 +39,17 @@ def test_private_register_import_keeps_no_personal_contacts():
     for r in recs:
         assert not any(k in r for k in ('chief_executive', 'ceo', 'ceo_phone'))
         assert r['registration']['register_edition'] == '2026-07-31'
+
+
+def test_programme_validator_enforces_fee_basis_and_sources():
+    from research_lib import validate_programme
+    ok = {'id': 'my-ua-um--bcs-computer-science', 'institution_id': 'my-ua-um', 'title': 'Bachelor of Computer Science', 'level': 'bachelor',
+          'fees': [{'amount': 12000, 'currency': 'MYR', 'basis': 'per_year', 'student_type': 'international'}],
+          'verified_fields': ['title', 'level', 'fees'], 'unverified_fields': [],
+          'sources': [{'id': 's', 'url': 'https://www.um.edu.my/x', 'retrieved': '2026-12-15', 'supports': ['title', 'level', 'fees']}]}
+    assert validate_programme(ok, {'my-ua-um'}) == []
+    bad_fee = {**ok, 'fees': [{'amount': 12000, 'currency': 'MYR', 'student_type': 'international'}]}
+    assert any('fee basis' in e for e in validate_programme(bad_fee, {'my-ua-um'}))
+    assert any('student_type' in e for e in validate_programme({**ok, 'fees': [{'amount': 1, 'currency': 'MYR', 'basis': 'per_year'}]}, {'my-ua-um'}))
+    assert any('unknown institution' in e for e in validate_programme(ok, set()))
+    assert any('not supported' in e for e in validate_programme({**ok, 'verified_fields': ['title', 'level', 'fees', 'intakes'], 'intakes': ['September']}, {'my-ua-um'}))
