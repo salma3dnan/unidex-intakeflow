@@ -409,7 +409,13 @@ const pages = {
     try {
       const data = await getJSON('/api/public/intakes');
       if (!data.count) { box.replaceChildren($('#intake-empty').content.cloneNode(true)); applyLanguage(); return; }
-      box.replaceChildren(el('ul', {class: 'dir-list'}, data.items.map(r => el('li', {}, el('strong', {text: r.title}), ' · ' + r.institution + ' · ', el('span', {class: 'ltr', text: JSON.stringify(r.intake)})))));
+      const months = {};
+      data.items.forEach(r => { const m = (r.intake && r.intake.month) || '—'; (months[m] = months[m] || []).push(r); });
+      const dl = d => el('span', {class: 'meta'}, ' · ' + t('appWindow') + ': ', el('span', {class: 'ltr', text: (d.opens || '') + ' → ' + (d.closes || '') + (d.intake ? ' (' + d.intake + ')' : '')}));
+      const item = r => el('li', {}, el('strong', {text: r.title}), ' · ' + r.institution, ...(r.deadlines || []).map(dl));
+      const draw = () => box.replaceChildren(...Object.entries(months).map(([m, rows]) =>
+        el('section', {class: 'intake-month'}, el('h2', {text: t('m_' + m.toLowerCase()) + ' (' + rows.length + ')'}), el('ul', {class: 'dir-list'}, rows.map(item)))));
+      draw(); rerenders.push(draw);
     } catch { box.replaceChildren(el('p', {class: 'error-state', text: t('loadError')})); }
   },
 

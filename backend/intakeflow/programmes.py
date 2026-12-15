@@ -232,7 +232,8 @@ def intakes() -> dict:
     rows = []
     for p in load()['items']:
         for it in p.get('intakes', []):
-            rows.append({'programme_id': p['id'], 'title': p['title'], 'institution': p['_inst'].get('name'), 'intake': it})
+            rows.append({'programme_id': p['id'], 'title': p['title'], 'institution': p['_inst'].get('name'), 'intake': it,
+                         'deadlines': [d for d in p.get('application_deadlines', []) if not d.get('intake') or it.get('month', '') in d['intake']]})
     return {'count': len(rows), 'items': rows}
 
 
