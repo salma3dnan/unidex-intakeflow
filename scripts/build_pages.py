@@ -633,7 +633,7 @@ DYNAMIC = {  # strings used only by site.js when rendering results
     'schValidity': ('الصلاحية', 'Validity'), 'schOfficial': ('التفاصيل الرسمية', 'Official details'), 'noFeeData': ('لا توجد رسوم مؤكدة لهذه الفلاتر.', 'No verified fees for these filters.'),
     'saveInst': ('احفظ الجامعة', 'Save university'), 'appWindow': ('فترة التقديم', 'Application window'),
     'm_january': ('يناير', 'January'), 'm_february': ('فبراير', 'February'), 'm_march': ('مارس', 'March'), 'm_april': ('أبريل', 'April'), 'm_may': ('مايو', 'May'), 'm_june': ('يونيو', 'June'),
-    'm_july': ('يوليو', 'July'), 'm_august': ('أغسطس', 'August'), 'm_september': ('سبتمبر', 'September'), 'm_october': ('أكتوبر', 'October'), 'm_november': ('نوفمبر', 'November'), 'm_december': ('ديسمبر', 'December'), 'm_—': ('غير محدد', 'Not specified'), 'applyVia': ('قدّم عبر UNidex', 'Apply via UNidex'),
+    'm_july': ('يوليو', 'July'), 'm_august': ('أغسطس', 'August'), 'm_september': ('سبتمبر', 'September'), 'm_october': ('أكتوبر', 'October'), 'm_november': ('نوفمبر', 'November'), 'm_december': ('ديسمبر', 'December'), 'm_—': ('غير محدد', 'Not specified'), 'applyVia': ('اطلب مساعدة UNidex في التقديم', 'Ask UNidex to help you apply'),
     'askSources': ('المصادر', 'Sources'), 'askError': ('تعذّر الحصول على إجابة الآن. حاول لاحقًا أو تواصل معنا.', 'Could not get an answer right now. Try later or contact us.'),
     'askBusy': ('جارٍ البحث…', 'Searching…'),
     'dirShowing': ('عرض {a} من {n}', 'Showing {a} of {n}'), 'dirMore': ('عرض المزيد', 'Show more'),
