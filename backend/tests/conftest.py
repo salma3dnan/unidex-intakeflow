@@ -33,9 +33,22 @@ def migrate_test_sqlite(url: str):
     command.upgrade(config, 'head')
 
 
+def fresh_url(tmp_path):
+    """SQLite by default; set TEST_PG_URL (a disposable local PostgreSQL database) to run the suite on PostgreSQL."""
+    pg = os.getenv('TEST_PG_URL')
+    if not pg:
+        return f'sqlite:///{tmp_path / "test.db"}'
+    from sqlalchemy import create_engine, text
+    eng = create_engine(pg)
+    with eng.begin() as c:
+        c.execute(text('DROP SCHEMA public CASCADE')); c.execute(text('CREATE SCHEMA public'))
+    eng.dispose()
+    return pg
+
+
 @pytest.fixture
 def client(tmp_path):
-    url=f'sqlite:///{tmp_path / "test.db"}'
+    url=fresh_url(tmp_path)
     migrate_test_sqlite(url)
     app=create_app(url,seed_demo=True)
     with TestClient(app) as c:
@@ -50,4 +63,4 @@ def signed_in(client):
 
 @pytest.fixture
 def db_url(tmp_path):
-    return f'sqlite:///{tmp_path / "test.db"}'
+    return os.getenv('TEST_PG_URL') or f'sqlite:///{tmp_path / "test.db"}'

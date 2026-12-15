@@ -176,7 +176,8 @@ def test_student_browser_assets_and_arabic_default(client):
 
 def test_publication_foreign_key_and_status_constraint(client):
     with client.app.state.Session() as s:
-        assert s.execute(text('PRAGMA foreign_keys')).scalar_one()==1
+        if s.get_bind().dialect.name == 'sqlite':  # PostgreSQL always enforces foreign keys
+            assert s.execute(text('PRAGMA foreign_keys')).scalar_one()==1
         rows=s.execute(text("SELECT status FROM student_public_requirements")).scalars().all()
         assert 'unknown' in rows and 'needed' in rows
         from sqlalchemy.exc import IntegrityError

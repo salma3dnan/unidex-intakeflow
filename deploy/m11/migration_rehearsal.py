@@ -20,7 +20,7 @@ assert 'localhost' in URL or '127.0.0.1' in URL or os.environ.get('REHEARSAL_TAR
 M10_TABLES = ['partners', 'staff', 'stages', 'cases', 'case_events', 'document_requirements', 'followup_tasks', 'student_accounts',
               'student_account_links', 'student_publications', 'student_public_requirements', 'student_public_milestones',
               'publication_drafts', 'publication_records', 'enquiries', 'enquiry_events', 'student_invitations', 'rate_limit_events', 'deletion_log']
-M11_TABLES = ['research_changes', 'audit_events', 'student_documents', 'student_profiles', 'student_applications', 'application_messages']
+M11_TABLES = ['research_changes', 'audit_events', 'student_documents', 'student_profiles', 'student_applications', 'application_messages', 'account_tokens', 'email_outbox', 'consent_records']
 
 
 def alembic(*args):

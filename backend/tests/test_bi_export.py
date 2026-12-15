@@ -10,6 +10,13 @@ import pytest
 from intakeflow.bi_export import generate_exports
 from intakeflow.models import Case
 
+def _json_field(col, key, session):
+    """SQLite json_extract vs PostgreSQL ->> on a text column, so the check runs on both engines."""
+    if session.get_bind().dialect.name == 'postgresql':
+        return f"({col}::json->>'{key}')"
+    return f"json_extract({col}, '$.{key}')"
+
+
 # M10: the snapshot instant must follow the edits each test makes "now"; a fixed past date failed after 23 Nov 2026.
 AS_OF = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(days=1)
 
@@ -42,7 +49,7 @@ def test_reproducible_synthetic_star_exports_and_sql_reconciliation(signed_in, t
             'fact_stage_transition':session.execute(text("SELECT count(*) FROM case_events WHERE event_type='stage_changed'")).scalar_one(),
             'fact_followup_snapshot':session.execute(text('SELECT count(*) FROM followup_tasks')).scalar_one(),
             'fact_document_snapshot':session.execute(text('SELECT count(*) FROM document_requirements')).scalar_one(),
-            'fact_document_correction':session.execute(text("SELECT count(*) FROM case_events WHERE event_type='document_status_changed' AND json_extract(payload_json, '$.new_status')='correction'")).scalar_one(),
+            'fact_document_correction':session.execute(text("SELECT count(*) FROM case_events WHERE event_type='document_status_changed' AND "+_json_field('payload_json','new_status',session)+"='correction'")).scalar_one(),
         }
         manifest=generate_exports(session,dest,AS_OF)
     for name,n in expected.items():
