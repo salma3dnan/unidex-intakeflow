@@ -1,0 +1,2607 @@
+{
+ "institution_id": "my-ua-umpsa",
+ "batch": "P06",
+ "programmes": [
+  {
+   "id": "my-ua-umpsa--diploma-in-computer-science",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Computer Science",
+   "level": "diploma",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-occupational-safety-and-health",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Occupational Safety And Health",
+   "level": "diploma",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-civil-engineering",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Civil Engineering",
+   "level": "diploma",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-electrical-and-electronics-engineering",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Electrical and Electronics Engineering",
+   "level": "diploma",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-manufacturing-engineering-technology",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Manufacturing Engineering Technology",
+   "level": "diploma",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-mechanical-engineering",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Mechanical Engineering",
+   "level": "diploma",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-chemical-engineering",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Chemical Engineering",
+   "level": "diploma",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 5,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--diploma-in-industrial-sciences",
+   "institution_id": "my-ua-umpsa",
+   "title": "Diploma in Industrial Sciences",
+   "level": "diploma",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 6,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 23335,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-computer-science-software-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Computer Science (Software Engineering) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-computer-science-computer-systems-networking-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Computer Science (Computer Systems & Networking) with Honours",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-computer-science-graphics-multimedia-technology-with-honou",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Computer Science (Graphics & Multimedia Technology) with Honours",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-computer-science-multimedia-software-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Computer Science (Multimedia Software) with Honours",
+   "level": "bachelor",
+   "field_of_study": "computing",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "The row's column alignment in the source PDF is uncertain; fee withheld until checked.",
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-applied-science-in-industrial-chemistry-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Applied Science in Industrial Chemistry with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-applied-science-in-industrial-biotechnology-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Applied Science in Industrial Biotechnology with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-applied-science-in-material-technology-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Applied Science in Material Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-applied-science-in-data-analytics-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Applied Science in Data Analytics with Honours",
+   "level": "bachelor",
+   "field_of_study": "science",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 7,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 44701,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-civil-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Civil Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53675,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-chemical-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Chemical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53675,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-electrical-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Electrical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53675,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-manufacturing-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Manufacturing Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53675,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechatronics-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechatronics Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53675,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechanical-engineering-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechanical Engineering with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53675,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-occupational-safety-health-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Occupational Safety & Health with Honours",
+   "level": "bachelor",
+   "field_of_study": "medicine_health",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-project-management-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Project Management with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-industrial-technology-management-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Industrial Technology Management with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-business-analytics-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Business Analytics with Honours",
+   "level": "bachelor",
+   "field_of_study": "business",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 45190,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-financial-technology-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Financial Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": null,
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "international_eligible"
+   ],
+   "unverified_fields": [],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "The row's column alignment in the source PDF is uncertain; fee withheld until checked."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-engineering-technology-energy-environmental-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Engineering Technology (Energy & Environmental) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-engineering-technology-infrastructure-management-with-hono",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Engineering Technology (Infrastructure Management) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-manufacturing-engineering-technology-pharmaceutical-with-h",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Manufacturing Engineering Technology (Pharmaceutical) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-chemical-engineering-technology-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Chemical Engineering Technology with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechanical-engineering-technology-petroleum-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechanical Engineering Technology (Petroleum) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-electrical-engineering-technology-energy-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Electrical Engineering Technology (Energy) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-electronics-engineering-technology-computer-system-with-ho",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Electronics Engineering Technology (Computer System) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-manufacturing-engineering-technology-advanced-manufacturin",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Manufacturing Engineering Technology (Advanced Manufacturing) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53510,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-civil-engineering-technology-building-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Civil Engineering Technology (Building) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53345,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-manufacturing-engineering-technology-industrial-automation",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Manufacturing Engineering Technology (Industrial Automation) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53345,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechatronic-engineering-technology-robotics-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechatronic Engineering Technology (Robotics) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53345,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechanical-engineering-technology-automotive-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechanical Engineering Technology (Automotive) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53345,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechanical-engineering-technology-design-and-analysis-with",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechanical Engineering Technology (Design and Analysis) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53345,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "my-ua-umpsa--bachelor-of-mechanical-engineering-technology-oil-and-gas-with-honours",
+   "institution_id": "my-ua-umpsa",
+   "title": "Bachelor of Mechanical Engineering Technology (Oil and Gas) with Honours",
+   "level": "bachelor",
+   "field_of_study": "engineering",
+   "campus": null,
+   "faculty": null,
+   "duration": {
+    "value": 8,
+    "unit": "semesters"
+   },
+   "study_mode": null,
+   "language_of_instruction": null,
+   "accreditation_status": null,
+   "mqa_ref": null,
+   "fees": [
+    {
+     "amount": 53345,
+     "currency": "MYR",
+     "basis": "total_programme",
+     "student_type": "international",
+     "academic_year": null,
+     "note": "Overall total for the minimum duration as published: entrance fee RM1,155 (first semester) + tuition + miscellaneous fees. No session stated."
+    }
+   ],
+   "application_fee": null,
+   "intakes": [],
+   "application_deadlines": [],
+   "entry_requirements": null,
+   "english_requirements": null,
+   "international_eligible": true,
+   "scholarships": [],
+   "application_url": null,
+   "verified_fields": [
+    "title",
+    "level",
+    "duration",
+    "fees",
+    "international_eligible"
+   ],
+   "unverified_fields": [
+    "field_of_study"
+   ],
+   "sources": [
+    {
+     "id": "p06-fees",
+     "url": "https://bendahari.umpsa.edu.my/index.php/filelink/fileman-files/Students%20Finance%20Division/Undergraduate/SUMMARY%20FEES/RINGKASAN%20YURAN%20PRASISWAZAH%20(INTERNATIONAL)%20-%20PORTAL.pdf",
+     "title": "UMPSA Bursary - Summary of tuition fees for undergraduate students (international)",
+     "retrieved": "2026-12-15",
+     "supports": [
+      "title",
+      "level",
+      "duration",
+      "fees",
+      "international_eligible"
+     ]
+    }
+   ],
+   "notes": [
+    "field_of_study is a UNidex classification of the title."
+   ],
+   "last_verified": "2026-12-15"
+  }
+ ]
+}
