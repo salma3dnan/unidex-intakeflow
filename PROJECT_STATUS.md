@@ -1,3 +1,8 @@
+## 2026-12-15 — production readiness pass (latest)
+- Final acceptance report: `PRODUCTION_READINESS_REPORT.md` (public beta CONDITIONAL GO, production NO-GO).
+- Tests 169/169 on SQLite and PostgreSQL 16; 337 programmes at 7 institutions (XMUM added).
+- Blocker: staging `DATABASE_URL` in Render is a placeholder; see `OWNER_ACTIONS_REQUIRED.md`.
+
 # Project status
 
 _Last updated: 2026-12-15_
