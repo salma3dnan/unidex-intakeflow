@@ -1,11 +1,537 @@
 {
   "list_id": "mohe_community_colleges",
-  "title": "Kolej Komuniti (106 community colleges)",
-  "publisher": "JPPKK, MOHE",
-  "url": null,
-  "retrieved": null,
+  "title": "Kolej Komuniti - JPPKK official directory (state pages)",
+  "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti (JPPKK), MOHE",
+  "url": "https://mypolycc.edu.my/v2/kolej-komuniti/",
+  "retrieved": "2026-12-15",
   "expected_count": 106,
-  "entries": [],
-  "status": "pending",
-  "note": "Count from UPUOnline 2026 FAQ (https://upu.mohe.gov.my/FAQ%20PERMOHONAN%20UPUONLINE%202026.pdf). Official per-college list not yet retrieved."
+  "note": "UPUOnline 2026 FAQ states 106 community colleges; the JPPKK directory state pages list 104 entries (branches included). The 2-entry gap is unresolved.",
+  "corroborated_by": [
+    {
+      "url": "https://upu.mohe.gov.my/FAQ%20PERMOHONAN%20UPUONLINE%202026.pdf",
+      "note": "106 Kolej Komuniti"
+    }
+  ],
+  "entries": [
+    {
+      "id": "my-kk-arau",
+      "name": "Kolej Komuniti Arau",
+      "state": "perlis"
+    },
+    {
+      "id": "my-kk-arau-cawangan-kangar",
+      "name": "Kolej Komuniti Arau Cawangan Kangar",
+      "state": "perlis"
+    },
+    {
+      "id": "my-kk-bandar-darul-aman",
+      "name": "Kolej Komuniti Bandar Darul Aman",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-jerai",
+      "name": "Kolej Komuniti Jerai",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-bandar-baharu",
+      "name": "Kolej Komuniti Bandar Baharu",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-kulim",
+      "name": "Kolej Komuniti Kulim",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-sungai-petani",
+      "name": "Kolej Komuniti Sungai Petani",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-baling",
+      "name": "Kolej Komuniti Baling",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-padang-terap",
+      "name": "Kolej Komuniti Padang Terap",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-sik",
+      "name": "Kolej Komuniti Sik",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-bandar-darulaman-cawangan-jerlun",
+      "name": "Kolej Komuniti Bandar Darulaman Cawangan Jerlun",
+      "state": "kedah"
+    },
+    {
+      "id": "my-kk-kepala-batas",
+      "name": "Kolej Komuniti Kepala Batas",
+      "state": "penang"
+    },
+    {
+      "id": "my-kk-nibong-tebal",
+      "name": "Kolej Komuniti Nibong Tebal",
+      "state": "penang"
+    },
+    {
+      "id": "my-kk-bukit-mertajam",
+      "name": "Kolej Komuniti Bukit Mertajam",
+      "state": "penang"
+    },
+    {
+      "id": "my-kk-bayan-baru",
+      "name": "Kolej Komuniti Bayan Baru",
+      "state": "penang"
+    },
+    {
+      "id": "my-kk-tasek-gelugor",
+      "name": "Kolej Komuniti Tasek Gelugor",
+      "state": "penang"
+    },
+    {
+      "id": "my-kk-seberang-jaya",
+      "name": "Kolej Komuniti Seberang Jaya",
+      "state": "penang"
+    },
+    {
+      "id": "my-kk-chenderoh",
+      "name": "Kolej Komuniti Chenderoh",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-kuala-kangsar",
+      "name": "Kolej Komuniti Kuala Kangsar",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-gerik",
+      "name": "Kolej Komuniti Gerik",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-sungai-siput",
+      "name": "Kolej Komuniti Sungai Siput",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-pasir-salak",
+      "name": "Kolej Komuniti Pasir Salak",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-tapah",
+      "name": "Kolej Komuniti Tapah",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-teluk-intan",
+      "name": "Kolej Komuniti Teluk Intan",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-manjung",
+      "name": "Kolej Komuniti Manjung",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-taiping",
+      "name": "Kolej Komuniti Taiping",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-batu-gajah",
+      "name": "Kolej Komuniti Batu Gajah",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-gopeng",
+      "name": "Kolej Komuniti Gopeng",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-bagan-serai",
+      "name": "Kolej Komuniti Bagan Serai",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-bagan-datuk",
+      "name": "Kolej Komuniti Bagan Datuk",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-sungai-siput-cawangan-lenggong",
+      "name": "Kolej Komuniti Sungai Siput Cawangan Lenggong",
+      "state": "perak"
+    },
+    {
+      "id": "my-kk-sabak-bernam",
+      "name": "Kolej Komuniti Sabak Bernam",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-tanjong-karang",
+      "name": "Kolej Komuniti Tanjong Karang",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-hulu-selangor",
+      "name": "Kolej Komuniti Hulu Selangor",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-selayang",
+      "name": "Kolej Komuniti Selayang",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-kuala-langat",
+      "name": "Kolej Komuniti Kuala Langat",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-klang",
+      "name": "Kolej Komuniti Klang",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-hulu-langat",
+      "name": "Kolej Komuniti Hulu Langat",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-shah-alam",
+      "name": "Kolej Komuniti Shah Alam",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-ampang",
+      "name": "Kolej Komuniti Ampang",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-kelana-jaya",
+      "name": "Kolej Komuniti Kelana Jaya",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-kuala-langat-cawangan-sepang",
+      "name": "Kolej Komuniti Kuala Langat Cawangan Sepang",
+      "state": "selangor"
+    },
+    {
+      "id": "my-kk-jempol",
+      "name": "Kolej Komuniti Jempol",
+      "state": "negeri-sembilan"
+    },
+    {
+      "id": "my-kk-jelebu",
+      "name": "Kolej Komuniti Jelebu",
+      "state": "negeri-sembilan"
+    },
+    {
+      "id": "my-kk-tampin",
+      "name": "Kolej Komuniti Tampin",
+      "state": "negeri-sembilan"
+    },
+    {
+      "id": "my-kk-rembau",
+      "name": "Kolej Komuniti Rembau",
+      "state": "negeri-sembilan"
+    },
+    {
+      "id": "my-kk-kuala-pilah",
+      "name": "Kolej Komuniti Kuala Pilah",
+      "state": "negeri-sembilan"
+    },
+    {
+      "id": "my-kk-masjid-tanah",
+      "name": "Kolej Komuniti Masjid Tanah",
+      "state": "melaka"
+    },
+    {
+      "id": "my-kk-tangga-batu",
+      "name": "Kolej Komuniti Tangga Batu",
+      "state": "melaka"
+    },
+    {
+      "id": "my-kk-selandar",
+      "name": "Kolej Komuniti Selandar",
+      "state": "melaka"
+    },
+    {
+      "id": "my-kk-bukit-beruang",
+      "name": "Kolej Komuniti Bukit Beruang",
+      "state": "melaka"
+    },
+    {
+      "id": "my-kk-kota-melaka",
+      "name": "Kolej Komuniti Kota Melaka",
+      "state": "melaka"
+    },
+    {
+      "id": "my-kk-jasin",
+      "name": "Kolej Komuniti Jasin",
+      "state": "melaka"
+    },
+    {
+      "id": "my-kk-ledang",
+      "name": "Kolej Komuniti Ledang",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-pagoh",
+      "name": "Kolej Komuniti Pagoh",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-muar",
+      "name": "Kolej Komuniti Muar",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-segamat",
+      "name": "Kolej Komuniti Segamat",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-segamat-2",
+      "name": "Kolej Komuniti Segamat 2",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-bandar-penawar",
+      "name": "Kolej Komuniti Bandar Penawar",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-bandar-tenggara",
+      "name": "Kolej Komuniti Bandar Tenggara",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-pasir-gudang",
+      "name": "Kolej Komuniti Pasir Gudang",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-tanjung-piai",
+      "name": "Kolej Komuniti Tanjung Piai",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-kota-tinggi",
+      "name": "Kolej Komuniti Kota Tinggi",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-batu-pahat",
+      "name": "Kolej Komuniti Batu Pahat",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-kluang",
+      "name": "Kolej Komuniti Kluang",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-bandar-penawar-cawangan-gelang-patah",
+      "name": "Kolej Komuniti Bandar Penawar Cawangan Gelang Patah",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-simpang-renggam",
+      "name": "Kolej Komuniti Simpang Renggam",
+      "state": "johor"
+    },
+    {
+      "id": "my-kk-rompin",
+      "name": "Kolej Komuniti Rompin",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-bentong",
+      "name": "Kolej Komuniti Bentong",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-raub",
+      "name": "Kolej Komuniti Raub",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-temerloh",
+      "name": "Kolej Komuniti Temerloh",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-lipis",
+      "name": "Kolej Komuniti Lipis",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-bera",
+      "name": "Kolej Komuniti Bera",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-kuantan",
+      "name": "Kolej Komuniti Kuantan",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-paya-besar",
+      "name": "Kolej Komuniti Paya Besar",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-pekan",
+      "name": "Kolej Komuniti Pekan",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-jerantut",
+      "name": "Kolej Komuniti Jerantut",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-paya-besar-cawangan-maran",
+      "name": "Kolej Komuniti Paya Besar Cawangan Maran",
+      "state": "pahang"
+    },
+    {
+      "id": "my-kk-kuala-terengganu",
+      "name": "Kolej Komuniti Kuala Terengganu",
+      "state": "terengganu"
+    },
+    {
+      "id": "my-kk-kemaman",
+      "name": "Kolej Komuniti Kemaman",
+      "state": "terengganu"
+    },
+    {
+      "id": "my-kk-besut",
+      "name": "Kolej Komuniti Besut",
+      "state": "terengganu"
+    },
+    {
+      "id": "my-kk-kuala-terengganu-cawangan-hulu-terengganu",
+      "name": "Kolej Komuniti Kuala Terengganu Cawangan Hulu Terengganu",
+      "state": "terengganu"
+    },
+    {
+      "id": "my-kk-kuala-terengganu-cawangan-kuala-nerus",
+      "name": "Kolej Komuniti Kuala Terengganu Cawangan Kuala Nerus",
+      "state": "terengganu"
+    },
+    {
+      "id": "my-kk-kuala-terengganu-cawangan-setiu",
+      "name": "Kolej Komuniti Kuala Terengganu Cawangan Setiu",
+      "state": "terengganu"
+    },
+    {
+      "id": "my-kk-pasir-mas",
+      "name": "Kolej Komuniti Pasir Mas",
+      "state": "kelantan"
+    },
+    {
+      "id": "my-kk-jeli",
+      "name": "Kolej Komuniti Jeli",
+      "state": "kelantan"
+    },
+    {
+      "id": "my-kk-kok-lanas",
+      "name": "Kolej Komuniti Kok Lanas",
+      "state": "kelantan"
+    },
+    {
+      "id": "my-kk-pasir-mas-cawangan-rantau-panjang",
+      "name": "Kolej Komuniti Pasir Mas Cawangan Rantau Panjang",
+      "state": "kelantan"
+    },
+    {
+      "id": "my-kk-jeli-cawangan-tanah-merah",
+      "name": "Kolej Komuniti Jeli Cawangan Tanah Merah",
+      "state": "kelantan"
+    },
+    {
+      "id": "my-kk-kuching",
+      "name": "Kolej Komuniti Kuching",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-mas-gading",
+      "name": "Kolej Komuniti Mas Gading",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-miri",
+      "name": "Kolej Komuniti Miri",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-betong",
+      "name": "Kolej Komuniti Betong",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-santubong",
+      "name": "Kolej Komuniti Santubong",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-sarikei",
+      "name": "Kolej Komuniti Sarikei",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-sarikei-cawangan-sibu",
+      "name": "Kolej Komuniti Sarikei Cawangan Sibu",
+      "state": "sarawak"
+    },
+    {
+      "id": "my-kk-tawau",
+      "name": "Kolej Komuniti Tawau",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-semporna",
+      "name": "Kolej Komuniti Semporna",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-lahad-datu",
+      "name": "Kolej Komuniti Lahad Datu",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-sandakan",
+      "name": "Kolej Komuniti Sandakan",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-tambunan",
+      "name": "Kolej Komuniti Tambunan",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-beaufort",
+      "name": "Kolej Komuniti Beaufort",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-penampang",
+      "name": "Kolej Komuniti Penampang",
+      "state": "sabah"
+    },
+    {
+      "id": "my-kk-kota-marudu",
+      "name": "Kolej Komuniti Kota Marudu",
+      "state": "sabah"
+    }
+  ]
 }

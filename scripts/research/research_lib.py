@@ -22,7 +22,7 @@ STATES = {
     'johor', 'kedah', 'kelantan', 'melaka', 'negeri-sembilan', 'pahang', 'penang', 'perak', 'perlis', 'sabah',
     'sarawak', 'selangor', 'terengganu', 'kuala-lumpur', 'putrajaya', 'labuan',
 }
-DATA_FIELDS = ('name', 'abbr', 'names_alt', 'category', 'status', 'state', 'city', 'website', 'admissions_url',
+DATA_FIELDS = ('name', 'abbr', 'names_alt', 'category', 'status', 'state', 'city', 'address', 'website', 'admissions_url',
                'phone', 'email', 'international_students', 'levels', 'fields_of_study')
 
 

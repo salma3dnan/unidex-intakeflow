@@ -7,10 +7,10 @@
       "status": "in_progress",
       "done": [
         "20 public universities (MOHE)",
-        "36 polytechnics (MOHE/JPPKK)"
+        "36 polytechnics (MOHE/JPPKK)",
+        "104 community colleges from the JPPKK directory (UPU says 106; gap of 2 recorded)"
       ],
       "next": [
-        "106 community colleges (JPPKK)",
         "private HEI register (JPT, blocked - owner download)",
         "KDN-approved list for international students (JPT, blocked - owner download)"
       ]
@@ -25,7 +25,8 @@
       ],
       "done": [
         "public universities: 20/20 official websites verified; 12/20 states verified from homepage addresses",
-        "polytechnics: 36/36 state, city and phone verified from the JPPKK directory; 32/36 websites listed there (Jeli, Nilai, Banting, Mersing missing or inconsistent)"
+        "polytechnics: 36/36 state, city and phone verified from the JPPKK directory; 32/36 websites listed there (Jeli, Nilai, Banting, Mersing missing or inconsistent)",
+        "community colleges: 104/104 state and address, 97 websites from the JPPKK directory"
       ]
     },
     {
@@ -65,6 +66,10 @@
     {
       "what": "Direct website checks from the build machine",
       "detail": "Outbound access to .edu.my sites is blocked here; websites are verified with the web-reading tool, one page at a time."
+    },
+    {
+      "what": "Community college count",
+      "detail": "JPPKK directory lists 104 entries; UPUOnline 2026 FAQ states 106. Two colleges not yet identified."
     }
   ]
 }

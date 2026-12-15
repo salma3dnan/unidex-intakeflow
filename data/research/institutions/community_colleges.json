@@ -1,0 +1,4767 @@
+{
+  "category": "community_college",
+  "reference_list": "mohe_community_colleges",
+  "institutions": [
+    {
+      "id": "my-kk-arau",
+      "name": "Kolej Komuniti Arau",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perlis",
+      "city": null,
+      "address": "Jalan Tengku Budriah, 02600 Arau, Perlis",
+      "website": "https://kkarau.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perlis/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "04-9869800/9802/9804",
+      "email": "kkarau@kkarau.edu.my"
+    },
+    {
+      "id": "my-kk-arau-cawangan-kangar",
+      "name": "Kolej Komuniti Arau Cawangan Kangar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perlis",
+      "city": null,
+      "address": "Lot 7, 8,9 & 10, Blok B, Kompleks Niaga PKENPs, Jalan Raja Syed Alwi, 01000 Kangar, Perlis",
+      "website": "https://kkkangar.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perlis/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "04-976 4188/4189"
+    },
+    {
+      "id": "my-kk-bandar-darul-aman",
+      "name": "Kolej Komuniti Bandar Darul Aman",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "No. 17 Bandar Darulaman Jaya, 06000 Jitra, Kedah Darul Aman",
+      "website": "https://kkbandardarulaman.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkbda@kkbda.edu.my"
+    },
+    {
+      "id": "my-kk-jerai",
+      "name": "Kolej Komuniti Jerai",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "Lot. 4, Jalan Delima, Taman Delima, 08800 Guar Chempedak, Kedah Darul Aman",
+      "website": "https://kkjerai.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkcjerai@kkcj.edu.my"
+    },
+    {
+      "id": "my-kk-bandar-baharu",
+      "name": "Kolej Komuniti Bandar Baharu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "No. 1 Jalan Syariah, 34950 Bandar Baharu, Kedah Darul Aman",
+      "website": "https://kkbandarbaharu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkbb@kkbb.edu.my"
+    },
+    {
+      "id": "my-kk-kulim",
+      "name": "Kolej Komuniti Kulim",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "No. 232, Jalan Kota Kenari, 09000 Kulim, Kedah Darul Aman",
+      "website": "https://kkkulim.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "info@kkkulim.edu.my"
+    },
+    {
+      "id": "my-kk-sungai-petani",
+      "name": "Kolej Komuniti Sungai Petani",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "No. 77, Lengkok Cempaka 1, Pusat Bandar Amanjaya, 08000 Sungai Petani, Kedah Darul Aman",
+      "website": "https://kksungaipetani.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkspked@kkse.edu.my"
+    },
+    {
+      "id": "my-kk-baling",
+      "name": "Kolej Komuniti Baling",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "Batu 42, Pulai, 09100 Baling, Kedah Darul Aman",
+      "website": "https://kkbaling.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkbaling@kkbaling.edu.my"
+    },
+    {
+      "id": "my-kk-padang-terap",
+      "name": "Kolej Komuniti Padang Terap",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "Lot 1529, Jalan Kuala Nerang, Taman Belimbing Indah, 06300 Kuala Nerang, Kedah Darul Aman",
+      "website": "https://kkpadangterap.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Directory lists a Gmail address as the contact email."
+      ],
+      "email": "kkpdgterap@gmail.com"
+    },
+    {
+      "id": "my-kk-sik",
+      "name": "Kolej Komuniti Sik",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "No. 28-A, Pusat Perniagaan Alamanda, 08200 Sik, Kedah Darul Aman",
+      "website": "https://kksik.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ]
+    },
+    {
+      "id": "my-kk-bandar-darulaman-cawangan-jerlun",
+      "name": "Kolej Komuniti Bandar Darulaman Cawangan Jerlun",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kedah",
+      "city": null,
+      "address": "No. 1, Taman Sri Kodiang, Jalan, 06100 Kodiang, Kedah",
+      "website": "https://kkjerlun.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kedah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "04-925 0519"
+    },
+    {
+      "id": "my-kk-kepala-batas",
+      "name": "Kolej Komuniti Kepala Batas",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "penang",
+      "city": null,
+      "address": "No.87, Lorong Bertam Indah 1, Taman Bertam Indah, 13200 Kepala Batas, Pulau Pinang",
+      "website": "https://kkkepalabatas.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pulau-pinang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkkba@kkba.edu.my"
+    },
+    {
+      "id": "my-kk-nibong-tebal",
+      "name": "Kolej Komuniti Nibong Tebal",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "penang",
+      "city": null,
+      "address": "No. 1,2,3,18,19 dan 20, Jalan Tasek SS1, Seberang Perai, Pulau Pinang",
+      "website": "https://kknibongtebal.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pulau-pinang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "admin@kknibongtebal.edu.my"
+    },
+    {
+      "id": "my-kk-bukit-mertajam",
+      "name": "Kolej Komuniti Bukit Mertajam",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "penang",
+      "city": null,
+      "address": "No 2 Jalan Koperasi Taman Koperasi Guru, Jalan Tanah Liat, 14000 Bukit Mertajam, Pulau Pinang",
+      "website": "https://kkbukitmertajam.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pulau-pinang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkbm@kkbm.edu.my"
+    },
+    {
+      "id": "my-kk-bayan-baru",
+      "name": "Kolej Komuniti Bayan Baru",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "penang",
+      "city": null,
+      "address": "No. 2 Persiaran Paya Terubong 1, 11900 Bayan Lepas, Pulau Pinang",
+      "website": "https://kkbayanbaru.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pulau-pinang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "webmaster.kkbu@kkbba.edu.my"
+    },
+    {
+      "id": "my-kk-tasek-gelugor",
+      "name": "Kolej Komuniti Tasek Gelugor",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "penang",
+      "city": null,
+      "address": "Lot 4812, Jalan Tasek Gelugor, Mukim 12, 13300 Tasek Gelugor, Pulau Pinang",
+      "website": "https://kktasekgelugor.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pulau-pinang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "info@kktg.edu.my"
+    },
+    {
+      "id": "my-kk-seberang-jaya",
+      "name": "Kolej Komuniti Seberang Jaya",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "penang",
+      "city": null,
+      "address": "Lot PT2811 - PT2822, Jalan Desa Pauh 1, Taman Desa Pauh 1, Perai, Pulau Pinang",
+      "website": "https://kkseberangjaya.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pulau-pinang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ]
+    },
+    {
+      "id": "my-kk-chenderoh",
+      "name": "Kolej Komuniti Chenderoh",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Lot 43, Jalan Industri MIEL 2, Kawasan Perindustrian IKS, 33000 Kuala Kangsar, Perak Darul Ridzuan",
+      "website": "https://kkchenderoh.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "info@kkche.edu.my"
+    },
+    {
+      "id": "my-kk-kuala-kangsar",
+      "name": "Kolej Komuniti Kuala Kangsar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "No. 60-62, Bangunan MPKK, Jalan Dato Maharaja Lela, 33000 Kuala Kangsar",
+      "website": "https://kkkualakangsar.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "info@cckk.edu.my"
+    },
+    {
+      "id": "my-kk-gerik",
+      "name": "Kolej Komuniti Gerik",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Bukit Nash, 33300 Gerik, Perak Darul Ridzuan",
+      "website": "https://kkgerik.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkgerik@kkgri.edu.my"
+    },
+    {
+      "id": "my-kk-sungai-siput",
+      "name": "Kolej Komuniti Sungai Siput",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Kampung Sungai Sejuk, Peti Surat 390, 31000 Sungai Siput Utara, Perak Darul Ridzuan",
+      "website": "https://kksungaisiput.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "admin@kkss.edu.my"
+    },
+    {
+      "id": "my-kk-pasir-salak",
+      "name": "Kolej Komuniti Pasir Salak",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Jalan Lebuh Paduka, Changkat Lada, 36800 Kg. Gajah, Perak Darul Ridzuan",
+      "website": "https://kkpasirsalak.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkps@kkpsa.edu.my"
+    },
+    {
+      "id": "my-kk-tapah",
+      "name": "Kolej Komuniti Tapah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Lot. 9396, Wisma Chan Poh Lim, 35000 Tapah, Perak Darul Ridzuan",
+      "website": "https://kktapah.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kktapah@kktapah.edu.my"
+    },
+    {
+      "id": "my-kk-teluk-intan",
+      "name": "Kolej Komuniti Teluk Intan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "10 - 20 Persiaran Intanova, Taman Intanova, 36000",
+      "website": "https://kktelukintan.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "admin@kktin.edu.my"
+    },
+    {
+      "id": "my-kk-manjung",
+      "name": "Kolej Komuniti Manjung",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Lot. 31, Pusat Persiaran PM 2/2, Pusat Bandar Seri Manjung 2, 32040 Manjung, Perak Darul Ridzuan",
+      "website": "https://kkmanjung.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "admin@kkcm.edu.my"
+    },
+    {
+      "id": "my-kk-taiping",
+      "name": "Kolej Komuniti Taiping",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "No.25, Laluan Kamunting 3, Bandar Kamunting, 36400 Kamunting, Perak Darul Ridzuan",
+      "website": "https://kktaiping.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "admin@kktaiping.edu.my"
+    },
+    {
+      "id": "my-kk-batu-gajah",
+      "name": "Kolej Komuniti Batu Gajah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Jalan Bandar Baharu 2, Pusat Bandar Baru, 31000 Batu Gajah, Perak Darul Ridzuan",
+      "website": "https://kkbatugajah.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "kkbtg@kkbtgajah.edu.my"
+    },
+    {
+      "id": "my-kk-gopeng",
+      "name": "Kolej Komuniti Gopeng",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Peti Surat 11, Kompleks RTC Perak, Km 16, Jalan Gopeng, Kawasan Perindustrian Gopeng 2, 31600 Gopeng, Perak Darul Ridzuan",
+      "website": "https://kkrtcgopeng.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "email": "webmaster@kkrtcg.edu.my"
+    },
+    {
+      "id": "my-kk-bagan-serai",
+      "name": "Kolej Komuniti Bagan Serai",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "No. 29, Jalan Syed Thauphy 2, 34300 Bagan Serai, Perak Darul Ridzuan",
+      "website": "https://kkbaganserai.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "05-7210020",
+      "email": "adminkkbse@kkbaganserai.edu.my"
+    },
+    {
+      "id": "my-kk-bagan-datuk",
+      "name": "Kolej Komuniti Bagan Datuk",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "No. 40-51, Lorong Lagenda 2, Medaniaga Lagenda, 36000 Hutan Melintang, Perak Darul Ridzuan",
+      "website": "https://kkbagandatuk.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ]
+    },
+    {
+      "id": "my-kk-sungai-siput-cawangan-lenggong",
+      "name": "Kolej Komuniti Sungai Siput Cawangan Lenggong",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "perak",
+      "city": null,
+      "address": "Jalan Alang Iskandar, Kampung Sira, 33400 Lenggong, Perak",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-perak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "05-7674153"
+    },
+    {
+      "id": "my-kk-sabak-bernam",
+      "name": "Kolej Komuniti Sabak Bernam",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Raja Chulan, 45200 Sabak Bernam, Selangor Darul Ehsan",
+      "website": "https://kksabakbernam.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-32163235 / 32163231",
+      "email": "admin@kksbs.edu.my"
+    },
+    {
+      "id": "my-kk-tanjong-karang",
+      "name": "Kolej Komuniti Tanjong Karang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Pusat Bandar Tanjong Karang, 45500 Tanjong Karang, Selangor Darul Ehsan",
+      "website": "https://kktanjongkarang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-32692845",
+      "email": "webmaster@kktk.edu.my"
+    },
+    {
+      "id": "my-kk-hulu-selangor",
+      "name": "Kolej Komuniti Hulu Selangor",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "No. 43&57, Jalan Kelah 2, Taman Perniagaan Kelah, 44300 Batang Kali, Selangor Darul Ehsan",
+      "website": "https://kkhuluselangor.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-60571717",
+      "email": "kkhs@kkhse.edu.my"
+    },
+    {
+      "id": "my-kk-selayang",
+      "name": "Kolej Komuniti Selayang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Pegawai, Km 16, Jalan Ipoh, 68100 Batu Caves, Selangor Darul Ehsan",
+      "website": "https://kkselayang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-61368200",
+      "email": "admin@kkselayang.edu.my"
+    },
+    {
+      "id": "my-kk-kuala-langat",
+      "name": "Kolej Komuniti Kuala Langat",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Sultan Suleiman Shah, Jugra, 42700 Banting, Kuala Langat, Selangor Darul Ehsan",
+      "website": "https://kkkualalangat.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-31202030",
+      "email": "contact_us@kkkla.edu.my"
+    },
+    {
+      "id": "my-kk-klang",
+      "name": "Kolej Komuniti Klang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "No. 2680, Persiaran Tengku Ampuan Rahimah, 41200 Klang, Selangor Darul Ehsan",
+      "website": "https://kkklang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-33732030"
+    },
+    {
+      "id": "my-kk-hulu-langat",
+      "name": "Kolej Komuniti Hulu Langat",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Jalan Prima Saujana 2/G, Taman Prima Saujana, 43000 Hulu Langat, Selangor Darul Ehsan",
+      "website": "https://kkhululangat.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-87370037 / 87370158"
+    },
+    {
+      "id": "my-kk-shah-alam",
+      "name": "Kolej Komuniti Shah Alam",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "d/a Politeknik Sultan Salahuddin Abdul Aziz Shah, Persiaran Usahawan, Seksyen U1, 40150 Shah Alam, Selangor",
+      "website": "https://kkshahalam.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-55114030 / 5030 / 6030",
+      "email": "kksa@kksa.edu.my"
+    },
+    {
+      "id": "my-kk-ampang",
+      "name": "Kolej Komuniti Ampang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Lot PT 3890, Medan Bukit Indah 4, Pusat Bandar Bukit Indah, 68000 Ampang, Selangor Darul Ehsan",
+      "website": "https://kkampang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "03-42800201"
+    },
+    {
+      "id": "my-kk-kelana-jaya",
+      "name": "Kolej Komuniti Kelana Jaya",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "No. 2 3, 3A, 5, 6 dan 7, Jalan PJS 5/28B, Petaling Jaya Comercial City, 46150 Petaling Jaya, Selangor Darul Ehsan",
+      "website": "https://kkkelanajaya.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ]
+    },
+    {
+      "id": "my-kk-kuala-langat-cawangan-sepang",
+      "name": "Kolej Komuniti Kuala Langat Cawangan Sepang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "selangor",
+      "city": null,
+      "address": "Wisma Aziz Dan Rahmah, Jalan Warisan Putra 1, Kampung Jenderam Hilir, 43800 Dengkil, Selangor",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-selangor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "03-87601484"
+    },
+    {
+      "id": "my-kk-jempol",
+      "name": "Kolej Komuniti Jempol",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "Taman Industri Mahsan, KM 5, Jalan Mahsan, 721000 Bahau, Negeri Sembilan Darul Khusus",
+      "website": "https://kkjempol.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-negeri-sembilan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Postcode \"721000\" appears as printed in the directory (6 digits); verify."
+      ],
+      "phone": "06-4540075",
+      "email": "admin@kkjns.edu.my"
+    },
+    {
+      "id": "my-kk-jelebu",
+      "name": "Kolej Komuniti Jelebu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "Jalan Seperi, 71600 Kuala Klawang, Negeri Sembilan Darul Khusus",
+      "website": "https://kkjelebu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-negeri-sembilan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-6138381",
+      "email": "admin@kkjel.edu.my"
+    },
+    {
+      "id": "my-kk-tampin",
+      "name": "Kolej Komuniti Tampin",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "No 99-100, Jalan Impian Nuri 3, Taman Impian Jaya, 73200 Gemencheh, Negeri Sembilan Darul Khusus",
+      "website": "https://kktampin.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-negeri-sembilan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-4316029"
+    },
+    {
+      "id": "my-kk-rembau",
+      "name": "Kolej Komuniti Rembau",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "Lot PT 2565-2579, Taman Pinggiran Pedas, 71400 Pedas, Negeri Sembilan Darul Khusus",
+      "website": "https://kkrembau.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-negeri-sembilan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-6858672"
+    },
+    {
+      "id": "my-kk-kuala-pilah",
+      "name": "Kolej Komuniti Kuala Pilah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "negeri-sembilan",
+      "city": null,
+      "address": "No 33 - 41, Jalan 5, Pusat Komersial Melang, 72000 Kuala Pilah, Negeri Sembilan Darul Khusus",
+      "website": "https://kkkualapilah.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-negeri-sembilan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-4812545"
+    },
+    {
+      "id": "my-kk-masjid-tanah",
+      "name": "Kolej Komuniti Masjid Tanah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "melaka",
+      "city": null,
+      "address": "Paya Rumput, 78300 Masjid Tanah, Melaka",
+      "website": "https://kkmasjidtanah.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-melaka/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-3843703"
+    },
+    {
+      "id": "my-kk-tangga-batu",
+      "name": "Kolej Komuniti Tangga Batu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "melaka",
+      "city": null,
+      "address": "Lot 423, No. 11, Jalan SS1, Taman Sayang Selasih, Kawasan Bandar Klebang, 75200 Melaka",
+      "website": "https://kktanggabatu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-melaka/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-3152952"
+    },
+    {
+      "id": "my-kk-selandar",
+      "name": "Kolej Komuniti Selandar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "melaka",
+      "city": null,
+      "address": "Jalan Batang Melaka, 77500 Selandar, Melaka",
+      "website": "https://kkselandar.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-melaka/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-5253122/5253155"
+    },
+    {
+      "id": "my-kk-bukit-beruang",
+      "name": "Kolej Komuniti Bukit Beruang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "melaka",
+      "city": null,
+      "address": "No. 23, Jalan BBI 1, Taman Bukit Beruang Indah, Bukit Beruang, 75450 Melaka",
+      "website": "https://kkbukitberuang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-melaka/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-2332770 / 06-2332805",
+      "email": "admin@kkbm.edu.my"
+    },
+    {
+      "id": "my-kk-kota-melaka",
+      "name": "Kolej Komuniti Kota Melaka",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "melaka",
+      "city": null,
+      "address": "No. 5, Kompleks Kesidang, Jalan Tun Perak, Bacang, 75300 Melaka",
+      "website": "https://kkotamelaka.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-melaka/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-3361220"
+    },
+    {
+      "id": "my-kk-jasin",
+      "name": "Kolej Komuniti Jasin",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "melaka",
+      "city": null,
+      "address": "Km 24, Taman IKS Merlimau, Jalan Muar, 77300 Merlimau, Melaka",
+      "website": "https://kkjasin.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-melaka/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-2631616",
+      "email": "kkjasin@kkjs.edu.my"
+    },
+    {
+      "id": "my-kk-ledang",
+      "name": "Kolej Komuniti Ledang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Km 5, Jalan Payamas, 84900 Tangkak, Johor Darul Takzim",
+      "website": "https://kkledang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-9789295/06-9789834",
+      "email": "admin.kklj@kklej.edu.my"
+    },
+    {
+      "id": "my-kk-pagoh",
+      "name": "Kolej Komuniti Pagoh",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "No. 1,2,3,5,6, Jalan Pagoh Jaya 1/5, Taman Pagoh Jaya, 84500 Muar, Johor Darul Takzim",
+      "website": "https://kkpagoh.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-9736001"
+    },
+    {
+      "id": "my-kk-muar",
+      "name": "Kolej Komuniti Muar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "No. 27-39, Pusat Perniagaan Sulaiman, Jalan Sulaiman, 84000 Muar, Johor Darul Takzim",
+      "website": "https://kkmuar.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "06-9533966"
+    },
+    {
+      "id": "my-kk-segamat",
+      "name": "Kolej Komuniti Segamat",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "No. 24-34 Jln. Putra 1/1, Bandar Putra, 85000 Segamat, Johor Darul Takzim",
+      "website": "https://kksegamat.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-9431633",
+      "email": "admin@kkseg.edu.my"
+    },
+    {
+      "id": "my-kk-segamat-2",
+      "name": "Kolej Komuniti Segamat 2",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Km 4, Jalan Jementah, 85100 Batu Anam, Segamat, Johor Darul Takzim",
+      "website": "https://kksegamat2.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-9498227",
+      "email": "admin@kksegamat2.edu.my"
+    },
+    {
+      "id": "my-kk-bandar-penawar",
+      "name": "Kolej Komuniti Bandar Penawar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Jalan Ungku Abdul Aziz, Bandar Penawar, 81907 Kota Tinggi, Johor Darul Takzim",
+      "website": "https://kkbandarpenawar.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-8225800",
+      "email": "admin@kkbpenawar.edu.my"
+    },
+    {
+      "id": "my-kk-bandar-tenggara",
+      "name": "Kolej Komuniti Bandar Tenggara",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "65-67 Jalan Anggerik 1/1, Taman Anggerik Tenggara, 81440 Bandar Tenggara, Johor Darul Takzim",
+      "website": "https://kkbandartenggara.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-8961361"
+    },
+    {
+      "id": "my-kk-pasir-gudang",
+      "name": "Kolej Komuniti Pasir Gudang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "No. 61, Jalan Kijang, Taman Scientex, 81700 Pasir Gudang, Johor Darul Takzim",
+      "website": "https://kkpasirgudang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-2543150 / 2525626 / 5316",
+      "email": "admin@kkpg.edu.my"
+    },
+    {
+      "id": "my-kk-tanjung-piai",
+      "name": "Kolej Komuniti Tanjung Piai",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "No 45-47, Jalan Delima, Pusat Perdagangan Pantai, 82000 Pontian, Johor Darul Takzim",
+      "website": "https://kktanjungpiai.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-6869600",
+      "email": "admin@kktanjungpiai.edu.my"
+    },
+    {
+      "id": "my-kk-kota-tinggi",
+      "name": "Kolej Komuniti Kota Tinggi",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Lot 549, No. 1A, Jalan Abdullah, 81900 Kota Tinggi, Johor Darul Takzim",
+      "website": "https://kkkotatinggi.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-8821434",
+      "email": "kkckt@kkkotatinggi.edu.my"
+    },
+    {
+      "id": "my-kk-batu-pahat",
+      "name": "Kolej Komuniti Batu Pahat",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Jalan EH1, Evergreen Height, 83000 Batu Pahat, Johor Darul Takzim",
+      "website": "https://kkbatupahat.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-4284403/4284410"
+    },
+    {
+      "id": "my-kk-kluang",
+      "name": "Kolej Komuniti Kluang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Jalan Tujuh Taman Delima, 86000 Kluang, Johor Darul Takzim",
+      "website": "https://kkkluang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-7733505"
+    },
+    {
+      "id": "my-kk-bandar-penawar-cawangan-gelang-patah",
+      "name": "Kolej Komuniti Bandar Penawar Cawangan Gelang Patah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "1 15, Jalan Bayu 1/2, Nusajaya Industrial Park 2, 79250 Nusajaya, Johor",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "07-596 4159"
+    },
+    {
+      "id": "my-kk-simpang-renggam",
+      "name": "Kolej Komuniti Simpang Renggam",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "johor",
+      "city": null,
+      "address": "Jalan Tujuh Taman Delima, 86000 Kluang, Johor Darul Takzim",
+      "website": "https://kksimpangrenggam.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-johor/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "07-7733505"
+    },
+    {
+      "id": "my-kk-rompin",
+      "name": "Kolej Komuniti Rompin",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "km 5, Jalan Rompin Pekan, 26800 Kuala Rompin, Pahang Darul Makmur",
+      "website": "https://kkrompin.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-4140333 / 4140356",
+      "email": "admin@kkrompin.edu.my"
+    },
+    {
+      "id": "my-kk-bentong",
+      "name": "Kolej Komuniti Bentong",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "km 6, Karak Setia, 26600 Karak, Pahang Darul Makmur",
+      "website": "https://kkbentong.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-2319460/63/64",
+      "email": "admin@kkben.edu.my"
+    },
+    {
+      "id": "my-kk-raub",
+      "name": "Kolej Komuniti Raub",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "Lot 11-17, Taman Amalina Lestari, Simpang Kallang, 27600 Raub, Pahang Darul Makmur",
+      "website": "https://kkraub.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-3557077",
+      "email": "admin@kkraub.edu.my"
+    },
+    {
+      "id": "my-kk-temerloh",
+      "name": "Kolej Komuniti Temerloh",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "By Pass, Batu 2, Jalan Temerloh, Kg. Chatin Ulu, 28400 Temerloh, Pahang Darul Makmur",
+      "website": "https://kktemerloh.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-2701552",
+      "email": "kkmb@kkmen.edu.my"
+    },
+    {
+      "id": "my-kk-lipis",
+      "name": "Kolej Komuniti Lipis",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "Aras Bawah Bangunan UMNO Bahagian Lipis, Jln Bukit Bius, 27200 Kuala Lipis, Pahang Darul Makmur",
+      "website": "https://kklipis.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-3101380/3101381",
+      "email": "admin@kklipis.edu.my"
+    },
+    {
+      "id": "my-kk-bera",
+      "name": "Kolej Komuniti Bera",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "No.1, Jalan Bera Jaya 2, Taman Bera Jaya, 28300 Triang, Pahang Darul Makmur",
+      "website": "https://kkbera.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-2502530",
+      "email": "kkcawbera@kkbera.edu.my"
+    },
+    {
+      "id": "my-kk-kuantan",
+      "name": "Kolej Komuniti Kuantan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "B 24, Jalan IM 3/13 Bandar Indera Mahkota, 25200 Kuantan, Pahang Darul Makmur",
+      "website": "https://kkkuantan.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-5721313",
+      "email": "kkkuantan@kkkua.edu.my"
+    },
+    {
+      "id": "my-kk-paya-besar",
+      "name": "Kolej Komuniti Paya Besar",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "26300 Gambang, Pahang Darul Makmur",
+      "website": "https://kkpayabesar.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-5498811"
+    },
+    {
+      "id": "my-kk-pekan",
+      "name": "Kolej Komuniti Pekan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "Lot 1032, Jalan Pekan-Kuantan, Peramu Jaya, 26600 Pekan, Pahang Darul Makmur",
+      "website": "https://kkpekan.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-4264000"
+    },
+    {
+      "id": "my-kk-jerantut",
+      "name": "Kolej Komuniti Jerantut",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "B 24, Jalan IM 3/13 Bandar Indera Mahkota, 25200 Kuantan, Pahang Darul Makmur",
+      "website": "https://kkjerantut.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-2662945",
+      "email": "admin@kkjerantut.edu.my"
+    },
+    {
+      "id": "my-kk-paya-besar-cawangan-maran",
+      "name": "Kolej Komuniti Paya Besar Cawangan Maran",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "pahang",
+      "city": null,
+      "address": "Lot 29-35, Jalan Dagangan 2/2, Blok Perdagangan Maran 2, 26500 Maran, Pahang",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-pahang/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "09-477 1205"
+    },
+    {
+      "id": "my-kk-kuala-terengganu",
+      "name": "Kolej Komuniti Kuala Terengganu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "terengganu",
+      "city": null,
+      "address": "Jalan Tengku Ampuan Mariam, 20200 Kuala Terengganu, Terengganu Darul Iman",
+      "website": "https://kkkualaterengganu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-terengganu/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-6204200",
+      "email": "kkganu@kkktu.edu.my"
+    },
+    {
+      "id": "my-kk-kemaman",
+      "name": "Kolej Komuniti Kemaman",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "terengganu",
+      "city": null,
+      "address": "K148E, Bangunan Majlis Perbandaran, Kemaman, Kijal, Terengganu Darul Iman",
+      "website": "https://kkkemaman.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-terengganu/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-8599330"
+    },
+    {
+      "id": "my-kk-besut",
+      "name": "Kolej Komuniti Besut",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "terengganu",
+      "city": null,
+      "address": "Tingkat 2, Bangunan Baitul Ehsan, Jalan Besar, 22000 Jerteh, Terengganu",
+      "website": "https://kkbesut.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-terengganu/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-697 2080"
+    },
+    {
+      "id": "my-kk-kuala-terengganu-cawangan-hulu-terengganu",
+      "name": "Kolej Komuniti Kuala Terengganu Cawangan Hulu Terengganu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "terengganu",
+      "city": null,
+      "address": "No.25, 26, and 27, Blok C, Perkedaian Pekan Ajil, 21800 Ajil, Terengganu",
+      "website": "https://kkhuluterengganu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-terengganu/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "09-620 4200"
+    },
+    {
+      "id": "my-kk-kuala-terengganu-cawangan-kuala-nerus",
+      "name": "Kolej Komuniti Kuala Terengganu Cawangan Kuala Nerus",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "terengganu",
+      "city": null,
+      "address": "Jalan Tengku Mohamad, 21200 Kuala Terengganu, Terengganu",
+      "website": "https://kkkualanerus.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-terengganu/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "09-620 4200"
+    },
+    {
+      "id": "my-kk-kuala-terengganu-cawangan-setiu",
+      "name": "Kolej Komuniti Kuala Terengganu Cawangan Setiu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "terengganu",
+      "city": null,
+      "address": "Bangunan Wisma Sri Langkap, 21500, Terengganu",
+      "website": "https://kksetiu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-terengganu/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "09-657 2000"
+    },
+    {
+      "id": "my-kk-pasir-mas",
+      "name": "Kolej Komuniti Pasir Mas",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kelantan",
+      "city": null,
+      "address": "Lot PT283, Kg. Pengkalan Batu, Jalan Pasir Pekan, 17000 Pasir Mas, Kelantan Darul Naim",
+      "website": "https://kkpasirmas.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kelantan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-7185911"
+    },
+    {
+      "id": "my-kk-jeli",
+      "name": "Kolej Komuniti Jeli",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kelantan",
+      "city": null,
+      "address": "D/A Kolej Komuniti Cawangan Tanah Merah, Lot PT10505, Simpang 3 Bechah Laut, Jalan Jedok, 17500 Tanah Merah, Kelantan",
+      "website": "https://kkjeli.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kelantan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-9583800"
+    },
+    {
+      "id": "my-kk-kok-lanas",
+      "name": "Kolej Komuniti Kok Lanas",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kelantan",
+      "city": null,
+      "address": "Kok Lanas, 16450 Ketereh, Kelantan Darul Naim",
+      "website": "https://kkkoklanas.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kelantan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "09-7880400/402",
+      "email": "admin@kklk.edu.my"
+    },
+    {
+      "id": "my-kk-pasir-mas-cawangan-rantau-panjang",
+      "name": "Kolej Komuniti Pasir Mas Cawangan Rantau Panjang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kelantan",
+      "city": null,
+      "address": "PT 3113 & 3114, Kampung Putat Tujoh, 17200 Pasir Mas, Kelantan",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kelantan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "09-795 0130"
+    },
+    {
+      "id": "my-kk-jeli-cawangan-tanah-merah",
+      "name": "Kolej Komuniti Jeli Cawangan Tanah Merah",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "kelantan",
+      "city": null,
+      "address": "PT 10505, Simpang 3 Jalan Jedok, Bechah Laut, 17500 Tanah Merah, Kelantan",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-kelantan/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "09-9583800"
+    },
+    {
+      "id": "my-kk-kuching",
+      "name": "Kolej Komuniti Kuching",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "Lot 3563, Sego Centre, Jalan Sultan Tengah, Petra Jaya, 93050 Kuching, Sarawak",
+      "website": "https://kkkuching.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "082-313322 / 21 / 23"
+    },
+    {
+      "id": "my-kk-mas-gading",
+      "name": "Kolej Komuniti Mas Gading",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "Lot 742-750, Of Parent, Lot 726, Bau Town District, 94000 Bau, Sarawak",
+      "website": "https://kkmasgading.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "082-763730"
+    },
+    {
+      "id": "my-kk-miri",
+      "name": "Kolej Komuniti Miri",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "Lot 5600, Jalan Permy Jaya, Pusat Bandar Permy Jaya, 98000 Miri, Sarawak",
+      "website": "https://kkmiri.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "085-653545"
+    },
+    {
+      "id": "my-kk-betong",
+      "name": "Kolej Komuniti Betong",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "Lot 2025 - 2027, Blok 9 Batu Land District (Fasa 2), Bandar Baru Betong, Peti Surat 2059, Pejabat Pos Betong, 95700 Betong, Sarawak",
+      "website": "https://kkbetong.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "083-471830",
+      "email": "kkcb@kkbetong.edu.my"
+    },
+    {
+      "id": "my-kk-santubong",
+      "name": "Kolej Komuniti Santubong",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "Peti Surat (P) 201, Jalan Tun Abdul Razak, 93457 Kuching, Sarawak",
+      "website": "https://kksantubong.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "082-43269"
+    },
+    {
+      "id": "my-kk-sarikei",
+      "name": "Kolej Komuniti Sarikei",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "No. 7&8, Lot 249, Blok 36, Jalan Central, 96100 Sarikei, Sarawak",
+      "website": "https://kksarikei.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ]
+    },
+    {
+      "id": "my-kk-sarikei-cawangan-sibu",
+      "name": "Kolej Komuniti Sarikei Cawangan Sibu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sarawak",
+      "city": null,
+      "address": "Lot 2577-2580, Campus Park, 11F, Jln Wawasan, 96000 Sibu, Sarawak",
+      "website": null,
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sarawak/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised.",
+        "Branch (cawangan) listed separately in the directory."
+      ],
+      "phone": "084-231590"
+    },
+    {
+      "id": "my-kk-tawau",
+      "name": "Kolej Komuniti Tawau",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "Batu 4 Jalan Apas, Perdana Square Commercial Centre, Peti Surat 61607, 91000 Tawau",
+      "website": "https://kktawau.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "089-913400",
+      "email": "admin@kktaw.edu.my"
+    },
+    {
+      "id": "my-kk-semporna",
+      "name": "Kolej Komuniti Semporna",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "Lot 2-6, Bandar Baru Semporna 2, Jalan Hospital, Peti Surat 402, 91308 Semporna, Sabah",
+      "website": "https://kksemporna.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "089-782300"
+    },
+    {
+      "id": "my-kk-lahad-datu",
+      "name": "Kolej Komuniti Lahad Datu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "MDLD 7211, Lot 246-256, Bandar Sri Perdana, Jalan Silam, 91110 Lahad Datu, Sabah",
+      "website": "https://kklahaddatu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "089-863021"
+    },
+    {
+      "id": "my-kk-sandakan",
+      "name": "Kolej Komuniti Sandakan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "Blok B4-B5, Bandar Labuk Jaya, Mile 7, Labuk Road, 90000 Sandakan, Sabah",
+      "website": "https://kksandakan.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "089-226370"
+    },
+    {
+      "id": "my-kk-tambunan",
+      "name": "Kolej Komuniti Tambunan",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "D/A Tambunan Village Resort Centre & Resort Kolam Tandarason, Tambunan, Sabah",
+      "website": "https://kktambunan.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "087-771633"
+    },
+    {
+      "id": "my-kk-beaufort",
+      "name": "Kolej Komuniti Beaufort",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "Jalan Melalugus, 89807 Beaufort, Sabah",
+      "website": "https://kkbeaufort.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "087-212528 / 29"
+    },
+    {
+      "id": "my-kk-penampang",
+      "name": "Kolej Komuniti Penampang",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "Lot 5-8, Blok B Wisma Malakun, Jalan Ramayah-Putatan, 89500 Penampang, Sabah",
+      "website": "https://kkpenampang.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "email",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "email",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "088-760951",
+      "email": "admin@kkpenampang.edu.my"
+    },
+    {
+      "id": "my-kk-kota-marudu",
+      "name": "Kolej Komuniti Kota Marudu",
+      "abbr": null,
+      "names_alt": [],
+      "category": "community_college",
+      "status": "active",
+      "state": "sabah",
+      "city": null,
+      "address": "Blok B1,2, Blok C 1-6, Jaya Industrial Centre, Kota Marudu, Sabah",
+      "website": "https://kkkotamarudu.mypolycc.edu.my",
+      "verified_fields": [
+        "name",
+        "category",
+        "status",
+        "state",
+        "address",
+        "phone",
+        "website"
+      ],
+      "unverified_fields": [],
+      "sources": [
+        {
+          "id": "jppkk",
+          "url": "https://mypolycc.edu.my/v2/kolej-komuniti-sabah/",
+          "title": "JPPKK official community college directory (mypolycc.edu.my), state page",
+          "publisher": "Jabatan Pendidikan Politeknik dan Kolej Komuniti",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "name",
+            "category",
+            "status",
+            "state",
+            "address",
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "last_verified": "2026-12-15",
+      "notes": [
+        "Address transcribed from the JPPKK directory with punctuation normalised."
+      ],
+      "phone": "088-663693"
+    }
+  ]
+}
