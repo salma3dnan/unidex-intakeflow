@@ -51,3 +51,19 @@ def test_database_url_normalisation_tolerates_pasted_snippets():
     for raw in ('postgresql://u:p@h/db?sslmode=require', " psql 'postgresql://u:p@h/db?sslmode=require' ", '"postgres://u:p@h/db?sslmode=require"\n'):
         assert n(raw) == want
     assert n('sqlite:///x.db') == 'sqlite:///x.db'
+
+
+def test_staging_is_not_indexable(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+    from conftest import migrate_test_sqlite
+    from intakeflow.main import create_app
+    monkeypatch.setenv('STAGING_NOTICE', 'true')
+    url = f'sqlite:///{tmp_path}/s.db'; migrate_test_sqlite(url)
+    c = TestClient(create_app(url, seed_demo=True))
+    assert c.get('/robots.txt').text == 'User-agent: *\nDisallow: /\n'
+    assert c.get('/').headers['x-robots-tag'] == 'noindex, nofollow'
+
+
+def test_sitemap_excludes_private_pages(client):
+    body = client.get('/sitemap.xml').text
+    assert '/programmes<' in body and all(p + '<' not in body for p in ('/setup', '/reset-password', '/verify-email', '/saved', '/privacy'))

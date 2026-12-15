@@ -242,6 +242,12 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
     install_security_middleware(app,settings)
     if settings.allowed_hosts:
         app.add_middleware(TrustedHostMiddleware,allowed_hosts=list(settings.allowed_hosts)+['localhost','127.0.0.1','testserver'])
+    if settings.staging_notice:
+        @app.middleware('http')
+        async def staging_noindex(request,call_next):
+            response=await call_next(request)
+            response.headers['X-Robots-Tag']='noindex, nofollow'
+            return response
 
     @app.get('/api/health')
     def health():
@@ -720,14 +726,17 @@ def create_app(database_url:str|None=None, seed_demo:bool|None=None):
     @app.get('/robots.txt',include_in_schema=False)
     def robots(request:Request):
         base=settings.public_base_url or str(request.base_url).rstrip('/')
-        return PlainTextResponse(f'User-agent: *\nDisallow: /api/\nDisallow: /staff\nDisallow: /student\nDisallow: /login\nDisallow: /register\nSitemap: {base}/sitemap.xml\n')
+        if settings.staging_notice:  # staging and demo hosts must never be indexed
+            return PlainTextResponse('User-agent: *\nDisallow: /\n')
+        return PlainTextResponse(f'User-agent: *\nDisallow: /api/\nDisallow: /staff\nDisallow: /student\nDisallow: /login\nDisallow: /register\nDisallow: /setup\nDisallow: /verify-email\nDisallow: /reset-password\nDisallow: /saved\nSitemap: {base}/sitemap.xml\n')
 
     @app.get('/sitemap.xml',include_in_schema=False)
     def sitemap(request:Request):
         from . import catalog as _catalog
         base=settings.public_base_url or str(request.base_url).rstrip('/')
         urls=['/',*PAGES.keys()]+[f"/universities/{i['slug']}" for i in _catalog.load()['institutions']]
-        body=''.join(f'<url><loc>{base}{u}</loc></url>' for u in urls if u!='/privacy')
+        private={'/privacy','/setup','/verify-email','/reset-password','/saved'}
+        body=''.join(f'<url><loc>{base}{u}</loc></url>' for u in urls if u not in private)
         return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>',media_type='application/xml')
 
     @app.get('/staff/publication-preview')
