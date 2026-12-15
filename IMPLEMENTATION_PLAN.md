@@ -4,7 +4,7 @@ Order follows the owner's brief (2026-12-15). Status: [x] done, [~] in progress,
 
 1. [x] Audit and baseline (M10 audited; 119 tests; backup bundle; branch `upgrade/m11`).
 2. [~] Research pipeline: official reference lists, validator, coverage report, resumable checkpoint (`data/research/progress.json`).
-3. [~] Institutions: public universities (20) and polytechnics (36) listed; verify websites/states; community colleges (106) next.
+3. [~] Institutions: public universities (20), polytechnics (36) and community colleges (104 of 106) recorded with official sources; 8 university states still to confirm.
 4. [!] Private universities, university colleges, branch campuses, private colleges: blocked on the JPT register PDF (owner download).
 5. [ ] Programmes per institution from official programme pages and the MQR (MQA register), with fees/intakes only where officially published.
 6. [ ] Database: relational tables for institutions, campuses, programmes, fees, intakes, requirements, accreditation, sources, verification history, pending updates; idempotent import from `data/research`.
