@@ -14,7 +14,7 @@
       "address": "G-05, Medini 7, Jalan Medini Sentral, 5, Bandar Medini Iskandar Malaysia, 79250 Iskandar Puteri, Johor",
       "website": "https://www.raffles-university.edu.my",
       "phone": "07-5352515",
-      "email": "[personal email removed]",
+      "email": "enquiry@raffles-university.edu.my",
       "registration": {
         "start": "2021-10-31",
         "end": "2026-10-30",
@@ -272,7 +272,7 @@
       "address": "No.1, Persiaran MIU, 71800 Nilai, Negeri Sembilan",
       "website": null,
       "phone": "06-7989200 / 06-7989203 / 016-6029942",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-10-20",
         "end": "2030-10-19",
@@ -293,7 +293,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -312,8 +311,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 1"
         },
@@ -353,7 +351,7 @@
       "address": "Persiaran Perdana BBN, Putra Nilai, Bandar Baru Nilai, 71800 Nilai, Negeri Sembilan",
       "website": "https://www.newinti.edu.my",
       "phone": "06-7982000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-05-27",
         "end": "2030-05-26",
@@ -374,7 +372,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -395,8 +392,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 2"
         },
@@ -517,7 +513,7 @@
       "address": "Lot PT 17010, Persiaran Seriemas, Kota Seriemas, 71800 Nilai, Negeri, Sembilan",
       "website": null,
       "phone": "06-726 9129",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-06-06",
         "end": "2031-06-05",
@@ -539,7 +535,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -559,8 +554,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 3, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 4"
         },
@@ -598,7 +592,7 @@
       "address": "Persiaran Timur 1, Bandar Enstek, 71760 Nilai, Negeri Sembilan",
       "website": null,
       "phone": "06-733 2800",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-02-21",
         "end": "2029-02-20",
@@ -616,7 +610,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [
@@ -637,8 +630,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 4, section UNIVERSITI SWASTA - NEGERI SEMBILAN, Bil. 5"
         },
@@ -755,7 +747,7 @@
       "address": "No.1, IOI Business Park, Persiaran, Puchong Jaya Selatan, 47100, Puchong, Selangor",
       "website": null,
       "phone": "03-80706590",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-08-01",
         "end": "2027-07-31",
@@ -775,7 +767,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -795,8 +786,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 4, section UNIVERSITI SWASTA - SELANGOR, Bil. 2"
         },
@@ -834,7 +824,7 @@
       "address": "Menara City U, No. 8, Jalan 51A/223, 46100 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-79491600",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-11-08",
         "end": "2031-11-07",
@@ -854,8 +844,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -873,8 +862,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 4, section UNIVERSITI SWASTA - SELANGOR, Bil. 3"
         }
@@ -1488,7 +1476,7 @@
       "address": "Jalan SP2, Bandar Saujana Putra, 42610 Jenjarom Kuala Langat, Selangor",
       "website": null,
       "phone": "03-5102 2000 (",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-02-18",
         "end": "2028-02-17",
@@ -1507,8 +1495,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1527,8 +1514,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 8, section UNIVERSITI SWASTA - SELANGOR, Bil. 12"
         }
@@ -1550,7 +1536,7 @@
       "address": "Jalan Multimedia, 63100 Cyberjaya, Selangor",
       "website": null,
       "phone": "03-83125011/ 03-83125145/ 03-83125038",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-12-06",
         "end": "2029-12-05",
@@ -1570,8 +1556,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -1591,8 +1576,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 8, section UNIVERSITI SWASTA - SELANGOR, Bil. 13"
         }
@@ -1698,7 +1682,7 @@
       "address": "Jln. Timur Tambahan, 45600 Bestari, Jaya, Selangor",
       "website": "https://www.unisel.edu.my",
       "phone": "03-3280 5004",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-03-01",
         "end": "2027-02-28",
@@ -1720,8 +1704,7 @@
         "abbr",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1741,8 +1724,7 @@
             "abbr",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 9, section UNIVERSITI SWASTA - SELANGOR, Bil. 15"
         }
@@ -1843,7 +1825,7 @@
       "address": "Inovasi 1, Jalan Teknokrat, Off Jalan APEC, 63000 Cyberjaya, Selangor",
       "website": null,
       "phone": "03-8317 8994 / 03-8317 8832 / 03-8317 863",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-04-12",
         "end": "2027-04-11",
@@ -1863,7 +1845,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -1883,8 +1864,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 10, section UNIVERSITI SWASTA - SELANGOR, Bil. 17"
         },
@@ -1924,7 +1904,7 @@
       "address": "Jalan IKRAM-UNITEN, 43000 Kajang, Selangor",
       "website": "https://www.uniten.edu.my",
       "phone": "03-89212020 / 03",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-12-15",
         "end": "2029-12-14",
@@ -1946,8 +1926,7 @@
         "names_alt",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1967,8 +1946,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 10, section UNIVERSITI SWASTA - SELANGOR, Bil. 18"
         }
@@ -2078,7 +2056,7 @@
       "address": "Aras 1 & 2, Block 2, VSQ@PJ City, Centre, Jalan Utara, Seksyen 14, 46200, Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-3310 1882 / 012-857 0919 / 011-1018 09",
-      "email": "[personal email removed]",
+      "email": "registraroffice@unimy.edu.my",
       "registration": {
         "start": "2023-07-05",
         "end": "2028-07-04",
@@ -2140,7 +2118,7 @@
       "address": "Persiaran Bestari, Cyber 11, 63000 Cyberjaya, Selangor",
       "website": null,
       "phone": "03-8313 7000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-10-21",
         "end": "2029-10-20",
@@ -2161,7 +2139,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -2180,8 +2157,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 11, section UNIVERSITI SWASTA - SELANGOR, Bil. 21"
         },
@@ -2300,7 +2276,7 @@
       "address": "Bandar Seri Putra, 43000 Bangi, Selangor",
       "website": null,
       "phone": "03-8911 7000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-07-20",
         "end": "2028-07-19",
@@ -2322,7 +2298,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -2342,8 +2317,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 12, section UNIVERSITI SWASTA - SELANGOR, Bil. 23"
         },
@@ -2441,7 +2415,7 @@
       "address": "Persiaran Cakerawala, Seksyen U4, 40150 Shah Alam, Selangor",
       "website": null,
       "phone": "03-27162000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2021-11-22",
         "end": "2026-11-21",
@@ -2460,8 +2434,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -2480,8 +2453,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 12, section UNIVERSITI SWASTA - SELANGOR, Bil. 25"
         }
@@ -2582,7 +2554,7 @@
       "address": "Blok A (Aras 3 - 8), Blok B (Aras B, 3 & 5 - 8), Blok D, Blok E (Aras 3 - 6 & 8 - 10), Blok J1 & J2, Spine, No. 11, Jalan Teknologi 5, Taman Teknologi, Malaysia, Bukit Jalil, 57000 Wilayah, Persekutuan Kuala Lumpur",
       "website": "https://www.apu.edu.my",
       "phone": "03-8996 1000 / 03-8992 5236 / 03-8992 523",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-07-06",
         "end": "2027-07-05",
@@ -2603,8 +2575,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2623,8 +2594,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 13, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 2"
         }
@@ -2943,7 +2913,7 @@
       "address": "Aras 2, 4, 5 dan 7, No. 44, Jalan, Utusan (Jalan 6), Off Jalan Chan Sow, Lin, 55200 Wilayah Persekutuan, Kuala Lumpur",
       "website": null,
       "phone": "03-2730 5015",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-02-17",
         "end": "2031-02-16",
@@ -2961,8 +2931,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2980,8 +2949,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 15, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 7"
         }
@@ -3211,7 +3179,7 @@
       "address": "195 A, Jalan Tun Razak, 50400 Kuala Lumpur",
       "website": "https://unirazak.edu.my",
       "phone": "03-2730 7000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-12-22",
         "end": "2028-12-21",
@@ -3232,7 +3200,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3253,8 +3220,7 @@
             "abbr",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 20, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 10"
         },
@@ -3292,7 +3258,7 @@
       "address": "No.1, Jalan Menara Gading, UCSI Heights, Cheras, 56000 Kuala Lumpur, Universiti UCSI Kampus Bandar, Springhill (UCSI University Bandar, Springhill Campus), Lot 8317, Bandar Springhill, Mukim Jimah, 71010 Port Dickson, Negeri Sembilan",
       "website": null,
       "phone": "03-91018880",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-10-07",
         "end": "2028-10-06",
@@ -3311,7 +3277,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3330,8 +3295,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 20, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 11"
         },
@@ -3371,7 +3335,7 @@
       "address": "Chancellery Office, 5-5-7 Tingkat 5, Prima Peninsular, Jalan Setiawangsa 11, Taman, Setiawangsa, 54200 Kuala Lumpur",
       "website": null,
       "phone": "03-42524576",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-09-02",
         "end": "2027-09-01",
@@ -3395,7 +3359,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3415,8 +3378,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 20, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 12"
         },
@@ -3454,7 +3416,7 @@
       "address": "Jalan Genting Kelang, Setapak, 53300 Kuala Lumpur",
       "website": null,
       "phone": "03-41450100/123",
-      "email": "[personal email removed]",
+      "email": "registry@tarc.edu.my",
       "registration": {
         "start": "2022-11-07",
         "end": "2027-11-06",
@@ -3536,7 +3498,7 @@
       "address": "Jalan 6/91,Taman Shamelin Perkasa, 56100 Cheras, Kuala Lumpur",
       "website": null,
       "phone": "03-92069700",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-06",
         "end": "2028-01-05",
@@ -3556,7 +3518,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3576,8 +3537,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 23, section UNIVERSITI SWASTA - KUALA LUMPUR, Bil. 14"
         },
@@ -3615,7 +3575,7 @@
       "address": "Lot 10-01 A, Level 10, Menara HLX, No.3 Jalan Kia Peng, 50450 Kuala, Lumpur",
       "website": null,
       "phone": "03-26392488",
-      "email": "[personal email removed]",
+      "email": "registrar.g@globalnxt.edu.my",
       "registration": {
         "start": "2022-08-16",
         "end": "2027-08-15",
@@ -3758,7 +3718,7 @@
       "address": "Lot 3449, Kuala Ketil, 09300 Baling, Kedah",
       "website": "https://www.unishams.edu.my",
       "phone": "04-499 1000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-02-05",
         "end": "2028-02-04",
@@ -3780,7 +3740,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3800,8 +3759,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 24, section UNIVERSITI SWASTA - KEDAH, Bil. 1"
         },
@@ -3841,7 +3799,7 @@
       "address": "Batu 3 ½, Bukit Air Nasi, Jalan, Bedong-Semeling, 08100 Bedong, Kedah",
       "website": null,
       "phone": "04-429 8000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-09-05",
         "end": "2029-09-04",
@@ -3861,7 +3819,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3881,8 +3838,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 24, section UNIVERSITI SWASTA - KEDAH, Bil. 2"
         },
@@ -4080,7 +4036,7 @@
       "address": "32610 Seri Iskandar, Perak",
       "website": null,
       "phone": "05-3688367/ 05-3688345",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-03-28",
         "end": "2030-03-27",
@@ -4100,7 +4056,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -4120,8 +4075,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 25, section UNIVERSITI SWASTA - PERAK, Bil. 2"
         },
@@ -4159,7 +4113,7 @@
       "address": "No. 227, Plaza Teh Teng Seng &, No. 122, Jalan Raja Permaisuri, Bainun & No. 122, Jalan Haji Eusuff, Housing Trust, 30250 Ipoh, Perak",
       "website": null,
       "phone": "05-2490500",
-      "email": "[personal email removed]",
+      "email": "registrar.office@qiu.edu.my",
       "registration": {
         "start": "2025-03-10",
         "end": "2030-03-09",
@@ -4302,7 +4256,7 @@
       "address": "Kompleks Unicity Perlis, Lot Aras G-3, Blok S1, Kompleks Desa Siswa, 02100 Padang Besar, Perlis",
       "website": "https://umam.edu.my",
       "phone": "04-9462472",
-      "email": "[personal email removed]",
+      "email": "info@umam.edu.my",
       "registration": {
         "start": "2023-11-02",
         "end": "2028-11-01",
@@ -4383,7 +4337,7 @@
       "address": "Lot 2-11 dan Lot 18-27, Rumah Kedai, Dua Tingkat, Taman Seberang Jaya, Fasa 3, 02000 Kuala Perlis, Perlis",
       "website": null,
       "phone": "04-9851150",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-11-15",
         "end": "2029-11-14",
@@ -4404,7 +4358,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -4423,8 +4376,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 27, section UNIVERSITI SWASTA - PERLIS, Bil. 2"
         },
@@ -4545,7 +4497,7 @@
       "address": "Kompleks Automotif DRB-HICOM, Pekan, Lot 1449, PT 2204, Kawasan, Perindustrian Peramu Jaya, 26607, Pekan, Pahang",
       "website": null,
       "phone": "09-424 2400",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-10-20",
         "end": "2030-10-19",
@@ -4564,7 +4516,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -4583,8 +4534,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 28, section UNIVERSITI SWASTA - PAHANG, Bil. 1"
         },
@@ -4624,7 +4574,7 @@
       "address": "KM 8, Jalan Gambang, 25150, Kuantan, Pahang",
       "website": null,
       "phone": "09-553 5555",
-      "email": "[personal email removed]",
+      "email": "pro@unipsas.edu.my",
       "registration": {
         "start": "2026-09-30",
         "end": "2031-09-29",
@@ -4908,7 +4858,7 @@
       "address": "Tingkat 1 dan 3, Lot 2976, Blok 7, Muara Tebas Land District, Sejingkat, 93450 Kuching, Sarawak",
       "website": null,
       "phone": "082-596965",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-10-13",
         "end": "2028-10-12",
@@ -4926,8 +4876,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -4947,8 +4896,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 30, section UNIVERSITI SWASTA - SARAWAK, Bil. 2"
         }

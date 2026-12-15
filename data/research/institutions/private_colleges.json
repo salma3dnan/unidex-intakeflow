@@ -14,7 +14,7 @@
       "address": "No. 2E/F/G, Jalan Giam, Off Jalan Tebrau, Majidee Park, 80250 Johor Bahru, Johor",
       "website": null,
       "phone": "07-2221998",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -32,8 +32,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -51,8 +50,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 51, section KOLEJ SWASTA - JOHOR, Bil. 1"
         }
@@ -201,7 +199,7 @@
       "address": "Aras 4 Bangunan Perisind, No.8, Jalan Bukit Timbalan, 80000 Johor Bahru, Johor",
       "website": null,
       "phone": "07-2232178",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2021-11-07",
         "end": "2026-11-06",
@@ -219,8 +217,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -238,8 +235,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 52, section KOLEJ SWASTA - JOHOR, Bil. 4"
         }
@@ -261,7 +257,7 @@
       "address": "No. 1, Aras 3 & 4, Jalan Dato' Onn 1, Bandar Dato' Onn, 81100 Johor, Bahru, Johor",
       "website": null,
       "phone": "07-3601907",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-08-27",
         "end": "2028-08-26",
@@ -282,8 +278,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -302,8 +297,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 53, section KOLEJ SWASTA - JOHOR, Bil. 5"
         }
@@ -325,7 +319,7 @@
       "address": "No.14, 14A, 14B, 14C, 16, 16A, 16B &, 16C, Jalan Lembah 16, 81750 Masai, Johor",
       "website": null,
       "phone": "07-2767500",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-07-14",
         "end": "2031-07-13",
@@ -346,8 +340,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -366,8 +359,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 53, section KOLEJ SWASTA - JOHOR, Bil. 6"
         }
@@ -387,7 +379,7 @@
       "address": "No.3, Jalan Lebuh Cemerlang, Taman Desa Cemerlang, 81800 Ulu Tiram, Johor",
       "website": null,
       "phone": "07-8636888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-10-27",
         "end": "2030-10-26",
@@ -406,7 +398,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -425,8 +416,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 53, section KOLEJ SWASTA - JOHOR, Bil. 7"
         },
@@ -611,7 +601,7 @@
       "address": "Lot 55194 (PTD 53869), Jalan Gading, Emas 4, Taman Gading Emas, Sri, Gading, 83300 Batu Pahat, Johor",
       "website": null,
       "phone": "07-4559902 / 07-4556729",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-12-10",
         "end": "2030-12-09",
@@ -629,8 +619,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -648,8 +637,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 54, section KOLEJ SWASTA - JOHOR, Bil. 10"
         }
@@ -669,7 +657,7 @@
       "address": "Suite 3.2, Level 3, Menara Pelangi, No.2, Jalan Kuning, Taman Pelangi, 80400 Johor Bharu, Johor",
       "website": null,
       "phone": "07- 3350105",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-08-09",
         "end": "2029-08-08",
@@ -689,8 +677,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -708,8 +695,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 55, section KOLEJ SWASTA - JOHOR, Bil. 11"
         }
@@ -731,7 +717,7 @@
       "address": "No. 3, Jalan Austin Heights Utama, Taman Mount Austin, 81100 Johor Bahru",
       "website": null,
       "phone": "07-3596880",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-11-26",
         "end": "2030-11-25",
@@ -753,7 +739,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -773,8 +758,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 55, section KOLEJ SWASTA - JOHOR, Bil. 12"
         },
@@ -874,7 +858,7 @@
       "address": "No.3 GF, No.1, 1-01, 1-02 & 1-03, Jalan Tampoi Susur 1, 81200 Johor Bahru, Johor",
       "website": null,
       "phone": "07-336 4656/ 016-2355461",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -895,8 +879,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -915,8 +898,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 55, section KOLEJ SWASTA - JOHOR, Bil. 14"
         }
@@ -936,7 +918,7 @@
       "address": "Bangunan Sunway GRID Hub, Jalan, Medini Selatan 3, 79250 Iskandar Puteri, Johor",
       "website": null,
       "phone": "07-888 0358",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-04-04",
         "end": "2029-04-03",
@@ -955,8 +937,7 @@
         "registration",
         "abbr",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -975,8 +956,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 56, section KOLEJ SWASTA - JOHOR, Bil. 15"
         }
@@ -996,7 +976,7 @@
       "address": "Batu 30, Kampung Tanjung Dahan, Kuala Sungai Baru, 78200 Kuala, Sungai Baru Melaka",
       "website": null,
       "phone": "06-3882200",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-01-01",
         "end": "2030-12-31",
@@ -1018,7 +998,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -1038,8 +1017,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 56, section KOLEJ SWASTA - MELAKA, Bil. 1"
         },
@@ -1077,7 +1055,7 @@
       "address": "Lot M1-2-11, M1-2-12 & M1-2-13, Tingkat 2, Kompleks World Youth, Foundation (WYF), Lebuh Ayer Keroh, 75450 Melaka",
       "website": null,
       "phone": "06-3182896",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-01-01",
         "end": "2026-12-31",
@@ -1096,8 +1074,7 @@
         "registration",
         "abbr",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1116,8 +1093,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 56, section KOLEJ SWASTA - MELAKA, Bil. 2"
         }
@@ -1203,7 +1179,7 @@
       "address": "No 112, 114 & 116, Jalan Kubu, 75200 Melaka",
       "website": null,
       "phone": "06-2860688",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-02-25",
         "end": "2028-02-24",
@@ -1224,8 +1200,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1244,8 +1219,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 57, section KOLEJ SWASTA - MELAKA, Bil. 4"
         }
@@ -1350,7 +1324,7 @@
       "address": "Rumah Media Melaka, Jalan Lingkaran MITC, 75450 Ayer Keroh, Melaka",
       "website": null,
       "phone": "06-253 0640 / 06-253 0642 / 06-253 0643",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-03-20",
         "end": "2029-03-19",
@@ -1369,8 +1343,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1389,8 +1362,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 58, section KOLEJ SWASTA - MELAKA, Bil. 6"
         }
@@ -1410,7 +1382,7 @@
       "address": "Lot A6, Jalan PKCAK 2, Pusat Komersial Cendana Ayer, Keroh, Hang Tuah Jaya, 75450 Ayer Keroh, Melaka",
       "website": null,
       "phone": "06-2331589",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-04-26",
         "end": "2031-04-25",
@@ -1430,8 +1402,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1449,8 +1420,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 58, section KOLEJ SWASTA - MELAKA, Bil. 7"
         }
@@ -1470,7 +1440,7 @@
       "address": "6th Floor Elements Mall @ Hatten, City, Jalan Melaka Raya 23, Hatten, City, 75000 Bandaraya Melaka, Melaka",
       "website": null,
       "phone": "06-2813640",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2020-01-01",
         "end": "2024-12-31",
@@ -1491,7 +1461,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -1510,8 +1479,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 59, section KOLEJ SWASTA - MELAKA, Bil. 8"
         },
@@ -1551,7 +1519,7 @@
       "address": "Lot 925, Blok C, Wisma Yayasan Melaka, Jalan Hang Tuah, 75300 Melaka",
       "website": null,
       "phone": "06 - 2883126 / 06 - 2883127 / 06-2883128",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2021-11-28",
         "end": "2026-11-27",
@@ -1569,7 +1537,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [
@@ -1590,8 +1557,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 59, section KOLEJ SWASTA - MELAKA, Bil. 9"
         },
@@ -1776,7 +1742,7 @@
       "address": "Aras 1 & 2, Blok A02, A03 & A04, Jalan Dataran Sentral 1, Dataran Sentral, 70200 Seremban, Negeri Sembilan",
       "website": null,
       "phone": "06-7655560",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-02-25",
         "end": "2028-02-24",
@@ -1798,7 +1764,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -1818,8 +1783,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 60, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 3"
         },
@@ -1940,7 +1904,7 @@
       "address": "No. 30 (Tingkat 1), 31 dan 32 (Tingkat 1 dan 2), 33, 34 dan 35 (Tingkat Bawah, 1 dan, 2), Wisma Century, Jalan Tuanku, Munawir, 70000 Seremban, Negeri Sembilan",
       "website": null,
       "phone": "06 -7648686",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-08-14",
         "end": "2029-08-13",
@@ -1960,8 +1924,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -1979,8 +1942,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 61, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 5"
         }
@@ -2002,7 +1964,7 @@
       "address": "Lot. 437, Lorong Sri Kenanga, Taman Bukit Chedang, Jalan Dato’ Bandar Tunggal, 70300 Seremban, Negeri Sembilan",
       "website": null,
       "phone": "06-7674048",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-29",
         "end": "2028-01-28",
@@ -2021,8 +1983,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2041,8 +2002,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 62, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 6"
         }
@@ -2064,7 +2024,7 @@
       "address": "No. 1, Pusat Perdagangan Seri, Delima, 73000 Tampin, Negeri, Sembilan",
       "website": null,
       "phone": "06-4410216",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-08-30",
         "end": "2029-08-29",
@@ -2085,8 +2045,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2105,8 +2064,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 62, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 7"
         }
@@ -2265,7 +2223,7 @@
       "address": "Unit L2-11 dan L2-12, Tingkat 2, Tower B, Youth City Residence, Vision City, Bandar Nilai Utama, 71800 Nilai, Negeri Sembilan",
       "website": null,
       "phone": "06-7587096",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-10-02",
         "end": "2027-10-01",
@@ -2287,7 +2245,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -2307,8 +2264,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 63, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 10"
         },
@@ -2346,7 +2302,7 @@
       "address": "29, 29-1, 29-2 Jalan UTL 4, Bandar, Universiti Teknologi Legenda, (BUTL), Batu 12, 71700 Mantin, Negeri Sembilan",
       "website": null,
       "phone": "03-79311824",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-10",
         "end": "2029-01-09",
@@ -2366,8 +2322,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2385,8 +2340,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 63, section KOLEJ SWASTA - NEGERI SEMBILAN, Bil. 11"
         }
@@ -2549,7 +2503,7 @@
       "address": "Lot 1(A), Podium Floor, Block A One Damansara, Jalan PJU 10/3C, Damansara Damai, 47830 Petaling Jaya, Selangor",
       "website": null,
       "phone": "0333589326",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-05-02",
         "end": "2029-05-01",
@@ -2570,8 +2524,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -2590,8 +2543,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 65, section KOLEJ SWASTA - SELANGOR, Bil. 2"
         }
@@ -2750,7 +2702,7 @@
       "address": "No 41-51, Jalan SS 6/12, Kelana, Jaya, 47302 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03 - 7880 2150 / 03 - 7880 2159 / 03 -788",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-06-16",
         "end": "2028-06-15",
@@ -2772,7 +2724,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -2792,8 +2743,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 65, section KOLEJ SWASTA - SELANGOR, Bil. 5"
         },
@@ -2833,7 +2783,7 @@
       "address": "Tingkat 1,2 & 3, Lorong Utara B, 46200 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-77181511",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2018-01-01",
         "end": "2022-12-31",
@@ -2855,7 +2805,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -2875,8 +2824,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 65, section KOLEJ SWASTA - SELANGOR, Bil. 6"
         },
@@ -3059,7 +3007,7 @@
       "address": "Lot 57325, 2, Persiaran Sg. Hampar, Seksyen 32, 40460 Shah Alam, Selangor",
       "website": null,
       "phone": "03 33447961",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-04-17",
         "end": "2028-04-16",
@@ -3080,8 +3028,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -3100,8 +3047,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 66, section KOLEJ SWASTA - SELANGOR, Bil. 9"
         }
@@ -3123,7 +3069,7 @@
       "address": "No. 3, Jalan SS 15/8, Lot 29, 31, 33, 67, 69, 71, Jalan SS15/8A, 47500, Subang Jaya, Selangor",
       "website": null,
       "phone": "03-56232800",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2021-12-02",
         "end": "2026-12-01",
@@ -3143,7 +3089,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -3163,8 +3108,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 67, section KOLEJ SWASTA - SELANGOR, Bil. 10"
         },
@@ -3449,7 +3393,7 @@
       "address": "Lot No. 12159, Jalan Cyber Point 6, Cyber 8, 63000 Sepang, Selangor",
       "website": null,
       "phone": "03-8094 9999",
-      "email": "[personal email removed]",
+      "email": "info@mycsi.edu.my",
       "registration": {
         "start": "2024-02-12",
         "end": "2029-02-11",
@@ -3897,7 +3841,7 @@
       "address": "No. 2, Wisma Hafiz, Jalan Batu 3, 41300 Klang, Selangor",
       "website": null,
       "phone": "03 -33425872",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-03-26",
         "end": "2027-03-25",
@@ -3915,8 +3859,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -3934,8 +3877,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 70, section KOLEJ SWASTA - SELANGOR, Bil. 21"
         }
@@ -4102,7 +4044,7 @@
       "address": "No. 19-1 dan 19-2, Jalan Kemuning, Prima B33/B, Kemuning Utama, Seksyen 33, 40400 Shah Alam, Selangor",
       "website": null,
       "phone": "03-51214200 / 03-51217153/ 012-9124200 (",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2016-07-25",
         "end": "2021-07-24",
@@ -4120,8 +4062,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4139,8 +4080,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 71, section KOLEJ SWASTA - SELANGOR, Bil. 24"
         }
@@ -4164,7 +4104,7 @@
       "address": "Blok D5, Tingkat Bawah 1 dan 2, Jalan 16A Desa Permai, Taman Dato’, Razali, 68000 Ampang Selangor",
       "website": null,
       "phone": "03-42664408",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-05-13",
         "end": "2028-05-12",
@@ -4186,7 +4126,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -4206,8 +4145,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 71, section KOLEJ SWASTA - SELANGOR, Bil. 25"
         },
@@ -4326,7 +4264,7 @@
       "address": "Lot No.1888/63, Jalan Assunta 4/52, Seksyen 4, 46990 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-78723078",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-07-01",
         "end": "2027-06-30",
@@ -4345,8 +4283,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4365,8 +4302,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 72, section KOLEJ SWASTA - SELANGOR, Bil. 27"
         }
@@ -4465,7 +4401,7 @@
       "address": "Tingkat 1, Blok D’Aman Ria, No. 3, Jalan PJU 1ª/41 Ara Damansara, 47301 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-7880 5850",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2015-07-22",
         "end": "2020-07-21",
@@ -4483,8 +4419,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4502,8 +4437,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 72, section KOLEJ SWASTA - SELANGOR, Bil. 29"
         }
@@ -4830,7 +4764,7 @@
       "address": "No.1 & 17, Jalan Sejat 8/10, Seksyen, 8, 40000 Shah Alam, Selangor",
       "website": null,
       "phone": "03-55103375 / 03-55103376",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-01-15",
         "end": "2031-01-14",
@@ -4849,8 +4783,7 @@
         "registration",
         "abbr",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4869,8 +4802,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 73, section KOLEJ SWASTA - SELANGOR, Bil. 34"
         }
@@ -4892,7 +4824,7 @@
       "address": "Lot 24-26-28-30-32-34, BBST Business Park, Jalan 2, Medan 120, Bandar Baru Salak, Tinggi, 43900 Sepang, Selangor",
       "website": null,
       "phone": "03-8706 7800",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-06-24",
         "end": "2031-06-23",
@@ -4911,8 +4843,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -4931,8 +4862,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 74, section KOLEJ SWASTA - SELANGOR, Bil. 35"
         }
@@ -5070,7 +5000,7 @@
       "address": "No 11,13,15 Jalan 52/8, Merdeka Square, PJ New Town, 46200 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-79569011",
-      "email": "[personal email removed]",
+      "email": "info@mib.edu.my",
       "registration": {
         "start": "2017-05-17",
         "end": "2022-05-16",
@@ -5218,7 +5148,7 @@
       "address": "Lot T3.66B, Tingkat 3, Summit Complex, Persiaran Kewajipan USJ 1, 47600 UEP Subang Jaya, Selangor",
       "website": null,
       "phone": "03-80240757",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -5239,7 +5169,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -5258,8 +5187,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 75, section KOLEJ SWASTA - SELANGOR, Bil. 40"
         },
@@ -5376,7 +5304,7 @@
       "address": "Seksyen 14, Jalan Teras Jernang, 43650 Bandar Baru Bangi, Selangor",
       "website": null,
       "phone": "03-89259776",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2027-01-01",
         "end": "2031-12-31",
@@ -5395,7 +5323,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -5414,8 +5341,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 76, section KOLEJ SWASTA - SELANGOR, Bil. 42"
         },
@@ -5575,7 +5501,7 @@
       "address": "Lot 4337, Jalan Kopi, Off Persiaran, Raja Muda Musa, 41200 Klang, Selangor",
       "website": null,
       "phone": "03-3167 777",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-11-11",
         "end": "2029-11-10",
@@ -5596,8 +5522,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -5615,8 +5540,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 77, section KOLEJ SWASTA - SELANGOR, Bil. 45"
         }
@@ -5638,7 +5562,7 @@
       "address": "Tingkat Bawah – Tingkat 12 dan, Tingkat 15, SEGi Tower, No. B2-01, 10.3.2, Blok 2, Jalan Teknologi 2/1D, Kota Damansara PJU 5, 47810, Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-61455888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -5660,7 +5584,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -5680,8 +5603,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 78, section KOLEJ SWASTA - SELANGOR, Bil. 46"
         },
@@ -5719,7 +5641,7 @@
       "address": "Menara A, Edumetro, Persiaran, Subang Permai, USJ 1, 47500, Subang Jaya, Selangor",
       "website": "https://www.segi.edu.my",
       "phone": "03-8605 3850/ 03-8605 3863/ 03-8605 3888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-01-04",
         "end": "2031-01-03",
@@ -5741,7 +5663,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -5761,8 +5682,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 78, section KOLEJ SWASTA - SELANGOR, Bil. 47"
         },
@@ -6022,7 +5942,7 @@
       "address": "Aras 1 No. D-03-1, D-03A-1, D-05-1, dan Aras 2 No. D-03-2, D-03A-2, Paragon Point 11, Medan Pusat Bandar 5, Seksyen 9, 43650 Bandar Baru Bangi, Selangor",
       "website": "https://www.ktdkl.edu.my",
       "phone": "03-89124406",
-      "email": "[personal email removed]",
+      "email": "info@ktd.edu.my",
       "registration": {
         "start": "2020-09-11",
         "end": "2025-09-10",
@@ -6144,7 +6064,7 @@
       "address": "Lot 1503, Mukim Sg Gumut, Lembah, Beringin, Hulu Selangor, 44100, Kuala Kubu Bharu, Selangor",
       "website": null,
       "phone": "03-64601234",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-06-18",
         "end": "2027-06-17",
@@ -6162,8 +6082,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -6181,8 +6100,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 80, section KOLEJ SWASTA - SELANGOR, Bil. 53"
         }
@@ -6325,7 +6243,7 @@
       "address": "Blok E (East Wing), Taylor's Lakeside Campus, No 1, Jalan Taylor's, 47500 Subang Jaya, Selangor",
       "website": null,
       "phone": "03-5629 5000",
-      "email": "[personal email removed]",
+      "email": "registry@taylors.edu.my",
       "registration": {
         "start": "2025-11-18",
         "end": "2030-11-17",
@@ -6408,7 +6326,7 @@
       "address": "B-1-3, B-2-3A, B-3-3A, B-4-3A, B-5-, 3A, B-6-3A, B-7-3A Pusat, Perdagangan Icon City, Jalan SS, 8/39, 47300 Petaling Jaya, Selangor",
       "website": "https://beyond4.edu.my",
       "phone": "03-7865 0335",
-      "email": "[personal email removed]",
+      "email": "info@beyond4.edu.my",
       "registration": {
         "start": "2022-03-07",
         "end": "2027-03-06",
@@ -6474,7 +6392,7 @@
       "address": "Unit 2, Level 1, Tower Block, University of Cyberjaya, Persiaran, Bestari, Cyber 11, 63000 Cyberjaya, Selangor",
       "website": null,
       "phone": "09-7470880",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-03-06",
         "end": "2028-03-05",
@@ -6495,8 +6413,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -6515,8 +6432,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 81, section KOLEJ SWASTA - SELANGOR, Bil. 58"
         }
@@ -6598,7 +6514,7 @@
       "address": "Tingkat 3, 3A, 5, 7, 10 & 11 Blok 2, Bangunan VSQ PJCC, No.4A (PT5), Jalan Utara, Seksyen 52, 46200, Petaling Jaya, Selangor",
       "website": "https://www.bac.edu.my",
       "phone": "03-79472200",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-10-11",
         "end": "2029-10-10",
@@ -6618,7 +6534,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -6638,8 +6553,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 82, section KOLEJ SWASTA - SELANGOR, Bil. 60"
         },
@@ -6741,7 +6655,7 @@
       "address": "C-GF-47, D-1F-56, D-GF-57 & 58, D-, GF-59, A-1F-42, IOI Boulevard Jalan, Kenari 5, 47170 Puchong, Selangor",
       "website": null,
       "phone": "010-4313154",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -6762,7 +6676,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -6781,8 +6694,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 83, section KOLEJ SWASTA - SELANGOR, Bil. 62"
         },
@@ -6820,7 +6732,7 @@
       "address": "Level 13, Block 2, Menara VSQ@PJ, City Centre, 46300 Petaling Jaya, Selangor",
       "website": "https://www.reliance.edu.my",
       "phone": "03 7947 2250",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -6842,7 +6754,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -6862,8 +6773,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 83, section KOLEJ SWASTA - SELANGOR, Bil. 63"
         },
@@ -7023,7 +6933,7 @@
       "address": "Blok 3420, Persiaran Semarak Api, Cyber 4, 63000 Cyberjaya Selangor",
       "website": null,
       "phone": "03-80842222",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -7042,7 +6952,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -7061,8 +6970,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 84, section KOLEJ SWASTA - SELANGOR, Bil. 66"
         },
@@ -7102,7 +7010,7 @@
       "address": "Level 11, 12 & 13, Tower 1, Mercu Mustapha Kamal, Neo Damansara, Jalan PJU 8/1, Damansara Perdana, 47820 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-77299668",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-02-04",
         "end": "2031-02-03",
@@ -7121,8 +7029,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -7141,8 +7048,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 84, section KOLEJ SWASTA - SELANGOR, Bil. 67"
         }
@@ -7162,7 +7068,7 @@
       "address": "102, Aras 5, Bangunan TCM, Jalan, Pudu, 55100 Kuala Lumpur",
       "website": null,
       "phone": "03-20372288",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-05-08",
         "end": "2027-05-07",
@@ -7180,8 +7086,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -7199,8 +7104,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 85, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 1"
         }
@@ -7222,7 +7126,7 @@
       "address": "Millerz Square @ Old Klang Road, G-05 (Ground, 3rd, 4th, 5th, and 6th, Floor), No. 357, Jalan Klang Lama, 58000 Kuala Lumpur",
       "website": "https://www.dasein.edu.my",
       "phone": "03-79721333",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -7242,8 +7146,7 @@
         "names_alt",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -7263,8 +7166,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 85, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 2"
         }
@@ -7284,7 +7186,7 @@
       "address": "Suite C-0-5, Blok C dan C-11-3, No.12, Megan Avenue ll, Jalan Yap Kwan, Seng, 50450 Kuala Lumpur",
       "website": "https://www.yes.edu.my",
       "phone": "03-27100180",
-      "email": "[personal email removed]",
+      "email": "enquiry@yes.edu.my",
       "registration": {
         "start": "2023-04-02",
         "end": "2028-04-01",
@@ -7365,7 +7267,7 @@
       "address": "Paras 3, Wisma HELP, Lorong, Dungun Kiri, Off Jalan Dungun, Damansara Heights, 50490 Kuala, Lumpur",
       "website": null,
       "phone": "03-20958791",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-05-27",
         "end": "2028-05-26",
@@ -7383,8 +7285,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -7402,8 +7303,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 86, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 4"
         }
@@ -7423,7 +7323,7 @@
       "address": "Tingkat Bawah, 1 & 4 Wisma TLT, 51 & 51A, Jalan Ipoh, 51200, Kuala, Lumpur",
       "website": "https://www.iimat.edu.my",
       "phone": "03-40446005",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-11-05",
         "end": "2028-11-04",
@@ -7445,7 +7345,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -7465,8 +7364,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 87, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 5"
         },
@@ -7504,7 +7402,7 @@
       "address": "Unit G-08, G-09, G-10, 1-08, 1-09, 1-10, Wisma Zelan, No. 1, Jalan Tasik, Permaisuri 2, Bandar Tun Razak, 56000 Kuala Lumpur",
       "website": "https://www.axismatics.edu.my",
       "phone": "03-9173 5686",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-05-09",
         "end": "2030-05-08",
@@ -7523,8 +7421,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -7543,8 +7440,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 87, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 6"
         }
@@ -7730,7 +7626,7 @@
       "address": "Unit J73A-2, J88-1, J88-2, D75-2, E59-, 0, F41-3, Platinum Walk, No.2, Jalan, Langkawi, Taman Danau Kota, Setapak, 53300 Kuala Lumpur",
       "website": "https://www.dit.edu.my",
       "phone": "03-4144 3800 / 03-4144 3805 / 03-4043 490",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-03-31",
         "end": "2028-03-30",
@@ -7753,7 +7649,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -7774,8 +7669,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 88, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 9"
         },
@@ -7813,7 +7707,7 @@
       "address": "Aras 2 Blok A & Aras 4 Blok B, Jalan Teknologi 5, Taman Teknologi, Malaysia, Bukit Jalil, 57000 Kuala, Lumpur",
       "website": null,
       "phone": "03-89961000 / 03-8992 5236 / 03-8992 5235",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -7833,7 +7727,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -7853,8 +7746,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 88, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 10"
         },
@@ -7892,7 +7784,7 @@
       "address": "Wisma UCSI, Lot 39890, Jalan, Cerdas, Taman Connaught, 56000, Cheras, Wilayah Persekutuan Kuala, Lumpur",
       "website": null,
       "phone": "03-77227122",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-03-20",
         "end": "2027-03-19",
@@ -7913,7 +7805,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -7932,8 +7823,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 89, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 11"
         },
@@ -7971,7 +7861,7 @@
       "address": "Tingkat 1-3, No 49, Jalan Hang Lekiu, 50100 Kuala Lumpur",
       "website": "https://www.lsbf.edu.my",
       "phone": "03-2022 4888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-01-20",
         "end": "2030-01-19",
@@ -7993,7 +7883,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -8013,8 +7902,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 89, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 12"
         },
@@ -8359,7 +8247,7 @@
       "address": "Aras 2, No.81, Jalan 2/90, Taman, Pertama, Cheras, 56100 Wilayah, Persekutuan Kuala Lumpur",
       "website": null,
       "phone": "03-92810394/3536",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -8380,8 +8268,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8400,8 +8287,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 91, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 17"
         }
@@ -8500,7 +8386,7 @@
       "address": "Tingkat 17 & 18, Plaza First, Nationwide, 161 Jalan Tun H.S.Lee, 50000 Kuala Lumpur",
       "website": null,
       "phone": "03-20265700",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-07-22",
         "end": "2028-07-21",
@@ -8519,7 +8405,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -8538,8 +8423,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 92, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 19"
         },
@@ -8579,7 +8463,7 @@
       "address": "Tingkat 3 dan 4, Plaza Pandan, Jalan Perdana 4/1, Pandan Perdana, 55300 Kuala Lumpur",
       "website": null,
       "phone": "03-9283 3799",
-      "email": "[personal email removed]",
+      "email": "info@ypccollege.edu.my",
       "registration": {
         "start": "2026-02-10",
         "end": "2031-02-09",
@@ -8726,7 +8610,7 @@
       "address": "22-26, Jln Ipoh Kecil, Off Jalan Ipoh, 50350 Kuala Lumpur",
       "website": null,
       "phone": "03-40418592",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-11-15",
         "end": "2027-11-14",
@@ -8745,7 +8629,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -8764,8 +8647,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 93, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 22"
         },
@@ -8805,7 +8687,7 @@
       "address": "No. 1, Jalan 2/131A, Batu 5 ½, Jalan, Kelang Lama, 58200 Kuala Lumpur",
       "website": "https://www.oasis.edu.my",
       "phone": "03-77730999 / 03-77816788",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-02-26",
         "end": "2029-02-25",
@@ -8827,8 +8709,7 @@
         "names_alt",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8848,8 +8729,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 93, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 23"
         }
@@ -8871,7 +8751,7 @@
       "address": "C-1-3, Megan Avenue II, No. 12, Jalan, Yap Kwan Seng, 50450 Kuala Lumpur",
       "website": null,
       "phone": "03-21610625",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -8892,8 +8772,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -8912,8 +8791,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 93, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 24"
         }
@@ -9074,7 +8952,7 @@
       "address": "Wisma BIM, No.1 Jalan Permaisuri, Bandar Tun Razak, 56000 Kuala Lumpur",
       "website": null,
       "phone": "03-91716787/ 03-91716789",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-07-10",
         "end": "2029-07-09",
@@ -9095,8 +8973,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9115,8 +8992,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 94, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 27"
         }
@@ -9136,7 +9012,7 @@
       "address": "Brickfields, 50470 Kuala Lumpur",
       "website": "https://www.mckl.edu.my",
       "phone": "03-2274 1851",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -9156,8 +9032,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -9177,8 +9052,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 95, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 28"
         }
@@ -9289,7 +9163,7 @@
       "address": "G & M Floor, Bangunan Yee Seng, 15 Jalan Raja Chulan, 50200 Kuala Lumpur",
       "website": "https://www.ihmc.edu.my",
       "phone": "03-2070 2819",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-06-11",
         "end": "2030-06-10",
@@ -9311,8 +9185,7 @@
         "names_alt",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9332,8 +9205,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 95, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 30"
         }
@@ -9434,7 +9306,7 @@
       "address": "A-0-1B, A-1-1, A-1-2, A-1-3, A-1-4, A-, 2-1, A-2-2, A-2-3, A-2-4, A-7-1, A-7-2, Wisma HB, Megan Avenue II, Jalan Yap Kwan Seng, 50450 Kuala Lumpur",
       "website": null,
       "phone": "03-20310266/012-5242102",
-      "email": "[personal email removed]",
+      "email": "enquiries@atc2u.edu.my",
       "registration": {
         "start": "2023-01-01",
         "end": "2027-12-31",
@@ -9498,7 +9370,7 @@
       "address": "No. 1, Lorong Damai 3, Off Jalan, Aman, 55000 Kuala Lumpur",
       "website": null,
       "phone": "03-2164 1059",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -9519,8 +9391,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9539,8 +9410,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 96, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 33"
         }
@@ -9686,7 +9556,7 @@
       "address": "Aras 2 dan 3, Wisma LJT, Lorong Perak, Pusat Bandar, Melawati, 53100 Kuala Lumpur",
       "website": null,
       "phone": "03-41628751/53",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-10-28",
         "end": "2029-10-27",
@@ -9707,8 +9577,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9727,8 +9596,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 97, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 36"
         }
@@ -9833,7 +9701,7 @@
       "address": "3.01 Aras 1-7, Kompleks Metro Pudu, 1, Jalan Metro Pudu 2, Fraser, Business Park, 55200 Kuala Lumpur",
       "website": null,
       "phone": "03-2788 2000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-07-19",
         "end": "2030-07-18",
@@ -9854,8 +9722,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9874,8 +9741,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 98, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 38"
         }
@@ -9897,7 +9763,7 @@
       "address": "Lot 6F-21, 6th Floor, Sungei Wang Plaza, Jalan Sultan, Ismail, 55100 Kuala Lumpur",
       "website": null,
       "phone": "03-21453116",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2020-01-19",
         "end": "2025-01-18",
@@ -9916,8 +9782,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -9936,8 +9801,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 98, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 39"
         }
@@ -10183,7 +10047,7 @@
       "address": "160-4-4, Kompleks Maluri, Jalan Jejaka, Taman Maluri, 55100 Kuala Lumpur",
       "website": null,
       "phone": "03 92029269",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-10-29",
         "end": "2028-10-28",
@@ -10201,8 +10065,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -10220,8 +10083,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 100, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 43"
         }
@@ -10378,7 +10240,7 @@
       "address": "Tingkat 3, Wisma WIM, No. 7, Jalan Abang Haji Openg, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
       "website": null,
       "phone": "03-77221878 / 03-77310613 / 03-77310305",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-06-02",
         "end": "2029-06-01",
@@ -10396,8 +10258,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -10415,8 +10276,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 100, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 46"
         }
@@ -10436,7 +10296,7 @@
       "address": "D-6-3 dan D-6-4, Tingkat 6, Blok D, Pusat Perdagangan Sri Damansara, Persiaran Industri, Bandar Sri, Damansara, 52200 Kuala Lumpur",
       "website": "https://www.oceaninstitute.com.my",
       "phone": "03-6272 1643",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -10455,8 +10315,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -10475,8 +10334,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 101, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 47"
         }
@@ -10496,7 +10354,7 @@
       "address": "No. 63-3, 65-3 dan 67-3, (Tingkat 3), Jalan Kampung Pandan, Taman Maluri, 55100 Kuala Lumpur",
       "website": null,
       "phone": "03-92029443",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-11-03",
         "end": "2031-11-02",
@@ -10517,7 +10375,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -10536,8 +10393,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 101, section KOLEJ SWASTA - WILAYAH PERSEKUTUAN KUALA LUMPUR, Bil. 48"
         },
@@ -10772,7 +10628,7 @@
       "address": "No 77-78, Wisma Cosmopoint, Jalan Mawar 1, Taman Pekan Baru, 08000 Sungai Petani, Kedah",
       "website": null,
       "phone": "04-425 6061",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-11-02",
         "end": "2030-11-01",
@@ -10793,8 +10649,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -10813,8 +10668,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 102, section KOLEJ SWASTA - KEDAH, Bil. 2"
         }
@@ -10834,7 +10688,7 @@
       "address": "Tingkat Bawah, Tingkat 1, 2 & 3, Kompleks Perniagaan MARA, Mergong, Seberang Jalan Putra, 05150 Alor Setar Kedah",
       "website": null,
       "phone": "04-7309 255 / 04-7309257",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-08-08",
         "end": "2030-08-07",
@@ -10852,8 +10706,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -10871,8 +10724,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 102, section KOLEJ SWASTA - KEDAH, Bil. 3"
         }
@@ -10894,7 +10746,7 @@
       "address": "No.6A, Tingkat Bawah, Jalan, Ibrahim, 08000 Sungai Petani, Kedah",
       "website": null,
       "phone": "04-4257602",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-05-17",
         "end": "2029-05-16",
@@ -10915,8 +10767,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -10935,8 +10786,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 103, section KOLEJ SWASTA - KEDAH, Bil. 4"
         }
@@ -11161,7 +11011,7 @@
       "address": "Bandar Baru Seberang Perak, Kampung Gajah, 36800 Kampung, Gajah, Perak",
       "website": null,
       "phone": "05-6551190 / 05-6551575",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-01-18",
         "end": "2030-01-17",
@@ -11180,7 +11030,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -11199,8 +11048,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 104, section KOLEJ SWASTA - PERAK, Bil. 4"
         },
@@ -11298,7 +11146,7 @@
       "address": "Jalan Bukit Merah, 34400 Semanggol, Perak",
       "website": null,
       "phone": "03-7726 8866 (",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2020-12-27",
         "end": "2025-12-26",
@@ -11319,8 +11167,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11339,8 +11186,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 104, section KOLEJ SWASTA - PERAK, Bil. 6"
         }
@@ -11362,7 +11208,7 @@
       "address": "Blok E, Bukit Merah Lake Town, Service Apartment, Jalan Bukit, Merah, 34400 Semanggol, Perak",
       "website": "https://www.raudhahcollege.com",
       "phone": "05-8908801",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -11383,8 +11229,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11403,8 +11248,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 104, section KOLEJ SWASTA - PERAK, Bil. 7"
         }
@@ -11484,7 +11328,7 @@
       "address": "Lot 339325, Lebuh Meru Raya, Bandar Meru Raya, 30020 Ipoh, Perak",
       "website": null,
       "phone": "05-242 1003",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-07-30",
         "end": "2029-07-29",
@@ -11502,8 +11346,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11521,8 +11364,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 105, section KOLEJ SWASTA - PERAK, Bil. 9"
         }
@@ -11623,7 +11465,7 @@
       "address": "No.12, Jalan Sultan Azlan Shah, 31400 Ipoh, Perak",
       "website": "https://hfson12.wix.com/info",
       "phone": "05-2542084/ 05-2412740",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2027-01-18",
         "end": "2032-01-17",
@@ -11642,8 +11484,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11662,8 +11503,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 105, section KOLEJ SWASTA - PERAK, Bil. 11"
         }
@@ -11685,7 +11525,7 @@
       "address": "No.96-G, 96-1, 96-2, 97-G, 97-1, 97-2, 98-1, 98-2, Jalan Meru Bestari B2, Medan Meru Bestari, 30020 Ipoh, Perak",
       "website": null,
       "phone": "05-5252395",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-01-18",
         "end": "2031-01-17",
@@ -11706,8 +11546,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11726,8 +11565,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 106, section KOLEJ SWASTA - PERAK, Bil. 12"
         }
@@ -11807,7 +11645,7 @@
       "address": "No. 1, Halaman Melaka, 10400, Georgetown, Pulau Pinang",
       "website": "https://www.atc2u.com",
       "phone": "04-229 9266",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-11-24",
         "end": "2030-11-23",
@@ -11828,8 +11666,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11848,8 +11685,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 107, section KOLEJ SWASTA - PULAU PINANG, Bil. 1"
         }
@@ -11871,7 +11707,7 @@
       "address": "No. 565, Jalan Sungai Rambai, 14000, Bukit Mertajam, Seberang Perai, Pulau Pinang",
       "website": null,
       "phone": "04-5382692",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-01-14",
         "end": "2028-01-13",
@@ -11892,8 +11728,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -11912,8 +11747,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 107, section KOLEJ SWASTA - PULAU PINANG, Bil. 2"
         }
@@ -11935,7 +11769,7 @@
       "address": "2796 (Ground, 1st, 2nd dan 3rd, Floor), 2790 (Ground, 1st dan 3rd, Floor), 2807 (Ground, 1st, 2nd & 3rd, Floor), 2806 (1st, 2nd & 3rd Floor), dan 2808 (3rd Floor), Jalan Chain, Ferry, Taman Inderawasih, 13600, Prai, Pulau Pinang",
       "website": null,
       "phone": "04-30 4000 / 012-538 0735 / 013-4647524",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-06-05",
         "end": "2030-06-04",
@@ -11957,7 +11791,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -11977,8 +11810,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 107, section KOLEJ SWASTA - PULAU PINANG, Bil. 3"
         },
@@ -12101,7 +11933,7 @@
       "address": "72-1-46, 72-1-47, 72-2-43, 72-2-43A, 72-2-45, 72-2-46, 72-2-47, 72-2-48, 72-3-47 & 72-3-48 Arena Curve, Jalan Mahsuri, 11950 Bayan Lepas, Pulau Pinang",
       "website": null,
       "phone": "04-6110658/ 012-4997679",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-05-30",
         "end": "2028-05-29",
@@ -12122,8 +11954,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12142,8 +11973,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 108, section KOLEJ SWASTA - PULAU PINANG, Bil. 5"
         }
@@ -12163,7 +11993,7 @@
       "address": "No 340, Jalan Macalister, 10450, Georgetown Pulau Pinang",
       "website": "https://www.disted.edu.my",
       "phone": "04-229 6579",
-      "email": "[personal email removed]",
+      "email": "info@disted.edu.my",
       "registration": {
         "start": "2025-07-12",
         "end": "2030-07-11",
@@ -12321,7 +12151,7 @@
       "address": "No. 1664, Jalan Kulim, 14000 Bukit, Mertajam, Pulau Pinang",
       "website": null,
       "phone": "04-5512588",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-08-03",
         "end": "2027-08-02",
@@ -12343,8 +12173,7 @@
         "abbr",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12364,8 +12193,7 @@
             "abbr",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 109, section KOLEJ SWASTA - PULAU PINANG, Bil. 8"
         }
@@ -12387,7 +12215,7 @@
       "address": "1-Z, Lebuh Bukit Jambul, 11900, Bayan Lepas, Pulau Pinang, Alamat Tambahan:, Aras G, Blok B dan Aras 1 Blok C, Sains @USM, No.10, Persiaran Bukit Jambul, 11900 Bayan Lepas, Pulau Pinang",
       "website": null,
       "phone": "04-6310138",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-01-18",
         "end": "2030-01-17",
@@ -12409,7 +12237,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -12429,8 +12256,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 109, section KOLEJ SWASTA - PULAU PINANG, Bil. 9"
         },
@@ -12549,7 +12375,7 @@
       "address": "The Ship Campus, No.1, Education, Boulevard, One Auto Hub, Batu, Kawan Industrial Park, Bandar, Cassia, 14110 Simpang Ampat, Pulau Pinang",
       "website": null,
       "phone": "04-5456000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-09-02",
         "end": "2030-09-01",
@@ -12570,8 +12396,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12590,8 +12415,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 110, section KOLEJ SWASTA - PULAU PINANG, Bil. 11"
         }
@@ -12613,7 +12437,7 @@
       "address": "Level 8, 465 Jalan Burma, 10350, Georgetown, Pulau Pinang",
       "website": "https://www.acnhs.edu.my",
       "phone": "04-2227576/04-2227596",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-07-08",
         "end": "2029-07-07",
@@ -12635,8 +12459,7 @@
         "names_alt",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12656,8 +12479,7 @@
             "names_alt",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 111, section KOLEJ SWASTA - PULAU PINANG, Bil. 12"
         }
@@ -12677,7 +12499,7 @@
       "address": "141, Jalan Tan Sri Teh Ewe Lim, 11600 George Town, Pulau Pinang",
       "website": null,
       "phone": "04-6528874 / 04-6528767",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-10-27",
         "end": "2029-10-26",
@@ -12695,8 +12517,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12714,8 +12535,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 111, section KOLEJ SWASTA - PULAU PINANG, Bil. 13"
         }
@@ -12737,7 +12557,7 @@
       "address": "Bangunan KWSP (FOP), No. 123 & Bangunan KWSP, (Kompleks Mutiara), No. 125-B Jalan Anson Georgetown, Daerah Timur Laut, 10400 Georgetown Pulau Pinang",
       "website": null,
       "phone": "04-226 8281",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -12758,8 +12578,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12778,8 +12597,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 111, section KOLEJ SWASTA - PULAU PINANG, Bil. 14"
         }
@@ -12882,7 +12700,7 @@
       "address": "No. 43, Jalan Green Hall, 10200, Georgetown Pulau Pinang",
       "website": null,
       "phone": "04-262 8127 / 04-2633888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -12900,8 +12718,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -12919,8 +12736,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 112, section KOLEJ SWASTA - PULAU PINANG, Bil. 16"
         }
@@ -12942,7 +12758,7 @@
       "address": "Menara Sentral, No.3 Penang Street, Georgetown, 10200 Pulau Pinang",
       "website": null,
       "phone": "04-2621888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-10-08",
         "end": "2027-10-07",
@@ -12964,7 +12780,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -12984,8 +12799,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 112, section KOLEJ SWASTA - PULAU PINANG, Bil. 17"
         },
@@ -13023,7 +12837,7 @@
       "address": "No.1, Jalan Sultan Azlan Shah, Bandar Bayan Baru, 11900 Bayan, Lepas, Pulau Pinang",
       "website": null,
       "phone": "04-643 7909",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -13044,7 +12858,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -13063,8 +12876,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 113, section KOLEJ SWASTA - PULAU PINANG, Bil. 18"
         },
@@ -13179,7 +12991,7 @@
       "address": "746, Persiaran Cassia Selatan 3, Batu Kawan Industrial Park, 14110 Bandar Cassia, Pulau Pinang",
       "website": null,
       "phone": "04-5459988",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-12-19",
         "end": "2027-12-18",
@@ -13197,8 +13009,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13216,8 +13027,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 113, section KOLEJ SWASTA - PULAU PINANG, Bil. 20"
         }
@@ -13237,7 +13047,7 @@
       "address": "PT 300 dan 301, Seksyen 27, Jalan, Kebun Sultan, 15300 Kota Bharu, Kelantan",
       "website": null,
       "phone": "09-743 3396/ 09-743 3394/ 09-747 0515",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2021-08-22",
         "end": "2026-08-21",
@@ -13255,8 +13065,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13274,8 +13083,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 113, section KOLEJ SWASTA - KELANTAN, Bil. 1"
         }
@@ -13297,7 +13105,7 @@
       "address": "No. 5, 6, 7 dan 8 Vista Square, Jalan, Sri Cemerlang, 15350 Kota Bharu, Kelantan",
       "website": null,
       "phone": "09-743 7677",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-02-14",
         "end": "2030-02-13",
@@ -13318,8 +13126,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13338,8 +13145,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 114, section KOLEJ SWASTA - KELANTAN, Bil. 2"
         }
@@ -13423,7 +13229,7 @@
       "address": "PT 347-353 dan 357, Seksyen 25, Jalan Sultan Yahya Petra, 15200 Kota Bharu, Kelantan.",
       "website": null,
       "phone": "09-743 3051",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-04-01",
         "end": "2029-03-31",
@@ -13444,8 +13250,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13464,8 +13269,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 114, section KOLEJ SWASTA - KELANTAN, Bil. 4"
         }
@@ -13485,7 +13289,7 @@
       "address": "PT 572-PT 582 (Blok 29), PT 608- PT 618 (32), PT669 –PT679 (Blok 37), Seksyen 17, Lembah Sireh, 15050 Kota Bharu, Kelantan",
       "website": null,
       "phone": "09-746 2020 / 09- 7462021",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-07-01",
         "end": "2030-06-30",
@@ -13503,8 +13307,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13522,8 +13325,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 115, section KOLEJ SWASTA - KELANTAN, Bil. 5"
         }
@@ -13543,7 +13345,7 @@
       "address": "Lot PT 341-351, Bangunan MARA, Seksyen 12, 15400 Kota Bharu, Kelantan",
       "website": null,
       "phone": "09-7747200 / 017-6792495",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-04-10",
         "end": "2029-04-09",
@@ -13561,8 +13363,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13580,8 +13381,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 115, section KOLEJ SWASTA - KELANTAN, Bil. 6"
         }
@@ -13603,7 +13403,7 @@
       "address": "Unit B-92, B-94, B-96 & B-98, Jalan, Dato Lim Hoe Lek, 25000, Kuantan,Pahang.",
       "website": null,
       "phone": "09-5162857",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2072-05-17",
         "end": "2032-05-16",
@@ -13624,8 +13424,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13644,8 +13443,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 116, section KOLEJ SWASTA - PAHANG, Bil. 1"
         }
@@ -13665,7 +13463,7 @@
       "address": "KM 8, Jalan Gambang, 25150, Kuantan, Pahang",
       "website": null,
       "phone": "09-5366513 / 09-5366514 / 09-5366701",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-06-18",
         "end": "2031-06-17",
@@ -13683,8 +13481,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -13702,8 +13499,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 116, section KOLEJ SWASTA - PAHANG, Bil. 2"
         }
@@ -13967,7 +13763,7 @@
       "address": "Tingkat 2 dan 3, Kompleks MAKSAK, Jalan Cerung Lanjut, 20300 Kuala, Terengganu, Terengganu",
       "website": null,
       "phone": "09-6312223",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-04-26",
         "end": "2030-04-25",
@@ -13988,8 +13784,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14008,8 +13803,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 118, section KOLEJ SWASTA - TERENGGANU, Bil. 3"
         }
@@ -14091,7 +13885,7 @@
       "address": "PT 1979 K, Jalan Sultan Omar, 20300, Kuala Terengganu, Terengganu",
       "website": null,
       "phone": "09-631 2788",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-07-18",
         "end": "2029-07-17",
@@ -14112,8 +13906,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14132,8 +13925,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 118, section KOLEJ SWASTA - TERENGGANU, Bil. 5"
         }
@@ -14153,7 +13945,7 @@
       "address": "Chukai Campus, No. Po. Box 63 PT, 4568, Jalan Bengkel 1, Kawasan, Perindustrian Jakar II, 24000 Kemaman, Terengganu",
       "website": null,
       "phone": "09-8503160",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-11-01",
         "end": "2028-10-31",
@@ -14173,7 +13965,6 @@
         "abbr",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -14193,8 +13984,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 119, section KOLEJ SWASTA - TERENGGANU, Bil. 6"
         },
@@ -14294,7 +14084,7 @@
       "address": "Mile 3, 91000 Tawau, Sabah",
       "website": null,
       "phone": "089-779 623",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-10-14",
         "end": "2028-10-13",
@@ -14311,8 +14101,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -14331,8 +14120,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 120, section KOLEJ SWASTA - SABAH, Bil. 1"
         }
@@ -14495,7 +14283,7 @@
       "address": "Tingkat 3, Wisma Sabah, Peti Surat, 11600, 88817 Kota Kinabalu, Sabah",
       "website": null,
       "phone": "088-251 600 /088-256318",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2015-01-01",
         "end": "2019-12-31",
@@ -14513,8 +14301,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14532,8 +14319,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 121, section KOLEJ SWASTA - SABAH, Bil. 4"
         }
@@ -14739,7 +14525,7 @@
       "address": "Lot 102, 103, 104 & 105, Block P, Alamesra Plaza Utama Phase 3, Alamesra, Along Sulaman Coastal, Kuala Menggatal 88400 Kota, Kinabalu, Sabah",
       "website": null,
       "phone": null,
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-02-01",
         "end": "2028-01-31",
@@ -14760,7 +14546,6 @@
         "registration",
         "names_alt",
         "state",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -14779,8 +14564,7 @@
             "address",
             "registration",
             "names_alt",
-            "state",
-            "email"
+            "state"
           ],
           "evidence": "Register page 122, section KOLEJ SWASTA - SABAH, Bil. 8"
         },
@@ -14820,7 +14604,7 @@
       "address": "Blok A, Keningau Jaya, 89008 Keningau, Sabah",
       "website": null,
       "phone": "087-337 226 / 087-338 104",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-12-13",
         "end": "2028-12-12",
@@ -14840,8 +14624,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -14861,8 +14644,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 122, section KOLEJ SWASTA - SABAH, Bil. 9"
         }
@@ -14884,7 +14666,7 @@
       "address": "Batu 2.5, Jalan Tuaran, 88450 Kota, Kinabalu Sabah",
       "website": null,
       "phone": "088-489 111",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-12-11",
         "end": "2029-12-10",
@@ -14902,8 +14684,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14921,8 +14702,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 123, section KOLEJ SWASTA - SABAH, Bil. 10"
         }
@@ -14942,7 +14722,7 @@
       "address": "Lot 1, 2, 3, 3a, 6 Tingkat 2, Block C, 88 Market Place, Lorong Pusat Komersial 88/2, Jalan Pintas Kepayan, 88200 Kota Kinabalu, Sabah",
       "website": null,
       "phone": "082-343987",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-04-18",
         "end": "2028-04-17",
@@ -14960,8 +14740,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -14979,8 +14758,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 123, section KOLEJ SWASTA - SABAH, Bil. 11"
         }
@@ -15000,7 +14778,7 @@
       "address": "Lot 1, Second Floor, Lot 3, Third, Floor, Taman Kingfisher Sulaman, Phase 5B, Wisma D'Sulaman Kota, Kinabalu, 88450 Sabah",
       "website": null,
       "phone": "088-489273",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2021-01-01",
         "end": "2025-12-31",
@@ -15020,8 +14798,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15039,8 +14816,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 123, section KOLEJ SWASTA - SABAH, Bil. 12"
         }
@@ -15261,7 +15037,7 @@
       "address": "Pejabat JKR, Off Jalan Mat Salleh, Sembulan, 88100 Kota Kinabalu, Sabah",
       "website": null,
       "phone": "088-239639",
-      "email": "[personal email removed]",
+      "email": "info@ktys.edu.my",
       "registration": {
         "start": "2021-05-02",
         "end": "2026-05-01",
@@ -15324,7 +15100,7 @@
       "address": "Lot 120 & 121, Phase 3, Lorong Plaza Utama Alamesra, 88450 Kota Kinabalu, Sabah",
       "website": null,
       "phone": "03-7949 1657 / 03-7949 1660",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-02-20",
         "end": "2030-02-19",
@@ -15342,8 +15118,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15361,8 +15136,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 125, section KOLEJ SWASTA - SABAH, Bil. 17"
         }
@@ -15448,7 +15222,7 @@
       "address": "Jalan Lily, 96000 Sibu, Sarawak",
       "website": null,
       "phone": "084-322268",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2026-04-21",
         "end": "2031-04-20",
@@ -15468,7 +15242,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -15488,8 +15261,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 126, section KOLEJ SWASTA - SARAWAK, Bil. 2"
         },
@@ -15672,7 +15444,7 @@
       "address": "Lot 2994-2997, Block 2 M.C.L.D, Jalan Pujut 7, Pujut 5C, 98000 Miri, Sarawak",
       "website": "https://www.kolejfajar.edu.my",
       "phone": "085-644608 / 085-644803",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-10-20",
         "end": "2030-10-19",
@@ -15691,8 +15463,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15711,8 +15482,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 127, section KOLEJ SWASTA - SARAWAK, Bil. 5"
         }
@@ -15815,7 +15585,7 @@
       "address": "Cawangan Miri, Blok 1, MCLD, Jalan Shell, Lutong, 98000 Miri, Sarawak",
       "website": null,
       "phone": "085-622184 / 194 / 011-18522597",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-04-06",
         "end": "2027-04-05",
@@ -15834,8 +15604,7 @@
         "registration",
         "abbr",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -15854,8 +15623,7 @@
             "registration",
             "abbr",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 128, section KOLEJ SWASTA - SARAWAK, Bil. 7"
         }
@@ -15960,7 +15728,7 @@
       "address": "Lot 3127 - 3130, PL 1106, Blok 10, Kuching Central Land District, Jalan Tun Ahmad Zaidi Adruce, 93250 Kuching, Sarawak",
       "website": null,
       "phone": "082-240340",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-01-01",
         "end": "2028-12-31",
@@ -15981,8 +15749,7 @@
         "registration",
         "names_alt",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -16001,8 +15768,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 128, section KOLEJ SWASTA - SARAWAK, Bil. 9"
         }
@@ -16022,7 +15788,7 @@
       "address": "Lot 1116 - 1119, Bangunan Tabung, Baitulmal, Jalan Sehati, Pelita Commercial Centre, 98000 Miri, Sarawak",
       "website": null,
       "phone": "085-438666",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-01-18",
         "end": "2030-01-17",
@@ -16040,8 +15806,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -16059,8 +15824,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 128, section KOLEJ SWASTA - SARAWAK, Bil. 10"
         }
@@ -16080,7 +15844,7 @@
       "address": "Ground, First and Second Floor, Lot, 1495-1502, Block 12, Muara Tabuan, Land District (MTLD), 93350, Kuching, Sarawak",
       "website": "https://www.i-systems.edu.my",
       "phone": "082-363787/ 082-255987",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-12-12",
         "end": "2030-12-11",
@@ -16102,7 +15866,6 @@
         "state",
         "website",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -16122,8 +15885,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 129, section KOLEJ SWASTA - SARAWAK, Bil. 11"
         },
@@ -16161,7 +15923,7 @@
       "address": "323, Persiaran Brooke, 96000 Sibu, Sarawak",
       "website": null,
       "phone": "084-311888",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-02-10",
         "end": "2029-02-09",
@@ -16179,8 +15941,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -16198,8 +15959,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 129, section KOLEJ SWASTA - SARAWAK, Bil. 12"
         }
@@ -16221,7 +15981,7 @@
       "address": "Stampark, Jalan Stutong, Taman, Satria Jaya, BDC Stampin, 93350, Kuching, Sarawak",
       "website": null,
       "phone": "082-464270",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-09-20",
         "end": "2028-09-19",
@@ -16243,7 +16003,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -16263,8 +16022,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 129, section KOLEJ SWASTA - SARAWAK, Bil. 13"
         },
@@ -16565,7 +16323,7 @@
       "address": "Kompleks Kebajikan Laila Taib, (PERYATIM), Lot 459, Block 14, Jalan Sultan Tengah, Petra Jaya, 93050 Kuching, Sarawak",
       "website": null,
       "phone": "082-444999",
-      "email": "[personal email removed]",
+      "email": "info@tcs.edu.my",
       "registration": {
         "start": "2023-01-11",
         "end": "2028-01-10",
@@ -16644,7 +16402,7 @@
       "address": "CM206, Batu Kawah Newtownship, Jalan Batu Kawa, 93250 Kuching, Sarawak",
       "website": null,
       "phone": "082-454111 / 011-10082013",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-04-04",
         "end": "2029-04-03",
@@ -16662,8 +16420,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -16681,8 +16438,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 131, section KOLEJ SWASTA - SARAWAK, Bil. 19"
         }

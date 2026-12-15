@@ -23,6 +23,7 @@ STATES = {'johor': 'johor', 'kedah': 'kedah', 'kelantan': 'kelantan', 'melaka': 
           'pahang': 'pahang', 'pulau pinang': 'penang', 'perak': 'perak', 'perlis': 'perlis', 'sabah': 'sabah', 'sarawak': 'sarawak',
           'selangor': 'selangor', 'terengganu': 'terengganu', 'kuala lumpur': 'kuala-lumpur', 'wilayah persekutuan kuala lumpur': 'kuala-lumpur',
           'putrajaya': 'putrajaya', 'labuan': 'labuan'}
+GENERIC = re.compile(r'^(info|inquir|enquir|admission|admissions|admit|registr|marketing|contact|admin|hello|general|study|student|international|intl|office|pejabat|pentadbiran|pro|corporate|customer|support|webmaster|recruit|academic|akademik|hep|ukk)[a-z0-9._-]*@', re.I)
 ADDR = re.compile(r'^(Lot|No\.?\s|No\.?\d|Level|Aras|Tingkat|Ting\.|Tkt|Blok|Block|Bangunan|Menara|Wisma|Kompleks|Komplek|Persiaran|Lebuh|Lebuhraya|Unit|Batu|KM|Km|PT\s?\d|Lorong|Taman|Plaza|Jalan|Jln|Chancellery|Suite|Kampung|Kg\.|Kawasan|Pusat|Bandar|Mukim|Peti|P\.?O\.?|Ground|First|Second|Third|Fourth|Fifth|Floor|Tower|Block|Wisma|Seksyen|Section|\d|[A-Z]-\d|G-|B-|A-)', re.I)
 LABEL = re.compile(r'^(Nama\s*[Ll]ama|Alamat\s*[Ll]ama|Kampus\s*Cawangan|Premis\s*Tambahan|Premis|Lokasi|Nama\s*Baharu)\b', re.I)
 
@@ -64,7 +65,7 @@ def contacts(c2):
         txt += (l if txt.endswith('-') or txt.endswith('@') or txt.endswith('.') else ' ' + l)
     phone = re.search(r'T\s?e\s?l\s*\.?\s*:?\s*([0-9][0-9 \-/+()]{6,40})', txt)
     web = re.search(r'Laman\s*web\s*:?\s*(\S+)', txt, re.I)
-    emails = sorted(set(e.lower() for e in re.findall(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', txt)))
+    emails = sorted(set(e.lower() for e in re.findall(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', txt) if GENERIC.match(e)))
     w = web.group(1).strip().rstrip(',;') if web and web.group(1) not in ('-', ':') else None
     if w and not re.search(r'\.[a-z]{2,}', w, re.I):
         w = None

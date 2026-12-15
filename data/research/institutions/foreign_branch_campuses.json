@@ -72,7 +72,7 @@
       "address": "Kota Ilmu, 79200 Iskandar Puteri, Johor",
       "website": null,
       "phone": "07-23456789",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2023-07-31",
         "end": "2028-07-30",
@@ -89,8 +89,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -109,8 +108,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 31, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 2"
         }
@@ -132,7 +130,7 @@
       "address": "C0301, C0302, C0401, Blok C Eko, Galleria, Jalan Eko Botani 3, Taman, Eko Botani, 79100 Johor",
       "website": null,
       "phone": "07-5602560",
-      "email": "[personal email removed]",
+      "email": "marketing.malaysia@soton.ac.uk",
       "registration": {
         "start": "2026-10-31",
         "end": "2031-10-30",
@@ -192,7 +190,7 @@
       "address": "Jalan Lagoon Selatan, Bandar, Sunway, 47500 Petaling Jaya, Selangor",
       "website": null,
       "phone": "03-55146000",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-03-20",
         "end": "2030-03-19",
@@ -211,7 +209,6 @@
         "registration",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -230,8 +227,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 4"
         },
@@ -358,7 +354,7 @@
       "address": "Jalan Sunsuria, Bandar Sunsuria, 43900 Sepang, Selangor",
       "website": null,
       "phone": "03-8800 6800",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2025-11-13",
         "end": "2030-11-12",
@@ -380,7 +376,6 @@
         "names_alt",
         "state",
         "phone",
-        "email",
         "international_students"
       ],
       "unverified_fields": [],
@@ -400,8 +395,7 @@
             "registration",
             "names_alt",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 6"
         },
@@ -439,7 +433,7 @@
       "address": "Tingkat 5, 6, 7, 8, 12, 14 dan 16, Wisma R&D Universiti Malaya, Jalan Pantai Baharu, 59100 Kuala Lumpur",
       "website": null,
       "phone": "03-2246-3356",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-08-16",
         "end": "2029-08-15",
@@ -456,8 +450,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [
         "name"
@@ -476,8 +469,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 7"
         }
@@ -499,7 +491,7 @@
       "address": "No. 1, Jalan Venna P5/2, Presint 5, 62200 Putrajaya",
       "website": null,
       "phone": "03-8894 3821 / 03-8894 3876",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2022-09-25",
         "end": "2027-09-24",
@@ -517,8 +509,7 @@
         "address",
         "registration",
         "state",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -536,8 +527,7 @@
             "address",
             "registration",
             "state",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 32, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 8"
         }
@@ -617,7 +607,7 @@
       "address": "Jalan Simpang Tiga, 93350 Kuching, Sarawak",
       "website": "https://www.swinburne.edu.my",
       "phone": "082-415353",
-      "email": "[personal email removed]",
+      "email": null,
       "registration": {
         "start": "2024-06-05",
         "end": "2029-06-04",
@@ -636,8 +626,7 @@
         "registration",
         "state",
         "website",
-        "phone",
-        "email"
+        "phone"
       ],
       "unverified_fields": [],
       "sources": [
@@ -656,8 +645,7 @@
             "registration",
             "state",
             "website",
-            "phone",
-            "email"
+            "phone"
           ],
           "evidence": "Register page 33, section KAMPUS CAWANGAN LUAR NEGERI, Bil. 10"
         }
@@ -686,7 +674,7 @@
       "address": "CDT 250, 98009 Miri Sarawak",
       "website": null,
       "phone": "085-630100",
-      "email": "[personal email removed]",
+      "email": "enquiries@curtin.edu.my",
       "registration": {
         "start": "2022-09-17",
         "end": "2027-09-16",
