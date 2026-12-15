@@ -117,12 +117,11 @@
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -146,12 +145,21 @@
             "website"
           ],
           "evidence": "Homepage title \"Welcome to Universiti Malaya\""
+        },
+        {
+          "id": "contact",
+          "url": "https://study.um.edu.my/",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "\"Jalan Universiti, Kuala Lumpur, 50603, Federal Territory of Kuala Lumpur\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-umk",
@@ -322,12 +330,11 @@
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -351,12 +358,21 @@
             "website"
           ],
           "evidence": "Homepage title \"Home - Universiti Malaysia Sabah (UMS)\""
+        },
+        {
+          "id": "contact",
+          "url": "https://www.ums.edu.my/v6/index.php/contact-us",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "\"Universiti Malaysia Sabah, Jalan UMS, 88400 Kota Kinabalu, Sabah, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-unimas",
@@ -373,12 +389,11 @@
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -402,12 +417,21 @@
             "website"
           ],
           "evidence": "Homepage title \"UNIMAS Official Website\""
+        },
+        {
+          "id": "contact",
+          "url": "https://www.unimas.my/",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "Footer: \"Universiti Malaysia Sarawak, 94300, Kota Samarahan, Sarawak, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-umt",
@@ -668,19 +692,18 @@
       "category": "public_university",
       "status": "active",
       "state": "penang",
-      "city": "Gelugor",
+      "city": "Pulau Pinang",
       "website": "https://www.usm.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -704,12 +727,21 @@
             "website"
           ],
           "evidence": "Homepage title \"Universiti Sains Malaysia\""
+        },
+        {
+          "id": "contact",
+          "url": "https://www.usm.my/faq",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "\"11800 USM Pulau Pinang, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-unisza",
@@ -776,12 +808,11 @@
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -805,12 +836,21 @@
             "website"
           ],
           "evidence": "Homepage title \"Universiti Teknikal Malaysia Melaka - UTeM\""
+        },
+        {
+          "id": "contact",
+          "url": "https://www.utem.edu.my/contact_utem.html",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "\"Hang Tuah Jaya, 76100 Durian Tunggal, Melaka, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-utm",
@@ -820,19 +860,18 @@
       "category": "public_university",
       "status": "active",
       "state": "johor",
-      "city": "Skudai",
+      "city": "Johor Bahru",
       "website": "https://www.utm.my",
       "verified_fields": [
         "name",
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -856,12 +895,21 @@
             "website"
           ],
           "evidence": "Homepage title \"Official Web Portal of Universiti Teknologi Malaysia\""
+        },
+        {
+          "id": "contact",
+          "url": "https://www.utm.my/about/contact-us/",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "\"Universiti Teknologi Malaysia, 81310 Johor Bahru, Johor, Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-uitm",
@@ -878,12 +926,11 @@
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
         "city"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -907,12 +954,21 @@
             "website"
           ],
           "evidence": "Homepage title \"Universiti Teknologi MARA\""
+        },
+        {
+          "id": "contact",
+          "url": "https://www.uitm.edu.my/en/discover-uitm/contact-us",
+          "title": "Official contact / address page",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city"
+          ],
+          "evidence": "\"Universiti Teknologi MARA (UiTM) 40450 Shah Alam, Selangor Darul Ehsan Malaysia\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": []
     },
     {
       "id": "my-ua-uthm",
