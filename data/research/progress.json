@@ -74,7 +74,8 @@
       "id": "T1",
       "phase": "1",
       "task": "Confirm UPM state from an official upm.edu.my page",
-      "status": "open"
+      "status": "done",
+      "note": "Confirmed on https://upm.edu.my/contact_us (43400 UPM Serdang, Selangor). Public universities: 20/20 states verified."
     },
     {
       "id": "T2",

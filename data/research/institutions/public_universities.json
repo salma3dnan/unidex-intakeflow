@@ -598,12 +598,13 @@
         "abbr",
         "category",
         "status",
-        "website"
-      ],
-      "unverified_fields": [
+        "website",
         "state",
-        "city"
+        "city",
+        "address",
+        "phone"
       ],
+      "unverified_fields": [],
       "sources": [
         {
           "id": "ref",
@@ -627,12 +628,25 @@
             "website"
           ],
           "evidence": "Homepage title \"Universiti Putra Malaysia\"; address shows \"43400 UPM Serdang\" without a state"
+        },
+        {
+          "id": "contact",
+          "url": "https://upm.edu.my/contact_us",
+          "title": "Official contact page (Hubungi Kami)",
+          "retrieved": "2026-12-15",
+          "supports": [
+            "state",
+            "city",
+            "address",
+            "phone"
+          ],
+          "evidence": "\"43400 UPM Serdang, Selangor Darul Ehsan, Malaysia\"; \"+603-9769 1000\""
         }
       ],
       "last_verified": "2026-12-15",
-      "notes": [
-        "Main-campus state/city not shown on the homepage; value is unverified until confirmed on an official contact page."
-      ]
+      "notes": [],
+      "address": "43400 UPM Serdang, Selangor Darul Ehsan, Malaysia",
+      "phone": "+603-9769 1000"
     },
     {
       "id": "my-ua-usim",

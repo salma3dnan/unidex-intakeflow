@@ -10,7 +10,7 @@ _Last updated: 2026-12-15_
 Public bilingual site, university/programme/English-centre discovery (15 institutions, 3 centres), enquiries with staff inbox, personal invitations, student portal, staff workspace, security hardening, CI, free staging deployment, restart-safe local launcher.
 
 ## In progress (M11, branch `upgrade/m11`, not deployed; `main` and the staging site are unchanged)
-- **Phase 1 institutions — done:** 520 records from official lists: 20 public universities, 36 polytechnics, 106 community colleges, 358 private HEIs from the JPT register (31 Jul 2026) with KDN international-student approval matched for 183 rows. Open: UPM state (T1), 26 names to review (T2), 95 unmatched KDN rows (T3).
+- **Phase 1 institutions — done:** 520 records from official lists: 20 public universities, 36 polytechnics, 106 community colleges, 358 private HEIs from the JPT register (31 Jul 2026) with KDN international-student approval matched for 183 rows. Public universities: 20/20 states verified. Open: 26 names to review (T2), 95 unmatched KDN rows (T3).
 - **Public directory** `/directory` (verified values only, sources and verification dates) and contact details/WhatsApp across the site and student portal.
 - **Phase 2 programmes — blocked:** schema and validator ready; MQA MQR robots.txt disallows `/MQR/` (owner decision T4).
 - **Phase 4 staff research dashboard — done (read-only):** staff route 06, coverage, unverified/missing filters, sources, duplicates, task queue, CSV export.
