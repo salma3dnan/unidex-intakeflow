@@ -31,3 +31,11 @@ def make_session_factory(url: str):
             cursor.execute('PRAGMA foreign_keys=ON')
             cursor.close()
     return engine, sessionmaker(bind=engine, expire_on_commit=False, autoflush=False)
+
+
+def describe_database_url(raw: str | None) -> str:
+    """Shape of a connection string for error messages, without revealing credentials or host."""
+    raw = raw or ''
+    scheme = raw.split('://', 1)[0][:20] if '://' in raw else '(no scheme)'
+    return (f'length={len(raw)} scheme={scheme!r} has_at={"@" in raw} spaces={" " in raw.strip()} '
+            f'quotes={any(q in raw for q in "\"\'")} newline={"\n" in raw} starts_with_psql={raw.strip().startswith("psql")}')
