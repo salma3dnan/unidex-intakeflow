@@ -4,8 +4,17 @@
 A public website to explore universities, study options and English-language centres; an enquiry flow; a student portal that shows
 only staff-approved updates; and a staff workspace for enquiries, cases, publication and analytics.
 
-> Status: **M10 — release candidate, not yet deployed.** Demonstration data is fictional. Production use needs the items in
-> [Known limitations](#known-limitations) (email delivery, hosting, legal review of the privacy notice) to be completed by UNidex.
+> Status: **M11 — production-readiness candidate on branch `upgrade/m11` (not merged, not publicly launched).**
+> `main` is M10. A separate M11 staging service is prepared on Render + Neon (free, synthetic data only).
+> Start with [PRODUCTION_READINESS_REPORT.md](PRODUCTION_READINESS_REPORT.md) and [OWNER_ACTIONS_REQUIRED.md](OWNER_ACTIONS_REQUIRED.md).
+
+**M11 additions**
+- Programme database from official university documents: 337 programmes at 7 institutions, every value sourced and dated; unverified facts shown as *confirmation required* — see [DATA_COVERAGE_REPORT.md](DATA_COVERAGE_REPORT.md).
+- Programme search, comparison, tuition comparison (MYR only, never converted), intake calendar, scholarships page, three-state eligibility (confirmed / possible / needs information) with reasons, saved items.
+- Student journey: profile, personal recommendations, application requests to UNidex (never presented as an official university submission), messages, withdrawal; email verification, password reset, consents, self-service account deletion.
+- Staff: application queue with scoping, research change proposals with four-eyes approval, Excel import/export, audit log, privacy-masked analytics, email outbox.
+- Security: first-admin setup token, account-token hashing, no account enumeration, staging noindex, document uploads disabled and encrypted when enabled — see [SECURITY_AUDIT.md](SECURITY_AUDIT.md).
+- Readiness documents: [TEST_REPORT.md](TEST_REPORT.md), [LAUNCH_CHECKLIST.md](LAUNCH_CHECKLIST.md), [PRODUCTION_DEPLOYMENT_GUIDE.md](PRODUCTION_DEPLOYMENT_GUIDE.md), [USER_ACCEPTANCE_TEST_PLAN.md](USER_ACCEPTANCE_TEST_PLAN.md).
 
 | Arabic (default, RTL) | English (LTR) |
 |---|---|
@@ -49,10 +58,11 @@ self-hosted Alexandria and Tajawal fonts (SIL OFL) · Playwright + axe-core for 
 
 ```
 backend/intakeflow/   API (main.py), M10 routes (public_api.py), settings, security, catalogue, models
-backend/tests/        pytest suite (M02–M10)
+backend/tests/        pytest suite (M02–M11; set TEST_PG_URL to run it on PostgreSQL)
 frontend/             public site (site/, generated *.html), student portal, staff workspace, brand assets, fonts, photos
-migrations/           Alembic revisions (6, additive, no destructive downgrades)
-scripts/              build_pages.py, acceptance and smoke tests, retention job, secret scan, Windows launchers
+migrations/           Alembic revisions (head d5e2b7c1a903; M11 revisions are reversible and rehearsed)
+scripts/              build_pages.py, research/ (official-source research pipeline), acceptance and smoke tests, retention job, secret scan, Windows launchers
+data/research/        sourced institution and programme research (batches, sources, progress)
 sql/                  PostgreSQL analytics views
 docs/                 M10 report, security, deployment, competitor analysis; history/ holds M01–M09 records
 ```
